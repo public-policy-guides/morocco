@@ -24,10 +24,10 @@
 - [ ] Révision de D.61 2022 (82 449 → 89 830 entre secteurs 2022 et provisoires 2024) : cause.
 - [ ] Comptes 2022-2025 de B111 (PIB) en PDF seulement : lire les rapports du HCP.
 - [ ] Rendre les pages au navigateur et les relire (tableaux larges de `cadre` et `caisses`).
-- [ ] Publication (accord de l'humain le 2026-12-12) : workflow `.github/workflows/pages.yml` écrit
-      (`socle-deployer installer`, fr+ar, `--optimiser`) ; `verifier --rendu` OK et `socle-recette` OK
-      (2026-12-12). Reste : premier commit, puis `socle-deployer publier --executer` (commande du
-      socle, non commitée : lancer avec `uv run --with-editable ../socle-socio-fiscal`), puis
-      `verifier --url https://benjello.github.io/reperes-socio-fiscaux-maroc/`. Golden de contenu
-      non capturé (`socle-golden capturer`, recommandé avec `--optimiser`).
+- [x] Publication (2026-12-12) : https://benjello.github.io/reperes-socio-fiscaux-maroc/ (fr, ar :
+      HTTP 200). Dépôt public benjello/reperes-socio-fiscaux-maroc, `socle-deployer publier --executer`
+      (clé « CI repère maroc (lecture) » sur le socle, secret, Pages), run 48952204330 vert.
+- [ ] Golden de contenu non capturé (`socle-golden capturer`, sur une sortie `--optimiser`).
+- [ ] CI : actions en Node.js 20 dépréciées (checkout@v4, setup-uv@v5, ssh-agent@v0.9.0) : à
+      monter dans le gabarit du workflow du socle (`socle-deployer installer`).
 - [ ] Bascule temporaire éventuelle du socle en path editable : non faite (socle tiré par git).
