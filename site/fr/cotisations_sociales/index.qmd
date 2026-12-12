@@ -1,0 +1,23 @@
+# Présentation {#sec-cotisations-sociales-presentation}
+
+Les taux, les assiettes et le produit des cotisations des régimes de sécurité sociale.
+
+Ce volume est une ébauche. Il ne donne pour l'instant que le produit des cotisations, vu par les comptes nationaux.
+
+<!-- TODO (documentaliste) : taux et assiettes (CNSS, CMR, RCAR, AMO) sur les textes du BO ; produit par régime (ACAPS, volume « caisses »). -->
+
+## Les cotisations reçues par les administrations publiques {#sec-cotisations-sociales-d61}
+
+Dans les comptes nationaux du Haut-Commissariat au Plan (HCP), les cotisations sociales figurent dans les ressources des administrations publiques, au compte de distribution secondaire du revenu. Le HCP les publie dans un tableur pour 2014 à 2020 [@hcp-b441], puis dans ses rapports annuels [@hcp-secteurs-2022; @hcp-provisoires-2024; @hcp-secteurs-2025].
+
+```{python}
+#| label: tbl-cotisations-d61
+#| tbl-cap: "Cotisations sociales reçues par les administrations publiques, base 2014 (millions de dirhams)"
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+tm.markdown(tm.s13_editions("D.61", "ressources"))
+```
+
+Une colonne par publication du HCP, base 2014. \* données semi-définitives ; \*\* données provisoires [@hcp-secteurs-2025].
+
+Les éditions se révisent. Pour 2022, les cotisations passent de 82 449 millions de dirhams (comptes des secteurs 2022) à 89 830 millions (comptes provisoires 2024). La cause de cette révision n'est pas encore établie. Pour 2023, elles passent de 99 266 à 100 068 millions.

@@ -1,0 +1,5 @@
+# Présentation {#sec-sante-presentation}
+
+L'assurance maladie et la dépense de santé : régimes, couverture et financement.
+
+<!-- TODO (documentaliste) : périmètre du volume « La santé » pour Maroc ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->

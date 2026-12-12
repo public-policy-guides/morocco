@@ -1,0 +1,5 @@
+# Présentation {#sec-retraites-presentation}
+
+Les régimes de retraite : conditions d'ouverture, calcul de la pension, réformes et projections.
+
+<!-- TODO (documentaliste) : périmètre du volume « Les retraites » pour Maroc ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->

@@ -1,0 +1,45 @@
+# Généré par socle-structurer (socle.structure) — ne pas éditer à la main.
+project:
+  type: book
+  output-dir: _site
+lang: fr
+filters:
+- _socle_insecables.lua
+book:
+  title: Les caisses de sécurité sociale
+  author: Mahdi Ben Jelloul
+  page-footer:
+    center: '[Repères socio-fiscaux — Maroc](../index.html)'
+  chapters:
+  - index.qmd
+  appendices:
+  - _glossaire.qmd
+bibliography:
+- references.json
+- ../references.json
+csl: precis.csl
+format:
+  html:
+    theme:
+    - cosmo
+    - legendes.scss
+    include-after-body:
+    - _glossaire.infobulles.html
+    - _socle_infobulles.html
+    include-before-body:
+    - _socle_fil.html
+    fig-cap-location: top
+    tbl-cap-location: top
+    number-depth: 4
+    toc: true
+    toc-depth: 4
+crossref:
+  fig-title: Figure
+  tbl-title: Tableau
+  fig-prefix: figure
+  tbl-prefix: tableau
+  title-delim:  —
+execute:
+  echo: false
+  warning: false
+  freeze: auto

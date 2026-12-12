@@ -1,0 +1,21 @@
+# Présentation {#sec-cadre-presentation}
+
+La population, les comptes de la nation et leurs bases successives, les prix et les finances publiques : les grandeurs contre lesquelles se lisent les autres volumes.
+
+Ce volume est une ébauche. Il ne donne pour l'instant que le produit intérieur brut et ses emplois, en base 2014.
+
+<!-- TODO (documentaliste) : population (recensements du HCP), bases antérieures des comptes (1998, 2007) et rétropolation, prix, finances publiques. -->
+
+## Le produit intérieur brut, base 2014 {#sec-cadre-pib}
+
+Le Haut-Commissariat au Plan (HCP) publie les comptes nationaux annuels en base 2014. Le tableur des ressources et emplois de biens et services s'arrête à 2021 [@hcp-b111]. Les années suivantes ne paraissent qu'en PDF. En 2014, première année de la base, le PIB est de 1 001 454 millions de dirhams aux prix courants.
+
+```{python}
+#| label: tbl-cadre-pib
+#| tbl-cap: "Ressources et emplois de biens et services, prix courants, base 2014 (millions de dirhams)"
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+tm.markdown(tm.hcp("hcp-b111-ressources-emplois.csv"))
+```
+
+Source : HCP, tableau B111 [@hcp-b111]. Les lignes « Total » sont celles du tableur ; ressources et emplois s'y égalent chaque année.

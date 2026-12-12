@@ -1,0 +1,25 @@
+# Présentation {#sec-compensation-presentation}
+
+Les subventions sur les produits de base et l'énergie : leur caisse, leurs montants et leurs réformes.
+
+Ce volume est une ébauche. Il ne donne pour l'instant que les subventions sur les produits versées par les administrations publiques, vues par les comptes nationaux.
+
+<!-- TODO (documentaliste) : Caisse de compensation (textes, rapports), charge de compensation dans les lois de finances et la SCRT, décompensation des produits pétroliers. -->
+
+## Les subventions sur les produits, 2014-2020 {#sec-compensation-d31}
+
+Dans les comptes nationaux du Haut-Commissariat au Plan (HCP), les subventions sur les produits versées par les administrations publiques passent de 31 487 millions de dirhams en 2014 à 13 072 millions en 2015 [@hcp-b441]. Le tableur les inscrit en ressources du compte d'affectation des revenus primaires, avec un signe négatif.
+
+```{python}
+#| label: tbl-compensation-d31
+#| tbl-cap: "Subventions versées par les administrations publiques, base 2014 (millions de dirhams, en moins des ressources)"
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+tm.markdown(tm.hcp("hcp-b441-administrations-publiques.csv",
+                   compte="Compte d’affectation des revenus primaires",
+                   codes=[("ressources", "D.3", "Subventions (en moins)"),
+                          ("ressources", "D.31", "Subventions sur les produits"),
+                          ("ressources", "D.39", "Autres subventions sur la production")]))
+```
+
+Source : HCP, tableau B441 [@hcp-b441].

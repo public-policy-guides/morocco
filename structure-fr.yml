@@ -1,0 +1,125 @@
+# Manifeste de l'édition « fr » (engendré par socle-amorcer, à relire).
+# Volumes : catalogue du socle (assets/plans/volumes-types.yml), rangés par compte
+# (gabarit sequence-comptes) ; titres et chapôs génériques, à réécrire pour le pays.
+site:
+  titre: Repères socio-fiscaux — Maroc
+  sous_titre: Recueil historique, juridique et économique
+  auteur: Mahdi Ben Jelloul
+  langue: fr
+  langues:
+  - fr
+  - ar
+  langue_defaut: fr
+  csl: precis.csl
+  glossaire: ../glossaire.yml
+  glossaire_annexe: par_volume
+  filtres:
+  - socle:insecables
+  theme:
+  - cosmo
+  - legendes.scss
+  crossref:
+    fig: Figure
+    tbl: Tableau
+  include_after_body:
+  - _glossaire.infobulles.html
+  bibliography:
+  - references.json
+  - ../references.json
+  objet: ''
+  gabarit_parties: sequence-comptes
+  comptes_vides: a_venir
+  libelle_a_venir: à venir
+  titre_parties: Les parties
+  pages_generales:
+  - index
+parties:
+- titre: I. Le cadre
+  compte: cadre
+  resume: 'Les grandeurs contre lesquelles se lisent tous les volumes : la population, les comptes de
+    la nation, les finances publiques.'
+  volumes:
+  - slug: cadre
+    titre: Le cadre
+    resume: 'La population, les comptes de la nation et leurs bases successives, les prix et les finances
+      publiques : les grandeurs contre lesquelles se lisent les autres volumes.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: II. Les revenus du travail et de l'activité
+  compte: revenus_primaires
+  resume: Les salaires et les rémunérations publiques, le revenu des entreprises individuelles, les subventions
+    sur les produits et les revenus de la propriété.
+  volumes:
+  - slug: compensation
+    titre: La compensation
+    resume: 'Les subventions sur les produits de base et l''énergie : leur caisse, leurs montants et leurs
+      réformes.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: III. Impôts, cotisations et prestations
+  compte: distribution_secondaire
+  resume: 'Ce que l''État, les collectivités et les caisses prélèvent sur les revenus et servent aux ménages
+    en espèces : impôts, cotisations, retraites et prestations sociales.'
+  volumes:
+  - slug: fiscalite
+    titre: La fiscalité
+    resume: 'Les impôts sur le revenu, sur les sociétés et sur la consommation : leurs barèmes, leur lignée
+      législative et leur rendement.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: cotisations_sociales
+    titre: Les cotisations sociales
+    resume: Les taux, les assiettes et le produit des cotisations des régimes de sécurité sociale.
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: caisses
+    titre: Les caisses de sécurité sociale
+    resume: 'Les caisses et leurs régimes : ressources, prestations et équilibre financier.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: retraites
+    titre: Les retraites
+    resume: 'Les régimes de retraite : conditions d''ouverture, calcul de la pension, réformes et projections.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: prestations_sociales
+    titre: Les prestations sociales
+    resume: 'Les prestations en espèces : allocations familiales, aides sociales et transferts monétaires.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: IV. Santé et éducation
+  compte: redistribution_nature
+  resume: 'Les transferts sociaux en nature : les soins et l''enseignement que l''État fournit ou rembourse.'
+  volumes:
+  - slug: sante
+    titre: La santé
+    resume: 'L''assurance maladie et la dépense de santé : régimes, couverture et financement.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: V. Consommer et épargner
+  compte: utilisation_revenu
+  resume: Ce que les ménages consomment et épargnent.
+  volumes:
+  - slug: consommation
+    titre: La consommation et le niveau de vie
+    resume: Les enquêtes sur la consommation et les niveaux de vie des ménages, la pauvreté et les inégalités.
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd

@@ -1,0 +1,128 @@
+# Manifeste de l'édition « ar » (engendré par socle-amorcer, à relire).
+# Volumes : catalogue du socle (assets/plans/volumes-types.yml), rangés par compte
+# (gabarit sequence-comptes) ; titres et chapôs génériques, à réécrire pour le pays.
+# Les volumes renvoient à l'édition « fr » (`edition:`) tant qu'ils ne sont pas traduits.
+# Titres non français : propositions du socle (formes tunisiennes pour l'arabe), à relire par un locuteur du pays.
+site:
+  titre: الملخّص الاجتماعي والجبائي في المغرب
+  sous_titre: ''
+  auteur: Mahdi Ben Jelloul
+  langue: ar
+  langues:
+  - fr
+  - ar
+  langue_defaut: fr
+  csl: precis-ar.csl
+  glossaire: ../glossaire.yml
+  glossaire_annexe: par_volume
+  theme:
+  - cosmo
+  - rtl.scss
+  - legendes.scss
+  crossref:
+    fig: شكل
+    tbl: جدول
+  language:
+    section-title-appendices: ملاحق
+    section-title-footnotes: الهوامش
+    section-title-references: المراجع
+    section-title-abstract: ملخّص
+    section-title-citation: الاستشهاد
+    section-title-reuse: إعادة الاستخدام
+    section-title-copyright: حقوق النشر
+    toc-title-document: المحتويات
+    toc-title-website: في هذه الصفحة
+    title-block-author-single: المؤلف
+    title-block-author-plural: المؤلفون
+    title-block-published: تاريخ النشر
+    title-block-modified: تاريخ التعديل
+    callout-note-title: ملاحظة
+    callout-tip-title: نصيحة
+    callout-warning-title: تنبيه
+    callout-important-title: مهم
+    callout-caution-title: انتباه
+    back-to-top: العودة إلى الأعلى
+    copy-button-tooltip: نسخ إلى الحافظة
+    copy-button-tooltip-success: تم النسخ
+    search-label: بحث
+    search-no-results-text: لا نتائج
+    search-matching-documents-text: وثائق مطابقة
+    search-copy-link-title: نسخ رابط البحث
+    search-hide-matches-text: إخفاء النتائج الإضافية
+    search-more-match-text: نتيجة أخرى في هذه الوثيقة
+    search-more-matches-text: نتائج أخرى في هذه الوثيقة
+    search-clear-button-title: مسح
+    search-detached-cancel-button-title: إلغاء
+    search-submit-button-title: بحث
+    toggle-section: إظهار القسم الفرعي أو إخفاؤه
+    toggle-sidebar: إظهار الشريط الجانبي أو إخفاؤه
+    toggle-navigation: إظهار التصفح أو إخفاؤه
+    toggle-dark-mode: تبديل الوضع الداكن
+    toggle-reader-mode: تبديل وضع القراءة
+    crossref-ch-prefix: الفصل
+    crossref-apx-prefix: الملحق
+    crossref-sec-prefix: الفقرة
+    crossref-eq-prefix: المعادلة
+  include_after_body:
+  - _glossaire.infobulles.html
+  bibliography:
+  - references.json
+  - ../references.json
+  objet: ''
+  gabarit_parties: sequence-comptes
+  comptes_vides: a_venir
+  libelle_a_venir: لاحقًا
+  titre_parties: الأقسام
+  libelle_vues: عروض المؤلَّف
+  titre_pages: ''
+  mention_autre_edition: (النسخة الفرنسية)
+  pages_generales:
+  - index
+parties:
+- titre: I. الإطار
+  compte: cadre
+  resume: 'المقادير التي تُقرأ على ضوئها كلّ الأجزاء: السكان، والحسابات الوطنية، والمالية العمومية.'
+  volumes:
+  - slug: cadre
+    titre: الإطار
+    edition: fr
+- titre: II. مداخيل العمل والنشاط
+  compte: revenus_primaires
+  resume: ''
+  volumes:
+  - slug: compensation
+    titre: الدعم
+    edition: fr
+- titre: III. الأداءات والاشتراكات والمنافع
+  compte: distribution_secondaire
+  resume: ''
+  volumes:
+  - slug: fiscalite
+    titre: الجباية
+    edition: fr
+  - slug: cotisations_sociales
+    titre: الاشتراكات الاجتماعية
+    edition: fr
+  - slug: caisses
+    titre: صناديق الضمان الاجتماعي
+    edition: fr
+  - slug: retraites
+    titre: التقاعد
+    edition: fr
+  - slug: prestations_sociales
+    titre: المنافع الاجتماعية
+    edition: fr
+- titre: IV. الصحة والتربية
+  compte: redistribution_nature
+  resume: 'التحويلات الاجتماعية العينية: العلاج والتعليم اللذان توفّرهما الدولة أو تتكفّل بمصاريفهما.'
+  volumes:
+  - slug: sante
+    titre: الصحة
+    edition: fr
+- titre: V. الاستهلاك والادّخار
+  compte: utilisation_revenu
+  resume: ما تستهلكه الأسر وما تدّخره.
+  volumes:
+  - slug: consommation
+    titre: الاستهلاك ومستوى العيش
+    edition: fr

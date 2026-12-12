@@ -1,0 +1,226 @@
+[
+  {
+    "id": "hcp-b111",
+    "type": "dataset",
+    "title": "Ressources et emplois de biens et services à prix courants, base 2014 (tableau B111)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b14/B111.xlsx",
+    "note": "Tableur, années 2014 à 2021, millions de dirhams. Capturé le 8 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, tableau B111"
+  },
+  {
+    "id": "hcp-b441",
+    "type": "dataset",
+    "title": "Comptes non financiers des administrations publiques, base 2014 (tableau B441)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b14/B441.xlsx",
+    "note": "Tableur, années 2014 à 2020, millions de dirhams. Capturé le 8 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, tableau B441"
+  },
+  {
+    "id": "hcp-secteurs-2022",
+    "type": "report",
+    "title": "Comptes nationaux des secteurs institutionnels 2022",
+    "URL": "https://www.hcp.ma/file/239098/",
+    "note": "Base 2014. Comptes des administrations publiques, p. 20 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, secteurs institutionnels 2022"
+  },
+  {
+    "id": "hcp-provisoires-2024",
+    "type": "report",
+    "title": "Comptes nationaux provisoires 2024",
+    "URL": "https://www.hcp.ma/file/244398/",
+    "note": "Base 2014, juin 2025. Comptes des administrations publiques, p. 46 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, comptes provisoires 2024"
+  },
+  {
+    "id": "hcp-secteurs-2025",
+    "type": "report",
+    "title": "Comptes nationaux des secteurs institutionnels 2025",
+    "URL": "https://www.hcp.ma/file/249757/",
+    "note": "Base 2014. Comptes des administrations publiques, p. 21 du PDF ; 2024 semi-définitif, 2025 provisoire.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, secteurs institutionnels 2025"
+  },
+  {
+    "id": "tgr-bmsfp-2025-12",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances publiques, décembre 2025",
+    "URL": "https://web.archive.org/web/20260128192622id_/https://www.tgr.gov.ma/wps/wcm/connect/978338e3-06bc-479f-b482-a6c6e42ae3d3/Bulletin+mensuel+de+statistiques+des+finances+publiques-+D%C3%A9cembre+2025.pdf?MOD=AJPERES&ContentCache=NONE",
+    "note": "Copie de l'Internet Archive (site de la TGR indisponible le 12 décembre 2026). Recettes ordinaires, p. 3 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, bulletin de décembre 2025"
+  },
+  {
+    "id": "mef-scrt-2021-12",
+    "type": "report",
+    "title": "Situation des charges et ressources du Trésor, décembre 2021",
+    "URL": "https://web.archive.org/web/20230610185624id_/https://www.finances.gov.ma/Publication/dtfe/2022/SCRT-decembre2021.pdf",
+    "note": "Copie de l'Internet Archive (site du ministère indisponible le 12 décembre 2026). Tableau « Détail des recettes ordinaires ».",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction du Trésor et des Finances extérieures",
+    "title-short": "SCRT, décembre 2021"
+  },
+  {
+    "id": "mef-scrt-2022-12",
+    "type": "report",
+    "title": "Situation des charges et ressources du Trésor, décembre 2022",
+    "URL": "https://web.archive.org/web/20230925141101id_/https://www.finances.gov.ma/Publication/dtfe/2023/SCRTdecembre2022.pdf",
+    "note": "Copie de l'Internet Archive (site du ministère indisponible le 12 décembre 2026). Tableau « Détail des recettes ordinaires ».",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction du Trésor et des Finances extérieures",
+    "title-short": "SCRT, décembre 2022"
+  },
+  {
+    "id": "mef-scrt-2023-12",
+    "type": "report",
+    "title": "Situation des charges et ressources du Trésor, décembre 2023",
+    "URL": "https://web.archive.org/web/20240606011941id_/https://www.finances.gov.ma/Publication/dtfe/2024/Projet%20de%20publication%20SCRT%20D%C3%A9cembre%202023%20VF07-02-2024.pdf",
+    "note": "Copie de l'Internet Archive (site du ministère indisponible le 12 décembre 2026). Tableau « Détail des recettes ordinaires ».",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction du Trésor et des Finances extérieures",
+    "title-short": "SCRT, décembre 2023"
+  },
+  {
+    "id": "mef-scrt-2024-12",
+    "type": "report",
+    "title": "Situation des charges et ressources du Trésor, décembre 2024",
+    "URL": "https://web.archive.org/web/20250315064736id_/https://www.finances.gov.ma/Publication/dtfe/2025/scrt-dec24.pdf",
+    "note": "Copie de l'Internet Archive (site du ministère indisponible le 12 décembre 2026). Tableau « Détail des recettes ordinaires ».",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction du Trésor et des Finances extérieures",
+    "title-short": "SCRT, décembre 2024"
+  },
+  {
+    "id": "acaps-ps-2023",
+    "type": "report",
+    "title": "Rapport sur le secteur de la prévoyance sociale 2023",
+    "URL": "https://acaps.ma/sites/default/files/2026-07/Rapport%20PS_2023.pdf",
+    "note": "Annexes 2012-2023 ; tableaux 10 et 11, p. 26 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Autorité de contrôle des assurances et de la prévoyance sociale (ACAPS)",
+    "title-short": "ACAPS, prévoyance sociale 2023"
+  },
+  {
+    "id": "acaps-ra-2023",
+    "type": "report",
+    "title": "Rapport d'activité 2023",
+    "URL": "https://acaps.ma/sites/default/files/2024-12/acaps_ra2023_fr-compressed_0.pdf",
+    "note": "Prévoyance sociale, indicateurs clés, p. 59 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Autorité de contrôle des assurances et de la prévoyance sociale (ACAPS)",
+    "title-short": "ACAPS, rapport d'activité 2023"
+  }
+]

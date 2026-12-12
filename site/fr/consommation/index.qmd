@@ -1,0 +1,5 @@
+# Présentation {#sec-consommation-presentation}
+
+Les enquêtes sur la consommation et les niveaux de vie des ménages, la pauvreté et les inégalités.
+
+<!-- TODO (documentaliste) : périmètre du volume « La consommation et le niveau de vie » pour Maroc ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->

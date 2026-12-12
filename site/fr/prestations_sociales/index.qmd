@@ -1,0 +1,21 @@
+# Présentation {#sec-prestations-sociales-presentation}
+
+Les prestations sociales en espèces : famille, chômage, aide sociale.
+
+Ce volume est une ébauche. Il ne donne pour l'instant que le total des prestations versées par les administrations publiques, vu par les comptes nationaux.
+
+<!-- TODO (documentaliste) : allocations familiales, indemnité pour perte d'emploi, aide sociale directe (textes du BO, rapports des caisses). -->
+
+## Les prestations versées par les administrations publiques {#sec-prestations-sociales-d62}
+
+Dans les comptes nationaux du Haut-Commissariat au Plan (HCP), les prestations sociales autres que les transferts sociaux en nature figurent dans les emplois des administrations publiques, au compte de distribution secondaire du revenu. Le HCP les publie dans un tableur pour 2014 à 2020 [@hcp-b441], puis dans ses rapports annuels [@hcp-secteurs-2022; @hcp-provisoires-2024; @hcp-secteurs-2025].
+
+```{python}
+#| label: tbl-prestations-d62
+#| tbl-cap: "Prestations sociales versées par les administrations publiques, base 2014 (millions de dirhams)"
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+tm.markdown(tm.s13_editions("D.62", "emplois"))
+```
+
+Une colonne par publication du HCP, base 2014. \* données semi-définitives ; \*\* données provisoires [@hcp-secteurs-2025].

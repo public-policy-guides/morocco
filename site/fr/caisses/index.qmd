@@ -1,0 +1,33 @@
+# Présentation {#sec-caisses-presentation}
+
+Les caisses de sécurité sociale : leurs régimes, leurs comptes et leurs réserves.
+
+Ce volume est une ébauche. Il ne donne pour l'instant que les cotisations et les prestations des régimes de retraite de base, publiées par l'autorité de contrôle.
+
+<!-- TODO (documentaliste) : rapports annuels de la CNSS et de la CMR (sites injoignables le 12 décembre 2026) ; régimes complémentaires (CIMR, RCAR) et assurance maladie obligatoire, tableaux 17 et 30 à 36 du rapport ACAPS. -->
+
+## Les régimes de base, 2012-2023 {#sec-caisses-regimes-base}
+
+L'Autorité de contrôle des assurances et de la prévoyance sociale (ACAPS) publie en annexe de son rapport sur la prévoyance sociale les cotisations et les prestations des régimes de base, de 2012 à 2023 [@acaps-ps-2023] : la Caisse nationale de sécurité sociale (CNSS), le régime des pensions civiles de la Caisse marocaine des retraites (CMR-RPC), le régime général du Régime collectif d'allocation de retraite (RCAR-RG) et les régimes internes.
+
+```{python}
+#| label: tbl-caisses-cotisations
+#| tbl-cap: "Cotisations des régimes de base (millions de dirhams)"
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+tm.markdown(tm.acaps("cotisations"), decimales=1)
+```
+
+```{python}
+#| label: tbl-caisses-prestations
+#| tbl-cap: "Prestations des régimes de base (millions de dirhams)"
+tm.markdown(tm.acaps("prestations"), decimales=1)
+```
+
+Source : ACAPS, rapport sur la prévoyance sociale 2023, tableaux 10 et 11, p. 26 du PDF [@acaps-ps-2023].
+
+::: {.callout-warning}
+## La ligne CNSS couvre les trois branches du régime général
+
+Pour la CNSS, le rapport sur la prévoyance sociale couvre les trois branches de la sécurité sociale : la branche long terme (retraite, invalidité, survivants), les allocations familiales et la branche court terme. Pour la CMR, il ne couvre que le régime des pensions civiles [@acaps-ps-2023, p. 5 du PDF, note 5]. Le rapport d'activité 2023 de l'ACAPS donne pour la seule branche long terme (« CNSS-LT ») 18,1 milliards de dirhams de cotisations et 15,9 milliards de prestations en 2023 [@acaps-ra-2023]. La ligne CNSS du tableau ci-dessus donne 34 870,4 et 28 352,8 millions pour la même année. Les deux séries n'ont pas le même champ : elles ne s'enchaînent pas.
+:::

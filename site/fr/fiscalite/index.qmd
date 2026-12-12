@@ -1,0 +1,61 @@
+# Présentation {#sec-fiscalite-presentation}
+
+Les impôts sur le revenu, sur les sociétés et sur la consommation : leurs barèmes, leur lignée législative et leur rendement.
+
+Ce volume est une ébauche. Il ne donne pour l'instant que le rendement des impôts de l'État, selon deux publications du ministère de l'Économie et des Finances qui n'ont pas le même champ.
+
+<!-- TODO (documentaliste) : Code général des impôts et lois de finances (BO), barèmes de l'IR et de l'IS, taux de TVA ; dépenses fiscales (rapport annexé au PLF 2026, capturé dans sources-mena). -->
+
+## Deux publications, deux champs {#sec-fiscalite-deux-champs}
+
+La Trésorerie générale du Royaume (TGR) publie chaque mois un bulletin de statistiques des finances publiques. Les recettes fiscales y sont présentées « pour leur montant brut, compte non tenu du montant émis au titre des remboursements, dégrèvements et restitutions fiscaux », hors TVA des collectivités territoriales [@tgr-bmsfp-2025-12].
+
+La Situation des charges et ressources du Trésor (SCRT), publiée par la Direction du Trésor et des Finances extérieures, donne au contraire des recettes « nettes et hors TVA des collectivités territoriales » (en-tête des éditions de décembre 2022 à 2024) [@mef-scrt-2024-12].
+
+Les deux séries ne s'enchaînent donc pas. En 2024, la TVA à l'intérieur vaut 43 669 millions de dirhams dans le bulletin de la TGR et 29 877 millions dans la SCRT.
+
+## Les recettes brutes, 2024 et 2025 {#sec-fiscalite-bmsfp}
+
+```{python}
+#| label: tbl-fiscalite-bmsfp
+#| tbl-cap: "Recettes fiscales brutes de l'État, fin décembre (millions de dirhams)"
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+LIB = {"recettes_fiscales": "Recettes fiscales", "impots_directs": "Impôts directs",
+       "is": "  dont impôt sur les sociétés", "ir": "  dont impôt sur le revenu",
+       "droits_douane": "Droits de douane", "impots_indirects": "Impôts indirects",
+       "tva": "  Taxe sur la valeur ajoutée", "tva_interieur": "    à l'intérieur",
+       "tva_importation": "    à l'importation", "tic": "  Taxes intérieures de consommation",
+       "tic_tabacs": "    tabacs manufacturés", "tic_energie": "    produits énergétiques",
+       "enregistrement": "Droits d'enregistrement et de timbre"}
+d = tm.lire("tgr-bmsfp-recettes-brutes.csv")
+t = d[d.poste.isin(LIB)].pivot_table(index="poste", columns="colonne", values="valeur_mdh", sort=False)
+t = t.loc[list(LIB), ["2024", "LF 2025", "2025"]].rename(index=LIB).reset_index(names="Impôt")
+tm.markdown(t)
+```
+
+Source : TGR, bulletin de décembre 2025, p. 3 [@tgr-bmsfp-2025-12]. « LF 2025 » : prévision de la loi de finances. Les impôts directs comprennent aussi la taxe professionnelle, la taxe d'habitation, les majorations de retard et la taxe aérienne, non détaillées ici.
+
+## Les recettes nettes, 2020 à 2024 {#sec-fiscalite-scrt}
+
+```{python}
+#| label: tbl-fiscalite-scrt
+#| tbl-cap: "Recettes fiscales nettes de l'État, réalisations de décembre (millions de dirhams)"
+LIB2 = {"recettes_fiscales": "Recettes fiscales", "impots_directs": "Impôts directs",
+        "is": "  dont impôt sur les sociétés", "ir": "  dont impôt sur le revenu",
+        "impots_indirects": "Impôts indirects", "tva": "  Taxe sur la valeur ajoutée",
+        "tva_interieur": "    à l'intérieur", "tva_importation": "    à l'importation",
+        "tic": "  Taxe intérieure de consommation", "droits_douane": "Droits de douane",
+        "enregistrement": "Enregistrement et timbre"}
+d = tm.lire("mef-scrt-recettes-nettes.csv")
+d = d[~d.colonne.str.startswith("LF")].copy()
+d["annee"] = d.colonne.astype(int)
+d["ed"] = d.edition.str[-4:].astype(int)
+d = d.sort_values("ed").drop_duplicates(["poste", "annee"], keep="last")   # dernière édition
+t = d[d.poste.isin(LIB2)].pivot_table(index="poste", columns="annee", values="valeur_mdh")
+t = t.loc[list(LIB2)].rename(index=LIB2)
+t.columns = [str(c) for c in t.columns]
+tm.markdown(t.reset_index(names="Impôt"))
+```
+
+Source : SCRT de décembre 2021 à décembre 2024, tableau « Détail des recettes ordinaires » [@mef-scrt-2021-12; @mef-scrt-2022-12; @mef-scrt-2023-12; @mef-scrt-2024-12]. Chaque édition donne l'année écoulée et la précédente. Une année est prise dans la dernière édition qui la publie, et les éditions se révisent : les recettes fiscales de 2023 valent 263 249 millions de dirhams dans l'édition de décembre 2023 et 262 566 millions dans celle de décembre 2024.

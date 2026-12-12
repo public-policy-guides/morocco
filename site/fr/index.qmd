@@ -1,0 +1,99 @@
+---
+title: Repères socio-fiscaux — Maroc
+subtitle: Recueil historique, juridique et économique
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+::: {.lien-langue}
+[العربية](../ar/index.html){lang="ar"}
+:::
+
+## Les parties
+
+::: {.sommaire-parties}
+
+### I. Le cadre {#partie-1}
+
+[Le cadre]{.etiquette-compte}
+
+Les grandeurs contre lesquelles se lisent tous les volumes : la population, les comptes de la nation, les finances publiques.
+
+- [Le cadre](./cadre/)
+
+  La population, les comptes de la nation et leurs bases successives, les prix et les finances publiques : les grandeurs contre lesquelles se lisent les autres volumes.
+
+### Compte de production {.compte-vide}
+
+[à venir]{.a-venir}
+
+### II. Les revenus du travail et de l'activité {#partie-2}
+
+[Formation et affectation primaire des revenus]{.etiquette-compte}
+
+Les salaires et les rémunérations publiques, le revenu des entreprises individuelles, les subventions sur les produits et les revenus de la propriété.
+
+- [La compensation](./compensation/)
+
+  Les subventions sur les produits de base et l'énergie : leur caisse, leurs montants et leurs réformes.
+
+### III. Impôts, cotisations et prestations {#partie-3}
+
+[Distribution secondaire du revenu]{.etiquette-compte}
+
+Ce que l'État, les collectivités et les caisses prélèvent sur les revenus et servent aux ménages en espèces : impôts, cotisations, retraites et prestations sociales.
+
+- [La fiscalité](./fiscalite/)
+
+  Les impôts sur le revenu, sur les sociétés et sur la consommation : leurs barèmes, leur lignée législative et leur rendement.
+
+- [Les cotisations sociales](./cotisations_sociales/)
+
+  Les taux, les assiettes et le produit des cotisations des régimes de sécurité sociale.
+
+- [Les caisses de sécurité sociale](./caisses/)
+
+  Les caisses et leurs régimes : ressources, prestations et équilibre financier.
+
+- [Les retraites](./retraites/)
+
+  Les régimes de retraite : conditions d'ouverture, calcul de la pension, réformes et projections.
+
+- [Les prestations sociales](./prestations_sociales/)
+
+  Les prestations en espèces : allocations familiales, aides sociales et transferts monétaires.
+
+### IV. Santé et éducation {#partie-4}
+
+[Redistribution du revenu en nature]{.etiquette-compte}
+
+Les transferts sociaux en nature : les soins et l'enseignement que l'État fournit ou rembourse.
+
+- [La santé](./sante/)
+
+  L'assurance maladie et la dépense de santé : régimes, couverture et financement.
+
+### V. Consommer et épargner {#partie-5}
+
+[Utilisation du revenu]{.etiquette-compte}
+
+Ce que les ménages consomment et épargnent.
+
+- [La consommation et le niveau de vie](./consommation/)
+
+  Les enquêtes sur la consommation et les niveaux de vie des ménages, la pauvreté et les inégalités.
+
+### Comptes d'accumulation (capital et financier) {.compte-vide}
+
+[à venir]{.a-venir}
+
+### Compte du reste du monde {.compte-vide}
+
+[à venir]{.a-venir}
+
+### La synthèse {.compte-vide}
+
+[à venir]{.a-venir}
+
+:::
