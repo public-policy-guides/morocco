@@ -215,6 +215,118 @@ def lire_s13_pdf(pdf: str, page: int, edition: str) -> list[dict]:
     return out
 
 
+# Comptes des ménages (S.14) en PDF, base 2014 : compte de distribution secondaire du revenu,
+# toutes les lignes (B.5, D.62, D.7 reçus ; D.5, D.61, D.7 versés ; B.6). (fichier, page, édition)
+HCP_PDF_S14 = [("hcp-cn-secteurs-2022-fr.pdf", 23, "Comptes des secteurs institutionnels 2022"),
+               ("hcp-cn-secteurs-2023-fr.pdf", 24, "Comptes des secteurs institutionnels 2023"),
+               ("hcp-cn-secteurs-2024-fr.pdf", 25, "Comptes des secteurs institutionnels 2024"),
+               ("hcp-cn-secteurs-2025-fr.pdf", 24, "Comptes des secteurs institutionnels 2025")]
+
+
+def lire_s14_pdf(pdf: str, page: int, edition: str) -> list[dict]:
+    lignes = _texte(pdf)[page - 1]
+    debut = next(i for i, l in enumerate(lignes) if "Compte de distribution secondaire du revenu" in l)
+    entete = next(l for l in lignes[:debut][::-1] if "Code" in l and "Opérations" in l)
+    annees = re.findall(r"(20\d\d)(\*{0,2})", entete)
+    cote, out = "", []
+    for l in lignes[debut + 1:]:
+        t = l.strip()
+        if t.startswith("Compte"):
+            break
+        if t in ("Ressources", "Emplois"):
+            cote = t.lower()
+            continue
+        m = re.match(r"([BD]\.\d+)\s+(.+?)\s{2,}(.+)$", t)
+        if not m:
+            continue
+        nums = [c for c in re.split(r"\s{2,}", m.group(3)) if _NOMBRE.match(c)]
+        if len(nums) != len(annees):
+            raise ValueError(f"{pdf} p. {page} : {m.group(1)} : {nums} pour {annees}")
+        for (a, etoiles), c in zip(annees, nums):
+            out.append({"source": pdf, "edition": edition, "page_pdf": page, "cote": cote,
+                        "code": m.group(1), "operation": m.group(2).strip(), "annee": int(a),
+                        "statut": etoiles, "valeur_mdh": _nombre(c)})
+    attendus = {("ressources", c) for c in ("B.5", "D.62", "D.7")} | \
+               {("emplois", c) for c in ("D.5", "D.61", "D.7", "B.6")}
+    if {(l["cote"], l["code"]) for l in out} != attendus:
+        raise ValueError(f"{pdf} p. {page} : codes lus {sorted({(l['cote'], l['code']) for l in out})}")
+    return out
+
+
+# Économie totale (S.1) en PDF, base 2014 : comptes de production et d'exploitation (première page
+# des comptes de S.1). (fichier, page, édition)
+HCP_PDF_S1 = [("hcp-cn-secteurs-2022-fr.pdf", 11, "Comptes des secteurs institutionnels 2022"),
+              ("hcp-cn-secteurs-2023-fr.pdf", 12, "Comptes des secteurs institutionnels 2023"),
+              ("hcp-cn-secteurs-2024-fr.pdf", 13, "Comptes des secteurs institutionnels 2024"),
+              ("hcp-cn-secteurs-2025-fr.pdf", 12, "Comptes des secteurs institutionnels 2025")]
+_CODE_S1 = re.compile(r"(P\.\d|D\.?\d+(?:-\d+)?|B\.\d(?:/B\.\d)?)\s+(.+?)\s{2,}(.+)$")
+_NOMBRE_S1 = re.compile(r"^-?\s?\d{1,3}(?: \d{3})*$")
+
+
+def lire_s1_pdf(pdf: str, page: int, edition: str) -> list[dict]:
+    lignes = _texte(pdf)[page - 1]
+    entete = next(l for l in lignes if "Code" in l and "Opérations" in l)
+    annees = re.findall(r"(20\d\d)(\*{0,2})", entete)
+    compte, cote, out = "", "", []
+    for l in lignes:
+        t = l.strip()
+        if t.startswith("Compte"):
+            compte, cote = t, ""
+            continue
+        if t in ("Ressources", "Emplois"):
+            cote = t.lower()
+            continue
+        m = _CODE_S1.match(t)
+        if not m or not compte:
+            continue
+        nums = [c for c in re.split(r"\s{2,}", m.group(3)) if _NOMBRE_S1.match(c)]
+        if len(nums) != len(annees):
+            raise ValueError(f"{pdf} p. {page} : {m.group(1)} : {nums} pour {annees}")
+        for (a, etoiles), c in zip(annees, nums):
+            out.append({"source": pdf, "edition": edition, "page_pdf": page, "compte": compte,
+                        "cote": cote, "code": m.group(1), "operation": m.group(2).strip(),
+                        "annee": int(a), "statut": etoiles,
+                        "valeur_mdh": int(c.replace(" ", ""))})
+    return out
+
+
+def controler_s1(lignes: list[dict], tolerance: int = 3) -> list[str]:
+    """Identités des comptes de production et d'exploitation de S.1, par source et année."""
+    v: dict[tuple, dict] = {}
+    for l in lignes:
+        v.setdefault((l["source"], l["annee"]), {}).setdefault(
+            ("prod" if "production" in l["compte"] else "expl", l["code"]), []).append(l["valeur_mdh"])
+    prod, expl = "prod", "expl"
+    ecarts = []
+    for (src, a), x in v.items():
+        g = lambda c, k=expl, i=0: x[(k, c)][i]
+        regles = {
+            "P.1 = marchande + non marchande": g("P.1", prod) - g("P.1", prod, 1) - g("P.1", prod, 2),
+            "B.1 = P.1 + D21-31 − P.2": g("P.1", prod) + g("D21-31", prod) - g("P.2", prod) - g("B.1", prod),
+            "D.1 = D.11 + D.12": g("D.1") - g("D.11") - g("D.12"),
+            "D.2 = D.21 + D.29": g("D.2") - g("D.21") - g("D.29"),
+            "D.3 = D.31 + D.39": g("D.3") - g("D.31") - g("D.39"),
+            "B.2/B.3 = B.1 − D.1 − D.2 − D.3 (imprimé négatif)": g("B.1") - g("D.1") - g("D.2") - g("D.3") - g("B.2/B.3"),
+        }
+        ecarts += [f"{src} [{a}] S.1 {r} : écart {e}" for r, e in regles.items() if abs(e) > tolerance]
+    return ecarts
+
+
+def controler_s14(lignes: list[dict], tolerance: int = 3) -> list[str]:
+    """B.5 + D.62 + D.7 reçus − D.5 − D.61 − D.7 versés = B.6, par source et année."""
+    v: dict[tuple, dict] = {}
+    for l in lignes:
+        v.setdefault((l["source"], l["annee"]), {})[(l["cote"], l["code"])] = l["valeur_mdh"]
+    ecarts = []
+    for (src, a), x in v.items():
+        e = (x[("ressources", "B.5")] + x[("ressources", "D.62")] + x[("ressources", "D.7")]
+             - x[("emplois", "D.5")] - x[("emplois", "D.61")] - x[("emplois", "D.7")]
+             - x[("emplois", "B.6")])
+        if abs(e) > tolerance:
+            ecarts.append(f"{src} [{a}] S.14 B.6 − (B.5 + D.62 + D.7 − D.5 − D.61 − D.7) = {-e}")
+    return ecarts
+
+
 # ACAPS, Rapport sur la prévoyance sociale 2023, p. 26 : tableaux 10 (cotisations) et 11
 # (prestations) des régimes de base, millions de DH, 2012-2023. Le libellé « REGIMES INTERNES »
 # est imprimé sur deux lignes, de part et d'autre des valeurs.
@@ -371,6 +483,19 @@ def main() -> int:
     ecrire("hcp-s13-distribution-secondaire-pdf.csv",
            [l for f, pg, ed in HCP_PDF_S13 for l in lire_s13_pdf(f, pg, ed)])
 
+    menages = [l for l in lire_hcp("hcp-cn-menages-2014-b451.xlsx")
+               if l["compte"] == "Compte de distribution secondaire du revenu"]
+    for l in menages:
+        l.update(edition="Base 2014, tableur B451", page_pdf="", statut="")
+    menages += [l for f, pg, ed in HCP_PDF_S14 for l in lire_s14_pdf(f, pg, ed)]
+    ecarts_s14 = controler_s14(menages)
+    s1 = [l for f, pg, ed in HCP_PDF_S1 for l in lire_s1_pdf(f, pg, ed)]
+    ecarts_s14 += controler_s1(s1)
+    ecrire("hcp-s1-production-exploitation-pdf.csv", s1)
+    ecrire("hcp-s14-distribution-secondaire.csv",
+           [{k: l[k] for k in ("source", "edition", "page_pdf", "cote", "code", "operation",
+                               "annee", "statut", "valeur_mdh")} for l in menages])
+
     bmsfp = lire_tableau("tgr-bmsfp-2025-12-fr.pdf", "RECETTES ORDINAIRES", BMSFP_POSTES,
                          ["2024", "LF 2025", "2025"])
     for l in bmsfp:
@@ -385,7 +510,7 @@ def main() -> int:
         scrt += lus
     acaps = lire_acaps_regimes_base()
     ecrire("acaps-regimes-base.csv", acaps)
-    ecarts = controler_acaps(acaps) + controler(bmsfp, CONTROLES["bmsfp"]) + controler(scrt, CONTROLES["scrt"])
+    ecarts = ecarts_s14 + controler_acaps(acaps) + controler(bmsfp, CONTROLES["bmsfp"]) + controler(scrt, CONTROLES["scrt"])
     ecrire("tgr-bmsfp-recettes-brutes.csv",
            [{k: l[k] for k in ("source", "edition", "page_pdf", "poste", "colonne", "valeur_mdh")}
             for l in bmsfp])

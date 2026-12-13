@@ -2,13 +2,13 @@
 
 La population, les comptes de la nation et leurs bases successives, les prix et les finances publiques : les grandeurs contre lesquelles se lisent les autres volumes.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que le produit intérieur brut et ses emplois, en base 2014.
+Ce volume est une ébauche. Il ne donne pour l'instant que le produit intérieur brut et ses emplois et le revenu disponible des ménages, en base 2014.
 
 <!-- TODO (documentaliste) : population (recensements du HCP), bases antérieures des comptes (1998, 2007) et rétropolation, prix, finances publiques. -->
 
 ## Le produit intérieur brut, base 2014 {#sec-cadre-pib}
 
-Le Haut-Commissariat au Plan (HCP) publie les comptes nationaux annuels en base 2014. Le tableur des ressources et emplois de biens et services s'arrête à 2021 [@hcp-b111]. Les années suivantes ne paraissent qu'en PDF. En 2014, première année de la base, le PIB est de 1 001 454 millions de dirhams aux prix courants.
+Le Haut-Commissariat au Plan (HCP) publie les comptes nationaux annuels en base 2014. Le tableur des ressources et emplois de biens et services s'arrête à 2021 [@hcp-b111]. Les années suivantes ne paraissent qu'en PDF (voir @sec-cadre-pib-editions). En 2014, première année de la base, le PIB est de 1 001 454 millions de dirhams aux prix courants.
 
 ```{python}
 #| output: asis
@@ -20,3 +20,33 @@ tm.riche(tm.hcp("hcp-b111-ressources-emplois.csv"), "ma.hcp_b111_ressources_empl
          sources_md="HCP, tableau B111 [@hcp-b111].",
          note_lecture="Les lignes « Total » sont celles du tableur ; ressources et emplois s'y égalent chaque année.")
 ```
+
+## Le produit intérieur brut de 2020 à 2025 {#sec-cadre-pib-editions}
+
+Après 2021, le PIB ne paraît que dans les rapports annuels du HCP. Les comptes de l'économie totale des rapports sur les secteurs institutionnels le donnent pour trois années chacun. Les éditions se révisent : le PIB de 2023 vaut 1 463 358 millions de dirhams dans l'édition 2023 et 1 485 635 millions dans l'édition 2025 [@hcp-secteurs-2023; @hcp-secteurs-2025].
+
+```{python}
+#| output: asis
+t = tm.s1_editions("B.1", "production")
+tm.riche(t, "ma.hcp_s1_editions", slug="cadre-pib-editions",
+         fig=tm.figure(t, ylabel="PIB (millions de dirhams)", en_colonnes=True),
+         caption="Produit intérieur brut aux prix courants, base 2014, par édition du HCP (millions de dirhams)",
+         sources_md=tm.SOURCES_S1,
+         note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
+```
+
+## Le revenu disponible brut des ménages {#sec-cadre-menages}
+
+Le revenu disponible brut des ménages est le solde de leur compte de distribution secondaire du revenu. Il ajoute au solde des revenus primaires les prestations sociales et les autres transferts reçus. Il en retire les impôts courants sur le revenu et le patrimoine, les cotisations sociales et les autres transferts versés. Pour chaque publication et chaque année, la somme des termes imprimés redonne le solde imprimé [@hcp-b451; @hcp-secteurs-2025].
+
+```{python}
+#| output: asis
+t = tm.s14_editions("B.6", "emplois")
+tm.riche(t, "ma.hcp_s14_editions", slug="cadre-menages-b6",
+         fig=tm.figure(t, ylabel="Revenu disponible (millions de dirhams)", en_colonnes=True),
+         caption="Revenu disponible brut des ménages, base 2014 (millions de dirhams)",
+         sources_md=tm.SOURCES_S14,
+         note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
+```
+
+En 2025, première estimation, le revenu disponible brut des ménages atteint 1 130 192 millions de dirhams [@hcp-secteurs-2025].

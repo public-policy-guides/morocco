@@ -36,11 +36,29 @@
     "title-short": "HCP, tableau B441"
   },
   {
+    "id": "hcp-b451",
+    "type": "dataset",
+    "title": "Comptes non financiers des ménages, base 2014 (tableau B451)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b14/B451.xlsx",
+    "note": "Tableur, années 2014 à 2020, millions de dirhams. Capturé le 8 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, tableau B451"
+  },
+  {
     "id": "hcp-secteurs-2022",
     "type": "report",
     "title": "Comptes nationaux des secteurs institutionnels 2022",
     "URL": "https://www.hcp.ma/file/239098/",
-    "note": "Base 2014. Comptes des administrations publiques, p. 20 du PDF.",
+    "note": "Base 2014. Économie totale, p. 11 du PDF ; administrations publiques, p. 20 ; ménages, p. 23.",
     "accessed": {
       "date-parts": [
         [
@@ -52,6 +70,42 @@
     },
     "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
     "title-short": "HCP, secteurs institutionnels 2022"
+  },
+  {
+    "id": "hcp-secteurs-2023",
+    "type": "report",
+    "title": "Comptes nationaux des secteurs institutionnels 2023",
+    "URL": "https://www.hcp.ma/file/242528/",
+    "note": "Base 2014. Économie totale, p. 12 du PDF ; ménages, p. 24.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, secteurs institutionnels 2023"
+  },
+  {
+    "id": "hcp-secteurs-2024",
+    "type": "report",
+    "title": "Comptes nationaux des secteurs institutionnels 2024",
+    "URL": "https://www.hcp.ma/file/246175/",
+    "note": "Base 2014. Économie totale, p. 13 du PDF ; ménages, p. 25.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, secteurs institutionnels 2024"
   },
   {
     "id": "hcp-provisoires-2024",
@@ -84,7 +138,7 @@
     "type": "report",
     "title": "Comptes nationaux des secteurs institutionnels 2025",
     "URL": "https://www.hcp.ma/file/249757/",
-    "note": "Base 2014. Comptes des administrations publiques, p. 21 du PDF ; 2024 semi-définitif, 2025 provisoire.",
+    "note": "Base 2014. Économie totale, p. 12 du PDF ; administrations publiques, p. 21 ; ménages, p. 24 ; 2024 semi-définitif, 2025 provisoire.",
     "accessed": {
       "date-parts": [
         [

@@ -27,6 +27,19 @@ def val(nom, **filtres):
     # HCP, provisoires 2024, p. 46 : D.61 2022 révisé
     ("hcp-s13-distribution-secondaire-pdf.csv",
      dict(code="D.61", annee=2022, edition="Comptes nationaux provisoires 2024"), 89830),
+    # HCP, ménages (S.14) : B451 D.61 2019 ; secteurs 2023 p. 24 D.61 2022 ; secteurs 2025 p. 24 B.6 2025
+    ("hcp-s14-distribution-secondaire.csv",
+     dict(code="D.61", annee=2019, edition="Base 2014, tableur B451"), 94010),
+    ("hcp-s14-distribution-secondaire.csv",
+     dict(code="D.61", annee=2022, edition="Comptes des secteurs institutionnels 2023"), 111480),
+    ("hcp-s14-distribution-secondaire.csv",
+     dict(code="B.6", cote="emplois", annee=2025, edition="Comptes des secteurs institutionnels 2025"), 1130192),
+    # HCP, économie totale (S.1) : secteurs 2025 p. 12 B.1 2025 ; secteurs 2023 p. 12 D.12 2022
+    ("hcp-s1-production-exploitation-pdf.csv",
+     dict(code="B.1", compte="Compte de production", annee=2025,
+          edition="Comptes des secteurs institutionnels 2025"), 1720201),
+    ("hcp-s1-production-exploitation-pdf.csv",
+     dict(code="D.12", annee=2022, edition="Comptes des secteurs institutionnels 2023"), 68361),
     # TGR, BMSFP décembre 2025, p. 3 : recettes fiscales brutes 2025, IS 2025
     ("tgr-bmsfp-recettes-brutes.csv", dict(poste="recettes_fiscales", colonne="2025"), 358918),
     ("tgr-bmsfp-recettes-brutes.csv", dict(poste="is", colonne="2025"), 94791),

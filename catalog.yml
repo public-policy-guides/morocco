@@ -52,6 +52,55 @@
     - Instantanés hcp-b441-administrations-publiques.csv et hcp-s13-distribution-secondaire-pdf.csv.
     - Une colonne par édition, jamais raccordées.
 
+- id: ma.hcp_s14_editions
+  titre: Distribution secondaire du revenu des ménages, par édition du HCP
+  unite: millions de dirhams
+  perimetre: Maroc, ménages (S.14)
+  frequence: A
+  base: "2014 ; 2024 semi-définitif, 2025 provisoire"
+  sources:
+    - nom: HCP — tableau B451, comptes non financiers des ménages, base 2014
+      url: https://applications-web.hcp.ma/DCN/ress/b14/B451.xlsx
+      consulte_le: 2026-12-08
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2022
+      url: https://www.hcp.ma/file/239098/
+      consulte_le: 2026-12-12
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2023
+      url: https://www.hcp.ma/file/242528/
+      consulte_le: 2026-12-13
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2024
+      url: https://www.hcp.ma/file/246175/
+      consulte_le: 2026-12-13
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2025
+      url: https://www.hcp.ma/file/249757/
+      consulte_le: 2026-12-08
+  caveats:
+    - Instantané hcp-s14-distribution-secondaire.csv ; identité B.5 + D.62 + D.7 − D.5 − D.61 − D.7 = B.6 contrôlée pour chaque édition et année (écart nul).
+    - Une colonne par édition, jamais raccordées.
+
+- id: ma.hcp_s1_editions
+  titre: Comptes de production et d'exploitation de l'économie totale, par édition du HCP
+  unite: millions de dirhams
+  perimetre: Maroc, économie totale (S.1)
+  frequence: A
+  base: "2014 ; 2024 semi-définitif, 2025 provisoire"
+  sources:
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2022
+      url: https://www.hcp.ma/file/239098/
+      consulte_le: 2026-12-12
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2023
+      url: https://www.hcp.ma/file/242528/
+      consulte_le: 2026-12-13
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2024
+      url: https://www.hcp.ma/file/246175/
+      consulte_le: 2026-12-13
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2025
+      url: https://www.hcp.ma/file/249757/
+      consulte_le: 2026-12-08
+  caveats:
+    - Instantané hcp-s1-production-exploitation-pdf.csv ; six identités comptables (production, PIB, rémunérations, impôts, subventions, excédent) contrôlées pour chaque édition et année (écart nul).
+    - Une colonne par édition, jamais raccordées.
+
 - id: ma.tgr_bmsfp_recettes_brutes
   titre: Recettes ordinaires brutes de l'État, fin décembre
   unite: millions de dirhams

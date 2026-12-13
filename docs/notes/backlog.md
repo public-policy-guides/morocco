@@ -22,7 +22,10 @@
 - [x] Champ de la ligne CNSS du tableau 10 ACAPS : trois branches du régime général (Rapport PS
   2023, p. 5, note 5) ; CNSS-LT = branche long terme. Encadré de `caisses` réécrit le 2026-12-12.
 - [ ] Révision de D.61 2022 (82 449 → 89 830 entre secteurs 2022 et provisoires 2024) : cause.
-- [ ] Comptes 2022-2025 de B111 (PIB) en PDF seulement : lire les rapports du HCP.
+- [x] Comptes 2022-2025 de B111 (PIB) en PDF seulement : 2026-12-13, comptes de production et
+      d'exploitation de S.1, éditions secteurs 2022-2025 (`hcp-s1-production-exploitation-pdf.csv`,
+      `ma.hcp_s1_editions`, 6 identités contrôlées, écart 0) → cadre (PIB par édition), cotisations
+      (D.12 par édition). Reste : emplois du PIB (consommation, FBCF) 2022-2025 non lus.
 - [ ] Rendre les pages au navigateur et les relire (tableaux larges de `cadre` et `caisses`).
 - [x] Publication (2026-12-12) : https://benjello.github.io/reperes-socio-fiscaux-maroc/ (fr, ar :
       HTTP 200). Dépôt public benjello/reperes-socio-fiscaux-maroc, `socle-deployer publier --executer`

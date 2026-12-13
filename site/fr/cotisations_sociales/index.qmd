@@ -2,7 +2,7 @@
 
 Les taux, les assiettes et le produit des cotisations des régimes de sécurité sociale.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que le produit des cotisations, vu par les comptes nationaux.
+Ce volume est une ébauche. Il ne donne pour l'instant que le produit des cotisations, reçues par les administrations publiques et versées par les ménages, vu par les comptes nationaux.
 
 <!-- TODO (documentaliste) : taux et assiettes (CNSS, CMR, RCAR, AMO) sur les textes du BO ; produit par régime (ACAPS, volume « caisses »). -->
 
@@ -22,4 +22,31 @@ tm.riche(t, "ma.hcp_s13_editions", slug="cotisations-d61",
          note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
 ```
 
-Les éditions se révisent. Pour 2022, les cotisations passent de 82 449 millions de dirhams (comptes des secteurs 2022) à 89 830 millions (comptes provisoires 2024). La cause de cette révision n'est pas encore établie. Pour 2023, elles passent de 99 266 à 100 068 millions.
+Les éditions se révisent. Pour 2022, les cotisations passent de 82 449 millions de dirhams (comptes des secteurs 2022) à 89 830 millions (comptes provisoires 2024). Pour 2023, elles passent de 99 266 à 100 068 millions.
+
+La révision de 2022 se retrouve dans les cotisations sociales à la charge des employeurs. Pour l'ensemble de l'économie, elles passent de 60 812 à 68 361 millions de dirhams entre les comptes des secteurs 2022 et 2023 [@hcp-secteurs-2022; @hcp-secteurs-2023]. Les salaires bruts, eux, ne bougent que de −2 713 millions. Le HCP n'écrit pas le motif de cette révision.
+
+```{python}
+#| output: asis
+t = tm.s1_editions("D.12", "exploitation")
+tm.riche(t, "ma.hcp_s1_editions", slug="cotisations-d12",
+         caption="Cotisations sociales à la charge des employeurs, ensemble de l'économie, base 2014, par édition du HCP (millions de dirhams)",
+         sources_md=tm.SOURCES_S1,
+         note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
+```
+
+## Les cotisations versées par les ménages {#sec-cotisations-sociales-menages}
+
+Les ménages versent plus de cotisations que les administrations publiques n'en reçoivent. Une partie va aux sociétés financières (18 860 millions de dirhams en 2022), une autre aux sociétés non financières et au reste du monde [@hcp-secteurs-2023]. Le tableau suit les cotisations au compte de distribution secondaire du revenu des ménages, une colonne par publication.
+
+```{python}
+#| output: asis
+t = tm.s14_editions("D.61", "emplois")
+tm.riche(t, "ma.hcp_s14_editions", slug="cotisations-menages-d61",
+         fig=tm.figure(t, ylabel="Cotisations (millions de dirhams)", en_colonnes=True),
+         caption="Cotisations sociales versées par les ménages, base 2014 (millions de dirhams)",
+         sources_md=tm.SOURCES_S14,
+         note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
+```
+
+La révision de 2021 et 2022 touche les ménages du même montant que les administrations publiques. Pour 2022, les cotisations versées passent de 103 992 millions de dirhams (comptes des secteurs 2022) à 111 480 millions (comptes des secteurs 2023).

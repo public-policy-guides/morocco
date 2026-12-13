@@ -2,7 +2,7 @@
 
 Les prestations sociales en espèces : famille, chômage, aide sociale.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que le total des prestations versées par les administrations publiques, vu par les comptes nationaux.
+Ce volume est une ébauche. Il ne donne pour l'instant que le total des prestations versées par les administrations publiques et reçues par les ménages, vu par les comptes nationaux.
 
 <!-- TODO (documentaliste) : allocations familiales, indemnité pour perte d'emploi, aide sociale directe (textes du BO, rapports des caisses). -->
 
@@ -21,3 +21,19 @@ tm.riche(t, "ma.hcp_s13_editions", slug="prestations-d62",
          sources_md="HCP, tableau B441 [@hcp-b441] ; comptes des secteurs institutionnels 2022 [@hcp-secteurs-2022], comptes provisoires 2024 [@hcp-provisoires-2024], comptes des secteurs institutionnels 2025 [@hcp-secteurs-2025].",
          note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
 ```
+
+## Les prestations reçues par les ménages {#sec-prestations-sociales-menages}
+
+Au compte de distribution secondaire du revenu des ménages, les prestations sociales autres que les transferts sociaux en nature figurent dans les ressources. Le HCP les publie dans un tableur pour 2014 à 2020 [@hcp-b451], puis dans ses rapports annuels sur les secteurs institutionnels.
+
+```{python}
+#| output: asis
+t = tm.s14_editions("D.62", "ressources")
+tm.riche(t, "ma.hcp_s14_editions", slug="prestations-menages-d62",
+         fig=tm.figure(t, ylabel="Prestations (millions de dirhams)", en_colonnes=True),
+         caption="Prestations sociales reçues par les ménages, base 2014 (millions de dirhams)",
+         sources_md=tm.SOURCES_S14,
+         note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
+```
+
+En 2024, les prestations reçues par les ménages valent 151 884 millions de dirhams dans les comptes des secteurs 2024 et 160 843 millions dans ceux de 2025 [@hcp-secteurs-2024; @hcp-secteurs-2025].

@@ -2,7 +2,7 @@
 
 Les impôts sur le revenu, sur les sociétés et sur la consommation : leurs barèmes, leur lignée législative et leur rendement.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que le rendement des impôts de l'État, selon deux publications du ministère de l'Économie et des Finances qui n'ont pas le même champ.
+Ce volume est une ébauche. Il ne donne pour l'instant que le rendement des impôts de l'État, selon deux publications du ministère de l'Économie et des Finances qui n'ont pas le même champ, et les impôts sur le revenu payés par les ménages selon les comptes nationaux.
 
 <!-- TODO (documentaliste) : Code général des impôts et lois de finances (BO), barèmes de l'IR et de l'IS, taux de TVA ; dépenses fiscales (rapport annexé au PLF 2026, capturé dans sources-mena). -->
 
@@ -60,3 +60,17 @@ tm.riche(t.reset_index(names="Impôt"), "ma.mef_scrt_recettes_nettes", slug="fis
 ```
 
 Chaque édition donne l'année écoulée et la précédente. Une année est prise dans la dernière édition qui la publie, et les éditions se révisent : les recettes fiscales de 2023 valent 263 249 millions de dirhams dans l'édition de décembre 2023 et 262 566 millions dans celle de décembre 2024.
+
+## Les impôts sur le revenu payés par les ménages {#sec-fiscalite-menages}
+
+Les comptes nationaux donnent un autre angle : les impôts courants sur le revenu et le patrimoine payés par les ménages, au compte de distribution secondaire de leur revenu. Ils couvrent l'impôt sur le revenu et les autres impôts courants des ménages, quel que soit l'organisme qui les perçoit [@hcp-b451; @hcp-secteurs-2025].
+
+```{python}
+#| output: asis
+t = tm.s14_editions("D.5", "emplois")
+tm.riche(t, "ma.hcp_s14_editions", slug="fiscalite-menages-d5",
+         fig=tm.figure(t, ylabel="Impôts (millions de dirhams)", en_colonnes=True),
+         caption="Impôts courants sur le revenu et le patrimoine payés par les ménages, base 2014 (millions de dirhams)",
+         sources_md=tm.SOURCES_S14,
+         note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
+```

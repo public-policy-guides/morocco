@@ -99,6 +99,43 @@ def s13_editions(code: str, cote: str) -> pd.DataFrame:
     return t.reset_index(names="Année")
 
 
+EDITIONS_S14 = ["Base 2014, tableur B451"] + [f"Comptes des secteurs institutionnels {a}"
+                                               for a in (2022, 2023, 2024, 2025)]
+COURTS_S14 = {"Base 2014, tableur B451": "Tableur (2014-2020)",
+              **{f"Comptes des secteurs institutionnels {a}": f"Secteurs {a}"
+                 for a in (2022, 2023, 2024, 2025)}}
+SOURCES_S14 = ("HCP, tableau B451 [@hcp-b451] ; comptes des secteurs institutionnels 2022 "
+               "[@hcp-secteurs-2022], 2023 [@hcp-secteurs-2023], 2024 [@hcp-secteurs-2024] et 2025 "
+               "[@hcp-secteurs-2025].")
+
+
+def s14_editions(code: str, cote: str) -> pd.DataFrame:
+    """Une opération des ménages (S.14), compte de distribution secondaire du revenu, une
+    colonne par édition du HCP (jamais raccordées). 2024 : semi-définitif ; 2025 : provisoire."""
+    d = lire("hcp-s14-distribution-secondaire.csv")
+    d = d[(d.code == code) & (d.cote == cote)]
+    t = d.pivot_table(index="annee", columns="edition", values="valeur_mdh")
+    t = t[[e for e in EDITIONS_S14 if e in t.columns]].rename(columns=COURTS_S14)
+    t.index = [f"{a}{'*' if a == 2024 else '**' if a == 2025 else ''}" for a in t.index]
+    return t.reset_index(names="Année")
+
+
+def s1_editions(code: str, compte: str = "production") -> pd.DataFrame:
+    """Une opération de l'économie totale (S.1), comptes de production ou d'exploitation (`compte` :
+    mot du titre du compte), une colonne par édition « secteurs » du HCP (2020-2025)."""
+    d = lire("hcp-s1-production-exploitation-pdf.csv")
+    d = d[(d.code == code) & d.compte.str.contains(compte)]
+    t = d.pivot_table(index="annee", columns="edition", values="valeur_mdh", aggfunc="first")
+    t = t[[e for e in EDITIONS_S14 if e in t.columns]].rename(columns=COURTS_S14)
+    t.index = [f"{a}{'*' if a == 2024 else '**' if a == 2025 else ''}" for a in t.index]
+    return t.reset_index(names="Année")
+
+
+SOURCES_S1 = ("HCP, comptes des secteurs institutionnels 2022 [@hcp-secteurs-2022], 2023 "
+              "[@hcp-secteurs-2023], 2024 [@hcp-secteurs-2024] et 2025 [@hcp-secteurs-2025], comptes "
+              "de l'économie totale.")
+
+
 def acaps(tableau: str) -> pd.DataFrame:
     d = lire("acaps-regimes-base.csv")
     d = d[d.tableau == tableau]
