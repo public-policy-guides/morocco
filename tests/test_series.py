@@ -39,3 +39,24 @@ def val(nom, **filtres):
 ])
 def test_temoin(nom, filtres, attendu):
     assert val(nom, **filtres) == attendu
+
+
+@pytest.mark.parametrize("edition,colonne,attendu", [
+    # SCRT, tableau de synthèse, ligne « Compensation » (millions de DH)
+    ("décembre 2020", "2020", 13532),
+    ("décembre 2022", "2022", 42115),
+    ("décembre 2023", "2022", 41791),
+    ("décembre 2024", "2024", 25470),
+])
+def test_scrt_compensation(edition, colonne, attendu):
+    assert val("mef-scrt-compensation.csv", edition=edition, colonne=colonne) == attendu
+
+
+def test_compensation_produits():
+    """Rapports sur la compensation (PLF 2026, 2027) : sommes du butane = totaux écrits."""
+    d = pd.read_csv(S / "mef-compensation-produits.csv")
+    b = d[(d["produit"] == "butane") & d["statut"].isna()]
+    assert round(b[(b.edition == "PLF 2026") & b.annee.between(2012, 2024)].valeur_mmdh.sum(), 1) == 167.2
+    assert round(b[(b.edition == "PLF 2027") & b.annee.between(2015, 2025)].valeur_mmdh.sum(), 1) == 137.8
+    f = d[(d["produit"] == "ble_farine") & (d.annee == 2021)]
+    assert f.valeur_mmdh.tolist() == [1.53]

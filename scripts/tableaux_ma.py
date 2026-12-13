@@ -106,3 +106,33 @@ def acaps(tableau: str) -> pd.DataFrame:
     t.columns = [str(c) for c in t.columns]
     t.index = [{"REGIMES INTERNES": "Régimes internes", "TOTAL": "Total"}.get(i, i) for i in t.index]
     return t.reset_index(names="Régime")
+
+
+def scrt_compensation() -> pd.DataFrame:
+    """Ligne « Compensation » de la SCRT : une ligne par année réalisée, une colonne par édition
+    de décembre (les prévisions de loi de finances sont écartées)."""
+    d = lire("mef-scrt-compensation.csv")
+    d = d[d.colonne.str.fullmatch(r"\d{4}")]
+    t = d.pivot_table(index="colonne", columns="edition", values="valeur_mdh", sort=False)
+    t = t[sorted(t.columns, key=lambda e: int(e.split()[-1]))]
+    t.columns = [f"SCRT {e}" for e in t.columns]
+    return t.reset_index(names="Année")
+
+
+PRODUITS = {"butane": "Gaz butane", "sucre_consommation": "Sucre (consommation)",
+            "sucre_importation": "Sucre brut (importation)",
+            "ble_farine": "Blé tendre et farine nationale"}
+
+
+def compensation_produits() -> pd.DataFrame:
+    """Charge par produit (milliards de DH), édition PLF 2027 ; butane 2012-2014 lu dans
+    l'édition PLF 2026 (les deux éditions concordent sur les années communes). Prévisions
+    janvier-août écartées."""
+    d = lire("mef-compensation-produits.csv")
+    d = d[d.statut.isna() | (d.statut == "")]
+    d = d[(d.edition == "PLF 2027") | ((d.produit == "butane") & (d.annee < 2015))]
+    t = d.pivot_table(index="produit", columns="annee", values="valeur_mmdh", sort=False)
+    t = t.loc[[p for p in PRODUITS if p in t.index]]
+    t.index = [PRODUITS[p] for p in t.index]
+    t.columns = [str(c) for c in t.columns]
+    return t.reset_index(names="Produit")

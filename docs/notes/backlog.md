@@ -58,7 +58,12 @@
       2026-12-13 : série étendue à 2015-2024 (PLF 2019, 2021-2026). Prendre l'édition la plus récente
       (N-1 provisoire, 2017 très révisé). Ne pas enchaîner avec l'ACAPS : CMR entière (EEP) contre
       CMR-RPC (ACAPS) ; prestations CNSS d'un autre agrégat (cotisations RG, elles, concordent).
-- [ ] Compensation : charge de la Caisse de compensation par produit (butane 2012-2025, sucre
+- [x] 2026-12-13 : FAIT — page compensation : charge SCRT 2019-2024 par édition
+      (`ma.mef_scrt_compensation`) et charge par produit (`ma.mef_compensation_produits`), lues par
+      `series_ma.py` (graphiques : étiquettes rattachées aux années ; contrôles = totaux écrits),
+      tests figés. Restes : restitutions blé tendre importé et transport routier (non ventilés),
+      avant 2012 (produits pétroliers), page arabe.
+- [x] Compensation : charge de la Caisse de compensation par produit (butane 2012-2025, sucre
       consommation et importation 2020-2025, blé tendre/farine 2020-2025, milliards de DH), rapports
       sur la compensation annexés aux PLF 2026-2027 (registre sources-mena, entrée « Rapport sur la
       compensation », 2026-12-13) → catalog.yml et page compensation, après le push du socle. Champ

@@ -2,9 +2,38 @@
 
 Les subventions sur les produits de base et l'énergie : leur caisse, leurs montants et leurs réformes.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que les subventions sur les produits versées par les administrations publiques, vues par les comptes nationaux.
+Ce volume est une ébauche. Il donne la charge de compensation inscrite au budget de l'État, sa répartition par produit et les subventions sur les produits des comptes nationaux. Ces trois séries n'ont pas le même champ : elles se lisent côte à côte, sans s'additionner ni se raccorder.
 
-<!-- TODO (documentaliste) : Caisse de compensation (textes, rapports), charge de compensation dans les lois de finances et la SCRT, décompensation des produits pétroliers. -->
+<!-- TODO (documentaliste) : Caisse de compensation (textes), décompensation des produits pétroliers (avant 2015), restitutions à l'importation du blé tendre et soutien au transport routier. -->
+
+## La charge de compensation dans le budget de l'État, 2019-2024 {#sec-compensation-scrt}
+
+La situation des charges et ressources du Trésor (SCRT) inscrit la compensation parmi les dépenses ordinaires, en charges dues et non en paiements. Cette charge passe de 13 532 millions de dirhams en 2020 à 42 115 millions en 2022, puis revient à 25 470 millions en 2024 [@mef-scrt-2020-12; @mef-scrt-2022-12; @mef-scrt-2024-12]. L'édition suivante révise le chiffre d'une année : 2022 passe à 41 791 millions dans la SCRT de décembre 2023 [@mef-scrt-2023-12].
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+tm.riche(tm.scrt_compensation(), "ma.mef_scrt_compensation", slug="compensation-scrt",
+         caption="Charge de compensation, réalisations de décembre, par édition de la SCRT (millions de dirhams)",
+         sources_md="Ministère de l'Économie et des Finances, SCRT de décembre 2020 à 2024 [@mef-scrt-2020-12; @mef-scrt-2022-12; @mef-scrt-2023-12; @mef-scrt-2024-12].")
+```
+
+## La charge par produit {#sec-compensation-produits}
+
+Le rapport sur la compensation, annexé chaque année au projet de loi de finances, détaille la charge des trois produits encore soutenus : le gaz butane, le sucre, le blé tendre et la farine nationale. La charge du gaz butane culmine à 21,8 milliards de dirhams en 2022. Elle revient à 12 milliards en 2025 : la subvention moyenne de la bonbonne de 12 kg passe de 61 dirhams en 2024 à 51 dirhams en 2025, après un relèvement partiel du prix de vente le 20 mai 2024 [@mef-compensation-plf2027]. Le sucre raffiné reçoit une subvention forfaitaire de 3,67 dirhams par kilogramme, relevée de 27 % le 14 avril 2023 [@mef-compensation-plf2027].
+
+Ces produits ne couvrent pas toute la ligne de la SCRT : en 2023, les valeurs du tableau ci-dessous totalisent 24,7 milliards de dirhams, contre 30,1 milliards inscrits au budget. Le rapport ne ventile pas le reste.
+
+```{python}
+#| output: asis
+t = tm.compensation_produits()
+tm.riche(t, "ma.mef_compensation_produits", slug="compensation-produits", decimales=2,
+         fig=tm.figure(t, ylabel="Milliards de dirhams"),
+         caption="Charge de compensation par produit (milliards de dirhams)",
+         sources_md="Ministère de l'Économie et des Finances, rapports sur la compensation annexés aux PLF 2027 et, pour le butane de 2012 à 2014, 2026 [@mef-compensation-plf2027; @mef-compensation-plf2026]. Valeurs lues sur les graphiques des rapports.",
+         note_lecture="Le sucre brut à l'importation ne coûte presque rien en 2025 : le rapport n'en donne pas le montant.")
+```
 
 ## Les subventions sur les produits, 2014-2020 {#sec-compensation-d31}
 
@@ -12,8 +41,6 @@ Dans les comptes nationaux du Haut-Commissariat au Plan (HCP), les subventions s
 
 ```{python}
 #| output: asis
-import sys; sys.path.insert(0, "../../../scripts")
-import tableaux_ma as tm
 t = (tm.hcp("hcp-b441-administrations-publiques.csv",
                    compte="Compte d’affectation des revenus primaires",
                    codes=[("ressources", "D.3", "Subventions (en moins)"),

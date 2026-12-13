@@ -96,3 +96,43 @@
       consulte_le: 2026-12-12
   caveats:
     - Instantané data/series/acaps-regimes-base.csv.
+
+- id: ma.mef_scrt_compensation
+  titre: Charge de compensation de l'État, réalisations de décembre
+  unite: millions de dirhams
+  perimetre: Maroc, budget de l'État, ligne « Compensation » des dépenses ordinaires (charges dues et non paiements)
+  frequence: A
+  sources:
+    - nom: MEF (DTFE) — Situation des charges et ressources du Trésor, décembre 2020
+      url: https://web.archive.org/web/20240711220504id_/https://www.finances.gov.ma/Publication/dtfe/2021/SITUATION%20DES%20CHARGES%20ET%20RESSOURCES%20DU%20TRESOR.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF (DTFE) — Situation des charges et ressources du Trésor, décembre 2022
+      url: https://web.archive.org/web/20230925141101id_/https://www.finances.gov.ma/Publication/dtfe/2023/SCRTdecembre2022.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF (DTFE) — Situation des charges et ressources du Trésor, décembre 2023
+      url: https://web.archive.org/web/20240606011941id_/https://www.finances.gov.ma/Publication/dtfe/2024/Projet%20de%20publication%20SCRT%20D%C3%A9cembre%202023%20VF07-02-2024.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF (DTFE) — Situation des charges et ressources du Trésor, décembre 2024
+      url: https://web.archive.org/web/20250315064736id_/https://www.finances.gov.ma/Publication/dtfe/2025/scrt-dec24.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Instantané data/series/mef-scrt-compensation.csv ; une colonne par édition, les révisions se lisent d'une édition à l'autre.
+    - L'édition de décembre 2021 porte son tableau de synthèse en image ; 2021 est lu dans l'édition de décembre 2022.
+
+- id: ma.mef_compensation_produits
+  titre: Charge de compensation par produit (gaz butane, sucre, blé tendre et farine nationale)
+  unite: milliards de dirhams
+  perimetre: Maroc, Caisse de compensation (butane, sucre) et ONICL (blé tendre et farine nationale de blé tendre)
+  frequence: A
+  sources:
+    - nom: MEF — Rapport sur la compensation, projet de loi de finances 2026
+      url: https://web.archive.org/web/20261017215127id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-Compensation_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF — Rapport sur la compensation, projet de loi de finances 2027
+      url: https://web.archive.org/web/20261109133319id_/https://www.finances.gov.ma/Publication/db/2027/Rapport-Compensation_Fr.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Instantané data/series/mef-compensation-produits.csv ; valeurs lues sur les étiquettes des graphiques (milliards de DH, une ou deux décimales selon l'édition).
+    - Contrôle — somme butane 2012-2024 = 167,2 (écrit au PLF 2026) et 2015-2025 = 137,8 (PLF 2027) ; les deux éditions concordent sur le butane.
+    - Sucre à la consommation 2024 — 4,47 (PLF 2026) contre 4,4 (PLF 2027) ; 2026 — janvier-août, prévision.
+    - La somme des produits ne fait pas la ligne « Compensation » de la SCRT (2023 — 24,6 contre 30,1) ; le reste n'est pas ventilé par ces rapports.

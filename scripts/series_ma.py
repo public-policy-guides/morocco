@@ -262,6 +262,99 @@ def controler_acaps(lignes: list[dict], tolerance: float = 0.3) -> list[str]:
     return ecarts
 
 
+# Charge de compensation, SCRT de décembre : ligne « Compensation » du tableau de synthèse
+# (« charges dues et non des paiements », renvoi du tableau). L'édition de décembre 2021 porte ce
+# tableau en image : 2021 est lu dans l'édition de décembre 2022. (fichier, édition, année)
+SCRT_SYNTHESE = [("mef-scrt-dtfe2021-situation-fr.pdf", "décembre 2020", 2020),
+                 ("mef-scrt-2022-12-fr.pdf", "décembre 2022", 2022),
+                 ("mef-scrt-2023-12-fr.pdf", "décembre 2023", 2023),
+                 ("mef-scrt-2024-12-fr.pdf", "décembre 2024", 2024)]
+
+
+def lire_scrt_compensation() -> list[dict]:
+    out = []
+    for pdf, edition, an in SCRT_SYNTHESE:
+        for l in lire_tableau(pdf, "I - RECETTES ORDINAIRES", {"Compensation": "compensation"},
+                              [str(an - 1), f"LF {an}", str(an)]):
+            out.append({**l, "edition": edition})
+    return out
+
+
+# Rapport sur la compensation annexé au PLF (MEF), graphiques « charge de compensation » par
+# produit, milliards de DH. Les valeurs sont les étiquettes des barres dans la couche texte,
+# rattachées à l'année de l'axe la plus proche en colonne (écart toléré : 2 caractères).
+# (fichier, édition, titre du graphique, produit)
+COMPENSATION_GRAPHIQUES = [
+    ("mef-rapport-compensation-plf2026-fr.pdf", "PLF 2026",
+     "charge de compensation du gaz butane (MMDH)", "butane"),
+    ("mef-rapport-compensation-plf2027-fr.pdf", "PLF 2027",
+     "charge de compensation du gaz butane (MMDH)", "butane"),
+    ("mef-rapport-compensation-plf2026-fr.pdf", "PLF 2026",
+     "Charge de compensation du sucre à la consommation (MMDH)", "sucre_consommation"),
+    ("mef-rapport-compensation-plf2027-fr.pdf", "PLF 2027",
+     "Charge annuelle du sucre à la consommation en MMDH", "sucre_consommation"),
+    ("mef-rapport-compensation-plf2027-fr.pdf", "PLF 2027",
+     "charge à l'importation du sucre brut en MMDH", "sucre_importation"),
+    ("mef-rapport-compensation-plf2027-fr.pdf", "PLF 2027",
+     "Charge de compensation de la FNBT et du blé tendre en MMDH", "ble_farine"),
+]
+# Totaux écrits dans le texte (contrôle) : (édition, produit, première, dernière année, total).
+COMPENSATION_TOTAUX = [("PLF 2026", "butane", 2012, 2024, 167.2),
+                       ("PLF 2027", "butane", 2015, 2025, 137.8)]
+_ANNEE_AXE = re.compile(r"(?<!\d)(20\d\d)(\s?\(?\*\)?)?(?!\d)")
+_ETIQUETTE = re.compile(r"(?<![\d,%])(\d{1,2},\d{1,2}|\d{1,2})(?![\d,%])")
+
+
+def lire_graphique(pdf: str, titre: str, n_lignes: int = 40) -> tuple[int, dict[int, tuple]]:
+    """(page, {année: (valeur, prévision ?)}) des étiquettes d'un graphique en barres."""
+    for no, lignes in enumerate(_texte(pdf), 1):
+        debut = next((i for i, l in enumerate(lignes) if titre in l), None)
+        if debut is None:
+            continue
+        bloc = lignes[debut + 1:debut + 1 + n_lignes]
+        k = next(i for i, l in enumerate(bloc) if len(_ANNEE_AXE.findall(l)) >= 3)
+        axe = [(int(m.group(1)), (m.start(1) + m.end(1)) / 2, bool(m.group(2)))
+               for m in _ANNEE_AXE.finditer(bloc[k])]
+        out = {}
+        for l in bloc[:k]:
+            for m in _ETIQUETTE.finditer(l):
+                c = (m.start() + m.end()) / 2
+                an, x, prev = min(axe, key=lambda a: abs(a[1] - c))
+                if an in out or abs(x - c) > 2:
+                    raise ValueError(f"{pdf} p. {no} « {titre} » : étiquette {m.group(1)} "
+                                     f"ambiguë (année {an})")
+                out[an] = (float(m.group(1).replace(",", ".")), prev)
+        return no, out
+    raise ValueError(f"{pdf} : graphique « {titre} » introuvable")
+
+
+def lire_compensation_produits() -> list[dict]:
+    out = []
+    for pdf, edition, titre, produit in COMPENSATION_GRAPHIQUES:
+        page, vals = lire_graphique(pdf, titre)
+        for an, (v, prev) in sorted(vals.items()):
+            out.append({"source": pdf, "edition": edition, "page_pdf": page, "produit": produit,
+                        "annee": an, "statut": "prévision janv.-août" if prev else "",
+                        "valeur_mmdh": v})
+    return out
+
+
+def controler_compensation(lignes: list[dict]) -> list[str]:
+    ecarts = []
+    for ed, produit, a0, a1, total in COMPENSATION_TOTAUX:
+        s = sum(l["valeur_mmdh"] for l in lignes if (l["edition"], l["produit"]) == (ed, produit)
+                and a0 <= l["annee"] <= a1 and not l["statut"])
+        if abs(s - total) > 0.15:
+            ecarts.append(f"compensation {ed} {produit} {a0}-{a1} : Σ = {s:.1f}, écrit {total}")
+    butane = {}
+    for l in lignes:
+        if l["produit"] == "butane" and not l["statut"]:
+            butane.setdefault(l["annee"], set()).add(l["valeur_mmdh"])
+    ecarts += [f"compensation butane {a} : éditions divergentes {sorted(v)}"
+               for a, v in butane.items() if len(v) > 1]
+    return ecarts
+
+
 def ecrire(nom: str, lignes: list[dict]) -> None:
     SORTIE.mkdir(parents=True, exist_ok=True)
     with open(SORTIE / nom, "w", newline="", encoding="utf-8") as f:
@@ -299,6 +392,12 @@ def main() -> int:
     ecrire("mef-scrt-recettes-nettes.csv",
            [{k: l[k] for k in ("source", "edition", "page_pdf", "poste", "colonne", "valeur_mdh")}
             for l in scrt])
+    ecrire("mef-scrt-compensation.csv",
+           [{k: l[k] for k in ("source", "edition", "page_pdf", "poste", "colonne", "valeur_mdh")}
+            for l in lire_scrt_compensation()])
+    produits = lire_compensation_produits()
+    ecrire("mef-compensation-produits.csv", produits)
+    ecarts += controler_compensation(produits)
     for e in ecarts:
         print(f"ÉCART : {e}")
     print(f"contrôles : {len(ecarts)} écart(s)")

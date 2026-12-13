@@ -222,5 +222,73 @@
     },
     "publisher": "Autorité de contrôle des assurances et de la prévoyance sociale (ACAPS)",
     "title-short": "ACAPS, rapport d'activité 2023"
+  },
+  {
+    "id": "mef-scrt-2020-12",
+    "type": "report",
+    "title": "Situation des charges et ressources du Trésor, décembre 2020",
+    "URL": "https://web.archive.org/web/20240711220504id_/https://www.finances.gov.ma/Publication/dtfe/2021/SITUATION%20DES%20CHARGES%20ET%20RESSOURCES%20DU%20TRESOR.pdf",
+    "note": "Copie de l'Internet Archive. Tableau de synthèse, ligne « Compensation ».",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction du Trésor et des Finances extérieures",
+    "title-short": "SCRT, décembre 2020"
+  },
+  {
+    "id": "mef-compensation-plf2026",
+    "type": "report",
+    "title": "Rapport sur la compensation, projet de loi de finances pour l'année 2026",
+    "URL": "https://web.archive.org/web/20261017215127id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-Compensation_Fr.pdf",
+    "note": "Copie de l'Internet Archive. Annexe au projet de loi de finances.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title-short": "Rapport sur la compensation, PLF 2026"
+  },
+  {
+    "id": "mef-compensation-plf2027",
+    "type": "report",
+    "title": "Rapport sur la compensation, projet de loi de finances pour l'année 2027",
+    "URL": "https://web.archive.org/web/20261109133319id_/https://www.finances.gov.ma/Publication/db/2027/Rapport-Compensation_Fr.pdf",
+    "note": "Copie de l'Internet Archive. Annexe au projet de loi de finances.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title-short": "Rapport sur la compensation, PLF 2027"
   }
 ]
