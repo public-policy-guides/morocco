@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Repères socio-fiscaux : Maroc. Bâti sur le cœur socle-socio-fiscal."
 readme = "README.md"
 requires-python = ">=3.11"
+license = { text = "AGPL-3.0-or-later" }
 dependencies = [
     "socle-socio-fiscal",
 ]
