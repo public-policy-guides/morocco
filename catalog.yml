@@ -136,3 +136,238 @@
     - Contrôle — somme butane 2012-2024 = 167,2 (écrit au PLF 2026) et 2015-2025 = 137,8 (PLF 2027) ; les deux éditions concordent sur le butane.
     - Sucre à la consommation 2024 — 4,47 (PLF 2026) contre 4,4 (PLF 2027) ; 2026 — janvier-août, prévision.
     - La somme des produits ne fait pas la ligne « Compensation » de la SCRT (2023 — 24,6 contre 30,1) ; le reste n'est pas ventilé par ces rapports.
+
+- id: ma.eep_cmr_cotisations
+  titre: "Caisse marocaine des retraites (CMR) — cotisations et contributions"
+  unite: millions de dirhams
+  perimetre: "CMR entière : pensions civiles et militaires"
+  frequence: A
+  sources:
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
+      url: https://web.archive.org/web/20220331082111id_/https://www.finances.gov.ma/Publication/db/2019/depp_fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2021
+      url: https://web.archive.org/web/20220309180845id_/https://www.finances.gov.ma/Publication/db/2021/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2022
+      url: https://web.archive.org/web/20211026011446id_/https://www.finances.gov.ma/Publication/db/2022/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2024
+      url: https://web.archive.org/web/20240502182101id_/https://www.finances.gov.ma/Publication/db/2024/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2025
+      url: https://web.archive.org/web/20261018050450id_/https://www.finances.gov.ma/Publication/db/2025/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2026
+      url: https://web.archive.org/web/20261017215810id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Relevé data/releves/ma-eep-cmr-cotisations.yml (fiches signalétiques lues sur l'image) ; chaque année est prise dans la dernière édition qui la publie, N-1 y étant provisoire.
+- id: ma.eep_cmr_prestations
+  titre: "Caisse marocaine des retraites (CMR) — pensions et prestations"
+  unite: millions de dirhams
+  perimetre: "CMR entière : pensions civiles et militaires"
+  frequence: A
+  sources:
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
+      url: https://web.archive.org/web/20220331082111id_/https://www.finances.gov.ma/Publication/db/2019/depp_fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2021
+      url: https://web.archive.org/web/20220309180845id_/https://www.finances.gov.ma/Publication/db/2021/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2022
+      url: https://web.archive.org/web/20211026011446id_/https://www.finances.gov.ma/Publication/db/2022/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2024
+      url: https://web.archive.org/web/20240502182101id_/https://www.finances.gov.ma/Publication/db/2024/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2025
+      url: https://web.archive.org/web/20261018050450id_/https://www.finances.gov.ma/Publication/db/2025/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2026
+      url: https://web.archive.org/web/20261017215810id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Relevé data/releves/ma-eep-cmr-prestations.yml (fiches signalétiques lues sur l'image) ; chaque année est prise dans la dernière édition qui la publie, N-1 y étant provisoire.
+- id: ma.eep_cmr_solde
+  titre: "Caisse marocaine des retraites (CMR) — solde technique"
+  unite: millions de dirhams
+  perimetre: "CMR entière : pensions civiles et militaires"
+  frequence: A
+  sources:
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
+      url: https://web.archive.org/web/20220331082111id_/https://www.finances.gov.ma/Publication/db/2019/depp_fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2021
+      url: https://web.archive.org/web/20220309180845id_/https://www.finances.gov.ma/Publication/db/2021/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2022
+      url: https://web.archive.org/web/20211026011446id_/https://www.finances.gov.ma/Publication/db/2022/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2024
+      url: https://web.archive.org/web/20240502182101id_/https://www.finances.gov.ma/Publication/db/2024/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2025
+      url: https://web.archive.org/web/20261018050450id_/https://www.finances.gov.ma/Publication/db/2025/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2026
+      url: https://web.archive.org/web/20261017215810id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Relevé data/releves/ma-eep-cmr-solde.yml (fiches signalétiques lues sur l'image) ; chaque année est prise dans la dernière édition qui la publie, N-1 y étant provisoire.
+- id: ma.eep_cnss_amo_cotisations
+  titre: "CNSS, assurance maladie obligatoire (AMO) — cotisations et contributions"
+  unite: millions de dirhams
+  perimetre: "CNSS, AMO des salariés du secteur privé"
+  frequence: A
+  sources:
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
+      url: https://web.archive.org/web/20220331082111id_/https://www.finances.gov.ma/Publication/db/2019/depp_fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2021
+      url: https://web.archive.org/web/20220309180845id_/https://www.finances.gov.ma/Publication/db/2021/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2022
+      url: https://web.archive.org/web/20211026011446id_/https://www.finances.gov.ma/Publication/db/2022/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2024
+      url: https://web.archive.org/web/20240502182101id_/https://www.finances.gov.ma/Publication/db/2024/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2025
+      url: https://web.archive.org/web/20261018050450id_/https://www.finances.gov.ma/Publication/db/2025/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2026
+      url: https://web.archive.org/web/20261017215810id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Relevé data/releves/ma-eep-cnss-amo-cotisations.yml (fiches signalétiques lues sur l'image) ; chaque année est prise dans la dernière édition qui la publie, N-1 y étant provisoire.
+- id: ma.eep_cnss_amo_prestations
+  titre: "CNSS, assurance maladie obligatoire (AMO) — pensions et prestations"
+  unite: millions de dirhams
+  perimetre: "CNSS, AMO des salariés du secteur privé"
+  frequence: A
+  sources:
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
+      url: https://web.archive.org/web/20220331082111id_/https://www.finances.gov.ma/Publication/db/2019/depp_fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2021
+      url: https://web.archive.org/web/20220309180845id_/https://www.finances.gov.ma/Publication/db/2021/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2022
+      url: https://web.archive.org/web/20211026011446id_/https://www.finances.gov.ma/Publication/db/2022/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2024
+      url: https://web.archive.org/web/20240502182101id_/https://www.finances.gov.ma/Publication/db/2024/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2025
+      url: https://web.archive.org/web/20261018050450id_/https://www.finances.gov.ma/Publication/db/2025/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2026
+      url: https://web.archive.org/web/20261017215810id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Relevé data/releves/ma-eep-cnss-amo-prestations.yml (fiches signalétiques lues sur l'image) ; chaque année est prise dans la dernière édition qui la publie, N-1 y étant provisoire.
+- id: ma.eep_cnss_amo_solde
+  titre: "CNSS, assurance maladie obligatoire (AMO) — solde technique"
+  unite: millions de dirhams
+  perimetre: "CNSS, AMO des salariés du secteur privé"
+  frequence: A
+  sources:
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
+      url: https://web.archive.org/web/20220331082111id_/https://www.finances.gov.ma/Publication/db/2019/depp_fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2021
+      url: https://web.archive.org/web/20220309180845id_/https://www.finances.gov.ma/Publication/db/2021/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2022
+      url: https://web.archive.org/web/20211026011446id_/https://www.finances.gov.ma/Publication/db/2022/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2024
+      url: https://web.archive.org/web/20240502182101id_/https://www.finances.gov.ma/Publication/db/2024/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2025
+      url: https://web.archive.org/web/20261018050450id_/https://www.finances.gov.ma/Publication/db/2025/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2026
+      url: https://web.archive.org/web/20261017215810id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Relevé data/releves/ma-eep-cnss-amo-solde.yml (fiches signalétiques lues sur l'image) ; chaque année est prise dans la dernière édition qui la publie, N-1 y étant provisoire.
+- id: ma.eep_cnss_rg_cotisations
+  titre: "CNSS, régime général — cotisations et contributions"
+  unite: millions de dirhams
+  perimetre: "CNSS, régime général (allocations familiales, court et long terme), hors AMO"
+  frequence: A
+  sources:
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
+      url: https://web.archive.org/web/20220331082111id_/https://www.finances.gov.ma/Publication/db/2019/depp_fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2021
+      url: https://web.archive.org/web/20220309180845id_/https://www.finances.gov.ma/Publication/db/2021/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2022
+      url: https://web.archive.org/web/20211026011446id_/https://www.finances.gov.ma/Publication/db/2022/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2024
+      url: https://web.archive.org/web/20240502182101id_/https://www.finances.gov.ma/Publication/db/2024/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2025
+      url: https://web.archive.org/web/20261018050450id_/https://www.finances.gov.ma/Publication/db/2025/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2026
+      url: https://web.archive.org/web/20261017215810id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Relevé data/releves/ma-eep-cnss-rg-cotisations.yml (fiches signalétiques lues sur l'image) ; chaque année est prise dans la dernière édition qui la publie, N-1 y étant provisoire.
+- id: ma.eep_cnss_rg_prestations
+  titre: "CNSS, régime général — pensions et prestations"
+  unite: millions de dirhams
+  perimetre: "CNSS, régime général (allocations familiales, court et long terme), hors AMO"
+  frequence: A
+  sources:
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
+      url: https://web.archive.org/web/20220331082111id_/https://www.finances.gov.ma/Publication/db/2019/depp_fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2021
+      url: https://web.archive.org/web/20220309180845id_/https://www.finances.gov.ma/Publication/db/2021/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2022
+      url: https://web.archive.org/web/20211026011446id_/https://www.finances.gov.ma/Publication/db/2022/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2024
+      url: https://web.archive.org/web/20240502182101id_/https://www.finances.gov.ma/Publication/db/2024/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2025
+      url: https://web.archive.org/web/20261018050450id_/https://www.finances.gov.ma/Publication/db/2025/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2026
+      url: https://web.archive.org/web/20261017215810id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Relevé data/releves/ma-eep-cnss-rg-prestations.yml (fiches signalétiques lues sur l'image) ; chaque année est prise dans la dernière édition qui la publie, N-1 y étant provisoire.
+- id: ma.eep_cnss_rg_solde
+  titre: "CNSS, régime général — solde technique"
+  unite: millions de dirhams
+  perimetre: "CNSS, régime général (allocations familiales, court et long terme), hors AMO"
+  frequence: A
+  sources:
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
+      url: https://web.archive.org/web/20220331082111id_/https://www.finances.gov.ma/Publication/db/2019/depp_fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2021
+      url: https://web.archive.org/web/20220309180845id_/https://www.finances.gov.ma/Publication/db/2021/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2022
+      url: https://web.archive.org/web/20211026011446id_/https://www.finances.gov.ma/Publication/db/2022/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2024
+      url: https://web.archive.org/web/20240502182101id_/https://www.finances.gov.ma/Publication/db/2024/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2025
+      url: https://web.archive.org/web/20261018050450id_/https://www.finances.gov.ma/Publication/db/2025/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+    - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2026
+      url: https://web.archive.org/web/20261017215810id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-etablissements-entreprises-publics_Fr.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Relevé data/releves/ma-eep-cnss-rg-solde.yml (fiches signalétiques lues sur l'image) ; chaque année est prise dans la dernière édition qui la publie, N-1 y étant provisoire.

@@ -2,7 +2,7 @@
 
 Les caisses de sécurité sociale : leurs régimes, leurs comptes et leurs réserves.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que les cotisations et les prestations des régimes de retraite de base, publiées par l'autorité de contrôle.
+Ce volume est une ébauche. Il donne les cotisations et les prestations des régimes de retraite de base publiées par l'autorité de contrôle, puis les comptes de la CMR et de la CNSS tirés des fiches annexées aux projets de loi de finances.
 
 <!-- TODO (documentaliste) : rapports annuels de la CNSS et de la CMR (sites injoignables le 12 décembre 2026) ; régimes complémentaires (CIMR, RCAR) et assurance maladie obligatoire, tableaux 17 et 30 à 36 du rapport ACAPS. -->
 
@@ -33,4 +33,32 @@ tm.riche(t, "ma.acaps_regimes_base", slug="caisses-prestations", decimales=1,
 ## La ligne CNSS couvre les trois branches du régime général
 
 Pour la CNSS, le rapport sur la prévoyance sociale couvre les trois branches de la sécurité sociale : la branche long terme (retraite, invalidité, survivants), les allocations familiales et la branche court terme. Pour la CMR, il ne couvre que le régime des pensions civiles [@acaps-ps-2023, p. 5 du PDF, note 5]. Le rapport d'activité 2023 de l'ACAPS donne pour la seule branche long terme (« CNSS-LT ») 18,1 milliards de dirhams de cotisations et 15,9 milliards de prestations en 2023 [@acaps-ra-2023]. La ligne CNSS du tableau ci-dessus donne 34 870,4 et 28 352,8 millions pour la même année. Les deux séries n'ont pas le même champ : elles ne s'enchaînent pas.
+:::
+
+## Les comptes de la CMR et de la CNSS, 2015-2024 {#sec-caisses-eep}
+
+Le rapport sur les établissements et entreprises publics, annexé chaque année au projet de loi de finances, consacre une fiche signalétique à la CMR et une à la CNSS. Chaque fiche donne, sur trois ans, les cotisations, les prestations et le solde technique [@mef-eep-plf2026]. La dernière année d'une fiche est provisoire et l'édition suivante la révise parfois beaucoup : les prestations du régime général de la CNSS pour 2017 passent de 16 400 millions de dirhams au PLF 2019 à 21 392 millions au PLF 2021 [@mef-eep-plf2019; @mef-eep-plf2021]. Les tableaux ci-dessous prennent donc chaque année dans la dernière édition qui la publie.
+
+Le solde technique de la CMR est négatif chaque année : il passe de -3 660 millions de dirhams en 2015 à -9 130 millions en 2024 [@mef-eep-plf2019; @mef-eep-plf2026].
+
+```{python}
+#| output: asis
+SRC_EEP = ("Ministère de l'Économie et des Finances, rapports sur les établissements et entreprises publics, "
+           "fiches signalétiques de la CMR et de la CNSS, PLF 2019, 2021, 2022, 2024, 2025 et 2026 "
+           "[@mef-eep-plf2019; @mef-eep-plf2021; @mef-eep-plf2022; @mef-eep-plf2024; @mef-eep-plf2025; @mef-eep-plf2026]. "
+           "Valeurs relevées sur l'image des fiches.")
+for regime, slug, titre in [("cmr", "caisses-eep-cmr", "Caisse marocaine des retraites, pensions civiles et militaires"),
+                            ("cnss-rg", "caisses-eep-cnss-rg", "CNSS, régime général"),
+                            ("cnss-amo", "caisses-eep-cnss-amo", "CNSS, assurance maladie obligatoire")]:
+    t = tm.eep_caisses(regime)
+    display(tm.riche(t, tuple(tm.eep_series(regime)), slug=slug,
+                     fig=tm.figure(t, ylabel="Millions de dirhams"),
+                     caption=f"{titre} : cotisations, prestations et solde technique (millions de dirhams)",
+                     sources_md=SRC_EEP))
+```
+
+::: {.callout-warning}
+## Ces fiches n'ont pas le champ de l'ACAPS
+
+La fiche de la CMR couvre toute la caisse, pensions civiles et militaires ; l'ACAPS ne retient que le régime des pensions civiles. Pour le régime général de la CNSS, les cotisations des fiches restent à moins de 1 milliard de dirhams de celles de l'ACAPS de 2017 à 2023 ; les prestations, elles, s'en écartent de 0,8 à 5,6 milliards, et la fiche ne les définit pas. Les deux séries se lisent côte à côte, sans s'enchaîner. Deux soldes de 2024 ne s'expliquent pas par la fiche : celui de l'AMO (2 607 millions publiés, 2 495 millions par différence) et celui de la CMR (-9 130 millions, contre -9,24 milliards à la page 44 du même rapport) [@mef-eep-plf2026]. Pour 2015 et 2016, les montants de la CNSS sont arrondis à la centaine de millions [@mef-eep-plf2019].
 :::

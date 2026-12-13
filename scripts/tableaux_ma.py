@@ -24,7 +24,7 @@ def lire(nom: str) -> pd.DataFrame:
     return pd.read_csv(SERIES / nom)
 
 
-def riche(df: pd.DataFrame, serie: str, *, slug: str, caption: str, decimales: int = 0,
+def riche(df: pd.DataFrame, serie: str | tuple[str, ...], *, slug: str, caption: str, decimales: int = 0,
           fig=None, sources_md: str = "", note_lecture: str = "") -> Markdown:
     """Tableau riche du socle (onglets Données, Sources ; figure en tête si `fig`), provenance
     tirée de catalog.yml (`serie` : id du catalogue). Chunk `#| output: asis`. Numéroté
@@ -36,7 +36,7 @@ def riche(df: pd.DataFrame, serie: str, *, slug: str, caption: str, decimales: i
     if decimales == 0:
         df = df.assign(**{c: df[c].astype("Int64") for c in nums})
     return Markdown(quarto.figure_tabs(
-        fig, df, slug=slug, caption=caption, series_ids=(serie,), generated="{{< meta date >}}",
+        fig, df, slug=slug, caption=caption, series_ids=(serie,) if isinstance(serie, str) else tuple(serie), generated="{{< meta date >}}",
         sources_md=sources_md, note_lecture=note_lecture))
 
 
@@ -136,3 +136,24 @@ def compensation_produits() -> pd.DataFrame:
     t.index = [PRODUITS[p] for p in t.index]
     t.columns = [str(c) for c in t.columns]
     return t.reset_index(names="Produit")
+
+
+CACHE = RACINE / "data" / "seriescache"
+REGIMES_EEP = {"cmr": "CMR", "cnss-rg": "CNSS, régime général", "cnss-amo": "CNSS, AMO"}
+POSTES_EEP = {"cotisations": "cotisations et contributions", "prestations": "pensions et prestations",
+              "solde": "solde technique"}
+
+
+def eep_series(regime: str) -> list[str]:
+    """Ids catalogue des trois relevés d'un régime (fiches EEP)."""
+    return [f"ma.eep_{regime.replace('-', '_')}_{p}" for p in POSTES_EEP]
+
+
+def eep_caisses(regime: str) -> pd.DataFrame:
+    """Fiche signalétique d'une caisse (rapport EEP annexé au PLF) : cotisations, prestations,
+    solde technique, une colonne par année (relevés data/releves/, cache data/seriescache/)."""
+    lignes = {}
+    for p, lib in POSTES_EEP.items():
+        c = pd.read_csv(CACHE / f"ma-eep-{regime}-{p}.csv")
+        lignes[lib[0].upper() + lib[1:]] = dict(zip(c.periode.astype(str), c.valeur))
+    return pd.DataFrame(lignes).T.reset_index(names=REGIMES_EEP[regime])

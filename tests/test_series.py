@@ -60,3 +60,16 @@ def test_compensation_produits():
     assert round(b[(b.edition == "PLF 2027") & b.annee.between(2015, 2025)].valeur_mmdh.sum(), 1) == 137.8
     f = d[(d["produit"] == "ble_farine") & (d.annee == 2021)]
     assert f.valeur_mmdh.tolist() == [1.53]
+
+
+@pytest.mark.parametrize("regime", ["cmr", "cnss-rg", "cnss-amo"])
+def test_eep_solde_boucle(regime):
+    """Fiches EEP : cotisations − prestations = solde technique, à l'arrondi près (AMO 2024 : écart
+    publié de 112, consigné au relevé)."""
+    C = S.parent / "seriescache"
+    v = {p: pd.read_csv(C / f"ma-eep-{regime}-{p}.csv").set_index("periode").valeur
+         for p in ("cotisations", "prestations", "solde")}
+    e = (v["cotisations"] - v["prestations"] - v["solde"]).abs()
+    tol = 100 if regime != "cmr" else 3
+    hors = e[e > tol]
+    assert list(hors.index) == ([2024] if regime == "cnss-amo" else []), hors

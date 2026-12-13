@@ -53,7 +53,12 @@
       1/7/2019), 100 DH du 4e au 6e (2.23.715, BO ar 7453, 1/1/2023) ; pension minimale invalidité
       1 000 DH, vieillesse 600-1 000 DH selon les jours (2.25.265, BO ar 7399, 1/1/2023). Détail et
       fichiers : `sources-mena/sources/registre.yml`, entrée ACAPS.
-- [ ] Caisses : série cotisations / prestations / solde technique 2021-2024, CMR et CNSS (RG, AMO),
+- [x] 2026-12-13 : FAIT — page caisses, section « Les comptes de la CMR et de la CNSS,
+      2015-2024 » : 9 relevés `data/releves/ma-eep-*.yml` (socle.releves, lecture image, dernière
+      édition par année), caches `data/seriescache/`, catalogue `ma.eep_*`, références
+      `mef-eep-plf2019…2026`, test « solde = cotisations − prestations ». Une fiche relue sur
+      l'image (PLF 2022 p. 138) : conforme. Restes : écarts AMO/CMR 2024 ; page arabe.
+- [x] Caisses : série cotisations / prestations / solde technique 2021-2024, CMR et CNSS (RG, AMO),
       rapport EEP annexé aux PLF 2025-2026, annexe 11 (registre sources-mena, entrée EEP) → catalog.yml.
       2026-12-13 : série étendue à 2015-2024 (PLF 2019, 2021-2026). Prendre l'édition la plus récente
       (N-1 provisoire, 2017 très révisé). Ne pas enchaîner avec l'ACAPS : CMR entière (EEP) contre

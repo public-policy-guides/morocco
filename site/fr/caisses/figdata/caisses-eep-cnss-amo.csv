@@ -1,0 +1,10 @@
+# Figure-data — généré le 2026-12-13
+# séries : ma.eep_cnss_amo_cotisations, ma.eep_cnss_amo_prestations, ma.eep_cnss_amo_solde
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : CNSS, assurance maladie obligatoire : cotisations, prestations et solde technique (millions de dirhams)
+"CNSS, AMO",2015,2016,2017,2018,2019,2020,2021,2022,2023,2024
+Cotisations et contributions,4900,6200,6521,7290,7873,7576,10485,11971,13551,14539
+Pensions et prestations,2800,3000,3637,4088,4476,4600,8596,9487,10756,12044
+Solde technique,2100,3100,2884,3202,3397,2976,1889,2484,2795,2607
