@@ -17,8 +17,7 @@ Les deux séries ne s'enchaînent donc pas. En 2024, la TVA à l'intérieur vaut
 ## Les recettes brutes, 2024 et 2025 {#sec-fiscalite-bmsfp}
 
 ```{python}
-#| label: tbl-fiscalite-bmsfp
-#| tbl-cap: "Recettes fiscales brutes de l'État, fin décembre (millions de dirhams)"
+#| output: asis
 import sys; sys.path.insert(0, "../../../scripts")
 import tableaux_ma as tm
 LIB = {"recettes_fiscales": "Recettes fiscales", "impots_directs": "Impôts directs",
@@ -31,16 +30,16 @@ LIB = {"recettes_fiscales": "Recettes fiscales", "impots_directs": "Impôts dire
 d = tm.lire("tgr-bmsfp-recettes-brutes.csv")
 t = d[d.poste.isin(LIB)].pivot_table(index="poste", columns="colonne", values="valeur_mdh", sort=False)
 t = t.loc[list(LIB), ["2024", "LF 2025", "2025"]].rename(index=LIB).reset_index(names="Impôt")
-tm.markdown(t)
+tm.riche(t, "ma.tgr_bmsfp_recettes_brutes", slug="fiscalite-bmsfp",
+         caption="Recettes fiscales brutes de l'État, fin décembre (millions de dirhams)",
+         sources_md="TGR, bulletin de décembre 2025, p. 3 [@tgr-bmsfp-2025-12].",
+         note_lecture="« LF 2025 » : prévision de la loi de finances. Les impôts directs comprennent aussi la taxe professionnelle, la taxe d'habitation, les majorations de retard et la taxe aérienne, non détaillées ici.")
 ```
-
-Source : TGR, bulletin de décembre 2025, p. 3 [@tgr-bmsfp-2025-12]. « LF 2025 » : prévision de la loi de finances. Les impôts directs comprennent aussi la taxe professionnelle, la taxe d'habitation, les majorations de retard et la taxe aérienne, non détaillées ici.
 
 ## Les recettes nettes, 2020 à 2024 {#sec-fiscalite-scrt}
 
 ```{python}
-#| label: tbl-fiscalite-scrt
-#| tbl-cap: "Recettes fiscales nettes de l'État, réalisations de décembre (millions de dirhams)"
+#| output: asis
 LIB2 = {"recettes_fiscales": "Recettes fiscales", "impots_directs": "Impôts directs",
         "is": "  dont impôt sur les sociétés", "ir": "  dont impôt sur le revenu",
         "impots_indirects": "Impôts indirects", "tva": "  Taxe sur la valeur ajoutée",
@@ -55,7 +54,9 @@ d = d.sort_values("ed").drop_duplicates(["poste", "annee"], keep="last")   # der
 t = d[d.poste.isin(LIB2)].pivot_table(index="poste", columns="annee", values="valeur_mdh")
 t = t.loc[list(LIB2)].rename(index=LIB2)
 t.columns = [str(c) for c in t.columns]
-tm.markdown(t.reset_index(names="Impôt"))
+tm.riche(t.reset_index(names="Impôt"), "ma.mef_scrt_recettes_nettes", slug="fiscalite-scrt",
+         caption="Recettes fiscales nettes de l'État, réalisations de décembre (millions de dirhams)",
+         sources_md="SCRT de décembre 2021 à décembre 2024, tableau « Détail des recettes ordinaires » [@mef-scrt-2021-12; @mef-scrt-2022-12; @mef-scrt-2023-12; @mef-scrt-2024-12].")
 ```
 
-Source : SCRT de décembre 2021 à décembre 2024, tableau « Détail des recettes ordinaires » [@mef-scrt-2021-12; @mef-scrt-2022-12; @mef-scrt-2023-12; @mef-scrt-2024-12]. Chaque édition donne l'année écoulée et la précédente. Une année est prise dans la dernière édition qui la publie, et les éditions se révisent : les recettes fiscales de 2023 valent 263 249 millions de dirhams dans l'édition de décembre 2023 et 262 566 millions dans celle de décembre 2024.
+Chaque édition donne l'année écoulée et la précédente. Une année est prise dans la dernière édition qui la publie, et les éditions se révisent : les recettes fiscales de 2023 valent 263 249 millions de dirhams dans l'édition de décembre 2023 et 262 566 millions dans celle de décembre 2024.

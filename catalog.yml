@@ -1,0 +1,98 @@
+# Catalogue des séries du Maroc. Validé par socle.serie.charger_catalogue() ; lu par les pages
+# (figtools_riche.charger_catalogue) pour la provenance des tableaux et figures riches.
+# Une série par instantané de data/series/ (écrits par scripts/series_ma.py). Les sources sont
+# celles de site/fr/references.json ; statuts tenus dans ../sources-mena/sources/registre.yml.
+
+- id: ma.hcp_b111_ressources_emplois
+  titre: Ressources et emplois de biens et services, prix courants (base 2014)
+  unite: millions de dirhams
+  perimetre: Maroc, économie totale
+  frequence: A
+  base: "2014"
+  sources:
+    - nom: HCP — tableau B111, ressources et emplois de biens et services à prix courants, base 2014
+      url: https://applications-web.hcp.ma/DCN/ress/b14/B111.xlsx
+      consulte_le: 2026-12-08
+  caveats:
+    - Instantané data/series/hcp-b111-ressources-emplois.csv, écrit par scripts/series_ma.py.
+
+- id: ma.hcp_b441_administrations_publiques
+  titre: Comptes non financiers des administrations publiques (S.13, base 2014)
+  unite: millions de dirhams
+  perimetre: Maroc, administrations publiques (S.13)
+  frequence: A
+  base: "2014"
+  sources:
+    - nom: HCP — tableau B441, comptes non financiers des administrations publiques, base 2014
+      url: https://applications-web.hcp.ma/DCN/ress/b14/B441.xlsx
+      consulte_le: 2026-12-08
+  caveats:
+    - Instantané data/series/hcp-b441-administrations-publiques.csv.
+
+- id: ma.hcp_s13_editions
+  titre: Distribution secondaire du revenu des administrations publiques, par édition du HCP
+  unite: millions de dirhams
+  perimetre: Maroc, administrations publiques (S.13)
+  frequence: A
+  base: "2014 ; 2024 semi-définitif, 2025 provisoire"
+  sources:
+    - nom: HCP — tableau B441, comptes non financiers des administrations publiques, base 2014
+      url: https://applications-web.hcp.ma/DCN/ress/b14/B441.xlsx
+      consulte_le: 2026-12-08
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2022
+      url: https://www.hcp.ma/file/239098/
+      consulte_le: 2026-12-12
+    - nom: HCP — Comptes nationaux provisoires 2024
+      url: https://www.hcp.ma/file/244398/
+      consulte_le: 2026-12-08
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2025
+      url: https://www.hcp.ma/file/249757/
+      consulte_le: 2026-12-08
+  caveats:
+    - Instantanés hcp-b441-administrations-publiques.csv et hcp-s13-distribution-secondaire-pdf.csv.
+    - Une colonne par édition, jamais raccordées.
+
+- id: ma.tgr_bmsfp_recettes_brutes
+  titre: Recettes ordinaires brutes de l'État, fin décembre
+  unite: millions de dirhams
+  perimetre: Maroc, budget général de l'État, hors TVA des collectivités territoriales
+  frequence: A
+  sources:
+    - nom: TGR — Bulletin mensuel de statistiques des finances publiques, décembre 2025, p. 3
+      url: https://web.archive.org/web/20260128192622id_/https://www.tgr.gov.ma/wps/wcm/connect/978338e3-06bc-479f-b482-a6c6e42ae3d3/Bulletin+mensuel+de+statistiques+des+finances+publiques-+D%C3%A9cembre+2025.pdf?MOD=AJPERES&ContentCache=NONE
+      consulte_le: 2026-12-12
+  caveats:
+    - Instantané data/series/tgr-bmsfp-recettes-brutes.csv. Recettes brutes, ne pas mélanger avec la SCRT (nettes).
+
+- id: ma.mef_scrt_recettes_nettes
+  titre: Recettes ordinaires nettes de l'État, réalisations de décembre
+  unite: millions de dirhams
+  perimetre: Maroc, budget général de l'État, nettes et hors TVA des collectivités territoriales
+  frequence: A
+  sources:
+    - nom: MEF (DTFE) — Situation des charges et ressources du Trésor, décembre 2021
+      url: https://web.archive.org/web/20230610185624id_/https://www.finances.gov.ma/Publication/dtfe/2022/SCRT-decembre2021.pdf
+      consulte_le: 2026-12-12
+    - nom: MEF (DTFE) — Situation des charges et ressources du Trésor, décembre 2022
+      url: https://web.archive.org/web/20230925141101id_/https://www.finances.gov.ma/Publication/dtfe/2023/SCRTdecembre2022.pdf
+      consulte_le: 2026-12-12
+    - nom: MEF (DTFE) — Situation des charges et ressources du Trésor, décembre 2023
+      url: https://web.archive.org/web/20240606011941id_/https://www.finances.gov.ma/Publication/dtfe/2024/Projet%20de%20publication%20SCRT%20D%C3%A9cembre%202023%20VF07-02-2024.pdf
+      consulte_le: 2026-12-12
+    - nom: MEF (DTFE) — Situation des charges et ressources du Trésor, décembre 2024
+      url: https://web.archive.org/web/20250315064736id_/https://www.finances.gov.ma/Publication/dtfe/2025/scrt-dec24.pdf
+      consulte_le: 2026-12-12
+  caveats:
+    - Instantané data/series/mef-scrt-recettes-nettes.csv ; une année est prise dans la dernière édition qui la publie.
+
+- id: ma.acaps_regimes_base
+  titre: Cotisations et prestations des régimes de retraite de base
+  unite: millions de dirhams
+  perimetre: Maroc, CNSS (trois branches), CMR-RPC, RCAR-RG, régimes internes
+  frequence: A
+  sources:
+    - nom: ACAPS — Rapport sur le secteur de la prévoyance sociale 2023, tableaux 10 et 11
+      url: https://acaps.ma/sites/default/files/2026-07/Rapport%20PS_2023.pdf
+      consulte_le: 2026-12-12
+  caveats:
+    - Instantané data/series/acaps-regimes-base.csv.

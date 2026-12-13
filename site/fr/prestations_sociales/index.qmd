@@ -11,11 +11,13 @@ Ce volume est une ébauche. Il ne donne pour l'instant que le total des prestati
 Dans les comptes nationaux du Haut-Commissariat au Plan (HCP), les prestations sociales autres que les transferts sociaux en nature figurent dans les emplois des administrations publiques, au compte de distribution secondaire du revenu. Le HCP les publie dans un tableur pour 2014 à 2020 [@hcp-b441], puis dans ses rapports annuels [@hcp-secteurs-2022; @hcp-provisoires-2024; @hcp-secteurs-2025].
 
 ```{python}
-#| label: tbl-prestations-d62
-#| tbl-cap: "Prestations sociales versées par les administrations publiques, base 2014 (millions de dirhams)"
+#| output: asis
 import sys; sys.path.insert(0, "../../../scripts")
 import tableaux_ma as tm
-tm.markdown(tm.s13_editions("D.62", "emplois"))
+t = tm.s13_editions("D.62", "emplois")
+tm.riche(t, "ma.hcp_s13_editions", slug="prestations-d62",
+         fig=tm.figure(t, ylabel="Prestations (millions de dirhams)", en_colonnes=True),
+         caption="Prestations sociales versées par les administrations publiques, base 2014 (millions de dirhams)",
+         sources_md="HCP, tableau B441 [@hcp-b441] ; comptes des secteurs institutionnels 2022 [@hcp-secteurs-2022], comptes provisoires 2024 [@hcp-provisoires-2024], comptes des secteurs institutionnels 2025 [@hcp-secteurs-2025].",
+         note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
 ```
-
-Une colonne par publication du HCP, base 2014. \* données semi-définitives ; \*\* données provisoires [@hcp-secteurs-2025].

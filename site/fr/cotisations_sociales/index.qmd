@@ -11,13 +11,15 @@ Ce volume est une ébauche. Il ne donne pour l'instant que le produit des cotisa
 Dans les comptes nationaux du Haut-Commissariat au Plan (HCP), les cotisations sociales figurent dans les ressources des administrations publiques, au compte de distribution secondaire du revenu. Le HCP les publie dans un tableur pour 2014 à 2020 [@hcp-b441], puis dans ses rapports annuels [@hcp-secteurs-2022; @hcp-provisoires-2024; @hcp-secteurs-2025].
 
 ```{python}
-#| label: tbl-cotisations-d61
-#| tbl-cap: "Cotisations sociales reçues par les administrations publiques, base 2014 (millions de dirhams)"
+#| output: asis
 import sys; sys.path.insert(0, "../../../scripts")
 import tableaux_ma as tm
-tm.markdown(tm.s13_editions("D.61", "ressources"))
+t = tm.s13_editions("D.61", "ressources")
+tm.riche(t, "ma.hcp_s13_editions", slug="cotisations-d61",
+         fig=tm.figure(t, ylabel="Cotisations (millions de dirhams)", en_colonnes=True),
+         caption="Cotisations sociales reçues par les administrations publiques, base 2014 (millions de dirhams)",
+         sources_md="HCP, tableau B441 [@hcp-b441] ; comptes des secteurs institutionnels 2022 [@hcp-secteurs-2022], comptes provisoires 2024 [@hcp-provisoires-2024], comptes des secteurs institutionnels 2025 [@hcp-secteurs-2025].",
+         note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
 ```
-
-Une colonne par publication du HCP, base 2014. \* données semi-définitives ; \*\* données provisoires [@hcp-secteurs-2025].
 
 Les éditions se révisent. Pour 2022, les cotisations passent de 82 449 millions de dirhams (comptes des secteurs 2022) à 89 830 millions (comptes provisoires 2024). La cause de cette révision n'est pas encore établie. Pour 2023, elles passent de 99 266 à 100 068 millions.

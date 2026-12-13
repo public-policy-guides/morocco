@@ -11,20 +11,23 @@ Ce volume est une ébauche. Il ne donne pour l'instant que les cotisations et le
 L'Autorité de contrôle des assurances et de la prévoyance sociale (ACAPS) publie en annexe de son rapport sur la prévoyance sociale les cotisations et les prestations des régimes de base, de 2012 à 2023 [@acaps-ps-2023] : la Caisse nationale de sécurité sociale (CNSS), le régime des pensions civiles de la Caisse marocaine des retraites (CMR-RPC), le régime général du Régime collectif d'allocation de retraite (RCAR-RG) et les régimes internes.
 
 ```{python}
-#| label: tbl-caisses-cotisations
-#| tbl-cap: "Cotisations des régimes de base (millions de dirhams)"
+#| output: asis
 import sys; sys.path.insert(0, "../../../scripts")
 import tableaux_ma as tm
-tm.markdown(tm.acaps("cotisations"), decimales=1)
+SRC = "ACAPS, rapport sur la prévoyance sociale 2023, tableaux 10 et 11, p. 26 du PDF [@acaps-ps-2023]."
+t = tm.acaps("cotisations")
+tm.riche(t, "ma.acaps_regimes_base", slug="caisses-cotisations", decimales=1,
+         fig=tm.figure(t, ylabel="Cotisations (millions de dirhams)", lignes=["CNSS", "CMR-RPC", "RCAR-RG", "Régimes internes"]),
+         caption="Cotisations des régimes de base (millions de dirhams)", sources_md=SRC)
 ```
 
 ```{python}
-#| label: tbl-caisses-prestations
-#| tbl-cap: "Prestations des régimes de base (millions de dirhams)"
-tm.markdown(tm.acaps("prestations"), decimales=1)
+#| output: asis
+t = tm.acaps("prestations")
+tm.riche(t, "ma.acaps_regimes_base", slug="caisses-prestations", decimales=1,
+         fig=tm.figure(t, ylabel="Prestations (millions de dirhams)", lignes=["CNSS", "CMR-RPC", "RCAR-RG", "Régimes internes"]),
+         caption="Prestations des régimes de base (millions de dirhams)", sources_md=SRC)
 ```
-
-Source : ACAPS, rapport sur la prévoyance sociale 2023, tableaux 10 et 11, p. 26 du PDF [@acaps-ps-2023].
 
 ::: {.callout-warning}
 ## La ligne CNSS couvre les trois branches du régime général

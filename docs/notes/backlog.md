@@ -31,3 +31,35 @@
 - [ ] CI : actions en Node.js 20 dépréciées (checkout@v4, setup-uv@v5, ssh-agent@v0.9.0) : à
       monter dans le gabarit du workflow du socle (`socle-deployer installer`).
 - [ ] Bascule temporaire éventuelle du socle en path editable : non faite (socle tiré par git).
+
+## Figures et tableaux riches (relevé du 2026-12-12)
+- [x] Les 6 pages fr (cadre, fiscalité ×2, cotisations, prestations, caisses ×2, compensation)
+      passent par le composant riche (`tableaux_ma.riche` → `quarto.figure_tabs`) ; provenance
+      par `catalog.yml` (6 séries, `figtools_riche.charger_catalogue`) ; figures (`tm.figure`,
+      `quarto.figure_series`) pour compensation, cotisations, prestations et caisses ; tableau seul
+      pour cadre et fiscalité. Lignes « Source » déplacées dans le composant (`sources_md`,
+      `note_lecture`). Rendu local vérifié (socle local en surcouche `uv run --with-editable`),
+      `socle-verifier-tout` : tableaux_riches 0, BILAN OK (2026-12-12, non commité).
+- [ ] **Ne pas commiter avant le socle** : la migration exige `quarto.figure_tabs(None, df)` et
+      `quarto.figure_series`, non encore poussés. Ordre : commit et push du socle, puis
+      `uv lock --upgrade-package socle-socio-fiscal`, rendu, commit du Maroc.
+- [ ] Graduations des axes sans séparateur de milliers (« 35000 ») : attendre
+      `socle.format.nombre` (backlog du socle).
+- [ ] Même constat pour le dépôt Égypte (0 figure riche).
+
+## Chiffres vérifiés à verser (sources-mena, 2026-12-12)
+
+- [ ] Prestations : montants CNSS en vigueur — AF 300 DH × 3 enfants (décret 2.19.750, BO ar 6808,
+      1/7/2019), 100 DH du 4e au 6e (2.23.715, BO ar 7453, 1/1/2023) ; pension minimale invalidité
+      1 000 DH, vieillesse 600-1 000 DH selon les jours (2.25.265, BO ar 7399, 1/1/2023). Détail et
+      fichiers : `sources-mena/sources/registre.yml`, entrée ACAPS.
+- [ ] Caisses : série cotisations / prestations / solde technique 2021-2024, CMR et CNSS (RG, AMO),
+      rapport EEP annexé aux PLF 2025-2026, annexe 11 (registre sources-mena, entrée EEP) → catalog.yml.
+      2026-12-13 : série étendue à 2015-2024 (PLF 2019, 2021-2026). Prendre l'édition la plus récente
+      (N-1 provisoire, 2017 très révisé). Ne pas enchaîner avec l'ACAPS : CMR entière (EEP) contre
+      CMR-RPC (ACAPS) ; prestations CNSS d'un autre agrégat (cotisations RG, elles, concordent).
+- [ ] Compensation : charge de la Caisse de compensation par produit (butane 2012-2025, sucre
+      consommation et importation 2020-2025, blé tendre/farine 2020-2025, milliards de DH), rapports
+      sur la compensation annexés aux PLF 2026-2027 (registre sources-mena, entrée « Rapport sur la
+      compensation », 2026-12-13) → catalog.yml et page compensation, après le push du socle. Champ
+      différent de D.31 (HCP) : deux séries côte à côte, sans les enchaîner.

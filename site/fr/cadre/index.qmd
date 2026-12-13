@@ -11,11 +11,12 @@ Ce volume est une ébauche. Il ne donne pour l'instant que le produit intérieur
 Le Haut-Commissariat au Plan (HCP) publie les comptes nationaux annuels en base 2014. Le tableur des ressources et emplois de biens et services s'arrête à 2021 [@hcp-b111]. Les années suivantes ne paraissent qu'en PDF. En 2014, première année de la base, le PIB est de 1 001 454 millions de dirhams aux prix courants.
 
 ```{python}
-#| label: tbl-cadre-pib
-#| tbl-cap: "Ressources et emplois de biens et services, prix courants, base 2014 (millions de dirhams)"
+#| output: asis
 import sys; sys.path.insert(0, "../../../scripts")
 import tableaux_ma as tm
-tm.markdown(tm.hcp("hcp-b111-ressources-emplois.csv"))
+tm.riche(tm.hcp("hcp-b111-ressources-emplois.csv"), "ma.hcp_b111_ressources_emplois",
+         slug="cadre-pib",
+         caption="Ressources et emplois de biens et services, prix courants, base 2014 (millions de dirhams)",
+         sources_md="HCP, tableau B111 [@hcp-b111].",
+         note_lecture="Les lignes « Total » sont celles du tableur ; ressources et emplois s'y égalent chaque année.")
 ```
-
-Source : HCP, tableau B111 [@hcp-b111]. Les lignes « Total » sont celles du tableur ; ressources et emplois s'y égalent chaque année.

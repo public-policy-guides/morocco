@@ -12,31 +12,46 @@ from pathlib import Path
 
 import pandas as pd
 from IPython.display import Markdown
+from socle import figtools_riche as fr
+from socle import quarto
 
-SERIES = Path(__file__).resolve().parent.parent / "data" / "series"
-ESPACE = "\u202f"   # espace fine insécable (séparateur de milliers)
+RACINE = Path(__file__).resolve().parent.parent
+SERIES = RACINE / "data" / "series"
+_CATALOGUE: list[str] = []
 
 
 def lire(nom: str) -> pd.DataFrame:
     return pd.read_csv(SERIES / nom)
 
 
-def nombre(v, decimales: int = 0) -> str:
-    if pd.isna(v):
-        return ""
-    s = f"{v:,.{decimales}f}".replace(",", ESPACE).replace(".", ",")
-    return s.replace("-", "−")
+def riche(df: pd.DataFrame, serie: str, *, slug: str, caption: str, decimales: int = 0,
+          fig=None, sources_md: str = "", note_lecture: str = "") -> Markdown:
+    """Tableau riche du socle (onglets Données, Sources ; figure en tête si `fig`), provenance
+    tirée de catalog.yml (`serie` : id du catalogue). Chunk `#| output: asis`. Numéroté
+    `tbl-<slug>` sans figure, `fig-<slug>` avec."""
+    if not _CATALOGUE:
+        _CATALOGUE.extend(fr.charger_catalogue(RACINE / "catalog.yml"))
+    nums = df.select_dtypes("number").columns
+    df = df.assign(**{c: df[c].round(decimales) for c in nums})
+    if decimales == 0:
+        df = df.assign(**{c: df[c].astype("Int64") for c in nums})
+    return Markdown(quarto.figure_tabs(
+        fig, df, slug=slug, caption=caption, series_ids=(serie,), generated="{{< meta date >}}",
+        sources_md=sources_md, note_lecture=note_lecture))
 
 
-def markdown(df: pd.DataFrame, decimales: int = 0) -> Markdown:
-    """Tableau Markdown : première colonne en libellé, les autres en nombres alignés à droite."""
-    cols = list(df.columns)
-    lignes = ["| " + " | ".join(str(c) for c in cols) + " |",
-              "|" + "|".join([":--"] + ["--:"] * (len(cols) - 1)) + "|"]
-    for _, r in df.iterrows():
-        cellules = [str(r[cols[0]])] + [nombre(r[c], decimales) for c in cols[1:]]
-        lignes.append("| " + " | ".join(cellules) + " |")
-    return Markdown("\n".join(lignes))
+def figure(df: pd.DataFrame, *, ylabel: str, lignes: list[str] | None = None,
+           en_colonnes: bool = False):
+    """Courbes d'un tableau large. Par défaut une courbe par ligne (libellé en 1re colonne,
+    années en colonnes) ; `en_colonnes` : une courbe par colonne, années en 1re colonne (les
+    marques « * » des années sont ôtées). `lignes` : libellés à tracer (toutes sinon)."""
+    t = df.set_index(df.columns[0])
+    if not en_colonnes:
+        t = t.T
+    t.index = [int(str(a).rstrip("*")) for a in t.index]
+    cols = lignes or list(t.columns)
+    return quarto.figure_series(list(t.index), {c.strip(): list(t[c]) for c in cols},
+                                xlabel="Année", ylabel=ylabel)
 
 
 def hcp(nom: str, codes: list[tuple[str, str, str]] | None = None, compte: str | None = None,
