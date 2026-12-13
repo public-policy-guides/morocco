@@ -17,6 +17,8 @@
   sur pièce (BO arabe, PLF arabe), sans rien inventer. Propositions à vérifier : compensation
   « الدعم » → « المقاصة » (Caisse de compensation : « صندوق المقاصة ») ; fiscalité « الجباية »
   ou « الضرائب » ; titre du site « الملخّص الاجتماعي والجبائي في المغرب ».
+  2026-12-13 : relevé dans `docs/notes/vocabulaire-ar.md` (statuts verifie / annonce), soumis à
+  l'humain ; rien appliqué à `structure-ar.yml`.
 - [ ] Accueil : `lang` et `dir` absents (HTML en `lang="en"`). Lacune du socle, notée dans son
   backlog.
 - [x] Champ de la ligne CNSS du tableau 10 ACAPS : trois branches du régime général (Rapport PS
