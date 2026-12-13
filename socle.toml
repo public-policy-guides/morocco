@@ -1,12 +1,12 @@
 # Déclaration des socles suivis par ce dépôt (lue par `socle-agents --configurer`).
 # Convention : socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.
 [agents]
-socles = ["../socle-socio-fiscal"]
+socles = ["../../socle-socio-fiscal"]
 ecartes = ["modeliste", "analyste-openfisca"]   # pas de modèle OpenFisca du pays
 
 # Démarrage de session (lu par `socle-session demarrer`).
 [session]
-voisins = ["../sources-mena", "../socle-socio-fiscal", "../reperes-socio-fiscaux-tunisie"]
+voisins = ["../../sources-mena", "../../socle-socio-fiscal", "../tunisia"]
 relais = "docs/notes/backlog*.md"
 nb_relais = 2
 nb_fichiers = 10
@@ -23,5 +23,5 @@ terminologie = ["glossaire.yml"]
 
 # Besoins documentaires (lu par `socle-besoins`) : index du corpus du dépôt de sources.
 [besoins]
-index = "../sources-mena/corpus/index.db"
+index = "../../sources-mena/corpus/index.db"
 pays = "maroc"

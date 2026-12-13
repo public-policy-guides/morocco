@@ -29,7 +29,7 @@ from pathlib import Path
 import pandas as pd
 
 RACINE = Path(__file__).resolve().parent.parent
-CORPUS = Path(os.environ.get("CORPUS_MAROC", RACINE.parent / "sources-mena" / "corpus" / "maroc"))
+CORPUS = Path(os.environ.get("CORPUS_MAROC", RACINE.parent.parent / "sources-mena" / "corpus" / "maroc"))
 SORTIE = RACINE / "data" / "series"
 
 
