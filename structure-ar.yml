@@ -3,6 +3,7 @@
 # (gabarit sequence-comptes) ; titres et chapôs génériques, à réécrire pour le pays.
 # Les volumes renvoient à l'édition « fr » (`edition:`) tant qu'ils ne sont pas traduits.
 # Titres non français : propositions du socle (formes tunisiennes pour l'arabe), à relire par un locuteur du pays.
+# Vocabulaire marocain appliqué le 2026-12-13 (docs/notes/vocabulaire-ar.md, colonne « Proposé »).
 site:
   titre: الملخّص الاجتماعي والجبائي في المغرب
   sous_titre: ''
@@ -85,33 +86,51 @@ parties:
   volumes:
   - slug: cadre
     titre: الإطار
-    edition: fr
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
 - titre: II. مداخيل العمل والنشاط
   compte: revenus_primaires
   resume: ''
   volumes:
   - slug: compensation
-    titre: الدعم
-    edition: fr
-- titre: III. الأداءات والاشتراكات والمنافع
+    titre: المقاصة
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: III. الضرائب والاشتراكات والخدمات الاجتماعية
   compte: distribution_secondaire
   resume: ''
   volumes:
   - slug: fiscalite
     titre: الجباية
-    edition: fr
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
   - slug: cotisations_sociales
     titre: الاشتراكات الاجتماعية
-    edition: fr
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
   - slug: caisses
     titre: صناديق الضمان الاجتماعي
-    edition: fr
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
   - slug: retraites
     titre: التقاعد
     edition: fr
   - slug: prestations_sociales
-    titre: المنافع الاجتماعية
-    edition: fr
+    titre: الخدمات الاجتماعية
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
 - titre: IV. الصحة والتربية
   compte: redistribution_nature
   resume: 'التحويلات الاجتماعية العينية: العلاج والتعليم اللذان توفّرهما الدولة أو تتكفّل بمصاريفهما.'
@@ -124,5 +143,5 @@ parties:
   resume: ما تستهلكه الأسر وما تدّخره.
   volumes:
   - slug: consommation
-    titre: الاستهلاك ومستوى العيش
+    titre: الاستهلاك ومستوى المعيشة
     edition: fr

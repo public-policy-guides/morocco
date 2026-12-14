@@ -1,0 +1,79 @@
+# تقديم {#sec-fiscalite-presentation}
+
+الضرائب على الدخل وعلى الشركات وعلى الاستهلاك: أسعارها، وتسلسل نصوصها التشريعية، ومردوديتها.
+
+هذا الجزء مسودّة. لا يقدّم حاليًا سوى مردودية ضرائب الدولة، حسب منشورين لوزارة الاقتصاد والمالية لا يغطّيان المجال نفسه، والضرائب على الدخل التي تؤدّيها الأسر حسب الحسابات الوطنية.
+
+<!-- ترجمة site/fr/fiscalite/index.qmd (2026-12-13). المصطلحات: الحولية الإحصائية للمغرب 2024 (المندوبية السامية للتخطيط، ثنائية اللغة، الجدولان 21-3 و21-4)؛ الصيغ الأخرى من الصحافة أو مقترحة، انظر docs/notes/vocabulaire-ar.md. TODO (documentaliste) : Code général des impôts et lois de finances (BO), barèmes de l'IR et de l'IS, taux de TVA ; dépenses fiscales (rapport annexé au PLF 2026, capturé dans sources-mena). -->
+
+## منشوران، مجالان {#sec-fiscalite-deux-champs}
+
+تنشر الخزينة العامة للمملكة كلّ شهر نشرة لإحصائيات المالية العمومية. وتُقدَّم فيها المداخيل الجبائية بمبلغها الإجمالي، دون خصم المبالغ الصادرة برسم الاسترجاعات والإعفاءات والإرجاعات الضريبية، وخارج الضريبة على القيمة المضافة المخصّصة للجماعات الترابية [@tgr-bmsfp-2025-12].
+
+أمّا وضعية تحملات وموارد الخزينة، التي تنشرها مديرية الخزينة والمالية الخارجية، فتقدّم على العكس مداخيل صافية وخارج الضريبة على القيمة المضافة للجماعات الترابية (عنوان طبعات دجنبر من 2022 إلى 2024) [@mef-scrt-2024-12].
+
+لذلك لا تتعاقب السلسلتان. ففي سنة 2024، تبلغ الضريبة على القيمة المضافة في الداخل 43 669 مليون درهم في نشرة الخزينة العامة و29 877 مليون درهم في وضعية الخزينة.
+
+## المداخيل الإجمالية، 2024 و2025 {#sec-fiscalite-bmsfp}
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+LIB = {"recettes_fiscales": "المداخيل الجبائية", "impots_directs": "الضرائب المباشرة",
+       "is": "  منها الضريبة على الشركات", "ir": "  منها الضريبة على الدخل",
+       "droits_douane": "الرسوم الجمركية", "impots_indirects": "الضرائب غير المباشرة",
+       "tva": "  الضريبة على القيمة المضافة", "tva_interieur": "    في الداخل",
+       "tva_importation": "    عند الاستيراد", "tic": "  الرسوم الداخلية على الاستهلاك",
+       "tic_tabacs": "    التبغ المصنّع", "tic_energie": "    المنتجات الطاقية",
+       "enregistrement": "رسوم التسجيل والتمبر"}
+d = tm.lire("tgr-bmsfp-recettes-brutes.csv")
+t = d[d.poste.isin(LIB)].pivot_table(index="poste", columns="colonne", values="valeur_mdh", sort=False)
+t = t.loc[list(LIB), ["2024", "LF 2025", "2025"]].rename(index=LIB, columns={"LF 2025": "ق.م 2025"})
+t = t.reset_index(names="الضريبة")
+tm.riche(t, "ma.tgr_bmsfp_recettes_brutes", slug="fiscalite-bmsfp",
+         caption="المداخيل الجبائية الإجمالية للدولة، نهاية دجنبر (بمليون درهم)",
+         sources_md="الخزينة العامة للمملكة، نشرة دجنبر 2025، ص. 3 [@tgr-bmsfp-2025-12].",
+         note_lecture="« ق.م 2025 »: توقعات قانون المالية. تشمل الضرائب المباشرة أيضًا الضريبة المهنية ورسم السكن والزيادات عن التأخير والرسم الجوي، غير المفصّلة هنا.")
+```
+
+## المداخيل الصافية، من 2020 إلى 2024 {#sec-fiscalite-scrt}
+
+```{python}
+#| output: asis
+LIB2 = {"recettes_fiscales": "المداخيل الجبائية", "impots_directs": "الضرائب المباشرة",
+        "is": "  منها الضريبة على الشركات", "ir": "  منها الضريبة على الدخل",
+        "impots_indirects": "الضرائب غير المباشرة", "tva": "  الضريبة على القيمة المضافة",
+        "tva_interieur": "    في الداخل", "tva_importation": "    عند الاستيراد",
+        "tic": "  الرسوم الداخلية على الاستهلاك", "droits_douane": "الرسوم الجمركية",
+        "enregistrement": "التسجيل والتمبر"}
+d = tm.lire("mef-scrt-recettes-nettes.csv")
+d = d[~d.colonne.str.startswith("LF")].copy()
+d["annee"] = d.colonne.astype(int)
+d["ed"] = d.edition.str[-4:].astype(int)
+d = d.sort_values("ed").drop_duplicates(["poste", "annee"], keep="last")   # آخر طبعة
+t = d[d.poste.isin(LIB2)].pivot_table(index="poste", columns="annee", values="valeur_mdh")
+t = t.loc[list(LIB2)].rename(index=LIB2)
+t.columns = [str(c) for c in t.columns]
+tm.riche(t.reset_index(names="الضريبة"), "ma.mef_scrt_recettes_nettes", slug="fiscalite-scrt",
+         caption="المداخيل الجبائية الصافية للدولة، إنجازات دجنبر (بمليون درهم)",
+         sources_md="وضعية تحملات وموارد الخزينة، من دجنبر 2021 إلى دجنبر 2024، جدول تفصيل المداخيل العادية [@mef-scrt-2021-12; @mef-scrt-2022-12; @mef-scrt-2023-12; @mef-scrt-2024-12].")
+```
+
+تقدّم كلّ طبعة السنة المنصرمة والسنة التي قبلها. وتؤخذ كلّ سنة من آخر طبعة تنشرها، والطبعات تُراجَع: تبلغ المداخيل الجبائية لسنة 2023 ما قدره 263 249 مليون درهم في طبعة دجنبر 2023 و262 566 مليون درهم في طبعة دجنبر 2024.
+
+## الضرائب على الدخل التي تؤدّيها الأسر {#sec-fiscalite-menages}
+
+تقدّم الحسابات الوطنية زاوية أخرى: الضرائب الجارية على الدخل والممتلكات التي تؤدّيها الأسر، في حساب التوزيع الثانوي لدخلها. وتشمل الضريبة على الدخل والضرائب الجارية الأخرى على الأسر، أيًّا كانت الجهة التي تحصّلها [@hcp-b451; @hcp-secteurs-2025].
+
+```{python}
+#| output: asis
+t = tm.s14_editions("D.5", "emplois")
+tm.riche(t, "ma.hcp_s14_editions", slug="fiscalite-menages-d5",
+         fig=tm.figure(t, ylabel="الضرائب (بمليون درهم)", en_colonnes=True),
+         caption="الضرائب الجارية على الدخل والممتلكات التي تؤدّيها الأسر، سنة الأساس 2014 (بمليون درهم)",
+         sources_md=("المندوبية السامية للتخطيط، الجدول B451 [@hcp-b451]؛ الحسابات الوطنية للقطاعات المؤسساتية "
+                     "2022 [@hcp-secteurs-2022]، و2023 [@hcp-secteurs-2023]، و2024 [@hcp-secteurs-2024]، "
+                     "و2025 [@hcp-secteurs-2025]."),
+         note_lecture="عمود (منحنى) لكلّ منشور من منشورات المندوبية السامية للتخطيط، سنة الأساس 2014. \\* أرقام شبه نهائية؛ \\*\\* أرقام مؤقتة [@hcp-secteurs-2025].")
+```

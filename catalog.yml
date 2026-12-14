@@ -7,6 +7,9 @@
   titre: Ressources et emplois de biens et services, prix courants (base 2014)
   unite: millions de dirhams
   perimetre: Maroc, économie totale
+  titre_ar: موارد واستخدامات السلع والخدمات، بالأسعار الجارية (سنة الأساس 2014)
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الاقتصاد الوطني
   frequence: A
   base: "2014"
   sources:
@@ -20,6 +23,9 @@
   titre: Comptes non financiers des administrations publiques (S.13, base 2014)
   unite: millions de dirhams
   perimetre: Maroc, administrations publiques (S.13)
+  titre_ar: الحسابات غير المالية للإدارات العمومية (S.13، سنة الأساس 2014)
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الإدارات العمومية (S.13)
   frequence: A
   base: "2014"
   sources:
@@ -33,6 +39,9 @@
   titre: Distribution secondaire du revenu des administrations publiques, par édition du HCP
   unite: millions de dirhams
   perimetre: Maroc, administrations publiques (S.13)
+  titre_ar: التوزيع الثانوي لدخل الإدارات العمومية، حسب طبعة المندوبية السامية للتخطيط
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الإدارات العمومية (S.13)
   frequence: A
   base: "2014 ; 2024 semi-définitif, 2025 provisoire"
   sources:
@@ -56,6 +65,9 @@
   titre: Distribution secondaire du revenu des ménages, par édition du HCP
   unite: millions de dirhams
   perimetre: Maroc, ménages (S.14)
+  titre_ar: التوزيع الثانوي لدخل الأسر، حسب طبعة المندوبية السامية للتخطيط
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الأسر (S.14)
   frequence: A
   base: "2014 ; 2024 semi-définitif, 2025 provisoire"
   sources:
@@ -82,6 +94,9 @@
   titre: Comptes de production et d'exploitation de l'économie totale, par édition du HCP
   unite: millions de dirhams
   perimetre: Maroc, économie totale (S.1)
+  titre_ar: حسابات الإنتاج والاستغلال للاقتصاد الوطني، حسب طبعة المندوبية السامية للتخطيط
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الاقتصاد الوطني (S.1)
   frequence: A
   base: "2014 ; 2024 semi-définitif, 2025 provisoire"
   sources:
@@ -101,10 +116,40 @@
     - Instantané hcp-s1-production-exploitation-pdf.csv ; six identités comptables (production, PIB, rémunérations, impôts, subventions, excédent) contrôlées pour chaque édition et année (écart nul).
     - Une colonne par édition, jamais raccordées.
 
+- id: ma.hcp_emplois_editions
+  titre: Emplois du produit intérieur brut, par édition du HCP
+  unite: millions de dirhams
+  perimetre: Maroc, économie totale (S.1) et reste du monde (S.2)
+  titre_ar: استخدامات الناتج الداخلي الإجمالي، حسب طبعة المندوبية السامية للتخطيط
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الاقتصاد الوطني (S.1) وباقي العالم (S.2)
+  frequence: A
+  base: "2014 ; 2024 semi-définitif, 2025 provisoire"
+  sources:
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2022
+      url: https://www.hcp.ma/file/239098/
+      consulte_le: 2026-12-12
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2023
+      url: https://www.hcp.ma/file/242528/
+      consulte_le: 2026-12-13
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2024
+      url: https://www.hcp.ma/file/246175/
+      consulte_le: 2026-12-13
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2025
+      url: https://www.hcp.ma/file/249757/
+      consulte_le: 2026-12-08
+  caveats:
+    - Instantané hcp-emplois-pib-pdf.csv (consommation finale et compte de capital de S.1, compte extérieur des biens et services de S.2) et hcp-s1-production-exploitation-pdf.csv (PIB) ; identité PIB = consommation finale + FBCF + variation des stocks + objets de valeur + exportations − importations contrôlée pour chaque édition et année (écart nul).
+    - Les quatre éditions impriment « P.52 » devant les acquisitions moins cessions d'objets de valeur ; le code est rétabli en P.53 d'après le libellé.
+    - Une ligne par édition et par année, éditions jamais raccordées.
+
 - id: ma.tgr_bmsfp_recettes_brutes
   titre: Recettes ordinaires brutes de l'État, fin décembre
   unite: millions de dirhams
   perimetre: Maroc, budget général de l'État, hors TVA des collectivités territoriales
+  titre_ar: المداخيل العادية الإجمالية للدولة، نهاية دجنبر
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الميزانية العامة للدولة، خارج الضريبة على القيمة المضافة للجماعات الترابية
   frequence: A
   sources:
     - nom: TGR — Bulletin mensuel de statistiques des finances publiques, décembre 2025, p. 3
@@ -117,6 +162,9 @@
   titre: Recettes ordinaires nettes de l'État, réalisations de décembre
   unite: millions de dirhams
   perimetre: Maroc, budget général de l'État, nettes et hors TVA des collectivités territoriales
+  titre_ar: المداخيل العادية الصافية للدولة، إنجازات دجنبر
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الميزانية العامة للدولة، صافية وخارج الضريبة على القيمة المضافة للجماعات الترابية
   frequence: A
   sources:
     - nom: MEF (DTFE) — Situation des charges et ressources du Trésor, décembre 2021
@@ -138,6 +186,9 @@
   titre: Cotisations et prestations des régimes de retraite de base
   unite: millions de dirhams
   perimetre: Maroc, CNSS (trois branches), CMR-RPC, RCAR-RG, régimes internes
+  titre_ar: اشتراكات وتعويضات أنظمة التقاعد الأساسية
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الصندوق الوطني للضمان الاجتماعي (الفروع الثلاثة)، الصندوق المغربي للتقاعد – نظام المعاشات المدنية، النظام الجماعي لمنح رواتب التقاعد – النظام العام، الأنظمة الداخلية
   frequence: A
   sources:
     - nom: ACAPS — Rapport sur le secteur de la prévoyance sociale 2023, tableaux 10 et 11
@@ -150,6 +201,9 @@
   titre: Charge de compensation de l'État, réalisations de décembre
   unite: millions de dirhams
   perimetre: Maroc, budget de l'État, ligne « Compensation » des dépenses ordinaires (charges dues et non paiements)
+  titre_ar: نفقات المقاصة للدولة، إنجازات شهر دجنبر
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، ميزانية الدولة، سطر « المقاصة » من النفقات العادية (التحملات المستحقة لا الأداءات)
   frequence: A
   sources:
     - nom: MEF (DTFE) — Situation des charges et ressources du Trésor, décembre 2020
@@ -172,6 +226,9 @@
   titre: Charge de compensation par produit (gaz butane, sucre, blé tendre et farine nationale)
   unite: milliards de dirhams
   perimetre: Maroc, Caisse de compensation (butane, sucre) et ONICL (blé tendre et farine nationale de blé tendre)
+  titre_ar: نفقات المقاصة حسب المادة (غاز البوتان، السكر، القمح اللين والدقيق الوطني للقمح اللين)
+  unite_ar: مليار درهم
+  perimetre_ar: المغرب، صندوق المقاصة (غاز البوتان، السكر) والمكتب الوطني المهني للحبوب والقطاني (القمح اللين والدقيق الوطني للقمح اللين)
   frequence: A
   sources:
     - nom: MEF — Rapport sur la compensation, projet de loi de finances 2026
@@ -190,6 +247,9 @@
   titre: "Caisse marocaine des retraites (CMR) — cotisations et contributions"
   unite: millions de dirhams
   perimetre: "CMR entière : pensions civiles et militaires"
+  titre_ar: الصندوق المغربي للتقاعد — الاشتراكات والمساهمات
+  unite_ar: مليون درهم
+  perimetre_ar: "الصندوق المغربي للتقاعد كاملًا: المعاشات المدنية والعسكرية"
   frequence: A
   sources:
     - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
@@ -216,6 +276,9 @@
   titre: "Caisse marocaine des retraites (CMR) — pensions et prestations"
   unite: millions de dirhams
   perimetre: "CMR entière : pensions civiles et militaires"
+  titre_ar: الصندوق المغربي للتقاعد — المعاشات والخدمات
+  unite_ar: مليون درهم
+  perimetre_ar: "الصندوق المغربي للتقاعد كاملًا: المعاشات المدنية والعسكرية"
   frequence: A
   sources:
     - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
@@ -242,6 +305,9 @@
   titre: "Caisse marocaine des retraites (CMR) — solde technique"
   unite: millions de dirhams
   perimetre: "CMR entière : pensions civiles et militaires"
+  titre_ar: الصندوق المغربي للتقاعد — الناتج التقني
+  unite_ar: مليون درهم
+  perimetre_ar: "الصندوق المغربي للتقاعد كاملًا: المعاشات المدنية والعسكرية"
   frequence: A
   sources:
     - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
@@ -268,6 +334,9 @@
   titre: "CNSS, assurance maladie obligatoire (AMO) — cotisations et contributions"
   unite: millions de dirhams
   perimetre: "CNSS, AMO des salariés du secteur privé"
+  titre_ar: الصندوق الوطني للضمان الاجتماعي، التأمين الإجباري الأساسي عن المرض — الاشتراكات والمساهمات
+  unite_ar: مليون درهم
+  perimetre_ar: الصندوق الوطني للضمان الاجتماعي، التأمين الإجباري الأساسي عن المرض لأجراء القطاع الخاص
   frequence: A
   sources:
     - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
@@ -294,6 +363,9 @@
   titre: "CNSS, assurance maladie obligatoire (AMO) — pensions et prestations"
   unite: millions de dirhams
   perimetre: "CNSS, AMO des salariés du secteur privé"
+  titre_ar: الصندوق الوطني للضمان الاجتماعي، التأمين الإجباري الأساسي عن المرض — المعاشات والخدمات
+  unite_ar: مليون درهم
+  perimetre_ar: الصندوق الوطني للضمان الاجتماعي، التأمين الإجباري الأساسي عن المرض لأجراء القطاع الخاص
   frequence: A
   sources:
     - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
@@ -320,6 +392,9 @@
   titre: "CNSS, assurance maladie obligatoire (AMO) — solde technique"
   unite: millions de dirhams
   perimetre: "CNSS, AMO des salariés du secteur privé"
+  titre_ar: الصندوق الوطني للضمان الاجتماعي، التأمين الإجباري الأساسي عن المرض — الناتج التقني
+  unite_ar: مليون درهم
+  perimetre_ar: الصندوق الوطني للضمان الاجتماعي، التأمين الإجباري الأساسي عن المرض لأجراء القطاع الخاص
   frequence: A
   sources:
     - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
@@ -346,6 +421,9 @@
   titre: "CNSS, régime général — cotisations et contributions"
   unite: millions de dirhams
   perimetre: "CNSS, régime général (allocations familiales, court et long terme), hors AMO"
+  titre_ar: الصندوق الوطني للضمان الاجتماعي، النظام العام — الاشتراكات والمساهمات
+  unite_ar: مليون درهم
+  perimetre_ar: الصندوق الوطني للضمان الاجتماعي، النظام العام
   frequence: A
   sources:
     - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
@@ -372,6 +450,9 @@
   titre: "CNSS, régime général — pensions et prestations"
   unite: millions de dirhams
   perimetre: "CNSS, régime général (allocations familiales, court et long terme), hors AMO"
+  titre_ar: الصندوق الوطني للضمان الاجتماعي، النظام العام — المعاشات والخدمات
+  unite_ar: مليون درهم
+  perimetre_ar: الصندوق الوطني للضمان الاجتماعي، النظام العام
   frequence: A
   sources:
     - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
@@ -398,6 +479,9 @@
   titre: "CNSS, régime général — solde technique"
   unite: millions de dirhams
   perimetre: "CNSS, régime général (allocations familiales, court et long terme), hors AMO"
+  titre_ar: الصندوق الوطني للضمان الاجتماعي، النظام العام — الناتج التقني
+  unite_ar: مليون درهم
+  perimetre_ar: الصندوق الوطني للضمان الاجتماعي، النظام العام
   frequence: A
   sources:
     - nom: MEF, Rapport sur les établissements et entreprises publics, PLF 2019
@@ -420,3 +504,29 @@
       consulte_le: 2026-12-13
   caveats:
     - Relevé data/releves/ma-eep-cnss-rg-solde.yml (fiches signalétiques lues sur l'image) ; chaque année est prise dans la dernière édition qui la publie, N-1 y étant provisoire.
+
+- id: ma.ms_cns_2022
+  titre: Comptes nationaux de la santé 2022 — financement, bénéficiaires et dépenses de l'assurance maladie
+  unite: millions de dirhams (tableau 2.2) ; personnes (tableau 4.1) ; dirhams (tableau 4.2)
+  perimetre: Maroc, dépense totale de santé (tableau 2.2) ; organismes d'assurance maladie (tableaux 4.1 et 4.2)
+  frequence: A
+  sources:
+    - nom: Ministère de la Santé et de la Protection sociale — Comptes nationaux de la santé 2022, tableaux 2.2, 4.1 et 4.2
+      url: https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2025/Comptes%20Nationaux%20de%20la%20Sant%C3%A9%20-2022.pdf
+      consulte_le: 2026-12-13
+  caveats:
+    - Instantané data/series/ms-cns-2022.csv (couche texte du PDF ; tableau 4.1 contrôlé sur l'image).
+    - "Tableau 4.1 : le total des ayants droit dépasse d'une personne la somme de ses termes (écart imprimé)."
+
+- id: ma.hcp_ennvm_structure
+  titre: Dépense annuelle moyenne par personne et coefficients budgétaires par groupe de dépense (ENNVM 2022/2023)
+  unite: dirhams courants par personne ; % de la dépense
+  perimetre: Maroc, ménages, par milieu de résidence (SD 01) et par quintile de dépense (SD 12)
+  frequence: A
+  sources:
+    - nom: HCP — Enquête nationale sur le niveau de vie des ménages 2022/2023, tabulations, tableaux SD 01 et SD 12
+      url: https://www.hcp.ma/downloads/Niveau-de-vie-et-pauvrete-Enquete-nationale-sur-les-niveaux-de-vie-des-menages_t22411.html
+      consulte_le: 2026-12-13
+  caveats:
+    - Instantané data/series/hcp-ennvm-2022-structure.csv (feuille « Partie3-Structure de la DAMP »).
+    - Les 14 groupes somment à la dépense par personne à 2 dirhams près (arrondis du HCP).

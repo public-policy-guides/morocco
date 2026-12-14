@@ -2,7 +2,7 @@
 
 La population, les comptes de la nation et leurs bases successives, les prix et les finances publiques : les grandeurs contre lesquelles se lisent les autres volumes.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que le produit intérieur brut et ses emplois et le revenu disponible des ménages, en base 2014.
+Ce volume est une ébauche. Il ne donne pour l'instant que le produit intérieur brut, ses emplois et le revenu disponible des ménages, en base 2014.
 
 <!-- TODO (documentaliste) : population (recensements du HCP), bases antérieures des comptes (1998, 2007) et rétropolation, prix, finances publiques. -->
 
@@ -33,6 +33,18 @@ tm.riche(t, "ma.hcp_s1_editions", slug="cadre-pib-editions",
          caption="Produit intérieur brut aux prix courants, base 2014, par édition du HCP (millions de dirhams)",
          sources_md=tm.SOURCES_S1,
          note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
+```
+
+## Les emplois du PIB de 2020 à 2025 {#sec-cadre-emplois-editions}
+
+Les mêmes rapports donnent les emplois du PIB : la consommation finale au compte d'utilisation du revenu, la formation brute de capital fixe, la variation des stocks et les objets de valeur au compte de capital, les exportations et les importations au compte du reste du monde. Pour chaque édition et chaque année, la consommation finale, l'investissement et les exportations, moins les importations, redonnent le PIB imprimé. En 2025, première estimation, la consommation finale vaut 1 295 432 millions de dirhams pour un PIB de 1 720 201 millions [@hcp-secteurs-2025].
+
+```{python}
+#| output: asis
+tm.riche(tm.emplois_editions(), "ma.hcp_emplois_editions", slug="cadre-emplois-editions",
+         caption="Emplois du produit intérieur brut aux prix courants, base 2014, par édition du HCP (millions de dirhams)",
+         sources_md=tm.SOURCES_S1.replace("comptes de l'économie totale.", "comptes de l'économie totale et du reste du monde."),
+         note_lecture="Une ligne par publication et par année, base 2014 ; les éditions ne sont pas raccordées. FBCF : formation brute de capital fixe. Les rapports impriment le code P.52 devant les objets de valeur. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
 ```
 
 ## Le revenu disponible brut des ménages {#sec-cadre-menages}

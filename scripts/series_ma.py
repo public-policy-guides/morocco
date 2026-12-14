@@ -259,11 +259,13 @@ HCP_PDF_S1 = [("hcp-cn-secteurs-2022-fr.pdf", 11, "Comptes des secteurs institut
               ("hcp-cn-secteurs-2023-fr.pdf", 12, "Comptes des secteurs institutionnels 2023"),
               ("hcp-cn-secteurs-2024-fr.pdf", 13, "Comptes des secteurs institutionnels 2024"),
               ("hcp-cn-secteurs-2025-fr.pdf", 12, "Comptes des secteurs institutionnels 2025")]
-_CODE_S1 = re.compile(r"(P\.\d|D\.?\d+(?:-\d+)?|B\.\d(?:/B\.\d)?)\s+(.+?)\s{2,}(.+)$")
+_CODE_S1 = re.compile(r"(P\.\d+|D\.?\d+(?:-\d+)?|B\.\d(?:/B\.\d)?)\s+(.+?)\s{2,}(.+)$")
 _NOMBRE_S1 = re.compile(r"^-?\s?\d{1,3}(?: \d{3})*$")
 
 
-def lire_s1_pdf(pdf: str, page: int, edition: str) -> list[dict]:
+def lire_s1_pdf(pdf: str, page: int, edition: str, codes: set[str] | None = None) -> list[dict]:
+    """Comptes d'une page du HCP (Code, Opérations, années). `codes` : ne lire que ces codes (les
+    autres lignes, dont celles au libellé sur deux lignes, sont ignorées)."""
     lignes = _texte(pdf)[page - 1]
     entete = next(l for l in lignes if "Code" in l and "Opérations" in l)
     annees = re.findall(r"(20\d\d)(\*{0,2})", entete)
@@ -277,7 +279,7 @@ def lire_s1_pdf(pdf: str, page: int, edition: str) -> list[dict]:
             cote = t.lower()
             continue
         m = _CODE_S1.match(t)
-        if not m or not compte:
+        if not m or not compte or (codes and m.group(1) not in codes):
             continue
         nums = [c for c in re.split(r"\s{2,}", m.group(3)) if _NOMBRE_S1.match(c)]
         if len(nums) != len(annees):
@@ -309,6 +311,51 @@ def controler_s1(lignes: list[dict], tolerance: int = 3) -> list[str]:
             "B.2/B.3 = B.1 − D.1 − D.2 − D.3 (imprimé négatif)": g("B.1") - g("D.1") - g("D.2") - g("D.3") - g("B.2/B.3"),
         }
         ecarts += [f"{src} [{a}] S.1 {r} : écart {e}" for r, e in regles.items() if abs(e) > tolerance]
+    return ecarts
+
+
+# Emplois du PIB (S.1 et reste du monde), base 2014 : (fichier, pages utilisation du revenu,
+# capital, reste du monde, édition). Le PIB est B.1 du compte de production de S.1 (HCP_PDF_S1).
+HCP_PDF_EMPLOIS = [("hcp-cn-secteurs-2022-fr.pdf", (13, 14, 27), "Comptes des secteurs institutionnels 2022"),
+                   ("hcp-cn-secteurs-2023-fr.pdf", (14, 15, 28), "Comptes des secteurs institutionnels 2023"),
+                   ("hcp-cn-secteurs-2024-fr.pdf", (15, 16, 29), "Comptes des secteurs institutionnels 2024"),
+                   ("hcp-cn-secteurs-2025-fr.pdf", (14, 15, 28), "Comptes des secteurs institutionnels 2025")]
+EMPLOIS_COMPTES = {"Compte d’utilisation du revenu disponible": {"P.3"},
+                   "Compte de capital": {"P.51", "P.52", "P.53"},
+                   "Compte extérieur des biens et services": {"P.6", "P.7"}}
+
+
+def lire_emplois_pdf(pdf: str, pages: tuple, edition: str) -> list[dict]:
+    """P.3, P.51, P.52, P.53 (S.1), P.6, P.7 (reste du monde). L'édition 2023 imprime « P.52 »
+    devant les objets de valeur : le code est rétabli en P.53 d'après le libellé (marqué)."""
+    out = []
+    for page in pages:
+        for l in lire_s1_pdf(pdf, page, edition, {c for cs in EMPLOIS_COMPTES.values() for c in cs}):
+            compte = next((k for k in EMPLOIS_COMPTES if l["compte"].startswith(k)), None)
+            if compte is None or l["code"] not in EMPLOIS_COMPTES[compte]:
+                continue
+            l["note"] = ""
+            if l["code"] == "P.52" and "objets de valeur" in l["operation"]:
+                l["code"], l["note"] = "P.53", "code imprimé P.52, rétabli d'après le libellé"
+            out.append(l)
+    lus = {l["code"] for l in out}
+    if lus != {"P.3", "P.51", "P.52", "P.53", "P.6", "P.7"} or len(out) != 6 * len({l["annee"] for l in out}):
+        raise ValueError(f"{pdf} : emplois lus {sorted((l['code'], l['annee']) for l in out)}")
+    return out
+
+
+def controler_emplois(emplois: list[dict], s1: list[dict], tolerance: int = 3) -> list[str]:
+    """PIB (B.1 de S.1) = P.3 + P.51 + P.52 + P.53 + P.6 − P.7, par source et année."""
+    pib = {(l["source"], l["annee"]): l["valeur_mdh"] for l in s1
+           if l["code"] == "B.1" and "production" in l["compte"]}
+    v: dict[tuple, dict] = {}
+    for l in emplois:
+        v.setdefault((l["source"], l["annee"]), {})[l["code"]] = l["valeur_mdh"]
+    ecarts = []
+    for k, x in v.items():
+        e = pib[k] - (x["P.3"] + x["P.51"] + x["P.52"] + x["P.53"] + x["P.6"] - x["P.7"])
+        if abs(e) > tolerance:
+            ecarts.append(f"{k[0]} [{k[1]}] B.1 − (P.3 + P.5 + P.6 − P.7) = {e}")
     return ecarts
 
 
@@ -467,6 +514,161 @@ def controler_compensation(lignes: list[dict]) -> list[str]:
     return ecarts
 
 
+# Comptes nationaux de la santé 2022 (ministère de la Santé et de la Protection sociale), couche
+# texte. Les lignes chiffrées suivent le titre dans l'ordre imprimé ; le libellé est contrôlé
+# quand il est sur la même ligne (les libellés sur deux lignes laissent la ligne chiffrée vide).
+# (titre, [(groupe, poste)], colonnes, unité)
+CNS_PDF = "ms-comptes-nationaux-sante-2022-fr.pdf"
+_FIN_22 = [("Etat", "Etat"), ("Ménages", "Ménages"), ("CT", "CT"), ("EEP", "EEP"),
+           ("Entreprises privées", "Entreprises privées")]
+CNS_TABLEAUX = {
+    "2.2": ("Tableau 2.2:",
+            [("Contributions à l'assurance maladie", p) for _, p in _FIN_22]
+            + [("Contributions à l'assurance maladie", "Sous-Total")]
+            + [("Contributions directes (hors assurance maladie)", p) for _, p in _FIN_22]
+            + [("Contributions directes (hors assurance maladie)", p)
+               for p in ("Coopération Internationale", "Autres (ONGs, …)", "Sous-Total")]
+            + [("", "Total")],
+            ["montant", "part"], "millions de dirhams ; part en %"),
+    "4.1": ("Tableau 4.1:",
+            [("", p) for p in ("CNOPS", "CNSS", "Mutuelles et Régimes Internes",
+                               "Assurances Privées", "Sous Total 1", "AMO-Solidaire",
+                               "Sous Total 2", "CNSS (droit fermé)", "Total")],
+            ["adherents", "ayants_droit", "beneficiaires", "beneficiaires_par_adherent",
+             "part_population"], "personnes ; ratio ; part en %"),
+    "4.2": ("Tableau 4.2:",
+            [("", p) for p in ("CNOPS", "CNSS", "Mutuelles et Régimes Internes",
+                               "Assurances Privées", "Total")],
+            ["prestations", "administration", "total", "prestations_par_beneficiaire"],
+            "dirhams ; dirhams par bénéficiaire"),
+}
+_CNS_NOMBRE = r"\d{1,3}(?: \d{3})*(?:,\d+)?%?"
+
+
+def lire_cns() -> list[dict]:
+    out = []
+    pages = _texte(CNS_PDF)
+    for tab, (titre, postes, colonnes, unite) in CNS_TABLEAUX.items():
+        no, lignes = next((i, p) for i, p in enumerate(pages, 1)
+                          if any(l.strip().startswith(titre) for l in p))
+        debut = next(i for i, l in enumerate(lignes) if l.strip().startswith(titre))
+        motif = re.compile(rf"^\s*(.*?)\s*((?:{_CNS_NOMBRE}\s{{2,}}){{{len(colonnes) - 1}}}{_CNS_NOMBRE})\s*(?:\d+)?\s*$")
+        k = 0
+        for l in lignes[debut + 1:]:
+            if k == len(postes):
+                break
+            m = motif.match(l)
+            if not m:
+                continue
+            groupe, poste = postes[k]
+            lib = m.group(1).strip()
+            if lib and not poste.lower().startswith(lib.lower()[:12]):
+                raise ValueError(f"CNS tab. {tab} p. {no} : « {lib} » lu, « {poste} » attendu")
+            cells = re.findall(_CNS_NOMBRE, m.group(2))
+            for col, c in zip(colonnes, cells):
+                out.append({"source": CNS_PDF, "page_pdf": no, "tableau": tab, "groupe": groupe,
+                            "poste": poste, "colonne": col, "unite": unite,
+                            "valeur": float(c.rstrip("%").replace(" ", "").replace(",", "."))})
+            k += 1
+        if k != len(postes):
+            raise ValueError(f"CNS tab. {tab} p. {no} : {k} lignes lues sur {len(postes)}")
+    return out
+
+
+def controler_cns(lignes: list[dict]) -> list[str]:
+    v = {(l["tableau"], l["groupe"], l["poste"], l["colonne"]): l["valeur"] for l in lignes}
+    regles = []   # (libellé, total, termes)
+    am, cd = "Contributions à l'assurance maladie", "Contributions directes (hors assurance maladie)"
+    for col, tol in (("montant", 0.3), ("part", 0.3)):
+        for g in (am, cd):
+            termes = [k for k in v if k[:2] == ("2.2", g) and k[3] == col and k[2] != "Sous-Total"]
+            regles.append((f"2.2 {g[:25]} {col}", ("2.2", g, "Sous-Total", col), termes, tol))
+        regles.append((f"2.2 Total {col}", ("2.2", "", "Total", col),
+                       [("2.2", am, "Sous-Total", col), ("2.2", cd, "Sous-Total", col)], tol))
+    for col in ("adherents", "ayants_droit", "beneficiaires"):
+        t = lambda p: ("4.1", "", p, col)
+        regles += [(f"4.1 ST1 {col}", t("Sous Total 1"), [t(p) for p in ("CNOPS", "CNSS",
+                    "Mutuelles et Régimes Internes", "Assurances Privées")], 0),
+                   (f"4.1 ST2 {col}", t("Sous Total 2"), [t("Sous Total 1"), t("AMO-Solidaire")], 0),
+                   # Le document imprime un écart d'une personne (ayants droit 17 520 508 contre
+                   # 15 879 300 + 1 641 207, d'où les bénéficiaires) : vérifié sur l'image, p. 71.
+                   (f"4.1 Total {col}", t("Total"), [t("Sous Total 2"), t("CNSS (droit fermé)")], 1)]
+    for p in CNS_TABLEAUX["4.1"][1]:
+        t = lambda c: ("4.1", "", p[1], c)
+        regles.append((f"4.1 {p[1]} bénéficiaires", t("beneficiaires"),
+                       [t("adherents"), t("ayants_droit")], 0))
+    for _, p in CNS_TABLEAUX["4.2"][1]:
+        t = lambda c: ("4.2", "", p, c)
+        regles.append((f"4.2 {p} total", t("total"), [t("prestations"), t("administration")], 0))
+    for col in ("prestations", "administration", "total"):
+        t = lambda p: ("4.2", "", p, col)
+        regles.append((f"4.2 Total {col}", t("Total"), [t(p) for _, p in CNS_TABLEAUX["4.2"][1][:-1]], 0))
+    ecarts = []
+    for nom, total, termes, tol in regles:
+        e = v[total] - sum(v[k] for k in termes)
+        if abs(e) > tol + 1e-6:
+            ecarts.append(f"CNS {nom} : total − Σ = {e:.1f}")
+    return ecarts
+
+
+# ENNVM 2022/2023 (HCP), tabulations : tableaux « SD » de la feuille « Partie3 » (DAMP en DH
+# courants et coefficients budgétaires en %, par groupe de la COICOP marocaine).
+ENNVM_XLSX = "hcp-ennvm-2022-2023-tabulations.xlsx"
+ENNVM_FEUILLE = "Partie3-Structure de la DAMP"
+
+
+def lire_ennvm(tableaux: tuple[str, ...] = ("SD 01", "SD 12")) -> list[dict]:
+    df = pd.read_excel(CORPUS / ENNVM_XLSX, sheet_name=ENNVM_FEUILLE, header=None)
+    out, tab, milieu, cats = [], None, "Ensemble", []
+    for i, r in df.iterrows():
+        cells = [(j, c) for j, c in enumerate(r) if pd.notna(c) and str(c).strip()]
+        if not cells:
+            continue
+        c0 = str(r[0]).strip() if pd.notna(r[0]) else ""
+        if c0.startswith("Tableau "):
+            code = c0.split(":")[0].removeprefix("Tableau ").strip()
+            tab, milieu, cats = (code if code in tableaux else None), "Ensemble", []
+            continue
+        if tab is None:
+            continue
+        vals = [str(c).strip() for _, c in cells]
+        if len(cells) == 1 and cells[0][0] == 0 and vals[0] in ("National", "Urbain", "Rural"):
+            milieu = vals[0]
+            continue
+        if set(vals) <= {"DAMP", "CB"}:
+            # catégories : ligne précédente non vide, une par paire de colonnes (DAMP, CB)
+            k = i - 1
+            while df.iloc[k].isna().all():
+                k -= 1
+            prec = df.iloc[k]
+            cats = [(j, str(prec[j]).strip()) for j, x in cells if x == "DAMP"]
+            continue
+        if cats and c0 and re.match(r"^(\d{1,2}-|Dépense annuelle)", c0):
+            for j, cat in cats:
+                for mesure, jj in (("DAMP", j), ("CB", j + 1)):
+                    out.append({"source": ENNVM_XLSX, "feuille": ENNVM_FEUILLE, "ligne": i + 1,
+                                "tableau": tab, "milieu": milieu, "categorie": cat,
+                                "groupe": c0, "mesure": mesure, "valeur": float(r[jj])})
+    return out
+
+
+def controler_ennvm(lignes: list[dict]) -> list[str]:
+    """Σ des 14 groupes = dépense par personne (DAMP, ±2 DH : arrondis) ; Σ CB = 100 (±0,6)."""
+    tot: dict[tuple, list] = {}
+    for l in lignes:
+        k = (l["tableau"], l["milieu"], l["categorie"], l["mesure"])
+        if l["groupe"].startswith("Dépense annuelle"):
+            tot.setdefault(k, [0.0, None])[1] = l["valeur"]
+        else:
+            tot.setdefault(k, [0.0, None])[0] += l["valeur"]
+    ecarts = []
+    for k, (s, t) in tot.items():
+        tol = 2 if k[3] == "DAMP" else 0.6
+        if t is None or abs(s - t) > tol:
+            ecarts.append(f"ENNVM {' / '.join(k)} : Σ = {s:.1f}, total {t}")
+    return ecarts
+
+
 def ecrire(nom: str, lignes: list[dict]) -> None:
     SORTIE.mkdir(parents=True, exist_ok=True)
     with open(SORTIE / nom, "w", newline="", encoding="utf-8") as f:
@@ -492,6 +694,11 @@ def main() -> int:
     s1 = [l for f, pg, ed in HCP_PDF_S1 for l in lire_s1_pdf(f, pg, ed)]
     ecarts_s14 += controler_s1(s1)
     ecrire("hcp-s1-production-exploitation-pdf.csv", s1)
+    emplois = [l for f, pg, ed in HCP_PDF_EMPLOIS for l in lire_emplois_pdf(f, pg, ed)]
+    ecarts_s14 += controler_emplois(emplois, s1)
+    ecrire("hcp-emplois-pib-pdf.csv",
+           [{k: l[k] for k in ("source", "edition", "page_pdf", "code", "operation", "annee",
+                               "statut", "valeur_mdh", "note")} for l in emplois])
     ecrire("hcp-s14-distribution-secondaire.csv",
            [{k: l[k] for k in ("source", "edition", "page_pdf", "cote", "code", "operation",
                                "annee", "statut", "valeur_mdh")} for l in menages])
@@ -523,6 +730,12 @@ def main() -> int:
     produits = lire_compensation_produits()
     ecrire("mef-compensation-produits.csv", produits)
     ecarts += controler_compensation(produits)
+    cns = lire_cns()
+    ecrire("ms-cns-2022.csv", cns)
+    ecarts += controler_cns(cns)
+    ennvm = lire_ennvm()
+    ecrire("hcp-ennvm-2022-structure.csv", ennvm)
+    ecarts += controler_ennvm(ennvm)
     for e in ecarts:
         print(f"ÉCART : {e}")
     print(f"contrôles : {len(ecarts)} écart(s)")

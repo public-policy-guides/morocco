@@ -40,6 +40,13 @@ def val(nom, **filtres):
           edition="Comptes des secteurs institutionnels 2025"), 1720201),
     ("hcp-s1-production-exploitation-pdf.csv",
      dict(code="D.12", annee=2022, edition="Comptes des secteurs institutionnels 2023"), 68361),
+    # HCP, emplois du PIB : secteurs 2025 p. 15 P.51 2025 ; p. 28 P.7 2025 ; secteurs 2023 p. 15 P.53 2021
+    ("hcp-emplois-pib-pdf.csv",
+     dict(code="P.51", annee=2025, edition="Comptes des secteurs institutionnels 2025"), 481964),
+    ("hcp-emplois-pib-pdf.csv",
+     dict(code="P.7", annee=2025, edition="Comptes des secteurs institutionnels 2025"), 874349),
+    ("hcp-emplois-pib-pdf.csv",
+     dict(code="P.53", annee=2021, edition="Comptes des secteurs institutionnels 2023"), 2089),
     # TGR, BMSFP décembre 2025, p. 3 : recettes fiscales brutes 2025, IS 2025
     ("tgr-bmsfp-recettes-brutes.csv", dict(poste="recettes_fiscales", colonne="2025"), 358918),
     ("tgr-bmsfp-recettes-brutes.csv", dict(poste="is", colonne="2025"), 94791),
@@ -86,3 +93,32 @@ def test_eep_solde_boucle(regime):
     tol = 100 if regime != "cmr" else 3
     hors = e[e > tol]
     assert list(hors.index) == ([2024] if regime == "cnss-amo" else []), hors
+
+
+def valeur(nom, **filtres):
+    d = pd.read_csv(S / nom, dtype=str, keep_default_na=False)
+    for k, v in filtres.items():
+        d = d[d[k] == v]
+    assert len(d) == 1, (nom, filtres, len(d))
+    return float(d["valeur"].iloc[0])
+
+
+@pytest.mark.parametrize("nom,filtres,attendu", [
+    # CNS 2022, tab. 2.2 p. 51 : total ; ménages, paiements directs
+    ("ms-cns-2022.csv", dict(tableau="2.2", poste="Total", colonne="montant"), 81673.9),
+    ("ms-cns-2022.csv", dict(tableau="2.2", groupe="Contributions directes (hors assurance maladie)",
+                             poste="Ménages", colonne="montant"), 31034.4),
+    # CNS 2022, tab. 4.1 p. 71 (lu sur l'image) ; tab. 4.2 p. 73
+    ("ms-cns-2022.csv", dict(tableau="4.1", poste="Total", colonne="beneficiaires"), 31296233),
+    ("ms-cns-2022.csv", dict(tableau="4.1", poste="AMO-Solidaire", colonne="part_population"), 26.51),
+    ("ms-cns-2022.csv", dict(tableau="4.2", poste="Total", colonne="total"), 24099179381),
+    # ENNVM 2022/2023, SD 01 : DAMP rurale ; SD 12 : CB alimentation C1, DAMP C5
+    ("hcp-ennvm-2022-structure.csv", dict(tableau="SD 01", categorie="Rural", mesure="DAMP",
+                                          groupe="Dépense annuelle par personne"), 13010),
+    ("hcp-ennvm-2022-structure.csv", dict(tableau="SD 12", milieu="National", categorie="C1", mesure="CB",
+                                          groupe="1-Aliments et boissons non alcoolisées"), 46),
+    ("hcp-ennvm-2022-structure.csv", dict(tableau="SD 12", milieu="National", categorie="C5", mesure="DAMP",
+                                          groupe="Dépense annuelle par personne"), 49633.55),
+])
+def test_temoins_sante_consommation(nom, filtres, attendu):
+    assert valeur(nom, **filtres) == pytest.approx(attendu)

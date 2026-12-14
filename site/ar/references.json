@@ -1,1 +1,680 @@
-[]
+[
+  {
+    "id": "hcp-b111",
+    "type": "dataset",
+    "title": "Ressources et emplois de biens et services à prix courants, base 2014 (tableau B111)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b14/B111.xlsx",
+    "note": "Tableur, années 2014 à 2021, millions de dirhams. Capturé le 8 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, tableau B111"
+  },
+  {
+    "id": "hcp-b441",
+    "type": "dataset",
+    "title": "Comptes non financiers des administrations publiques, base 2014 (tableau B441)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b14/B441.xlsx",
+    "note": "Tableur, années 2014 à 2020, millions de dirhams. Capturé le 8 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, tableau B441"
+  },
+  {
+    "id": "hcp-b451",
+    "type": "dataset",
+    "title": "Comptes non financiers des ménages, base 2014 (tableau B451)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b14/B451.xlsx",
+    "note": "Tableur, années 2014 à 2020, millions de dirhams. Capturé le 8 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, tableau B451"
+  },
+  {
+    "id": "hcp-secteurs-2022",
+    "type": "report",
+    "title": "Comptes nationaux des secteurs institutionnels 2022",
+    "URL": "https://www.hcp.ma/file/239098/",
+    "note": "Base 2014. Économie totale, p. 11 du PDF ; administrations publiques, p. 20 ; ménages, p. 23.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, secteurs institutionnels 2022"
+  },
+  {
+    "id": "hcp-secteurs-2023",
+    "type": "report",
+    "title": "Comptes nationaux des secteurs institutionnels 2023",
+    "URL": "https://www.hcp.ma/file/242528/",
+    "note": "Base 2014. Économie totale, p. 12 du PDF ; ménages, p. 24.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, secteurs institutionnels 2023"
+  },
+  {
+    "id": "hcp-secteurs-2024",
+    "type": "report",
+    "title": "Comptes nationaux des secteurs institutionnels 2024",
+    "URL": "https://www.hcp.ma/file/246175/",
+    "note": "Base 2014. Économie totale, p. 13 du PDF ; ménages, p. 25.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, secteurs institutionnels 2024"
+  },
+  {
+    "id": "hcp-provisoires-2024",
+    "type": "report",
+    "title": "Comptes nationaux provisoires 2024",
+    "URL": "https://www.hcp.ma/file/244398/",
+    "note": "Base 2014, juin 2025. Comptes des administrations publiques, p. 46 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, comptes provisoires 2024"
+  },
+  {
+    "id": "hcp-secteurs-2025",
+    "type": "report",
+    "title": "Comptes nationaux des secteurs institutionnels 2025",
+    "URL": "https://www.hcp.ma/file/249757/",
+    "note": "Base 2014. Économie totale, p. 12 du PDF ; administrations publiques, p. 21 ; ménages, p. 24 ; 2024 semi-définitif, 2025 provisoire.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, secteurs institutionnels 2025"
+  },
+  {
+    "id": "tgr-bmsfp-2025-12",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances publiques, décembre 2025",
+    "URL": "https://web.archive.org/web/20260128192622id_/https://www.tgr.gov.ma/wps/wcm/connect/978338e3-06bc-479f-b482-a6c6e42ae3d3/Bulletin+mensuel+de+statistiques+des+finances+publiques-+D%C3%A9cembre+2025.pdf?MOD=AJPERES&ContentCache=NONE",
+    "note": "Copie de l'Internet Archive (site de la TGR indisponible le 12 décembre 2026). Recettes ordinaires, p. 3 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, bulletin de décembre 2025"
+  },
+  {
+    "id": "mef-scrt-2021-12",
+    "type": "report",
+    "title": "Situation des charges et ressources du Trésor, décembre 2021",
+    "URL": "https://web.archive.org/web/20230610185624id_/https://www.finances.gov.ma/Publication/dtfe/2022/SCRT-decembre2021.pdf",
+    "note": "Copie de l'Internet Archive (site du ministère indisponible le 12 décembre 2026). Tableau « Détail des recettes ordinaires ».",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction du Trésor et des Finances extérieures",
+    "title-short": "SCRT, décembre 2021"
+  },
+  {
+    "id": "mef-scrt-2022-12",
+    "type": "report",
+    "title": "Situation des charges et ressources du Trésor, décembre 2022",
+    "URL": "https://web.archive.org/web/20230925141101id_/https://www.finances.gov.ma/Publication/dtfe/2023/SCRTdecembre2022.pdf",
+    "note": "Copie de l'Internet Archive (site du ministère indisponible le 12 décembre 2026). Tableau « Détail des recettes ordinaires ».",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction du Trésor et des Finances extérieures",
+    "title-short": "SCRT, décembre 2022"
+  },
+  {
+    "id": "mef-scrt-2023-12",
+    "type": "report",
+    "title": "Situation des charges et ressources du Trésor, décembre 2023",
+    "URL": "https://web.archive.org/web/20240606011941id_/https://www.finances.gov.ma/Publication/dtfe/2024/Projet%20de%20publication%20SCRT%20D%C3%A9cembre%202023%20VF07-02-2024.pdf",
+    "note": "Copie de l'Internet Archive (site du ministère indisponible le 12 décembre 2026). Tableau « Détail des recettes ordinaires ».",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction du Trésor et des Finances extérieures",
+    "title-short": "SCRT, décembre 2023"
+  },
+  {
+    "id": "mef-scrt-2024-12",
+    "type": "report",
+    "title": "Situation des charges et ressources du Trésor, décembre 2024",
+    "URL": "https://web.archive.org/web/20250315064736id_/https://www.finances.gov.ma/Publication/dtfe/2025/scrt-dec24.pdf",
+    "note": "Copie de l'Internet Archive (site du ministère indisponible le 12 décembre 2026). Tableau « Détail des recettes ordinaires ».",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction du Trésor et des Finances extérieures",
+    "title-short": "SCRT, décembre 2024"
+  },
+  {
+    "id": "acaps-ps-2023",
+    "type": "report",
+    "title": "Rapport sur le secteur de la prévoyance sociale 2023",
+    "URL": "https://acaps.ma/sites/default/files/2026-07/Rapport%20PS_2023.pdf",
+    "note": "Annexes 2012-2023 ; tableaux 10 et 11, p. 26 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Autorité de contrôle des assurances et de la prévoyance sociale (ACAPS)",
+    "title-short": "ACAPS, prévoyance sociale 2023"
+  },
+  {
+    "id": "acaps-ra-2023",
+    "type": "report",
+    "title": "Rapport d'activité 2023",
+    "URL": "https://acaps.ma/sites/default/files/2024-12/acaps_ra2023_fr-compressed_0.pdf",
+    "note": "Prévoyance sociale, indicateurs clés, p. 59 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "publisher": "Autorité de contrôle des assurances et de la prévoyance sociale (ACAPS)",
+    "title-short": "ACAPS, rapport d'activité 2023"
+  },
+  {
+    "id": "mef-scrt-2020-12",
+    "type": "report",
+    "title": "Situation des charges et ressources du Trésor, décembre 2020",
+    "URL": "https://web.archive.org/web/20240711220504id_/https://www.finances.gov.ma/Publication/dtfe/2021/SITUATION%20DES%20CHARGES%20ET%20RESSOURCES%20DU%20TRESOR.pdf",
+    "note": "Copie de l'Internet Archive. Tableau de synthèse, ligne « Compensation ».",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction du Trésor et des Finances extérieures",
+    "title-short": "SCRT, décembre 2020"
+  },
+  {
+    "id": "mef-compensation-plf2026",
+    "type": "report",
+    "title": "Rapport sur la compensation, projet de loi de finances pour l'année 2026",
+    "URL": "https://web.archive.org/web/20261017215127id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-Compensation_Fr.pdf",
+    "note": "Copie de l'Internet Archive. Annexe au projet de loi de finances.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title-short": "Rapport sur la compensation, PLF 2026"
+  },
+  {
+    "id": "mef-compensation-plf2027",
+    "type": "report",
+    "title": "Rapport sur la compensation, projet de loi de finances pour l'année 2027",
+    "URL": "https://web.archive.org/web/20261109133319id_/https://www.finances.gov.ma/Publication/db/2027/Rapport-Compensation_Fr.pdf",
+    "note": "Copie de l'Internet Archive. Annexe au projet de loi de finances.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title-short": "Rapport sur la compensation, PLF 2027"
+  },
+  {
+    "id": "mef-eep-plf2019",
+    "type": "report",
+    "title": "Rapport sur le secteur des établissements et entreprises publics, projet de loi de finances pour l'année 2019",
+    "URL": "https://web.archive.org/web/20220331082111id_/https://www.finances.gov.ma/Publication/db/2019/depp_fr.pdf",
+    "note": "Copie de l'Internet Archive. Annexe « fiches signalétiques des principaux EEP » (CMR, CNSS).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction des entreprises publiques et de la privatisation",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title-short": "Rapport EEP, PLF 2019"
+  },
+  {
+    "id": "mef-eep-plf2021",
+    "type": "report",
+    "title": "Rapport sur le secteur des établissements et entreprises publics, projet de loi de finances pour l'année 2021",
+    "URL": "https://web.archive.org/web/20220309180845id_/https://www.finances.gov.ma/Publication/db/2021/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf",
+    "note": "Copie de l'Internet Archive. Annexe « fiches signalétiques des principaux EEP » (CMR, CNSS).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction des entreprises publiques et de la privatisation",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "title-short": "Rapport EEP, PLF 2021"
+  },
+  {
+    "id": "mef-eep-plf2022",
+    "type": "report",
+    "title": "Rapport sur le secteur des établissements et entreprises publics, projet de loi de finances pour l'année 2022",
+    "URL": "https://web.archive.org/web/20211026011446id_/https://www.finances.gov.ma/Publication/db/2022/04-%20Rapport%20%C3%A9tablissements%20et%20entreprises%20publics_Fr.pdf",
+    "note": "Copie de l'Internet Archive. Annexe « fiches signalétiques des principaux EEP » (CMR, CNSS).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction des entreprises publiques et de la privatisation",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "title-short": "Rapport EEP, PLF 2022"
+  },
+  {
+    "id": "mef-eep-plf2024",
+    "type": "report",
+    "title": "Rapport sur le secteur des établissements et entreprises publics, projet de loi de finances pour l'année 2024",
+    "URL": "https://web.archive.org/web/20240502182101id_/https://www.finances.gov.ma/Publication/db/2024/Rapport-etablissements-entreprises-publics_Fr.pdf",
+    "note": "Copie de l'Internet Archive. Annexe « fiches signalétiques des principaux EEP » (CMR, CNSS).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction des entreprises publiques et de la privatisation",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "title-short": "Rapport EEP, PLF 2024"
+  },
+  {
+    "id": "mef-eep-plf2025",
+    "type": "report",
+    "title": "Rapport sur le secteur des établissements et entreprises publics, projet de loi de finances pour l'année 2025",
+    "URL": "https://web.archive.org/web/20261018050450id_/https://www.finances.gov.ma/Publication/db/2025/Rapport-etablissements-entreprises-publics_Fr.pdf",
+    "note": "Copie de l'Internet Archive. Annexe « fiches signalétiques des principaux EEP » (CMR, CNSS).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction des entreprises publiques et de la privatisation",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title-short": "Rapport EEP, PLF 2025"
+  },
+  {
+    "id": "mef-eep-plf2026",
+    "type": "report",
+    "title": "Rapport sur le secteur des établissements et entreprises publics, projet de loi de finances pour l'année 2026",
+    "URL": "https://web.archive.org/web/20261017215810id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-etablissements-entreprises-publics_Fr.pdf",
+    "note": "Copie de l'Internet Archive. Annexe « fiches signalétiques des principaux EEP » (CMR, CNSS).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances, Direction des entreprises publiques et de la privatisation",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title-short": "Rapport EEP, PLF 2026"
+  },
+  {
+    "id": "cdc-retraite-2013",
+    "type": "report",
+    "title": "Rapport sur le système de retraite au Maroc : diagnostic et propositions de réformes",
+    "URL": "https://www.courdescomptes.ma/wp-content/uploads/2023/01/retraite_fr_2013.pdf",
+    "note": "Juillet 2013, 151 p. ; observations de 2011-2012.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Cour des comptes",
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          7
+        ]
+      ]
+    },
+    "title-short": "Cour des comptes, retraites 2013"
+  },
+  {
+    "id": "cmr-ra-2016",
+    "type": "report",
+    "title": "Rapport d'activité 2016",
+    "URL": "https://web.archive.org/web/20220805120312id_/https://www.cmr.gov.ma/wps/wcm/connect/86f964af-5cfb-4f91-9142-05aac28a0f37/Rapport+FR+Page+word.pdf?MOD=AJPERES&CACHEID=86f964af-5cfb-4f91-9142-05aac28a0f37",
+    "note": "Copie de l'Internet Archive (cmr.gov.ma injoignable le 13 décembre 2026).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Caisse marocaine des retraites (CMR)",
+    "title-short": "CMR, rapport 2016"
+  },
+  {
+    "id": "cimr-ra-2024",
+    "type": "report",
+    "title": "Rapport annuel d'activité 2024",
+    "URL": "https://www.cimr.ma/download/rapport-annuel-2024/",
+    "note": "94 p.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Caisse interprofessionnelle marocaine de retraite (CIMR)",
+    "title-short": "CIMR, rapport 2024"
+  },
+  {
+    "id": "bo-6496-2016",
+    "type": "legislation",
+    "title": "Lois n° 71-14 (régime des pensions civiles), 72-14 (limite d'âge), 96-15 (RCAR) et 95-15 (pensions militaires), dahirs n° 1-16-109 à 1-16-112 des 19 et 20 août 2016",
+    "container-title": "Bulletin officiel",
+    "number": "6496",
+    "URL": "https://web.archive.org/web/20170110134727id_/http://www.sgg.gov.ma:80/BO/FR/2016/BO_6496_Fr.pdf?ver=2016-09-19-100546-820",
+    "note": "Édition de traduction officielle du 1er septembre 2016, p. 1380-1384 ; texte arabe au BO n° 6495 bis du 30 août 2016.",
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          9,
+          1
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "title-short": "BO 6496 (2016)"
+  },
+  {
+    "id": "bo-7383-2025",
+    "type": "legislation",
+    "title": "Loi n° 02-24 modifiant et complétant le dahir portant loi n° 1-72-184 du 27 juillet 1972 (régime de sécurité sociale), promulguée par le dahir n° 1-25-02 du 20 février 2025",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7383",
+    "URL": "https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7383_Ar.pdf",
+    "note": "Article 53 nouveau : 1 320 jours d'assurance au moins.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "title-short": "BO 7383 (2025)"
+  },
+  {
+    "id": "bo-7399-2025",
+    "type": "legislation",
+    "title": "Décret n° 2-25-265 du 24 avril 2025 relatif aux pensions d’invalidité et de vieillesse servies par la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7399",
+    "URL": "https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7399_Ar.pdf",
+    "note": "P. 2389-2390 (p. 3-4 du PDF).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "title-short": "BO 7399 (2025)"
+  },
+  {
+    "id": "ms-cns-2022",
+    "type": "report",
+    "title": "Comptes nationaux de la santé 2022",
+    "URL": "https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2025/Comptes%20Nationaux%20de%20la%20Sant%C3%A9%20-2022.pdf",
+    "note": "Publié en 2025 ; lu dans la copie de l'Internet Archive du 2 décembre 2026 (sante.gov.ma injoignable le 13 décembre 2026).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de la Santé et de la Protection sociale",
+    "title-short": "CNS 2022"
+  },
+  {
+    "id": "hcp-ennvm-2022-rapport",
+    "type": "report",
+    "title": "Enquête nationale sur le niveau de vie des ménages 2022/2023 : rapport des résultats",
+    "URL": "https://www.hcp.ma/downloads/Niveau-de-vie-et-pauvrete-Enquete-nationale-sur-les-niveaux-de-vie-des-menages_t22411.html",
+    "note": "64 p.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP)",
+    "title-short": "HCP, ENNVM 2022/2023"
+  },
+  {
+    "id": "hcp-ennvm-2022-tabulations",
+    "type": "dataset",
+    "title": "Enquête nationale sur le niveau de vie des ménages 2022/2023 : tabulations du rapport",
+    "URL": "https://www.hcp.ma/downloads/Niveau-de-vie-et-pauvrete-Enquete-nationale-sur-les-niveaux-de-vie-des-menages_t22411.html",
+    "note": "Tableur ; feuille « Partie3-Structure de la DAMP », tableaux SD 01 et SD 12.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP)",
+    "title-short": "HCP, ENNVM, tabulations"
+  }
+]

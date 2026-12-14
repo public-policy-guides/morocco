@@ -2,4 +2,88 @@
 
 Les régimes de retraite : conditions d'ouverture, calcul de la pension, réformes et projections.
 
-<!-- TODO (documentaliste) : périmètre du volume « Les retraites » pour Maroc ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->
+Ce volume est une ébauche. Il présente l'architecture des régimes, les paramètres du régime des pensions civiles après la réforme de 2016, ceux de la Caisse nationale de sécurité sociale (CNSS) après la loi de 2025, puis les projections publiées par la Cour des comptes en 2013 et par l'autorité de contrôle en 2023. Les cotisations et les prestations des régimes de base, année par année, sont dans le volume sur les caisses.
+
+<!-- TODO : effectifs de cotisants et de bénéficiaires 2012-2023 (ACAPS, tableaux 1 à 4, p. 24-25 du PDF) à extraire en série ; paramètres du RCAR, de la CIMR et des régimes internes ; âge de départ et âges d'ouverture de la loi 02-24 (art. 12 à 14 non lus) ; hypothèses des horizons de l'ACAPS. -->
+
+## L'architecture des régimes {#sec-retraites-architecture}
+
+L'autorité de contrôle des assurances et de la prévoyance sociale (ACAPS) compte sept régimes de base [@acaps-ps-2023, p. 4 du PDF] :
+
+- les régimes des pensions civiles et des pensions militaires, gérés par la Caisse marocaine des retraites (CMR) ;
+- le régime général du Régime collectif d'allocation de retraite (RCAR) ;
+- le régime de la sécurité sociale et le régime des pensions des travailleurs non salariés, gérés par la Caisse nationale de sécurité sociale (CNSS) ;
+- les régimes internes de Bank Al-Maghrib et de l'Office national de l'électricité et de l'eau potable (ONEE).
+
+S'y ajoutent trois régimes complémentaires facultatifs : celui de la Caisse interprofessionnelle marocaine de retraite (CIMR), le régime complémentaire du RCAR et le régime ATTAKMILI, géré par la CMR pour les affiliés des pensions civiles et militaires.
+
+En 2023, les régimes de base comptaient 4,8 millions de cotisants, dont 4,0 millions à la CNSS, 731,6 milliers au régime des pensions civiles de la CMR et 125,1 milliers au régime général du RCAR. Ils servaient une pension à 1,4 million de personnes, dont 68,6 % de retraités principaux. Ils couvraient 49,1 % de la population active occupée [@acaps-ps-2023, p. 9 du PDF]. La CIMR comptait 447 480 cotisants et 207 047 retraités en 2024 [@cimr-ra-2024].
+
+Le rapport démographique, c'est-à-dire le nombre de cotisants par retraité, différait beaucoup d'un régime à l'autre en 2023 : 7,5 à la CNSS, 2,1 au régime des pensions civiles, 1,3 au régime général du RCAR et 0,5 dans les régimes internes [@acaps-ps-2023, p. 9 du PDF].
+
+## Le régime des pensions civiles depuis la réforme de 2016 {#sec-retraites-cmr}
+
+Quatre lois promulguées les 19 et 20 août 2016 ont réformé les régimes publics [@bo-6496-2016]. La loi n° 71-14 modifie le régime des pensions civiles, la loi n° 72-14 relève la limite d'âge des fonctionnaires, la loi n° 95-15 modifie le régime des pensions militaires et la loi n° 96-15 modifie le RCAR. Le tableau ci-dessous résume les paramètres du régime des pensions civiles, lus sur l'image du Bulletin officiel.
+
+| Paramètre | Valeur après la réforme | Texte |
+|---|---|---|
+| Limite d'âge | 63 ans pour les fonctionnaires nés en 1962 ou après ; 60 ans pour les nés avant 1957, puis de 60 ans et 6 mois (nés en 1957) à 62 ans et 6 mois (nés en 1961) ; 65 ans pour les enseignants-chercheurs et les ambassadeurs | loi 72-14, art. 1 (p. 1383) |
+| Retenue salariale | 14 % des émoluments de base ; à titre transitoire 11 % jusqu'à fin 2016, 12 % en 2017, 13 % en 2018 | loi 71-14, art. 1 (art. 16) et art. 4 (p. 1381-1382) |
+| Contribution de l'employeur | 14 % des émoluments de base, même calendrier transitoire | loi 71-14, art. 1 (art. 24 *bis*) et art. 4 |
+| Annuité | 2,5 % du salaire de référence pour les services accomplis avant le 1^er^ janvier 2017, 2 % après | loi 71-14, art. 1 (art. 12, p. 1380) |
+| Salaire de référence | moyenne des émoluments de base des 96 derniers mois ; 24 mois pour les radiations de 2017, 48 en 2018, 72 en 2019 ; derniers émoluments pour les radiations de 2016 | loi 71-14, art. 2 (art. 12 *ter*, p. 1381) |
+| Pension minimale | 1 500 DH par mois à compter du 1^er^ janvier 2018 (1 200 DH jusqu'à fin 2016, 1 350 DH en 2017), après 10 ans de service ; 1 000 DH de 5 à moins de 10 ans | loi 71-14, art. 1 (art. 13) et art. 3 (p. 1380-1382) |
+
+: Paramètres du régime des pensions civiles {#tbl-retraites-cmr .striped}
+
+Avant la réforme, la pension était liquidée sur le dernier salaire, avec une annuité de 2,5 % : le taux de remplacement pouvait atteindre 100 % du dernier salaire [@cdc-retraite-2013, p. 12-13 du PDF].
+
+Avant la limite d'âge, le droit à pension est acquis, dans les conditions de l'article 5 de la loi de 1971, après 24 années de service effectif pour les hommes et 18 années pour les femmes. La pension est alors calculée avec une annuité de 2 % pour les services accomplis avant 2017 et de 1,5 % après, sauf au-delà de 41 années de service, où l'annuité normale s'applique [@bo-6496-2016, loi 71-14, art. 1, art. 4 et 12, p. 1380].
+
+Les lois n° 95-15 et 96-15 portent à 1 500 DH par mois, à compter du 1^er^ janvier 2018, la pension minimale des pensions militaires et celle du RCAR. Pour le RCAR, la loi prévoit les mêmes paliers transitoires (1 200 DH puis 1 350 DH) et le même minimum de 1 000 DH de 5 à moins de 10 ans de service [@bo-6496-2016, p. 1384].
+
+::: {.callout-note}
+## La fiche de l'ACAPS et le texte de la loi
+
+La fiche synthétique de la CMR publiée par l'autorité de contrôle donne 26 années de service pour le départ anticipé des hommes. La loi n° 71-14 publiée au Bulletin officiel en donne 24 (art. 4, p. 1380). Cette page suit la loi.
+:::
+
+## La CNSS depuis la loi de 2025 {#sec-retraites-cnss}
+
+La loi n° 02-24, promulguée le 20 février 2025, abaisse à 1 320 jours la durée d'assurance qui ouvre droit à la pension de vieillesse de la CNSS. Elle était de 3 240 jours. Entre 1 320 et 3 240 jours, la pension est proportionnelle [@bo-7383-2025, art. 53 nouveau].
+
+Le décret n° 2-25-265 du 24 avril 2025 fixe le montant minimum de la pension de vieillesse par tranche de jours d'assurance, avec effet au 1^er^ janvier 2023 [@bo-7399-2025, art. 2].
+
+| Jours d'assurance | Pension minimale (DH par mois) |
+|---|---|
+| de 1 320 à 1 704 | 600 |
+| de 1 705 à 2 088 | 700 |
+| de 2 089 à 2 472 | 800 |
+| de 2 473 à 2 856 | 900 |
+| 2 857 et plus | 1 000 |
+
+: Pension minimale de vieillesse de la CNSS {#tbl-retraites-cnss-minimum .striped}
+
+Le même décret fixe à 1 000 DH par mois le minimum de la pension d'invalidité [@bo-7399-2025].
+
+<!-- TODO : taux de la branche long terme (11,89 % du salaire plafonné à 6 000 DH, décret 2-01-2723, BO 4988, lu par un agent dans un recueil de textes) : à vérifier au BO avant publication. -->
+
+## Les réserves et les projections {#sec-retraites-projections}
+
+En 2013, la Cour des comptes chiffrait à 813 milliards de dirhams les engagements des régimes non couverts par leurs réserves à l'horizon 2060, dont 583 milliards pour le régime des pensions civiles [@cdc-retraite-2013, p. 12-13 du PDF]. Elle attendait les premiers déficits en 2014 pour la CMR, en 2021 pour la CNSS et en 2022 pour le RCAR. Elle prévoyait l'épuisement des réserves en 2030 pour la CNSS et en 2042 pour le RCAR [@cdc-retraite-2013, p. 12-15 du PDF].
+
+Dix ans plus tard, après la réforme de 2016, l'autorité de contrôle publie les horizons suivants.
+
+| Régime | Premier déficit global | Épuisement des réserves | Engagements non couverts (Md DH) |
+|---|---|---|---|
+| CMR, pensions civiles | 2015 | 2031 | 158 |
+| RCAR, régime général | 2022 | 2051 | 51 |
+| CNSS, branche long terme | 2024 | 2037 | 482 |
+
+: Horizons des régimes de base selon l'ACAPS, 2023 {#tbl-retraites-horizons .striped}
+
+Source : ACAPS, rapport sur la prévoyance sociale 2023, tableau 25, p. 30 du PDF [@acaps-ps-2023]. Les hypothèses de ces projections ne sont pas reprises ici.
+
+Les réserves des régimes de base atteignaient 262,2 milliards de dirhams fin 2023 [@acaps-ps-2023, p. 11 du PDF]. L'autorité note que la branche long terme de la CNSS, excédentaire de 3,7 milliards de dirhams en 2023, reste sous-tarifée avec un taux de préfinancement de 64 %. L'abaissement de la durée minimale de cotisation de 3 240 à 1 320 jours « pourrait accélérer l'épuisement des réserves », même si les paramètres actuels offrent encore « une marge de manœuvre » [@acaps-ps-2023, p. 13 du PDF].
+
+En 2016, année de la réforme, la CMR a encaissé 23,84 milliards de dirhams de cotisations et versé 30,04 milliards de prestations. Elle comptait 961 985 affiliés cotisants, contre 976 693 en 2015, et 751 171 bénéficiaires [@cmr-ra-2016, p. 10 du PDF].

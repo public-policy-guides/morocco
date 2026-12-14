@@ -494,5 +494,187 @@
       ]
     },
     "title-short": "Rapport EEP, PLF 2026"
+  },
+  {
+    "id": "cdc-retraite-2013",
+    "type": "report",
+    "title": "Rapport sur le système de retraite au Maroc : diagnostic et propositions de réformes",
+    "URL": "https://www.courdescomptes.ma/wp-content/uploads/2023/01/retraite_fr_2013.pdf",
+    "note": "Juillet 2013, 151 p. ; observations de 2011-2012.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Cour des comptes",
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          7
+        ]
+      ]
+    },
+    "title-short": "Cour des comptes, retraites 2013"
+  },
+  {
+    "id": "cmr-ra-2016",
+    "type": "report",
+    "title": "Rapport d'activité 2016",
+    "URL": "https://web.archive.org/web/20220805120312id_/https://www.cmr.gov.ma/wps/wcm/connect/86f964af-5cfb-4f91-9142-05aac28a0f37/Rapport+FR+Page+word.pdf?MOD=AJPERES&CACHEID=86f964af-5cfb-4f91-9142-05aac28a0f37",
+    "note": "Copie de l'Internet Archive (cmr.gov.ma injoignable le 13 décembre 2026).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Caisse marocaine des retraites (CMR)",
+    "title-short": "CMR, rapport 2016"
+  },
+  {
+    "id": "cimr-ra-2024",
+    "type": "report",
+    "title": "Rapport annuel d'activité 2024",
+    "URL": "https://www.cimr.ma/download/rapport-annuel-2024/",
+    "note": "94 p.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Caisse interprofessionnelle marocaine de retraite (CIMR)",
+    "title-short": "CIMR, rapport 2024"
+  },
+  {
+    "id": "bo-6496-2016",
+    "type": "legislation",
+    "title": "Lois n° 71-14 (régime des pensions civiles), 72-14 (limite d'âge), 96-15 (RCAR) et 95-15 (pensions militaires), dahirs n° 1-16-109 à 1-16-112 des 19 et 20 août 2016",
+    "container-title": "Bulletin officiel",
+    "number": "6496",
+    "URL": "https://web.archive.org/web/20170110134727id_/http://www.sgg.gov.ma:80/BO/FR/2016/BO_6496_Fr.pdf?ver=2016-09-19-100546-820",
+    "note": "Édition de traduction officielle du 1er septembre 2016, p. 1380-1384 ; texte arabe au BO n° 6495 bis du 30 août 2016.",
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          9,
+          1
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "title-short": "BO 6496 (2016)"
+  },
+  {
+    "id": "bo-7383-2025",
+    "type": "legislation",
+    "title": "Loi n° 02-24 modifiant et complétant le dahir portant loi n° 1-72-184 du 27 juillet 1972 (régime de sécurité sociale), promulguée par le dahir n° 1-25-02 du 20 février 2025",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7383",
+    "URL": "https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7383_Ar.pdf",
+    "note": "Article 53 nouveau : 1 320 jours d'assurance au moins.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "title-short": "BO 7383 (2025)"
+  },
+  {
+    "id": "bo-7399-2025",
+    "type": "legislation",
+    "title": "Décret n° 2-25-265 du 24 avril 2025 relatif aux pensions d’invalidité et de vieillesse servies par la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7399",
+    "URL": "https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7399_Ar.pdf",
+    "note": "P. 2389-2390 (p. 3-4 du PDF).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "title-short": "BO 7399 (2025)"
+  },
+  {
+    "id": "ms-cns-2022",
+    "type": "report",
+    "title": "Comptes nationaux de la santé 2022",
+    "URL": "https://www.sante.gov.ma/Publications/Etudes_enquete/Documents/2025/Comptes%20Nationaux%20de%20la%20Sant%C3%A9%20-2022.pdf",
+    "note": "Publié en 2025 ; lu dans la copie de l'Internet Archive du 2 décembre 2026 (sante.gov.ma injoignable le 13 décembre 2026).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Ministère de la Santé et de la Protection sociale",
+    "title-short": "CNS 2022"
+  },
+  {
+    "id": "hcp-ennvm-2022-rapport",
+    "type": "report",
+    "title": "Enquête nationale sur le niveau de vie des ménages 2022/2023 : rapport des résultats",
+    "URL": "https://www.hcp.ma/downloads/Niveau-de-vie-et-pauvrete-Enquete-nationale-sur-les-niveaux-de-vie-des-menages_t22411.html",
+    "note": "64 p.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP)",
+    "title-short": "HCP, ENNVM 2022/2023"
+  },
+  {
+    "id": "hcp-ennvm-2022-tabulations",
+    "type": "dataset",
+    "title": "Enquête nationale sur le niveau de vie des ménages 2022/2023 : tabulations du rapport",
+    "URL": "https://www.hcp.ma/downloads/Niveau-de-vie-et-pauvrete-Enquete-nationale-sur-les-niveaux-de-vie-des-menages_t22411.html",
+    "note": "Tableur ; feuille « Partie3-Structure de la DAMP », tableaux SD 01 et SD 12.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP)",
+    "title-short": "HCP, ENNVM, tabulations"
   }
 ]

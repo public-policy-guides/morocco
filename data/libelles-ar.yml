@@ -1,0 +1,72 @@
+# Libellés des tableaux et figures des pages arabes (scripts/tableaux_ma.traduire) : français → arabe.
+# Formes imprimées par le HCP (vérifiées le 2026-12-13) : Annuaire statistique du Maroc 2024, bilingue
+# (https://www.hcp.ma/file/247383/, tableaux 22-2, 22-3, 22-12 ; « ASM ») ; note arabe des comptes des
+# secteurs institutionnels 2023 (https://www.hcp.ma/attachment/2675851/) ; note arabe 2025
+# (https://www.hcp.ma/attachment/2936980/). Voir docs/notes/vocabulaire-ar.md.
+# Un libellé absent de la table reste en français sur la page arabe.
+
+# En-têtes
+Année: السنة
+Opération: العملية
+Édition: الطبعة
+Total: المجموع
+
+# Ressources et emplois de biens et services (ASM 22-2, 22-3)
+Produit intérieur brut: الناتج الداخلي الإجمالي
+PIB: الناتج الداخلي الإجمالي
+Importations: الواردات من السلع والخدمات
+Exportations: الصادرات من السلع والخدمات
+Exportations de biens et services: الصادرات من السلع والخدمات
+Dépenses de consommation finale des ménages: نفقات الاستهلاك النهائي للأسر
+Dépenses de consommation finale des Administrations publiques: نفقات الاستهلاك النهائي للإدارات العمومية
+Dépenses de consommation finale des ISBL: نفقات الاستهلاك النهائي للمؤسسات غير الهادفة للربح في خدمة الأسر
+Consommation finale: نفقات الاستهلاك النهائي
+Formation brute de capital fixe: إجمالي تكوين رأس المال الثابت
+FBCF: إجمالي تكوين رأس المال الثابت
+Variation de stocks: التغير في المخزونات
+Variation des stocks: التغير في المخزونات
+Acquisitions moins cessions d’objets de valeur: صافي المقتنيات من النفائس
+Objets de valeur: صافي المقتنيات من النفائس
+
+# Éditions du HCP (tableaux_ma.COURTS_S14) : « الحسابات الوطنية للقطاعات المؤسساتية » abrégé
+Tableur (2014-2020): الجدول (2014-2020)
+Secteurs 2022: القطاعات المؤسساتية 2022
+Secteurs 2023: القطاعات المؤسساتية 2023
+Secteurs 2024: القطاعات المؤسساتية 2024
+Secteurs 2025: القطاعات المؤسساتية 2025
+Provisoires 2024: الحسابات المؤقتة 2024
+
+# Compensation (site/ar/compensation). Formes du « تقرير حول المقاصة », PLF 2027, version arabe
+# (https://web.archive.org/web/20261024011749id_/https://www.finances.gov.ma/Publication/db/2027/Rapport-Compensation_Ar.pdf,
+# vérifié le 2026-12-13) ; D.31 : ASM 2024 (« الإعانات المتعلقة بالمنتجات »). D.3 et D.39 : formes
+# proposées, non lues chez le HCP (à vérifier, docs/notes/vocabulaire-ar.md). SCRT : aucune édition
+# arabe trouvée ; « وضعية تحملات وموارد الخزينة » relevée dans la presse (annonce).
+Produit: المادة
+Gaz butane: غاز البوتان
+Sucre (consommation): السكر المكرر (الاستهلاك)
+Sucre brut (importation): السكر الخام (الاستيراد)
+Blé tendre et farine nationale: القمح اللين والدقيق الوطني للقمح اللين
+SCRT décembre 2020: وضعية الخزينة، دجنبر 2020
+SCRT décembre 2021: وضعية الخزينة، دجنبر 2021
+SCRT décembre 2022: وضعية الخزينة، دجنبر 2022
+SCRT décembre 2023: وضعية الخزينة، دجنبر 2023
+SCRT décembre 2024: وضعية الخزينة، دجنبر 2024
+Subventions (en moins): الإعانات (بالسالب)
+Subventions sur les produits: الإعانات المتعلقة بالمنتجات
+Autres subventions sur la production: إعانات أخرى على الإنتاج
+
+# Caisses (site/ar/caisses). ACAPS, rapport annuel 2023, version arabe, p. PDF 58 (imprimée 70),
+# lue sur l'image (https://www.acaps.ma/sites/default/files/2024-12/acaps_ra2023_ar-compressed_0.pdf) ;
+# fiches signalétiques CMR et CNSS du rapport EEP, PLF 2026, version arabe, p. PDF 166-167
+# (sources-mena corpus/maroc/mef-rapport-eep-plf2026-ar.pdf). Vérifiés le 2026-12-13.
+Régime: النظام
+CNSS: الصندوق الوطني للضمان الاجتماعي
+CMR-RPC: الصندوق المغربي للتقاعد – نظام المعاشات المدنية
+RCAR-RG: النظام الجماعي لمنح رواتب التقاعد – النظام العام
+Régimes internes: الأنظمة الداخلية
+CMR: الصندوق المغربي للتقاعد
+CNSS, régime général: الصندوق الوطني للضمان الاجتماعي، النظام العام
+CNSS, AMO: الصندوق الوطني للضمان الاجتماعي، التأمين الإجباري الأساسي عن المرض
+Cotisations et contributions: الاشتراكات والمساهمات
+Pensions et prestations: المعاشات والخدمات
+Solde technique: الناتج التقني

@@ -1,5 +1,65 @@
 # Présentation {#sec-sante-presentation}
 
-L'assurance maladie et la dépense de santé : régimes, couverture et financement.
+La santé : financement des soins, assurance maladie obligatoire et dépenses.
 
-<!-- TODO (documentaliste) : périmètre du volume « La santé » pour Maroc ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->
+Ce volume est une ébauche. Il présente la dépense de santé de 2022 et ses financeurs d'après les comptes nationaux de la santé, puis la population couverte par une assurance maladie et les dépenses des organismes, avant la généralisation de l'assurance maladie obligatoire (AMO).
+
+<!-- TODO : comptes de la santé après 2022 (non publiés au 13 décembre 2026) ; rapports annuels globaux de l'AMO (ANAM) ; textes de l'AMO au Bulletin officiel (loi 65-00, loi 98-15, loi-cadre 09-21, loi 27-22) non lus ; cotisations et prestations AMO par régime (ACAPS 2023, p. 16-17 et tableaux 31 et 33). -->
+
+## La dépense de santé en 2022 {#sec-sante-depense}
+
+La dépense totale de santé atteint 81,7 milliards de dirhams en 2022, contre 60,9 milliards en 2018 : 6,1 % du produit intérieur brut, contre 5,5 % en 2018, et 2 227 dirhams par habitant, contre 1 730 dirhams [@ms-cns-2022, p. 46-48 du PDF]. La dépense courante, hors investissement, en représente 76,6 milliards [@ms-cns-2022, p. 47 du PDF].
+
+Le tableau ci-dessous répartit la dépense totale entre les financeurs. Il distingue ce que chacun verse à l'assurance maladie, sous forme de cotisations, et ce qu'il paie directement aux prestataires de soins.
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+SRC = ("Ministère de la Santé et de la Protection sociale, comptes nationaux de la santé 2022, "
+       "tableau 2.2, p. 51 du PDF [@ms-cns-2022]. CT : collectivités territoriales ; "
+       "EEP : établissements et entreprises publics.")
+tm.riche(tm.cns("2.2"), "ma.ms_cns_2022", slug="sante-financeurs", decimales=1,
+         caption="Dépense totale de santé par financeur, 2022 (millions de dirhams)", sources_md=SRC)
+```
+
+Les ménages paient directement 31,0 milliards de dirhams, soit 38,0 % de la dépense totale, et versent 12,2 milliards de cotisations : avec 43,2 milliards, ils restent le premier financeur de la santé [@ms-cns-2022, p. 51 du PDF]. La part des paiements directs était de 45,6 % en 2018. Le ministère la rapproche de la norme de moins de 25 % que préconise l'Organisation mondiale de la santé [@ms-cns-2022, p. 50 du PDF].
+
+::: {.callout-warning}
+## Deux dénominateurs
+
+Les paiements directs des ménages font 38,0 % de la dépense totale de santé (tableau 2.2) mais 40,5 % de la dépense courante (tableau 2.3), qui exclut l'investissement [@ms-cns-2022, p. 51 et 54 du PDF]. Les deux parts ne se comparent pas entre elles.
+:::
+
+## L'assurance maladie en 2022 {#sec-sante-amo}
+
+Fin 2022, 31,3 millions de personnes bénéficiaient d'une couverture maladie, soit 85,35 % de la population, contre 64 % en 2018 [@ms-cns-2022, p. 71 du PDF]. Le régime AMO-Solidaire (AMO Tadamon), issu de la transformation, en décembre 2022, du régime d'assistance médicale (RAMED) en régime d'assurance [@ms-cns-2022, p. 50 du PDF], en couvre 9,7 millions.
+
+```{python}
+#| output: asis
+SRC41 = ("Comptes nationaux de la santé 2022, tableau 4.1, p. 71 du PDF [@ms-cns-2022]. "
+         "Valeurs contrôlées sur l'image du tableau.")
+tm.riche(tm.cns("4.1"), "ma.ms_cns_2022", slug="sante-beneficiaires", decimales=2,
+         caption="Bénéficiaires de l'assurance maladie par organisme, 2022", sources_md=SRC41)
+```
+
+::: {.callout-note}
+## Ce que le tableau ne dit pas
+
+Le total des ayants droit (17 520 508) dépasse d'une personne la somme de ses lignes ; l'écart est imprimé dans le document. La ligne « CNSS (droit fermé) » n'est pas définie dans le rapport. Le texte de la même page écrit que le régime solidaire « permet de couvrir 51,2 % de la population » : c'est la part de l'ensemble des bénéficiaires de la CNSS, régime solidaire compris (18,8 millions) ; le tableau donne 26,51 % pour le seul régime solidaire [@ms-cns-2022, p. 71 du PDF].
+:::
+
+Les organismes d'assurance maladie ont dépensé 24,1 milliards de dirhams en 2022, dont 21,1 milliards de prestations et 3,0 milliards de frais d'administration [@ms-cns-2022, p. 73 du PDF].
+
+```{python}
+#| output: asis
+SRC42 = ("Comptes nationaux de la santé 2022, tableau 4.2, p. 73 du PDF [@ms-cns-2022]. "
+         "Le tableau est publié en dirhams ; les trois premières colonnes sont ici en millions de dirhams, "
+         "la dernière en dirhams par bénéficiaire.")
+tm.riche(tm.cns("4.2"), "ma.ms_cns_2022", slug="sante-depenses-amo", decimales=1,
+         caption="Dépenses de l'assurance maladie par organisme, 2022 (millions de dirhams)", sources_md=SRC42)
+```
+
+## L'AMO en 2023 selon l'autorité de contrôle {#sec-sante-acaps}
+
+L'ACAPS suit l'AMO de base sur un autre champ que les comptes de la santé. Son rapport 2023 ne tient pas compte des régimes AMO Tadamon et AMO Achamil, faute de données, ni des effectifs de l'AMO des travailleurs non salariés [@acaps-ps-2023, p. 5 du PDF, notes 3 et 4]. En 2023, la population couverte sur ce champ atteint 16,4 millions de personnes, soit 44,3 % de la population [@acaps-ps-2023, p. 15 du PDF]. Les cotisations des régimes atteignent 20,7 milliards de dirhams, contre 18,7 milliards en 2022, et les prestations 16,2 milliards, contre 13,8 milliards [@acaps-ps-2023, p. 16 du PDF]. Ces chiffres ne s'enchaînent pas avec ceux des comptes de la santé.

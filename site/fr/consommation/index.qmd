@@ -2,4 +2,61 @@
 
 Les enquêtes sur la consommation et les niveaux de vie des ménages, la pauvreté et les inégalités.
 
-<!-- TODO (documentaliste) : périmètre du volume « La consommation et le niveau de vie » pour Maroc ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->
+Ce volume est une ébauche. Il présente la dernière enquête du Haut-Commissariat au Plan (HCP) sur le niveau de vie des ménages, menée en 2022 et 2023 (ENNVM) : le niveau et la structure de la dépense par milieu et par quintile, les inégalités, puis, nouveauté de cette édition, les revenus des ménages. La structure de la dépense par quintile peut servir de base au calcul de l'incidence des impôts indirects et des subventions à la consommation.
+
+<!-- TODO : évolution 2014-2022 (tableaux EV 1 à 5) et parts des quintiles et des déciles 2001-2022 (Inég 1-2) à extraire ; pauvreté (rapport, non lu) ; microdonnées non diffusées (seules ENNVM 2007 et ENCDM 2014 sont en accès ouvert). -->
+
+## La dépense par personne {#sec-consommation-depense}
+
+En 2022, la dépense annuelle moyenne par personne (DAMP) atteint 20 658 dirhams : 24 898 dirhams en milieu urbain et 13 010 dirhams en milieu rural [@hcp-ennvm-2022-tabulations, tableau SD 01]. Elle va de 6 943 dirhams pour le cinquième de la population le moins aisé à 49 634 dirhams pour le cinquième le plus aisé [@hcp-ennvm-2022-tabulations, tableau SD 12]. La masse des dépenses du quintile le plus aisé est 7,1 fois celle du quintile le moins aisé, contre 6,2 fois en 2019 et 7 fois en 2014 [@hcp-ennvm-2022-rapport, p. 20 du PDF].
+
+Le tableau ci-dessous donne la structure de la dépense par grand groupe de biens et de services : les coefficients budgétaires, en pourcentage de la dépense totale.
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+SRC = ("HCP, ENNVM 2022/2023, tabulations, feuille « Partie3-Structure de la DAMP », tableau SD 01 "
+       "[@hcp-ennvm-2022-tabulations]. Libellés des groupes abrégés.")
+tm.riche(tm.ennvm("SD 01", "CB"), "ma.hcp_ennvm_structure", slug="consommation-structure-milieu",
+         decimales=1, caption="Coefficients budgétaires par groupe de dépense et milieu de résidence, 2022 (%)",
+         sources_md=SRC)
+```
+
+L'alimentation pèse 33,4 % de la dépense, 45,0 % en milieu rural. Le logement, l'eau, l'électricité et les combustibles en pèsent 25,4 % [@hcp-ennvm-2022-tabulations, tableau SD 01].
+
+## La structure de la dépense par quintile {#sec-consommation-quintiles}
+
+Les quintiles partagent la population en cinq groupes de même effectif, rangés par dépense par personne croissante : C1 regroupe le cinquième le moins aisé, C5 le cinquième le plus aisé.
+
+```{python}
+#| output: asis
+SRC12 = ("HCP, ENNVM 2022/2023, tabulations, tableau SD 12, partie « National » "
+         "[@hcp-ennvm-2022-tabulations]. Libellés des groupes abrégés.")
+tm.riche(tm.ennvm("SD 12", "CB", "National"), "ma.hcp_ennvm_structure", slug="consommation-structure-quintiles",
+         decimales=1, caption="Coefficients budgétaires par groupe de dépense et quintile de dépense, 2022 (%)",
+         sources_md=SRC12)
+```
+
+```{python}
+#| output: asis
+tm.riche(tm.ennvm("SD 12", "DAMP", "National"), "ma.hcp_ennvm_structure", slug="consommation-damp-quintiles",
+         decimales=0, caption="Dépense annuelle moyenne par personne par groupe de dépense et quintile, 2022 (dirhams courants)",
+         sources_md=SRC12)
+```
+
+La part de l'alimentation baisse de 46,0 % dans le premier quintile à 26,7 % dans le dernier ; celle du transport monte de 3,1 % à 8,9 % [@hcp-ennvm-2022-tabulations, tableau SD 12].
+
+::: {.callout-note}
+## Le groupe 14 n'est pas l'impôt payé
+
+Le groupe 14, « paiements fiscaux, transferts et remboursement des prêts (non liés à l'exercice d'activité professionnelle) », mêle des impôts, des transferts et des remboursements d'emprunts. Les tableaux publiés ne donnent pas les impôts ni les cotisations payés par quintile.
+:::
+
+## Les inégalités {#sec-consommation-inegalites}
+
+L'indice de Gini des dépenses, qui avait baissé de 39,5 % en 2014 à 38,5 % en 2019, remonte à 40,5 % en 2022. Il atteint 40,0 % en milieu urbain et 31,1 % en milieu rural. La moitié la plus aisée de la population effectue 76,1 % de la masse des dépenses [@hcp-ennvm-2022-rapport, p. 20 du PDF].
+
+## Les revenus des ménages {#sec-consommation-revenus}
+
+L'édition 2022 mesure aussi les revenus. Le revenu annuel moyen d'un ménage est de 89 170 dirhams : 103 520 dirhams en milieu urbain et 56 047 dirhams en milieu rural [@hcp-ennvm-2022-rapport, p. 34 du PDF]. Les salaires en forment 35,1 %, les transferts 21,3 %, le revenu de l'emploi indépendant non agricole 18,7 %, les activités de location 18,4 % et l'emploi indépendant agricole 6,1 %. Les transferts proviennent pour 57,2 % d'institutions publiques, pour 30,2 % d'autres ménages et pour 13 % d'institutions privées [@hcp-ennvm-2022-rapport, p. 37 du PDF].

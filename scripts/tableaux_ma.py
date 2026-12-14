@@ -19,6 +19,46 @@ RACINE = Path(__file__).resolve().parent.parent
 SERIES = RACINE / "data" / "series"
 _CATALOGUE: list[str] = []
 
+# Langue de la page : dossier `site/<langue>/<volume>/` d'où Quarto exécute le code.
+LIBELLES = RACINE / "data" / "libelles-ar.yml"
+POLICE_AR = RACINE / "scripts" / "fonts" / "NotoNaskhArabic-Regular.ttf"  # licence OFL, comme le précis tunisien
+
+
+def langue() -> str:
+    parts = Path.cwd().parts
+    for i in range(len(parts) - 2, -1, -1):
+        if parts[i] == "site" and parts[i + 1] in ("fr", "ar"):
+            return parts[i + 1]
+    return "fr"
+
+
+fr.set_lang_resolver(langue)
+if POLICE_AR.exists():
+    fr.set_font_ar(POLICE_AR)
+
+
+def _libelles_ar() -> dict[str, str]:
+    import yaml
+    return yaml.safe_load(LIBELLES.read_text(encoding="utf-8")) or {}
+
+
+def traduire(s: str) -> str:
+    """Libellé de tableau ou de figure dans la langue de la page : table `data/libelles-ar.yml`
+    (français → arabe) ; un libellé absent de la table reste en français. Les marques « * »
+    des années sont gardées."""
+    if langue() != "ar" or not isinstance(s, str):
+        return s
+    base = s.rstrip("*")
+    return _libelles_ar().get(base, base) + s[len(base):]
+
+
+def _traduire_df(df: pd.DataFrame) -> pd.DataFrame:
+    if langue() != "ar":
+        return df
+    df = df.rename(columns={c: traduire(c) for c in df.columns})
+    obj = df.select_dtypes(exclude="number").columns
+    return df.assign(**{c: df[c].map(traduire) for c in obj})
+
 
 def lire(nom: str) -> pd.DataFrame:
     return pd.read_csv(SERIES / nom)
@@ -31,13 +71,26 @@ def riche(df: pd.DataFrame, serie: str | tuple[str, ...], *, slug: str, caption:
     `tbl-<slug>` sans figure, `fig-<slug>` avec."""
     if not _CATALOGUE:
         _CATALOGUE.extend(fr.charger_catalogue(RACINE / "catalog.yml"))
+        _variantes_langue()
     nums = df.select_dtypes("number").columns
     df = df.assign(**{c: df[c].round(decimales) for c in nums})
     if decimales == 0:
         df = df.assign(**{c: df[c].astype("Int64") for c in nums})
+    df = _traduire_df(df)
     return Markdown(quarto.figure_tabs(
         fig, df, slug=slug, caption=caption, series_ids=(serie,) if isinstance(serie, str) else tuple(serie), generated="{{< meta date >}}",
         sources_md=sources_md, note_lecture=note_lecture))
+
+
+def _variantes_langue() -> None:
+    """Champs `titre_ar`, `unite_ar`, `perimetre_ar` du catalogue (ignorés par `socle.serie`),
+    ajoutés à la provenance déclarée : l'onglet Sources les lit dans la langue de la page."""
+    import yaml
+    for s in yaml.safe_load((RACINE / "catalog.yml").read_text(encoding="utf-8")):
+        extra = {k: v for k, v in s.items() if k.endswith("_ar")}
+        if extra:
+            for sid in dict.fromkeys((s["id"], s["id"].replace(".", "-").replace("_", "-"))):
+                fr.register_provenance(sid, **{**fr.meta(sid), **extra})
 
 
 def figure(df: pd.DataFrame, *, ylabel: str, lignes: list[str] | None = None,
@@ -50,8 +103,11 @@ def figure(df: pd.DataFrame, *, ylabel: str, lignes: list[str] | None = None,
         t = t.T
     t.index = [int(str(a).rstrip("*")) for a in t.index]
     cols = lignes or list(t.columns)
-    return quarto.figure_series(list(t.index), {c.strip(): list(t[c]) for c in cols},
-                                xlabel="Année", ylabel=ylabel)
+    if POLICE_AR.exists():
+        fr.apply_lang_font()
+    return quarto.figure_series(list(t.index),
+                                {fr.fig_text(traduire(c.strip())): list(t[c]) for c in cols},
+                                xlabel=fr.fig_text(traduire("Année")), ylabel=fr.fig_text(ylabel))
 
 
 def hcp(nom: str, codes: list[tuple[str, str, str]] | None = None, compte: str | None = None,
@@ -136,6 +192,25 @@ SOURCES_S1 = ("HCP, comptes des secteurs institutionnels 2022 [@hcp-secteurs-202
               "de l'économie totale.")
 
 
+EMPLOIS_LIBELLES = {"P.3": "Consommation finale", "P.51": "FBCF", "P.52": "Variation des stocks",
+                    "P.53": "Objets de valeur", "P.6": "Exportations", "P.7": "Importations",
+                    "B.1": "PIB"}
+
+
+def emplois_editions() -> pd.DataFrame:
+    """Emplois du PIB (S.1, reste du monde) et PIB (B.1 de S.1), une ligne par édition « secteurs »
+    du HCP et par année : valeurs lues, éditions jamais raccordées."""
+    e = lire("hcp-emplois-pib-pdf.csv")[["edition", "annee", "code", "valeur_mdh"]]
+    p = lire("hcp-s1-production-exploitation-pdf.csv")
+    p = p[(p.code == "B.1") & p.compte.str.contains("production")][["edition", "annee", "code", "valeur_mdh"]]
+    t = pd.concat([e, p]).pivot_table(index=["edition", "annee"], columns="code",
+                                      values="valeur_mdh", aggfunc="first")
+    t = t[list(EMPLOIS_LIBELLES)].rename(columns=EMPLOIS_LIBELLES).reset_index()
+    t["edition"] = t.edition.map(COURTS_S14)
+    t["annee"] = [f"{a}{'*' if a == 2024 else '**' if a == 2025 else ''}" for a in t.annee]
+    return t.rename(columns={"edition": "Édition", "annee": "Année"})
+
+
 def acaps(tableau: str) -> pd.DataFrame:
     d = lire("acaps-regimes-base.csv")
     d = d[d.tableau == tableau]
@@ -194,3 +269,56 @@ def eep_caisses(regime: str) -> pd.DataFrame:
         c = pd.read_csv(CACHE / f"ma-eep-{regime}-{p}.csv")
         lignes[lib[0].upper() + lib[1:]] = dict(zip(c.periode.astype(str), c.valeur))
     return pd.DataFrame(lignes).T.reset_index(names=REGIMES_EEP[regime])
+
+
+def cns(tableau: str) -> pd.DataFrame:
+    """Comptes nationaux de la santé 2022, tableau 2.2, 4.1 ou 4.2, tel qu'imprimé."""
+    d = pd.read_csv(SERIES / "ms-cns-2022.csv", dtype={"tableau": str, "groupe": str},
+                    keep_default_na=False)
+    d = d[d.tableau == tableau]
+    if tableau == "2.2":
+        m = d[d.colonne == "montant"].reset_index(drop=True)
+        t = pd.DataFrame({"groupe": m.groupe.replace("", "Ensemble"), "poste": m.poste,
+                          "montant": m.valeur, "part": d[d.colonne == "part"].valeur.to_numpy()})
+        return t.rename(columns={"groupe": "Mode de financement", "poste": "Financeur",
+                                 "montant": "Millions de dirhams", "part": "Part (%)"})
+    noms = {"adherents": "Adhérents", "ayants_droit": "Ayants droit", "beneficiaires": "Bénéficiaires",
+            "beneficiaires_par_adherent": "Bénéficiaires par adhérent",
+            "part_population": "Part de la population (%)",
+            "prestations": "Prestations", "administration": "Administration", "total": "Total",
+            "prestations_par_beneficiaire": "Prestations par bénéficiaire"}
+    t = d.pivot_table(index="poste", columns="colonne", values="valeur", sort=False)
+    t = t[[c for c in noms if c in t.columns]]
+    if tableau == "4.2":   # dirhams → millions de dirhams, sauf la colonne par bénéficiaire
+        for c in ("prestations", "administration", "total"):
+            t[c] = t[c] / 1e6
+    for c in ("adherents", "ayants_droit", "beneficiaires", "prestations_par_beneficiaire"):
+        if c in t.columns:
+            t[c] = t[c].round().astype("Int64")
+    return t.rename(columns=noms).reset_index(names="Organisme")
+
+
+ENNVM_GROUPES_COURTS = {
+    "4": "4-Logement, eau, électricité, gaz et combustibles",
+    "5": "5-Ameublement et équipement ménager",
+    "13": "13-Soins personnels, protection sociale, divers",
+    "14": "14-Paiements fiscaux, transferts, remboursements de prêts",
+}
+
+
+def _groupe_court(g: str) -> str:
+    if g.startswith("Dépense annuelle"):
+        return "Dépense annuelle par personne"
+    return ENNVM_GROUPES_COURTS.get(g.split("-")[0], g.replace(" (S)", ""))
+
+
+def ennvm(tableau: str, mesure: str, milieu: str = "Ensemble") -> pd.DataFrame:
+    """ENNVM 2022/2023 : DAMP (DH) ou coefficients budgétaires (%) par groupe ; SD 01 par milieu,
+    SD 12 par quintile de dépense du `milieu` (National, Urbain, Rural)."""
+    d = lire("hcp-ennvm-2022-structure.csv")
+    d = d[(d.tableau == tableau) & (d.mesure == mesure) & (d.milieu == milieu)]
+    t = d.pivot_table(index="groupe", columns="categorie", values="valeur", sort=False)
+    t = t[list(dict.fromkeys(d.categorie))]
+    t.index = [_groupe_court(g) for g in t.index]
+    t.columns.name = None
+    return t.reset_index(names="Groupe de dépense")
