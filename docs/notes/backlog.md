@@ -159,12 +159,25 @@
       liquidé 24,216 / 24,821 MMDH (2024 / 2025, = forfait + enfance + naissance ; rentrée à part), bénéficiaires,
       dus MEF 24,891 / 25,521 / 18,175 (janv.-août 2026) ; réf. cdc-rapport-2025-2026. Le report « dépense de
       2024 » est levé.
-- [ ] Loi 41.26 (aide exceptionnelle temporaire aux ménages sortis de l'ASD par un emploi déclaré) et décret
-      2.26.434 (conseil du 22/7/2026) : BO recherchés par sources-mena ; à verser (étape ASD) quand signalés.
+- [x] 2026-12-14 (relais 8) : loi 41.26 (dahir 1.26.23 du 25/6/2026, BO ar 7523 du 6/7/2026, p. 4200-4201) et
+      décret 2.26.434 (23/7/2026, BO ar 7530 du 30/7/2026, p. 4852), message wt_x4p5fuhhknls, relus par
+      pdftotext : art. 16 bis / 16 ter de la loi 58-23 (prime exceptionnelle), durée 12 mois ; étape loi-41-26
+      du dispositif ASD (date d'effet 30/7/2026 déduite de l'art. 3) + paramètre duree-prime-exceptionnelle ;
+      § ASD fr + ar ; réf. bo-7523-2026, bo-7530-2026. Report : montant de la prime = aides perdues, pas de
+      chiffre de bénéficiaires ni de coût.
+- [x] 2026-12-14 (relais 8) : Cour des comptes 2025-2026 (message wt_om8tpwvm5e7j), relu par pdftotext :
+      AMO 2024-2025 (BO p. 9165, 9166, 9168) → santé § sec-sante-cdc fr + ar ; CMR pensions civiles déficit
+      technique 9,8 / 7,2 / 5,4 MMDH (2023-2025), réserves épuisées vers 2030 (BO p. 9301) → retraites
+      § projections fr + ar.
+- [ ] Cour des comptes 2025-2026, fiscalité (PDF p. 124-126, BO p. 9190-9192, non relu) : charges de famille IR
+      500 puis 600 DH/personne (plafond 3 600) en LF 2026 ; PLF 2027 frais professionnels 45 % plafonnés à
+      35 000 DH. À verser avec le chapitre du barème IR (fiscalité n'a pas encore de § IR) ; relire alors la LF
+      2026 au BO plutôt que la Cour.
 - [ ] PLF 2027 (projet NON voté, corpus/maroc/mef-corps-plf2027-fr.pdf) : barème IR art. 73-I cible au
       1/1/2031 (0 ≤ 60 000 DH, 10 % ≤ 150 000, 20 % ≤ 500 000, 30 % au-delà ; PDF p. 9, vigueur p. 25 § 6) et
       transitoire art. 247-XXXXVII 2027-2030 (p. 14-15). À verser dans fiscalité seulement après publication
       de la loi de finances 2027 au BO (attendue fin décembre 2026) ; relire alors le texte voté.
+      Revu le 2026-12-14 (relais 9) : registre sources-mena toujours au stade du projet → rien versé.
 - [x] 2026-12-14 : glossaire des volumes cadre, caisses, compensation, fiscalité (agent terminologue, vérifié) :
       +12 entrées (30 au total) : pib, revenu-disponible-brut, acaps, cnss, cmr, solde-technique,
       charge-compensation, subvention-produits, tva, ir (valide) ; scrt, recettes-fiscales (provisoire : termes

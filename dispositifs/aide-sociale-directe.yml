@@ -157,6 +157,39 @@ etapes:
         jo: BO (édition générale, en arabe) n° 7468 du 25 décembre 2025
         lecture: couche texte (art. 1 à 16) ; art. 12-13 relus sur l'image le 2026-12-14
 
+  - id: loi-41-26
+    periode: depuis juillet 2026 (publication du décret 2.26.434 le 30 juillet 2026)
+    date_effet: "2026-07-30"  # déduit : la loi entre en vigueur à la publication de son texte d'application (art. 3)
+    portee: etape
+    rupture_de: loi-58-23
+    statut: verifie
+    population: >
+      familles bénéficiaires de l'aide sociale directe qui en perdent le droit parce qu'un conjoint
+      ou le chef de famille est déclaré au régime de sécurité sociale du secteur privé
+    nature: >
+      La loi 41.26 ajoute à la loi 58-23 une prime exceptionnelle (art. 16 bis), servie une seule
+      fois, pour une durée fixée par voie réglementaire, d'un montant égal aux aides auxquelles la
+      famille pouvait prétendre. Si le conjoint ou le chef de famille perd son emploi, la famille
+      retrouve l'aide sans la condition des 12 mois sans déclaration à la sécurité sociale (art. 7,
+      point 2) ; elle ne peut reprendre la prime exceptionnelle que dans la limite de la durée fixée
+      (art. 16 ter). L'art. 17 confie la gestion de la prime à l'organisme créé pour l'aide. Le
+      décret 2.26.434 fixe la durée à 12 mois, continus ou non (art. 10 bis du décret 2-23-1067).
+    ce_que_cherche:
+      citation: >
+        تخول منحة استثنائية لكل أسرة كانت تستفيد من الإعانات الممنوحة في إطار نظام الدعم
+        الاجتماعي المباشر وفقدت الحق في هذه الاستفادة بسبب التصريح بأحد الزوجين أو برب الأسرة
+        بنظام الضمان الاجتماعي الجاري به العمل في القطاع الخاص
+      texte: loi 58-23, art. 16 bis (loi 41.26, art. 1)
+    textes:
+      - titre: Loi n° 41.26 modifiant et complétant la loi n° 58.23 relative au régime de l'aide sociale directe, promulguée par le dahir n° 1.26.23 du 25 juin 2026
+        article: art. 1 à 3, p. 4200-4201
+        jo: BO (édition générale, en arabe) n° 7523 du 6 juillet 2026
+        lecture: couche texte, p. 22-23 du PDF (relue le 2026-12-14) ; image relue par sources-mena
+      - titre: Décret n° 2.26.434 du 23 juillet 2026 complétant le décret n° 2.23.1067
+        article: art. 1 (art. 10 bis du décret 2.23.1067), p. 4852
+        jo: BO (édition générale, en arabe) n° 7530 du 30 juillet 2026
+        lecture: couche texte, p. 6 du PDF (relue le 2026-12-14) ; image relue par sources-mena
+
   - id: decret-2-26-838
     periode: depuis décembre 2026 (publication du 7 décembre 2026)
     date_effet: "2026-12-07"  # date de publication : le décret ne fixe pas de date d'effet
@@ -172,6 +205,11 @@ etapes:
         lecture: couche texte, p. 4 du PDF (relue le 2026-12-14) ; image relue par sources-mena
 
 parametres:
+  - id: duree-prime-exceptionnelle
+    libelle: Durée de la prime exceptionnelle (mois, continus ou non)
+    unite: mois
+    valeurs:
+      "2026-07-30": 12
   - id: aide-speciale
     libelle: Aide spéciale aux enfants en institution
     unite: DH par mois

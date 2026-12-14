@@ -1216,5 +1216,59 @@
     },
     "note": "BO n° 7567 bis du 8 décembre 2026. Copie : corpus sources-mena, bo-7567-bis-ar-2026-cour-des-comptes-rapport-2025-2026.pdf.",
     "title-short": "Cour des comptes, rapport 2025-2026"
+  },
+  {
+    "id": "bo-7523-2026",
+    "type": "legislation",
+    "title": "Loi n° 41.26 modifiant et complétant la loi n° 58.23 relative au régime de l'aide sociale directe, promulguée par le dahir n° 1.26.23 du 25 juin 2026",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7523",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          6
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "note": "BO du 6 juillet 2026, p. 4200-4201. Copie : corpus sources-mena, bo-7523-ar-2026.pdf (PDF p. 22-23).",
+    "title-short": "BO 7523 (2026)"
+  },
+  {
+    "id": "bo-7530-2026",
+    "type": "legislation",
+    "title": "Décret n° 2.26.434 du 23 juillet 2026 complétant le décret n° 2.23.1067 du 1er décembre 2023 pris pour l'application de la loi n° 58.23 relative au régime de l'aide sociale directe",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7530",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          30
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "note": "BO du 30 juillet 2026, p. 4852. Copie : corpus sources-mena, bo-7530-ar-2026.pdf (PDF p. 6).",
+    "title-short": "BO 7530 (2026)"
   }
 ]
