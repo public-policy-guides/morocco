@@ -2,9 +2,9 @@
 
 Les régimes de retraite : conditions d'ouverture, calcul de la pension, réformes et projections.
 
-Ce volume est une ébauche. Il présente l'architecture des régimes, les paramètres du régime des pensions civiles après la réforme de 2016, ceux de la Caisse nationale de sécurité sociale (CNSS) après la loi de 2025, puis les projections publiées par la Cour des comptes en 2013 et par l'autorité de contrôle en 2023. Les cotisations et les prestations des régimes de base, année par année, sont dans le volume sur les caisses.
+Ce volume est une ébauche. Il présente l'architecture des régimes, les paramètres du régime des pensions civiles après la réforme de 2016, ceux de la Caisse nationale de sécurité sociale (CNSS) après la loi de 2025, puis les projections publiées par la Cour des comptes en 2013 et par l'autorité de contrôle en 2023. Les cotisations et les prestations des [régimes de base](#g-regimes-base), année par année, sont dans le volume sur les caisses.
 
-<!-- TODO : effectifs de cotisants et de bénéficiaires 2012-2023 (ACAPS, tableaux 1 à 4, p. 24-25 du PDF) à extraire en série ; paramètres du RCAR, de la CIMR et des régimes internes ; âge de départ et âges d'ouverture de la loi 02-24 (art. 12 à 14 non lus) ; hypothèses des horizons de l'ACAPS. -->
+<!-- TODO : paramètres du RCAR, de la CIMR et des régimes internes ; hypothèse d'un âge de 60 ans hors de l'art. 13 de la loi 02-24 (art. 53 du dahir de 1972 non lu en entier) ; hypothèses des horizons de l'ACAPS. -->
 
 ## L'architecture des régimes {#sec-retraites-architecture}
 
@@ -15,11 +15,73 @@ L'autorité de contrôle des assurances et de la prévoyance sociale (ACAPS) com
 - le régime de la sécurité sociale et le régime des pensions des travailleurs non salariés, gérés par la Caisse nationale de sécurité sociale (CNSS) ;
 - les régimes internes de Bank Al-Maghrib et de l'Office national de l'électricité et de l'eau potable (ONEE).
 
-S'y ajoutent trois régimes complémentaires facultatifs : celui de la Caisse interprofessionnelle marocaine de retraite (CIMR), le régime complémentaire du RCAR et le régime ATTAKMILI, géré par la CMR pour les affiliés des pensions civiles et militaires.
+S'y ajoutent trois [régimes complémentaires](#g-regimes-complementaires) facultatifs : celui de la Caisse interprofessionnelle marocaine de retraite (CIMR), le régime complémentaire du RCAR et le régime ATTAKMILI, géré par la CMR pour les affiliés des pensions civiles et militaires.
 
 En 2023, les régimes de base comptaient 4,8 millions de cotisants, dont 4,0 millions à la CNSS, 731,6 milliers au régime des pensions civiles de la CMR et 125,1 milliers au régime général du RCAR. Ils servaient une pension à 1,4 million de personnes, dont 68,6 % de retraités principaux. Ils couvraient 49,1 % de la population active occupée [@acaps-ps-2023, p. 9 du PDF]. La CIMR comptait 447 480 cotisants et 207 047 retraités en 2024 [@cimr-ra-2024].
 
-Le rapport démographique, c'est-à-dire le nombre de cotisants par retraité, différait beaucoup d'un régime à l'autre en 2023 : 7,5 à la CNSS, 2,1 au régime des pensions civiles, 1,3 au régime général du RCAR et 0,5 dans les régimes internes [@acaps-ps-2023, p. 9 du PDF].
+Le [rapport démographique](#g-rapport-demographique), c'est-à-dire le nombre de cotisants par retraité, différait beaucoup d'un régime à l'autre en 2023 : 7,5 à la CNSS, 2,1 au régime des pensions civiles, 1,3 au régime général du RCAR et 0,5 dans les régimes internes [@acaps-ps-2023, p. 9 du PDF].
+
+### Les effectifs de 2012 à 2023 {#sec-retraites-effectifs}
+
+Le cahier statistique du rapport de l'ACAPS donne les effectifs des régimes de base année par année depuis 2012 [@acaps-ps-2023, tableaux 1 à 4, p. 24-25 du PDF]. Les cotisants sont passés de 3,5 millions en 2012 à 4,8 millions en 2023. La hausse vient presque entièrement de la CNSS, de 2,7 à 4,0 millions, avec un recul en 2020 (3,3 millions contre 3,5 millions en 2019). Le régime des pensions civiles est resté entre 626 000 et 732 000 cotisants. Au régime général du RCAR, les cotisants passent de 187 175 en 2020 à 118 649 en 2021. Le recul est un transfert : la loi n° 01.21, publiée au Bulletin officiel le 26 juillet 2021, assujettit les cadres des académies régionales d'éducation et de formation (AREF) au régime des pensions civiles. La même année, les cotisants de ce régime passent de 626 066 à 706 950, soit +12,9 % [@acaps-ps-2021, p. 13 du PDF et note 6]. La série du RCAR-RG est donc rompue en 2021 par un changement de périmètre.
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+SRC = "ACAPS, rapport sur la prévoyance sociale 2023, cahier statistique, p. 24-25 du PDF [@acaps-ps-2023]."
+t = tm.acaps_effectifs(1)
+tm.riche(t, "ma.acaps_effectifs_retraite", slug="retraites-cotisants",
+         fig=tm.figure(t, ylabel="Cotisants", lignes=["CNSS", "CMR-RPC", "RCAR-RG"]),
+         caption="Actifs cotisants des régimes de base", sources_md="ACAPS, tableau 1, p. 24 du PDF [@acaps-ps-2023].")
+```
+
+Les bénéficiaires sont passés de 809 308 en 2012 à 1 420 757 en 2023 : 975 000 retraités principaux, 376 027 conjoints survivants et 69 730 orphelins en 2023. La ligne des orphelins de la CNSS répète la même valeur de 2016 à 2018 (4 669), puis une autre en 2019 et en 2020 (37 342) ; le saut de 2019 n'est expliqué ni dans le rapport de 2021 ni dans celui de 2023. Un rapport antérieur de l'ACAPS précise que, pour la CNSS, seuls les orphelins de père et de mère sont comptés [@acaps-dps-2017, p. 13 du PDF, note 9]. Un élargissement de cette définition en 2019 est probable, mais aucun texte publié ne le confirme. Pour 2016, le total imprimé des bénéficiaires (988 100) dépasse de 3 162 la somme des trois catégories.
+
+```{python}
+#| output: asis
+t = tm.acaps_effectifs(2, "retraites")
+tm.riche(t, "ma.acaps_effectifs_retraite", slug="retraites-retraites",
+         caption="Retraités principaux des régimes de base", sources_md="ACAPS, tableau 2, p. 24 du PDF [@acaps-ps-2023].")
+```
+
+Le rapport démographique de l'ensemble des régimes de base est tombé de 6,58 cotisants par retraité en 2012 à 4,95 en 2023. Celui des régimes internes est passé sous 1 en 2017. Le rapport imprimé est, à l'arrondi près, le quotient des cotisants du tableau 1 par les seuls retraités principaux du tableau 2. Par exemple, en 2023, les 3 966 055 cotisants de la CNSS pour ses 531 202 retraités donnent 7,47. Une seule valeur s'en écarte : le RCAR-RG en 2015, imprimé à 1,52 alors que le quotient vaut 1,60.
+
+```{python}
+#| output: asis
+t = tm.acaps_effectifs(4)
+tm.riche(t, "ma.acaps_effectifs_retraite", slug="retraites-rapport-demographique", decimales=2,
+         caption="Rapport démographique des régimes de base (cotisants par retraité)", sources_md="ACAPS, tableau 4, p. 25 du PDF [@acaps-ps-2023].")
+```
+
+La [couverture des actifs occupés](#g-taux-couverture) est montée de 35,7 % en 2012 à 49,12 % en 2023. Le taux rapporte les actifs occupés couverts aux actifs occupés. À l'arrondi près, les actifs couverts sont la somme des salariés du secteur public et des salariés du privé affiliés à la CNSS. Les non-salariés, 4,35 millions en 2023, et les salariés du privé non déclarés, que l'ACAPS range sous « évasion sociale », restent hors des régimes de base. En 2021, les quatre catégories imprimées somment à 10,68 millions, pour 10,77 millions d'actifs occupés au total.
+
+```{python}
+#| output: asis
+t = tm.acaps_effectifs(3)
+tm.riche(t, "ma.acaps_effectifs_retraite", slug="retraites-couverture", decimales=2,
+         caption="Couverture des actifs occupés par les régimes de base (millions de personnes ; taux en %)", sources_md="ACAPS, tableau 3, p. 25 du PDF [@acaps-ps-2023].")
+```
+
+### Les régimes complémentaires {#sec-retraites-complementaires}
+
+Le même cahier statistique suit deux des trois régimes complémentaires, la CIMR et le régime complémentaire du RCAR (RCAR-RC) ; ATTAKMILI n'y figure pas [@acaps-ps-2023, tableaux 5 et 6, p. 25 du PDF]. Les cotisants sont passés de 315 574 en 2012 à 460 233 en 2023, soit moins d'un dixième des cotisants des régimes de base. La CIMR en porte l'essentiel : 297 817 cotisants en 2012, 430 265 en 2023, en hausse chaque année, y compris en 2020. Le RCAR-RC est passé de 17 757 à 29 968 cotisants ; il en a perdu entre 2018 (23 653) et 2020 (21 123), puis en a compté 27 257 en 2021.
+
+```{python}
+#| output: asis
+t = tm.acaps_effectifs(5)
+tm.riche(t, "ma.acaps_effectifs_retraite", slug="retraites-complementaires-cotisants",
+         caption="Actifs cotisants des régimes complémentaires", sources_md="ACAPS, tableau 5, p. 25 du PDF [@acaps-ps-2023].")
+```
+
+Les bénéficiaires des deux régimes sont passés de 145 828 en 2012 à 215 326 en 2023 : 158 023 retraités principaux, 56 282 conjoints survivants et 1 021 orphelins en 2023. La CIMR comptait 147 898 retraités principaux en 2023, le RCAR-RC 10 125 ; ce dernier n'en avait que 1 334 en 2012, signe d'un régime encore jeune. Pour 2017, le total imprimé des bénéficiaires (176 106) est inférieur de 17 à la somme des trois catégories.
+
+```{python}
+#| output: asis
+t = tm.acaps_effectifs(6, "retraites")
+tm.riche(t, "ma.acaps_effectifs_retraite", slug="retraites-complementaires-retraites",
+         caption="Retraités principaux des régimes complémentaires", sources_md="ACAPS, tableau 6, p. 25 du PDF [@acaps-ps-2023].")
+```
 
 ## Le régime des pensions civiles depuis la réforme de 2016 {#sec-retraites-cmr}
 
@@ -40,7 +102,7 @@ Avant la réforme, la pension était liquidée sur le dernier salaire, avec une 
 
 Avant la limite d'âge, le droit à pension est acquis, dans les conditions de l'article 5 de la loi de 1971, après 24 années de service effectif pour les hommes et 18 années pour les femmes. La pension est alors calculée avec une annuité de 2 % pour les services accomplis avant 2017 et de 1,5 % après, sauf au-delà de 41 années de service, où l'annuité normale s'applique [@bo-6496-2016, loi 71-14, art. 1, art. 4 et 12, p. 1380].
 
-Les lois n° 95-15 et 96-15 portent à 1 500 DH par mois, à compter du 1^er^ janvier 2018, la pension minimale des pensions militaires et celle du RCAR. Pour le RCAR, la loi prévoit les mêmes paliers transitoires (1 200 DH puis 1 350 DH) et le même minimum de 1 000 DH de 5 à moins de 10 ans de service [@bo-6496-2016, p. 1384].
+Les lois n° 95-15 et 96-15 portent à 1 500 DH par mois, à compter du 1^er^ janvier 2018, la [pension minimale](#g-pension-minimale) des pensions militaires et celle du RCAR. Pour le RCAR, la loi prévoit les mêmes paliers transitoires (1 200 DH puis 1 350 DH) et le même minimum de 1 000 DH de 5 à moins de 10 ans de service [@bo-6496-2016, p. 1384].
 
 ::: {.callout-note}
 ## La fiche de l'ACAPS et le texte de la loi
@@ -50,7 +112,13 @@ La fiche synthétique de la CMR publiée par l'autorité de contrôle donne 26 a
 
 ## La CNSS depuis la loi de 2025 {#sec-retraites-cnss}
 
-La loi n° 02-24, promulguée le 20 février 2025, abaisse à 1 320 jours la durée d'assurance qui ouvre droit à la pension de vieillesse de la CNSS. Elle était de 3 240 jours. Entre 1 320 et 3 240 jours, la pension est proportionnelle [@bo-7383-2025, art. 53 nouveau].
+La loi n° 02-24, promulguée le 20 février 2025, abaisse à 1 320 jours la [durée d'assurance](#g-duree-assurance) qui ouvre droit à la pension de vieillesse de la CNSS. Elle était de 3 240 jours. Entre 1 320 et 3 240 jours, la [pension est proportionnelle](#g-pension-proportionnelle) [@bo-7383-2025, art. 53 nouveau].
+
+La loi entre en vigueur le premier jour du mois qui suit sa publication au Bulletin officiel, daté du 3 mars 2025, soit le 1^er^ avril 2025. Les dispositions qui demandent un texte d'application n'entrent en vigueur que le premier jour du mois qui suit la publication de ce texte [@bo-7383-2025, art. 14, p. 1529].
+
+Les articles 7 à 12 remontent au 1^er^ janvier 2023. Un assuré parti à la retraite entre cette date et l'entrée en vigueur de la loi, avec au moins 1 320 et moins de 3 240 jours d'assurance, obtient la pension de vieillesse avec effet rétroactif à la date de son départ. Il doit la demander dans les 24 mois qui suivent l'entrée en vigueur ; passé ce délai, la pension n'est due qu'à partir du mois qui suit la réception de la demande [@bo-7383-2025, art. 7].
+
+La loi ne s'applique pas aux assurés qui avaient 60 ans avant le 1^er^ janvier 2023. Pour les mineurs qui justifient d'au moins cinq ans de travail au fond, l'âge retenu est 55 ans. Elle ne s'applique pas non plus aux ayants droit d'un assuré mort avant cette date avec 1 320 à 3 239 jours d'assurance. Ces personnes restent soumises au dahir de 1972 dans sa rédaction antérieure, sauf pour les articles 69 bis et 77 bis dans leur rédaction nouvelle [@bo-7383-2025, art. 13, p. 1529].
 
 Le décret n° 2-25-265 du 24 avril 2025 fixe le montant minimum de la pension de vieillesse par tranche de jours d'assurance, avec effet au 1^er^ janvier 2023 [@bo-7399-2025, art. 2].
 
@@ -66,7 +134,9 @@ Le décret n° 2-25-265 du 24 avril 2025 fixe le montant minimum de la pension d
 
 Le même décret fixe à 1 000 DH par mois le minimum de la pension d'invalidité [@bo-7399-2025].
 
-<!-- TODO : taux de la branche long terme (11,89 % du salaire plafonné à 6 000 DH, décret 2-01-2723, BO 4988, lu par un agent dans un recueil de textes) : à vérifier au BO avant publication. -->
+Les pensions de vieillesse et d'invalidité servies par la CNSS ont été relevées de 5 % à compter du 1^er^ janvier 2020, avec un minimum de 100 DH par mois ; la hausse s'applique aussi aux pensions de survivants qui en dérivent. Le décret n° 2-22-910 qui la porte date du 25 novembre 2022 : la hausse est rétroactive [@bo-7147bis-2022, p. 7691].
+
+La branche long terme de la CNSS, qui sert ces pensions, est financée par une cotisation de 11,89 % du [salaire plafonné](#g-plafond-cotisation) à 6 000 DH par mois, dont 7,93 % à la charge de l'employeur et 3,96 % à celle du salarié [@cnss-recueil-ss-2024, p. 73] (volume sur les cotisations sociales).
 
 ## Les réserves et les projections {#sec-retraites-projections}
 

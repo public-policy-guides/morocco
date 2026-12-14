@@ -64,9 +64,118 @@ CNSS: الصندوق الوطني للضمان الاجتماعي
 CMR-RPC: الصندوق المغربي للتقاعد – نظام المعاشات المدنية
 RCAR-RG: النظام الجماعي لمنح رواتب التقاعد – النظام العام
 Régimes internes: الأنظمة الداخلية
+CIMR: الصندوق المهني المغربي للتقاعد
+RCAR-RC: النظام الجماعي لمنح رواتب التقاعد – النظام التكميلي
 CMR: الصندوق المغربي للتقاعد
 CNSS, régime général: الصندوق الوطني للضمان الاجتماعي، النظام العام
 CNSS, AMO: الصندوق الوطني للضمان الاجتماعي، التأمين الإجباري الأساسي عن المرض
 Cotisations et contributions: الاشتراكات والمساهمات
 Pensions et prestations: المعاشات والخدمات
 Solde technique: الناتج التقني
+
+# Santé (site/ar/sante). Comptes nationaux de la santé 2022 : pas d'édition arabe ; formes PROPOSÉES
+# (a_verifier, docs/notes/vocabulaire-ar.md), sauf CNSS, AMO, mutuelles (ACAPS RA 2023 ar, « التعاضديات »)
+# et collectivités territoriales / EEP (formes du BO et du rapport EEP ar). 2026-12-14.
+Mode de financement: طريقة التمويل
+Financeur: المموّل
+Millions de dirhams: مليون درهم
+Part (%): الحصة (%)
+Ensemble: المجموع
+Contributions à l'assurance maladie: المساهمات في التأمين عن المرض
+Contributions directes (hors assurance maladie): المساهمات المباشرة (خارج التأمين عن المرض)
+Etat: الدولة
+Ménages: الأسر
+CT: الجماعات الترابية
+EEP: المؤسسات والمقاولات العمومية
+Entreprises privées: المقاولات الخاصة
+Coopération Internationale: التعاون الدولي
+Autres (ONGs, …): أخرى (المنظمات غير الحكومية، …)
+Sous-Total: المجموع الجزئي
+Sous Total 1: المجموع الجزئي 1
+Sous Total 2: المجموع الجزئي 2
+Organisme: الهيئة
+CNOPS: الصندوق الوطني لمنظمات الاحتياط الاجتماعي
+Mutuelles et Régimes Internes: التعاضديات والأنظمة الداخلية
+Assurances Privées: شركات التأمين الخاصة
+AMO-Solidaire: أمو تضامن
+CNSS (droit fermé): الصندوق الوطني للضمان الاجتماعي (حق مغلق)
+Adhérents: المنخرطون
+Ayants droit: ذوو الحقوق
+Bénéficiaires: المستفيدون
+Bénéficiaires par adhérent: المستفيدون لكل منخرط
+Part de la population (%): الحصة من السكان (%)
+Prestations: الخدمات
+Administration: مصاريف التسيير
+Prestations par bénéficiaire: الخدمات لكل مستفيد
+
+# Consommation (site/ar/consommation). ENNVM 2022/2023 : note arabe du HCP (https://www.hcp.ma/file/243293/,
+# .docx, lue le 2026-12-14 : « الوسط الحضري »، « الوسط القروي »، « النفقة السنوية للفرد ») ; groupes 1, 3,
+# 4, 5, 6, 7, 10 : formes de l'IPC, Annuaire statistique du Maroc 2024 (verifie) ; autres groupes de la
+# COICOP 2018 : formes PROPOSÉES (a_verifier, docs/notes/vocabulaire-ar.md).
+Groupe de dépense: مجموعة النفقات
+Urbain: الوسط الحضري
+Rural: الوسط القروي
+Dépense annuelle par personne: النفقة السنوية للفرد
+1-Aliments et boissons non alcoolisées: 1-المواد الغذائية والمشروبات غير الكحولية
+2-Boissons alcoolisées, tabac et stupéfiants: 2-المشروبات الكحولية والتبغ والمخدرات
+3-Habillement et chaussures: 3-الملابس والأحذية
+4-Logement, eau, électricité, gaz et combustibles: 4-السكن والماء والكهرباء والغاز ومحروقات أخرى
+5-Ameublement et équipement ménager: 5-الأثاث والأدوات المنزلية
+6-Santé: 6-الصحة
+7-Transport: 7-النقل
+8-Information et communication: 8-الإعلام والتواصل
+9-Loisirs, sport et culture: 9-الترفيه والرياضة والثقافة
+10-Enseignement: 10-التعليم
+11-Services de restauration et d'hébergement: 11-خدمات المطاعم والإيواء
+12-Assurances et services financiers: 12-التأمينات والخدمات المالية
+13-Soins personnels, protection sociale, divers: 13-العناية الشخصية والحماية الاجتماعية ومواد وخدمات أخرى
+14-Paiements fiscaux, transferts, remboursements de prêts: 14-المدفوعات الضريبية والتحويلات وسداد القروض
+# Retraites, effectifs 2012-2023 (site/ar/retraites ; ACAPS PS 2023, tab. 1-4). « المساهمون النشيطون »,
+# « المجموع » : RA ACAPS 2023 ar, p. PDF 57 (verifie) ; « السكان النشيطون المشتغلون », « القطاع العام » :
+# Annuaire statistique 2024 (verifie) ; « العمال غير الأجراء », « أجراء القطاع الخاص » : rapport EEP PLF 2026 ar
+# (verifie) ; « أجراء القطاع العام », « المشمولون بالتغطية », « التهرب الاجتماعي », « بالملايين » : PROPOSÉS
+# (a_verifier). 2026-12-14.
+Cotisants: المساهمون النشيطون
+Ensemble des régimes: المجموع
+En millions: بالملايين
+Salariés du secteur public (CMR, RCAR et RI): أجراء القطاع العام (الصندوق المغربي للتقاعد، النظام الجماعي لمنح رواتب التقاعد، الأنظمة الداخلية)
+Salariés du secteur privé couverts par la CNSS: أجراء القطاع الخاص المشمولون بتغطية الصندوق الوطني للضمان الاجتماعي
+Salariés du secteur privé non couverts (évasion sociale): أجراء القطاع الخاص غير المشمولين بالتغطية (التهرب الاجتماعي)
+Non-salariés: العمال غير الأجراء
+Actifs occupés: السكان النشيطون المشتغلون
+Actifs occupés couverts: النشيطون المشتغلون المشمولون بالتغطية
+Taux de couverture des régimes de base (%): نسبة التغطية بالأنظمة الأساسية (%)
+# Santé, régimes de l'AMO (site/ar/sante ; ACAPS PS 2023, tab. 30-40) : noms des régimes lus sur l'image du
+# RA ACAPS 2023 ar, p. PDF 57 (« أنظمة التأمين الإجباري الأساسي عن المرض ») ; verifie. 2026-12-14.
+AMO-CNSS: الصندوق الوطني للضمان الاجتماعي – النظام الخاص بأجراء القطاع الخاص
+AMO-CNOPS: الصندوق الوطني لمنظمات الاحتياط الاجتماعي – النظام الخاص بأجراء القطاع العام
+AMO-Étudiants: الصندوق الوطني لمنظمات الاحتياط الاجتماعي – النظام الخاص بالطلبة
+AMO-TNS: الصندوق الوطني للضمان الاجتماعي – نظام العمال غير الأجراء
+# Consommation, évolution 2014-2022 (ENNVM, tab. EV 1-3, ancienne nomenclature analytique) : groupes
+# « النفقات الغذائية », « السكن والطاقة », « الوقاية », « الرعاية الصحية », « النقل », « التواصل »,
+# « التجهيزات المنزلية », « الترفيه والثقافة » lus dans la note arabe du HCP (https://www.hcp.ma/file/243293/,
+# SHA-256 2db353f7…, 2026-12-14 ; verifie) ; « على المستوى الوطني » (même note) ; « التعليم » : IPC, Annuaire 2024
+# (verifie) ; autres formes PROPOSÉES (a_verifier, docs/notes/vocabulaire-ar.md).
+Alimentation: النفقات الغذائية
+Habitation et énergie: السكن والطاقة
+Hygiène: الوقاية
+Soins médicaux: الرعاية الصحية
+Transport: النقل
+Communication: التواصل
+Équipements ménagers: التجهيزات المنزلية
+Loisirs et culture: الترفيه والثقافة
+Enseignement: التعليم
+Habillement: الملابس
+Hygiène et soins médicaux: الوقاية والرعاية الصحية
+Enseignement, culture et loisirs: التعليم والثقافة والترفيه
+Transport et communication: النقل والتواصل
+Autres biens et services: سلع وخدمات أخرى
+National: المستوى الوطني
+Milieu: الوسط
+Nominal 2014/2019 (%/an): بالقيمة الاسمية 2014/2019 (% سنويًا)
+Nominal 2019/2022 (%/an): بالقيمة الاسمية 2019/2022 (% سنويًا)
+Nominal 2014/2022 (%/an): بالقيمة الاسمية 2014/2022 (% سنويًا)
+Réel 2014/2019 (%/an): بالقيمة الحقيقية 2014/2019 (% سنويًا)
+Réel 2019/2022 (%/an): بالقيمة الحقيقية 2019/2022 (% سنويًا)
+Réel 2014/2022 (%/an): بالقيمة الحقيقية 2014/2022 (% سنويًا)
+Accroissement total 2014/2022 (%): التغير الإجمالي 2014/2022 (%)

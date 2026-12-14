@@ -2,9 +2,51 @@
 
 Les prestations sociales en espèces : famille, chômage, aide sociale.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que le total des prestations versées par les administrations publiques et reçues par les ménages, vu par les comptes nationaux.
+Ce volume est une ébauche. Il présente l'[aide sociale directe](#g-aide-sociale-directe) créée en 2023 et les [allocations familiales](#g-allocations-familiales) de la CNSS, puis le total des prestations versées par les administrations publiques et reçues par les ménages, vu par les comptes nationaux.
 
-<!-- TODO (documentaliste) : allocations familiales, indemnité pour perte d'emploi, aide sociale directe (textes du BO, rapports des caisses). -->
+<!-- TODO (documentaliste) : indemnité pour perte d'emploi ; dépenses annuelles de l'aide sociale directe (2024 et 2025 : annonces seulement, note de présentation du PLF 2026 non ouverte) ; édition française du BO 7253 non lue. Dispositif : dispositifs/aide-sociale-directe.yml. -->
+
+## L'aide sociale directe {#sec-prestations-sociales-asd}
+
+La loi n° 58-23, promulguée le 30 novembre 2023, crée le régime de l'aide sociale directe. Il comprend trois aides : une protection contre les risques liés à l'enfance, pour les familles qui ont des enfants à charge ; une aide forfaitaire, pour les familles sans enfant ou dont les enfants ont 21 ans ou plus ; une aide aux enfants orphelins ou abandonnés placés en institution [@bo-7253-2023, art. 1 et 4, p. 10223-10224].
+
+La protection de l'enfance verse une allocation mensuelle par enfant de moins de 21 ans, dans la limite de six enfants, dont le montant dépend de l'âge et de la scolarité ; un complément par enfant handicapé et par orphelin de père, dans la limite de trois enfants ; une prime pour la première et la deuxième naissance [@bo-7253-2023, art. 2]. La famille doit résider au Maroc, être inscrite au [registre social unifié](#g-registre-social-unifie) et avoir un indice sous le seuil, fixé à 9,743001 [@bo-7253-2023, art. 3 de la loi et décret 2-23-1068, p. 10239]. Sont exclues les familles dont un conjoint ou le chef est fonctionnaire ou agent public, a été déclaré à la sécurité sociale au moins une fois dans les 12 mois précédant la demande, reçoit une pension ou une prestation d'un régime non contributif [@bo-7253-2023, art. 7 de la loi et art. 8 du décret 2-23-1067]. Les aides ne se cumulent pas entre elles ni avec celles du Fonds d'entraide familiale ; pour un même enfant, elles ne se cumulent pas avec les allocations familiales [@bo-7253-2023, art. 5].
+
+Les enfants orphelins ou abandonnés placés dans un établissement de protection sociale autorisé reçoivent une aide spéciale dont la loi renvoie les montants, les conditions et les modalités à un texte réglementaire. Les sommes sont versées sur un compte ouvert au nom de l'enfant, qui n'en dispose qu'à sa majorité légale ; le chef de famille ne peut pas percevoir l'allocation mensuelle ni le complément pour cet enfant [@bo-7253-2023, loi 58-23, art. 16, p. 10225]. Le montant est fixé par le décret n° 2-25-1064 du 23 décembre 2025 : 500 DH par mois, versés sur un compte ouvert au nom de l'enfant à la Caisse de dépôt et de gestion. L'enfant, ou son représentant légal, en retire la totalité à sa majorité légale, et la somme remise ne peut être inférieure à 10 000 DH. Le décret entre en vigueur trois mois après sa publication au Bulletin officiel du 25 décembre 2025 [@bo-7468-2025, art. 11 à 13 et 15, p. 9967]. L'enfant doit être marocain, inscrit au registre national de la population et non couvert par un régime d'allocations familiales ; l'enfant abandonné doit en outre avoir été déclaré tel par un jugement définitif. Une bourse d'études exclut l'aide, sauf si son montant annuel est inférieur : la différence est alors versée [@bo-7468-2025, art. 1, p. 9966].
+
+| Aide | Décembre 2023 | 2025 | 2026 |
+|---|---:|---:|---:|
+| Enfant scolarisé, de moins de 6 ans ou handicapé : chacun des trois premiers | 200 | 250 | 300 |
+| Enfant scolarisé, de moins de 6 ans ou handicapé : du 4^e^ au 6^e^ | 36 | 36 | 36 |
+| Enfant non scolarisé : chacun des trois premiers | 150 | 175 | 200 |
+| Enfant non scolarisé : du 4^e^ au 6^e^ | 24 | 24 | 24 |
+| Complément par orphelin de père (trois premiers enfants) | 150 | 125 | 100 |
+| Complément par enfant handicapé | 100 | 100 | 100 |
+| Aide forfaitaire | 500 | 500 | 500 |
+
+: Montants mensuels de l'aide sociale directe (dirhams par mois) {#tbl-prestations-asd .striped}
+
+Source : décret n° 2-23-1067 du 1^er^ décembre 2023, annexe [@bo-7253-2023, p. 10238]. Le barème des trois années est écrit dès 2023. Le complément d'orphelin vise l'enfant de moins de 6 ans ou scolarisé ; celui d'enfant handicapé vise le handicap profond (art. 9 du décret).
+
+La prime de naissance est de 2 000 DH pour la première naissance et de 1 000 DH pour la deuxième [@bo-7253-2023, p. 10238]. Le montant versé au chef de famille ne peut être inférieur à 500 DH par mois [@bo-7253-2023, décret 2-23-1067, art. 2, p. 10237]. Depuis 2024, une aide de rentrée s'y ajoute pour chaque enfant scolarisé dans un établissement public : 200 DH au primaire et au collège, 300 DH au lycée, versée en septembre et non comptée dans le total des aides de la famille [@bo-7321-2024, p. 4864].
+
+De décembre 2023 à fin septembre 2025, les aides dues aux ménages atteignent près de 44,6 milliards de dirhams : 28,6 milliards au titre de l'enfance, dont 1,4 milliard pour l'aide de rentrée de 2024-2025 et de 2025-2026 et 88 millions pour la prime de naissance, et 16 milliards au titre de l'aide forfaitaire. De janvier à fin septembre 2025, elles atteignent près de 19,2 milliards de dirhams pour près de 4 millions de ménages. Le ministère estime le montant annuel à près de 26 milliards de dirhams à la fin de 2025 et à 29 milliards à partir de 2026 [@mef-note-plf2026, p. 94 du PDF]. À fin septembre 2026, le régime compte plus de 4 millions de ménages, dont 61 % au titre de l'enfance et 39 % au titre de l'aide forfaitaire, et couvre 5,77 millions d'enfants ; les aides servies depuis décembre 2023 dépassent 71 milliards de dirhams. L'aide de rentrée a coûté 670 millions de dirhams en 2024-2025, 739 millions en 2025-2026 et 740 millions en 2026-2027, pour 1,8 à 1,9 million de ménages. L'aide spéciale est dotée de 36 millions de dirhams en 2026 [@mef-note-plf2027, p. 50 du PDF].
+
+## Les allocations familiales de la CNSS {#sec-prestations-sociales-af}
+
+La Caisse nationale de sécurité sociale verse aux salariés du secteur privé une allocation familiale mensuelle par enfant à charge. Le droit n'est ouvert que si l'assuré a perçu dans le mois un salaire au moins égal à 60 % du salaire minimum légal de l'industrie, du commerce ou de l'agriculture ; pour une activité saisonnière, le salaire retenu est la moyenne des six mois précédents [@bo-5649-2008, décret 2.08.358, art. 2, p. 2235]. L'allocation est financée par une cotisation de l'employeur de 6,40 % du salaire brut, sans plafond (volume des cotisations sociales).
+
+Les conditions d'ouverture du droit relèvent du dahir portant loi n° 1-72-184 relatif au régime de sécurité sociale (art. 40, dans sa rédaction issue de la loi n° 17-02 de 2004 et de la loi n° 03-14 de 2014). L'assuré domicilié au Maroc doit justifier de 108 jours de cotisation, continus ou non, pendant six mois civils d'immatriculation ; l'allocation est due pour chaque enfant à charge résidant au Maroc et déclaré à l'état civil, dans la limite de six enfants. Lorsque les deux conjoints sont assurés, elle est versée au mari seul ; en cas de séparation ou de dissolution du mariage, à la personne qui a la garde des enfants ; elle n'est jamais servie deux fois pour le même enfant [@acaps-dahir-1-72-184, art. 40, p. 13-14]. Depuis la loi n° 03-14, entrée en vigueur le 1^er^ décembre 2014, les allocations sont aussi versées au salarié pendant qu'il perçoit l'indemnité pour perte d'emploi, quel que soit le montant mensuel de celle-ci. Aucun texte n'a modifié l'article depuis : la limite de six enfants figure toujours dans le texte consolidé au 3 mars 2025 [@adala-dahir-1-72-184-2025, art. 40 et note 34]. L'article est lu dans des versions consolidées, non au Bulletin officiel.
+
+| À compter du | Chacun des trois premiers enfants | Chacun des enfants suivants |
+|---|---:|---:|
+| 1^er^ juillet 2008 | 200 | 36 |
+| 1^er^ juillet 2019 | 300 | 36 |
+| 1^er^ janvier 2023 | 300 | 100 |
+
+: Montant mensuel des allocations familiales de la CNSS (dirhams par enfant et par mois) {#tbl-prestations-af .striped}
+
+Source : décret n° 2.08.358 du 9 juillet 2008, art. 1 et 3 [@bo-5649-2008, p. 2235] ; décret n° 2.19.750 du 29 août 2019, qui modifie le premier alinéa de l'article 1 [@bo-6808-2019, p. 5929] ; décret n° 2.23.715 du 29 octobre 2025, qui modifie le second alinéa avec effet au 1^er^ janvier 2023 [@bo-7453-2025, p. 8357]. Avec la limite de six enfants, ce second montant vaut du quatrième au sixième enfant. Le montant des enfants suivants est donc resté de 36 DH de 2008 à 2022, et sa hausse a été fixée près de trois ans après sa date d'effet.
 
 ## Les prestations versées par les administrations publiques {#sec-prestations-sociales-d62}
 

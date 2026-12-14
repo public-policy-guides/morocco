@@ -2,13 +2,13 @@
 
 Les enquêtes sur la consommation et les niveaux de vie des ménages, la pauvreté et les inégalités.
 
-Ce volume est une ébauche. Il présente la dernière enquête du Haut-Commissariat au Plan (HCP) sur le niveau de vie des ménages, menée en 2022 et 2023 (ENNVM) : le niveau et la structure de la dépense par milieu et par quintile, les inégalités, puis, nouveauté de cette édition, les revenus des ménages. La structure de la dépense par quintile peut servir de base au calcul de l'incidence des impôts indirects et des subventions à la consommation.
+Ce volume est une ébauche. Il présente la dernière enquête du Haut-Commissariat au Plan (HCP) sur le niveau de vie des ménages, menée en 2022 et 2023 (ENNVM) : le niveau et la structure de la dépense par milieu et par [quintile](#g-quintile), les inégalités, puis, nouveauté de cette édition, les revenus des ménages. La structure de la dépense par quintile peut servir de base au calcul de l'incidence des impôts indirects et des subventions à la consommation.
 
-<!-- TODO : évolution 2014-2022 (tableaux EV 1 à 5) et parts des quintiles et des déciles 2001-2022 (Inég 1-2) à extraire ; pauvreté (rapport, non lu) ; microdonnées non diffusées (seules ENNVM 2007 et ENCDM 2014 sont en accès ouvert). -->
+<!-- TODO : accroissements par groupe (tableaux EV 4-5, non repris) ; pauvreté (rapport, non lu) ; microdonnées non diffusées (seules ENNVM 2007 et ENCDM 2014 sont en accès ouvert). -->
 
 ## La dépense par personne {#sec-consommation-depense}
 
-En 2022, la dépense annuelle moyenne par personne (DAMP) atteint 20 658 dirhams : 24 898 dirhams en milieu urbain et 13 010 dirhams en milieu rural [@hcp-ennvm-2022-tabulations, tableau SD 01]. Elle va de 6 943 dirhams pour le cinquième de la population le moins aisé à 49 634 dirhams pour le cinquième le plus aisé [@hcp-ennvm-2022-tabulations, tableau SD 12]. La masse des dépenses du quintile le plus aisé est 7,1 fois celle du quintile le moins aisé, contre 6,2 fois en 2019 et 7 fois en 2014 [@hcp-ennvm-2022-rapport, p. 20 du PDF].
+En 2022, la [dépense annuelle moyenne par personne](#g-damp) (DAMP) atteint 20 658 dirhams : 24 898 dirhams en milieu urbain et 13 010 dirhams en milieu rural [@hcp-ennvm-2022-tabulations, tableau SD 01]. Elle va de 6 943 dirhams pour le cinquième de la population le moins aisé à 49 634 dirhams pour le cinquième le plus aisé [@hcp-ennvm-2022-tabulations, tableau SD 12]. La masse des dépenses du quintile le plus aisé est 7,1 fois celle du quintile le moins aisé, contre 6,2 fois en 2019 et 7 fois en 2014 [@hcp-ennvm-2022-rapport, p. 20 du PDF].
 
 Le tableau ci-dessous donne la structure de la dépense par grand groupe de biens et de services : les coefficients budgétaires, en pourcentage de la dépense totale.
 
@@ -53,9 +53,67 @@ La part de l'alimentation baisse de 46,0 % dans le premier quintile à 26,7 % da
 Le groupe 14, « paiements fiscaux, transferts et remboursement des prêts (non liés à l'exercice d'activité professionnelle) », mêle des impôts, des transferts et des remboursements d'emprunts. Les tableaux publiés ne donnent pas les impôts ni les cotisations payés par quintile.
 :::
 
+## L'évolution depuis 2014 {#sec-consommation-evolution}
+
+Pour comparer 2022 aux enquêtes de 2001 et de 2014, le HCP reclasse les dépenses dans la nomenclature analytique en usage avant la COICOP 2022 [@hcp-ennvm-2022-tabulations, feuille « Considérations importantes », note 2]. Les groupes n'y sont pas ceux des tableaux précédents, et les parts diffèrent : l'alimentation y pèse 38,2 % de la dépense en 2022, contre 33,4 % pour le groupe des aliments et boissons non alcoolisées de la COICOP [@hcp-ennvm-2022-tabulations, tableaux EV 2 et SD 01]. L'écart tient aux repas pris hors du domicile. La division 11 de la COICOP, services de restauration et d'hébergement, pèse 4,8 % de la dépense (982 dirhams par personne). Ajoutée aux 6 904 dirhams des aliments et boissons, elle donne 7 886 dirhams, soit, à l'arrondi près, les 7 887 dirhams du groupe « alimentation » de la nomenclature analytique ; de même, 33,4 % + 4,8 % = 38,2 % [@hcp-ennvm-2022-tabulations, tableaux EV 1 et SD 01]. Le HCP ne publie pas la définition de ce groupe : son contenu est déduit de ce calcul.
+
+La dépense annuelle moyenne par personne passe de 15 876 dirhams en 2014 à 20 389 dirhams en 2019, puis à 20 658 dirhams en 2022. En termes réels, elle croît de 3,1 % par an de 2014 à 2019, puis recule de 3,1 % par an de 2019 à 2022 ; le recul atteint 4,4 % par an en milieu rural. Sur l'ensemble de la période, la croissance réelle est de 1,1 % par an [@hcp-ennvm-2022-tabulations, tableau EV 3].
+
+```{python}
+#| output: asis
+SRC_EV = ("HCP, ENNVM 2022/2023, tabulations, feuille « Partie2-Evolution de la DAMP », tableau {t} "
+          "[@hcp-ennvm-2022-tabulations]. Nomenclature analytique antérieure à la COICOP 2022.")
+tm.riche(tm.ennvm_croissance(), "ma.hcp_ennvm_evolution", slug="consommation-croissance", decimales=1,
+         caption="Accroissement annuel moyen de la dépense par personne, en termes nominaux et réels (%)",
+         sources_md=SRC_EV.format(t="EV 3"))
+```
+
+Par groupe, la dépense réelle par personne croît le plus vite, de 2014 à 2022, pour l'hygiène (6,2 % par an), la communication (5,0 %) et l'habitation et l'énergie (2,9 %) ; celle de l'alimentation croît de 1,1 % par an, comme l'ensemble. Elle recule pour les loisirs et la culture (−11,9 % par an : de 300 à 109 dirhams courants), les équipements ménagers (−2,1 %), l'enseignement (−1,8 %) et le transport (−1,6 %) [@hcp-ennvm-2022-tabulations, tableau EV 4]. Le tableau EV 5 donne les mêmes accroissements par milieu et sur les sous-périodes 2014-2019 et 2019-2022 ; pour deux groupes, son accroissement annuel national diffère de 0,1 point de celui du tableau EV 4 (soins médicaux, loisirs et culture).
+
+```{python}
+#| output: asis
+tm.riche(tm.ennvm_croissance_groupes(), "ma.hcp_ennvm_evolution", slug="consommation-croissance-groupes", decimales=1,
+         caption="Dépense annuelle moyenne par personne par groupe, 2014 et 2022 (dirhams courants), et accroissements 2014/2022, ensemble du pays",
+         sources_md=SRC_EV.format(t="EV 4"))
+```
+
+De 2014 à 2022, la part de l'alimentation passe de 37,0 % à 38,2 % de la dépense, celle de l'habitation et de l'énergie de 23,0 % à 25,4 % et celle de l'hygiène de 2,7 % à 3,9 %. Celle du transport recule de 7,1 % à 5,8 %, celle des loisirs et de la culture de 1,9 % à 0,5 % [@hcp-ennvm-2022-tabulations, tableau EV 2].
+
+```{python}
+#| output: asis
+tm.riche(tm.ennvm_evolution("CB"), "ma.hcp_ennvm_evolution", slug="consommation-evolution-cb", decimales=1,
+         caption="Coefficients budgétaires par groupe de dépense et milieu, 2014 et 2022 (%)",
+         sources_md=SRC_EV.format(t="EV 2"))
+```
+
+```{python}
+#| output: asis
+tm.riche(tm.ennvm_evolution("DAMP"), "ma.hcp_ennvm_evolution", slug="consommation-evolution-damp",
+         caption="Dépense annuelle moyenne par personne par groupe de dépense et milieu, 2014 et 2022 (dirhams courants)",
+         sources_md=SRC_EV.format(t="EV 1"))
+```
+
 ## Les inégalités {#sec-consommation-inegalites}
 
 L'indice de Gini des dépenses, qui avait baissé de 39,5 % en 2014 à 38,5 % en 2019, remonte à 40,5 % en 2022. Il atteint 40,0 % en milieu urbain et 31,1 % en milieu rural. La moitié la plus aisée de la population effectue 76,1 % de la masse des dépenses [@hcp-ennvm-2022-rapport, p. 20 du PDF].
+
+La part de la masse des dépenses effectuée par chaque cinquième de la population varie peu depuis 2001. Le quintile le plus aisé en effectue 47,8 % en 2001, 48,1 % en 2007, 47,0 % en 2014 et 48,1 % en 2022 ; le quintile le moins aisé 6,5 % en 2001 et 6,7 % en 2022. En milieu rural, la part du quintile le plus aisé est plus faible : 40,0 % en 2022. Le dixième le plus aisé effectue 33,0 % des dépenses en 2022, le dixième le moins aisé 2,8 % [@hcp-ennvm-2022-tabulations, tableaux Inég 1 et Inég 2].
+
+```{python}
+#| output: asis
+SRC_IN = ("HCP, ENNVM 2022/2023, tabulations, feuille « Partie4-Inégalités », tableau {t} "
+          "[@hcp-ennvm-2022-tabulations].")
+tm.riche(tm.ennvm_inegalites("Inég 1", "National"), "ma.hcp_ennvm_inegalites", slug="consommation-inegalites-quintiles",
+         decimales=1, caption="Part de chaque quintile de dépense dans la masse des dépenses, 2001-2022 (%)",
+         sources_md=SRC_IN.format(t="Inég 1"))
+```
+
+```{python}
+#| output: asis
+tm.riche(tm.ennvm_inegalites("Inég 2", "National"), "ma.hcp_ennvm_inegalites", slug="consommation-inegalites-deciles",
+         decimales=1, caption="Part de chaque décile de dépense dans la masse des dépenses, 2001-2022 (%)",
+         sources_md=SRC_IN.format(t="Inég 2"))
+```
 
 ## Les revenus des ménages {#sec-consommation-revenus}
 

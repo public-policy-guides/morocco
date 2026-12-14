@@ -1,10 +1,45 @@
 # Présentation {#sec-sante-presentation}
 
-La santé : financement des soins, assurance maladie obligatoire et dépenses.
+La santé : financement des soins, [assurance maladie obligatoire](#g-amo) et dépenses.
 
-Ce volume est une ébauche. Il présente la dépense de santé de 2022 et ses financeurs d'après les comptes nationaux de la santé, puis la population couverte par une assurance maladie et les dépenses des organismes, avant la généralisation de l'assurance maladie obligatoire (AMO).
+Ce volume est une ébauche. Il présente les régimes de l'assurance maladie obligatoire (AMO) et leurs cotisations d'après le Bulletin officiel, la dépense de santé de 2022 et ses financeurs d'après les comptes nationaux de la santé, puis la population couverte et les dépenses des organismes.
 
-<!-- TODO : comptes de la santé après 2022 (non publiés au 13 décembre 2026) ; rapports annuels globaux de l'AMO (ANAM) ; textes de l'AMO au Bulletin officiel (loi 65-00, loi 98-15, loi-cadre 09-21, loi 27-22) non lus ; cotisations et prestations AMO par régime (ACAPS 2023, p. 16-17 et tableaux 31 et 33). -->
+<!-- TODO : comptes de la santé après 2022 (non publiés au 13 décembre 2026) ; rapports annuels globaux de l'AMO (ANAM) ; articles de la loi 65-00 (assiette, art. 46-48) et de la loi 60-22 lus par OCR ou couche texte seulement ; revenus forfaitaires du BO 7043 bis (médecins, pharmaciens, commerçants) en couche texte ; effectifs AMO par régime (ACAPS 2023, tableaux 26 à 29) et réserves (tableaux 41 à 44) non repris. Dispositif : dispositifs/amo.yml. -->
+
+## Les régimes de l'AMO et leurs cotisations {#sec-sante-regimes}
+
+La loi n° 65-00 portant code de la couverture médicale de base, promulguée le 3 octobre 2002, institue l'AMO. Elle la confie à la Caisse nationale de sécurité sociale (CNSS) pour les salariés du secteur privé et à la Caisse nationale des organismes de prévoyance sociale (CNOPS) pour le secteur public ; les taux de cotisation sont fixés par décret [@bo-5058-2002; @bo-5344-2005]. Les premiers décrets de taux paraissent en 2005. L'AMO s'étend ensuite aux [travailleurs non salariés](#g-amo-tns) (loi n° 98-15 de 2017) [@bo-6586-2017], puis, après la loi-cadre n° 09-21 de 2021 sur la protection sociale [@bo-7132-2022], aux personnes qui ne peuvent pas cotiser, à la place du régime d'assistance médicale (RAMED), en décembre 2022, et aux personnes sans activité capables de cotiser, en décembre 2023.
+
+| Régime | Cotisation | Texte |
+|---|---|---|
+| CNSS, salariés du secteur privé | 4,52 % des rémunérations, à parts égales entre l'employeur et le salarié, plus 1,85 % à la charge des seuls employeurs, soit 6,37 % depuis le 1^er^ janvier 2016 ; 4,52 % des pensions de base | décret 2-14-707, art. 1 et 2 [@bo-6310-2014, p. 8008] |
+| CNOPS, secteur public | 5 % des rémunérations, à parts égales, chaque part entre 70 et 400 DH par mois ; 2,5 % des pensions de base, dans les mêmes bornes | décret 2-05-735, art. 1 et 2 [@bo-5344-2005, p. 611] |
+| Travailleurs non salariés | 6,37 % du revenu forfaitaire de la catégorie ; 4,52 % des pensions | décret 2-18-623, art. 1 et 2 [@bo-6745-2019, p. 151] |
+| Personnes incapables de cotiser (AMO Tadamon) | 6,37 % d'un forfait égal au salaire minimum annuel, payés par l'État | décret 2-22-797, art. 9 à 11 [@bo-7147bis-2022, p. 7679] |
+| Personnes sans activité capables de cotiser (AMO Chamil) | de 144 à 1 164 DH par mois selon l'indice du registre social unifié | décret 2-23-690, art. 6 [@bo-7258-2023, p. 11291] |
+
+: Cotisations des régimes de l'AMO en vigueur en 2024 {#tbl-sante-amo-cotisations .striped}
+
+À la CNSS, le taux de 2005 était de 4 % des rémunérations, à parts égales, plus 1 % à la charge des employeurs [@bo-5344-2005, p. 610] ; la majoration patronale passe à 1,85 % en 2007 (décret 2-07-233) [@cnss-recueil-amo-2024, p. 81]. La CNSS rembourse 70 % du tarif national de référence, et 90 % pour les maladies graves ou invalidantes soignées à l'hôpital public [@cnss-recueil-amo-2024, p. 79]. Ces taux datent du décret de 2005 ; les décrets 2-09-299 (2009) et 2-14-706 (2014, effet au 1^er^ janvier 2015 : optique, soins dentaires, orthodontie des enfants) n'ont modifié que la liste des prestations couvertes (art. 1).
+
+Le revenu forfaitaire des travailleurs non salariés est un multiple du salaire minimum annuel, fixé catégorie par catégorie. Pour les personnes physiques tenant une comptabilité, il vaut une fois ce salaire au régime du résultat net simplifié et, au résultat net réel, de deux fois (bénéfice jusqu'à 50 000 DH) à six fois (plus de 200 000 DH) [@bo-7147bis-2022, p. 7684-7685].
+
+Les régimes [Tadamon](#g-amo-tadamon) et [Chamil](#g-amo-chamil) se partagent la population du [registre social unifié](#g-registre-social-unifie) selon un même indice. Tadamon couvre les personnes dont l'indice ne dépasse pas 9,3264284 [@bo-7147bis-2022, p. 7681] ; au-delà, la cotisation Chamil croît par tranches. Les bénéficiaires du régime d'assistance médicale (RAMED) sont inscrits d'office à l'AMO Tadamon à compter du 1^er^ décembre 2022, et le décret du RAMED (2-08-177) est abrogé (décret 2-22-797, art. 17 et 20) [@bo-7147bis-2022, p. 7680]. La loi 60-22 qui crée l'AMO Chamil entre en vigueur le premier jour du mois qui suit la publication de ses textes d'application (art. 17) ; le décret 2-23-690, publié le 21 décembre 2023, ne fixant pas de date propre, on en déduit un effet au 1^er^ janvier 2024.
+
+| Indice du registre social unifié | Cotisation mensuelle (DH) |
+|---|---:|
+| plus de 9,3264284, jusqu'à 9,5124369 | 144 |
+| plus de 9,5124369, jusqu'à 9,743001 | 176 |
+| plus de 9,743001, jusqu'à 9,9903727 | 224 |
+| plus de 9,9903727, jusqu'à 10,237316 | 287 |
+| plus de 10,237316, jusqu'à 10,431048 | 355 |
+| plus de 10,431048, jusqu'à 10,739952 | 454 |
+| plus de 10,739952, jusqu'à 11,013068 | 611 |
+| plus de 11,013068 | 1 164 |
+
+: Cotisation de l'AMO Chamil selon l'indice, depuis janvier 2024 (date déduite) {#tbl-sante-chamil .striped}
+
+Source : décret n° 2-23-690 du 15 décembre 2023, art. 6 [@bo-7258-2023, p. 11291]. Le seuil de 9,743001 est aussi celui de l'aide sociale directe (volume sur les prestations sociales).
 
 ## La dépense de santé en 2022 {#sec-sante-depense}
 
@@ -62,4 +97,107 @@ tm.riche(tm.cns("4.2"), "ma.ms_cns_2022", slug="sante-depenses-amo", decimales=1
 
 ## L'AMO en 2023 selon l'autorité de contrôle {#sec-sante-acaps}
 
-L'ACAPS suit l'AMO de base sur un autre champ que les comptes de la santé. Son rapport 2023 ne tient pas compte des régimes AMO Tadamon et AMO Achamil, faute de données, ni des effectifs de l'AMO des travailleurs non salariés [@acaps-ps-2023, p. 5 du PDF, notes 3 et 4]. En 2023, la population couverte sur ce champ atteint 16,4 millions de personnes, soit 44,3 % de la population [@acaps-ps-2023, p. 15 du PDF]. Les cotisations des régimes atteignent 20,7 milliards de dirhams, contre 18,7 milliards en 2022, et les prestations 16,2 milliards, contre 13,8 milliards [@acaps-ps-2023, p. 16 du PDF]. Ces chiffres ne s'enchaînent pas avec ceux des comptes de la santé.
+L'ACAPS suit l'AMO de base sur un autre champ que les comptes de la santé. Son rapport 2023 ne tient pas compte des régimes AMO Tadamon et AMO Achamil, faute de données [@acaps-ps-2023, p. 5 du PDF, note 4]. Une note de la même page écarte aussi les effectifs de l'AMO des travailleurs non salariés [@acaps-ps-2023, p. 5 du PDF, note 3], mais le chapitre démographique les intègre. En 2023, la population couverte sur ce champ atteint 16,4 millions de personnes, soit 44,3 % de la population. Elle progresse de 38,0 % sur un an, « à la suite de l'intégration des données du régime AMO-TNS », qui couvre 3,3 millions de personnes, soit 20,1 % des bénéficiaires [@acaps-ps-2023, p. 15 du PDF]. Les cotisations des régimes atteignent 20,7 milliards de dirhams, contre 18,7 milliards en 2022, et les prestations 16,2 milliards, contre 13,8 milliards [@acaps-ps-2023, p. 16 du PDF]. Ces chiffres ne s'enchaînent pas avec ceux des comptes de la santé.
+
+### Les effectifs couverts de 2012 à 2023 {#sec-sante-acaps-effectifs}
+
+Le cahier statistique du rapport compte, régime par régime, les bénéficiaires de l'AMO de base, c'est-à-dire les assurés et leurs ayants droit, ainsi que la part de la population qu'ils représentent [@acaps-ps-2023, tableaux 26 à 29, p. 31-32 du PDF]. L'AMO Tadamon n'y figure pas, faute de données [@acaps-ps-2023, p. 31 du PDF, note 19]. Les bénéficiaires sont passés de 6 503 237 en 2012 à 11 899 092 en 2022, puis à 16 416 769 en 2023. Le saut de 2023 tient à deux mouvements. L'AMO des travailleurs non salariés apparaît dans le cahier avec 3 302 935 bénéficiaires, et l'AMO de la CNSS gagne 1 057 330 bénéficiaires, de 8 313 481 à 9 370 811. Sur l'ensemble de la période, la CNSS porte presque toute la hausse : 3 563 166 bénéficiaires en 2012. La CNOPS reste entre 2,94 et 3,12 millions. L'AMO des étudiants passe de 56 404 bénéficiaires en 2016 à 631 963 en 2023.
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+t = tm.acaps_amo_effectifs("beneficiaires")
+tm.riche(t, "ma.acaps_amo_effectifs", slug="sante-acaps-beneficiaires",
+         fig=tm.figure(t, ylabel="Bénéficiaires", lignes=["AMO-CNOPS", "AMO-CNSS", "AMO-Étudiants"]),
+         caption="Bénéficiaires des régimes de l'AMO de base", sources_md="ACAPS, tableau 26, p. 31 du PDF [@acaps-ps-2023].")
+```
+
+Le [taux de couverture](#g-taux-couverture) de la population est passé de 19,70 % en 2012 à 32,11 % en 2022, puis à 44,28 % en 2023. Le tableau ne donne pas de ligne pour l'AMO des étudiants : le taux global est, au dixième près, la somme des taux de la CNOPS, de la CNSS et, en 2023, des travailleurs non salariés (10,10 + 25,27 + 8,9 = 44,27 %). Le taux de la CNOPS reste entre 8,9 % et 10,1 % ; celui de la CNSS passe de 10,8 % à 25,27 %.
+
+```{python}
+#| output: asis
+t = tm.acaps_amo_effectifs("taux_couverture")
+tm.riche(t, "ma.acaps_amo_effectifs", slug="sante-acaps-couverture", decimales=2,
+         caption="Taux de couverture de la population par l'AMO de base (%)", sources_md="ACAPS, tableau 29, p. 32 du PDF [@acaps-ps-2023].")
+```
+
+En 2023, les 16 416 769 bénéficiaires se partagent entre 7 495 259 assurés et 8 921 510 ayants droit. À la CNOPS, les ayants droit (1 703 340) sont plus nombreux que les assurés (1 407 720) ; les étudiants sont assurés sans ayants droit. Les trois tableaux s'additionnent : les bénéficiaires sont la somme des assurés et des ayants droit pour la CNOPS chaque année, et pour l'ensemble des régimes en 2012-2018 et en 2022-2023. Deux écarts subsistent. De 2012 à 2018, le tableau des assurés compte plus d'étudiants que celui des bénéficiaires ; l'excédent se retrouve parmi les bénéficiaires de la CNSS. En 2012-2015, ces étudiants assurés (entre 2 739 et 4 722) n'ont pas de colonne au tableau des bénéficiaires. En 2019, 2020 et 2021, le total des bénéficiaires est inférieur de 44 558, 48 860 et 55 914 à la somme des assurés et des ayants droit, sans note du cahier.
+
+```{python}
+#| output: asis
+t = tm.acaps_amo_effectifs("assures")
+tm.riche(t, "ma.acaps_amo_effectifs", slug="sante-acaps-assures",
+         caption="Assurés des régimes de l'AMO de base", sources_md="ACAPS, tableau 27, p. 31 du PDF [@acaps-ps-2023].")
+t = tm.acaps_amo_effectifs("ayants_droit")
+tm.riche(t, "ma.acaps_amo_effectifs", slug="sante-acaps-ayants-droit",
+         caption="Ayants droit des régimes de l'AMO de base", sources_md="ACAPS, tableau 28, p. 31 du PDF [@acaps-ps-2023].")
+```
+
+### Les comptes des régimes de 2012 à 2023 {#sec-sante-acaps-regimes}
+
+Le cahier statistique du même rapport donne les ressources et les dépenses de chaque régime depuis 2012 [@acaps-ps-2023, tableaux 30 à 40, p. 32-35 du PDF]. Les cotisations de l'AMO de la CNSS ont triplé, de 3 655,0 millions de dirhams en 2012 à 11 206,1 millions en 2023 ; elles dépassent celles de la CNOPS depuis 2015. Celles de la CNOPS sont passées de 4 340,3 à 6 311,0 millions. L'AMO des étudiants apparaît en 2016, celle des travailleurs non salariés en 2021.
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+t = tm.acaps_amo("cotisations")
+tm.riche(t, "ma.acaps_amo_regimes", slug="sante-amo-cotisations", decimales=1,
+         fig=tm.figure(t, ylabel="Cotisations (millions de dirhams)", lignes=["AMO-CNSS", "AMO-CNOPS", "AMO-TNS"]),
+         caption="Cotisations des régimes de l'AMO de base (millions de dirhams)",
+         sources_md="ACAPS, tableaux 30, 32, 34 et 36, p. 32-34 du PDF [@acaps-ps-2023].")
+```
+
+```{python}
+#| output: asis
+t = tm.acaps_amo("prestations")
+tm.riche(t, "ma.acaps_amo_regimes", slug="sante-amo-prestations", decimales=1,
+         caption="Prestations et frais des régimes de l'AMO de base (millions de dirhams)",
+         sources_md="ACAPS, tableaux 31, 33, 35 et 37, p. 32-35 du PDF [@acaps-ps-2023].")
+```
+
+Le solde technique imprimé est la différence entre les cotisations et les prestations et frais. Celui de la CNOPS est négatif en 2017, puis chaque année depuis 2021 : −745,4 millions de dirhams en 2021 et −906,8 millions en 2023. Son solde global, ressources moins dépenses, est négatif en 2017, en 2018 et depuis 2021 (−1 281,4 millions en 2023). En 2022, la ligne des cotisations de l'AMO des travailleurs non salariés (2 467,7 millions) ne correspond pas à la somme de ses composantes (2 467,0 millions) ; le solde technique est calculé sur 2 467,0.
+
+```{python}
+#| output: asis
+t = tm.acaps_amo("solde_technique")
+tm.riche(t, "ma.acaps_amo_regimes", slug="sante-amo-solde-technique", decimales=1,
+         caption="Soldes techniques des régimes de l'AMO de base (millions de dirhams)",
+         sources_md="ACAPS, tableau 38, p. 35 du PDF [@acaps-ps-2023].")
+```
+
+```{python}
+#| output: asis
+t = tm.acaps_amo("solde_global")
+tm.riche(t, "ma.acaps_amo_regimes", slug="sante-amo-solde-global", decimales=1,
+         caption="Soldes globaux des régimes de l'AMO de base (millions de dirhams)",
+         sources_md="ACAPS, tableau 40, p. 35 du PDF [@acaps-ps-2023].")
+```
+
+En 2023, l'AMO des travailleurs non salariés a encaissé 2 969,7 millions de dirhams de cotisations et versé 1 499,3 millions de prestations et frais. Ses charges techniques d'exploitation ont atteint 3 149,6 millions, et son solde global est devenu négatif (−270,5 millions) [@acaps-ps-2023, tableaux 36, 37 et 40, p. 34-35 du PDF]. Le bond des prestations et frais de l'AMO des étudiants en 2022 (135,8 millions, contre 18,6 millions en 2021) tient surtout à la dotation à la réserve de sécurité : 110,4 millions [@acaps-ps-2023, tableau 35, p. 34 du PDF].
+
+### Les réserves des régimes {#sec-sante-acaps-reserves}
+
+Chaque régime accumule des réserves, que le cahier statistique décompose en excédents cumulés et en [réserves techniques](#g-reserves-techniques). Les réserves techniques réunissent la ligne « PPAP », que le rapport ne développe pas, et la réserve de sécurité [@acaps-ps-2023, tableaux 41 à 44, p. 36 du PDF]. Le total des réserves de l'AMO de la CNSS passe de 13 099,0 millions de dirhams en 2012 à 47 657,7 millions en 2023. Celui de la CNOPS culmine à 10 725,8 millions en 2020, puis retombe à 7 791,3 millions en 2023.
+
+La composition change en 2022. Depuis cette année, la ligne des excédents cumulés ne compte plus que les excédents non affectés, en application d'une circulaire de l'ACAPS du 26 septembre 2021 sur l'organisation financière de l'AMO de base [@acaps-ps-2023, p. 36 du PDF, note 20]. Pour l'AMO de la CNSS, les excédents cumulés tombent de 38 787,9 millions de dirhams en 2021 à 3 316,5 millions en 2022, tandis que la réserve de sécurité passe de 1 038,3 à 39 826,2 millions. Pour la CNSS et la CNOPS, les excédents non affectés de 2022 et de 2023 sont égaux au solde global de l'année : 3 316,5 et 3 586,2 millions pour la CNSS, −883,7 et −1 281,4 millions pour la CNOPS [@acaps-ps-2023, tableaux 40 à 42, p. 35-36 du PDF].
+
+En 2023, les réserves techniques de l'ensemble des régimes atteignent 54,4 milliards de dirhams, en hausse de 5,4 % sur un an. La réserve de sécurité en représente 93,6 %, soit 50,9 milliards. Les placements affectés à ces réserves, surtout des titres de taux, totalisent 50,9 milliards de dirhams [@acaps-ps-2023, p. 16 du PDF].
+
+```{python}
+#| output: asis
+t = tm.acaps_amo_reserves("total")
+tm.riche(t, "ma.acaps_amo_reserves", slug="sante-amo-reserves", decimales=1,
+         fig=tm.figure(t, ylabel="Réserves (millions de dirhams)", lignes=["AMO-CNSS", "AMO-CNOPS"]),
+         caption="Total des réserves des régimes de l'AMO de base (millions de dirhams)",
+         sources_md="ACAPS, tableaux 41 à 44, p. 36 du PDF [@acaps-ps-2023].")
+```
+
+```{python}
+#| output: asis
+t = tm.acaps_amo_reserves("reserves_techniques")
+tm.riche(t, "ma.acaps_amo_reserves", slug="sante-amo-reserves-techniques", decimales=1,
+         caption="Réserves techniques des régimes de l'AMO de base (millions de dirhams)",
+         sources_md="ACAPS, tableaux 41 à 44, p. 36 du PDF [@acaps-ps-2023].")
+```

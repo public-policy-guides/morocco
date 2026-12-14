@@ -2,13 +2,13 @@
 
 Les subventions sur les produits de base et l'énergie : leur caisse, leurs montants et leurs réformes.
 
-Ce volume est une ébauche. Il donne la charge de compensation inscrite au budget de l'État, sa répartition par produit et les subventions sur les produits des comptes nationaux. Ces trois séries n'ont pas le même champ : elles se lisent côte à côte, sans s'additionner ni se raccorder.
+Ce volume est une ébauche. Il donne la [charge de compensation](#g-charge-compensation) inscrite au budget de l'État, sa répartition par produit et les [subventions sur les produits](#g-subvention-produits) des comptes nationaux. Ces trois séries n'ont pas le même champ : elles se lisent côte à côte, sans s'additionner ni se raccorder.
 
 <!-- TODO (documentaliste) : Caisse de compensation (textes), décompensation des produits pétroliers (avant 2015), restitutions à l'importation du blé tendre et soutien au transport routier. -->
 
 ## La charge de compensation dans le budget de l'État, 2019-2024 {#sec-compensation-scrt}
 
-La situation des charges et ressources du Trésor (SCRT) inscrit la compensation parmi les dépenses ordinaires, en charges dues et non en paiements. Cette charge passe de 13 532 millions de dirhams en 2020 à 42 115 millions en 2022, puis revient à 25 470 millions en 2024 [@mef-scrt-2020-12; @mef-scrt-2022-12; @mef-scrt-2024-12]. L'édition suivante révise le chiffre d'une année : 2022 passe à 41 791 millions dans la SCRT de décembre 2023 [@mef-scrt-2023-12].
+La [situation des charges et ressources du Trésor](#g-scrt) (SCRT) inscrit la compensation parmi les dépenses ordinaires, en charges dues et non en paiements. Cette charge passe de 13 532 millions de dirhams en 2020 à 42 115 millions en 2022, puis revient à 25 470 millions en 2024 [@mef-scrt-2020-12; @mef-scrt-2022-12; @mef-scrt-2024-12]. L'édition suivante révise le chiffre d'une année : 2022 passe à 41 791 millions dans la SCRT de décembre 2023 [@mef-scrt-2023-12].
 
 ```{python}
 #| output: asis

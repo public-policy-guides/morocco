@@ -197,6 +197,71 @@
   caveats:
     - Instantané data/series/acaps-regimes-base.csv.
 
+- id: ma.acaps_amo_regimes
+  titre: Ressources, dépenses et soldes des régimes de l'AMO de base
+  unite: millions de dirhams
+  perimetre: Maroc, AMO-CNSS, AMO-CNOPS, AMO des étudiants, AMO des travailleurs non salariés (hors AMO Tadamon et AMO Achamil)
+  titre_ar: موارد ونفقات وأرصدة أنظمة التأمين الإجباري الأساسي عن المرض
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، أنظمة التأمين الإجباري الأساسي عن المرض لدى الصندوق الوطني للضمان الاجتماعي والصندوق الوطني لمنظمات الاحتياط الاجتماعي، وللطلبة، وللعمال غير الأجراء
+  frequence: A
+  sources:
+    - nom: ACAPS — Rapport sur le secteur de la prévoyance sociale 2023, tableaux 30 à 40, p. 32-35 du PDF
+      url: https://acaps.ma/sites/default/files/2026-07/Rapport%20PS_2023.pdf
+      consulte_le: 2026-12-12
+  caveats:
+    - Instantané data/series/acaps-amo-regimes.csv (scripts/series_ma.py, couche texte, relu sur l'image).
+    - "Écart du document : AMO-TNS 2022, cotisations 2 467,7 mais cotisations salariales 2 467,0 ; le solde technique suit 2 467,0."
+
+- id: ma.acaps_amo_effectifs
+  titre: Bénéficiaires, assurés, ayants droit et taux de couverture des régimes de l'AMO de base
+  unite: personnes ; % de la population (couverture)
+  perimetre: Maroc, AMO-CNOPS, AMO-CNSS, AMO des étudiants, AMO des travailleurs non salariés (2023 seulement) ; hors AMO Tadamon
+  titre_ar: المستفيدون والمؤمَّنون وذوو الحقوق ونسبة التغطية في أنظمة التأمين الإجباري الأساسي عن المرض
+  unite_ar: أشخاص ؛ نسبة مئوية من السكان (التغطية)
+  perimetre_ar: المغرب، أنظمة التأمين الإجباري الأساسي عن المرض لدى الصندوق الوطني لمنظمات الاحتياط الاجتماعي والصندوق الوطني للضمان الاجتماعي، وللطلبة، وللعمال غير الأجراء (2023 فقط)
+  frequence: A
+  sources:
+    - nom: ACAPS — Rapport sur le secteur de la prévoyance sociale 2023, tableaux 26 à 29, p. 31-32 du PDF
+      url: https://acaps.ma/sites/default/files/2026-07/Rapport%20PS_2023.pdf
+      consulte_le: 2026-12-14
+  caveats:
+    - Instantané data/series/acaps-amo-effectifs.csv (scripts/series_ma.py, couche texte, relu sur l'image).
+    - "Bénéficiaires = assurés + ayants droit, sauf en 2019-2021 (tab. 26 inférieur de 44 558, 48 860 et 55 914) ; en 2012-2018, les assurés de l'AMO des étudiants en excédent sont comptés parmi les bénéficiaires de l'AMO-CNSS."
+
+- id: ma.acaps_amo_reserves
+  titre: Réserves des régimes de l'AMO de base (excédents, réserves techniques, PPAP, réserve de sécurité)
+  unite: millions de dirhams courants
+  perimetre: Maroc, AMO-CNOPS, AMO-CNSS, AMO des étudiants (depuis 2016), AMO des travailleurs non salariés (depuis 2021)
+  titre_ar: احتياطيات أنظمة التأمين الإجباري الأساسي عن المرض
+  unite_ar: مليون درهم بالأسعار الجارية
+  perimetre_ar: المغرب، أنظمة التأمين الإجباري الأساسي عن المرض لدى الصندوق الوطني لمنظمات الاحتياط الاجتماعي والصندوق الوطني للضمان الاجتماعي، وللطلبة (منذ 2016)، وللعمال غير الأجراء (منذ 2021)
+  frequence: A
+  sources:
+    - nom: ACAPS — Rapport sur le secteur de la prévoyance sociale 2023, tableaux 41 à 44, p. 36 du PDF
+      url: https://acaps.ma/sites/default/files/2026-07/Rapport%20PS_2023.pdf
+      consulte_le: 2026-12-14
+  caveats:
+    - Instantané data/series/acaps-amo-reserves.csv (scripts/series_ma.py, couche texte, relu sur l'image).
+    - "Rupture en 2022 (note 20) : « excédents cumulés » désigne dès 2022 les excédents non affectés (circulaire de l'ACAPS PS/9/21 du 26 septembre 2021) ; la réserve de sécurité en porte désormais l'essentiel."
+    - Réserves techniques = PPAP + réserve de sécurité ; total = excédents + réserves techniques (contrôlés, 0 écart).
+
+- id: ma.acaps_effectifs_retraite
+  titre: Effectifs des régimes de retraite (cotisants, bénéficiaires, couverture, rapport démographique)
+  unite: personnes ; millions de personnes et % (couverture) ; cotisants par retraité
+  perimetre: Maroc, régimes de base (CNSS, CMR-RPC, RCAR-RG, régimes internes) et complémentaires (CIMR, RCAR-RC)
+  titre_ar: أعداد المنخرطين في أنظمة التقاعد
+  unite_ar: أشخاص ؛ مليون شخص ونسبة مئوية (التغطية) ؛ عدد المساهمين لكل متقاعد
+  perimetre_ar: المغرب، أنظمة التقاعد الأساسية والتكميلية
+  frequence: A
+  sources:
+    - nom: ACAPS — Rapport sur le secteur de la prévoyance sociale 2023, tableaux 1 à 6, p. 24-25 du PDF
+      url: https://acaps.ma/sites/default/files/2026-07/Rapport%20PS_2023.pdf
+      consulte_le: 2026-12-12
+  caveats:
+    - Instantané data/series/acaps-effectifs-retraite.csv, pris dans la série contrôlée de sources-mena (maroc-acaps-effectifs-retraite.csv).
+    - "Écarts imprimés dans le document (relus sur l'image) : total des bénéficiaires 2016, rapport démographique du RCAR-RG 2015, total des bénéficiaires complémentaires 2017, actifs occupés 2021."
+
 - id: ma.mef_scrt_compensation
   titre: Charge de compensation de l'État, réalisations de décembre
   unite: millions de dirhams
@@ -509,6 +574,9 @@
   titre: Comptes nationaux de la santé 2022 — financement, bénéficiaires et dépenses de l'assurance maladie
   unite: millions de dirhams (tableau 2.2) ; personnes (tableau 4.1) ; dirhams (tableau 4.2)
   perimetre: Maroc, dépense totale de santé (tableau 2.2) ; organismes d'assurance maladie (tableaux 4.1 et 4.2)
+  titre_ar: الحسابات الوطنية للصحة 2022 — التمويل، والمستفيدون من التأمين عن المرض ونفقاته
+  unite_ar: مليون درهم (الجدول 2.2)؛ أشخاص (الجدول 4.1)؛ دراهم (الجدول 4.2)
+  perimetre_ar: المغرب، النفقات الإجمالية للصحة (الجدول 2.2)؛ هيئات التأمين عن المرض (الجدولان 4.1 و4.2)
   frequence: A
   sources:
     - nom: Ministère de la Santé et de la Protection sociale — Comptes nationaux de la santé 2022, tableaux 2.2, 4.1 et 4.2
@@ -522,6 +590,9 @@
   titre: Dépense annuelle moyenne par personne et coefficients budgétaires par groupe de dépense (ENNVM 2022/2023)
   unite: dirhams courants par personne ; % de la dépense
   perimetre: Maroc, ménages, par milieu de résidence (SD 01) et par quintile de dépense (SD 12)
+  titre_ar: متوسط النفقة السنوية للفرد وحصص الميزانية حسب مجموعة النفقات (البحث الوطني حول مستوى معيشة الأسر 2022/2023)
+  unite_ar: درهم جارٍ للفرد؛ % من النفقات
+  perimetre_ar: المغرب، الأسر، حسب وسط الإقامة (SD 01) وحسب خُمس النفقات (SD 12)
   frequence: A
   sources:
     - nom: HCP — Enquête nationale sur le niveau de vie des ménages 2022/2023, tabulations, tableaux SD 01 et SD 12
@@ -530,3 +601,38 @@
   caveats:
     - Instantané data/series/hcp-ennvm-2022-structure.csv (feuille « Partie3-Structure de la DAMP »).
     - Les 14 groupes somment à la dépense par personne à 2 dirhams près (arrondis du HCP).
+
+
+- id: ma.hcp_ennvm_evolution
+  titre: Évolution 2014-2022 de la dépense annuelle moyenne par personne et des coefficients budgétaires (ENNVM, ancienne nomenclature)
+  unite: dirhams courants par personne ; % de la dépense ; % par an
+  perimetre: Maroc, ménages, par milieu de résidence ; 2014, 2019 (EV 3, EV 5), 2022
+  titre_ar: تطور متوسط النفقة السنوية للفرد وحصص الميزانية بين 2014 و2022 (البحث الوطني حول مستوى معيشة الأسر)
+  unite_ar: درهم جارٍ للفرد؛ % من النفقات؛ % سنويًا
+  perimetre_ar: المغرب، الأسر، حسب وسط الإقامة؛ 2014 و2019 و2022
+  frequence: A
+  sources:
+    - nom: HCP — Enquête nationale sur le niveau de vie des ménages 2022/2023, tabulations, feuille « Partie2-Evolution de la DAMP », tableaux EV 1 à EV 5
+      url: https://www.hcp.ma/downloads/Niveau-de-vie-et-pauvrete-Enquete-nationale-sur-les-niveaux-de-vie-des-menages_t22411.html
+      consulte_le: 2026-12-14
+  caveats:
+    - Instantané data/series/hcp-ennvm-evolution.csv (scripts/series_ma.py).
+    - "Nomenclature analytique antérieure à la COICOP 2022 (note 2 du tableur) : les groupes et les parts ne s'enchaînent pas avec SD 01 (alimentation 38,2 % contre 33,4 % en 2022 ; l'écart est la division 11, restauration et hébergement, 4,8 %)."
+    - Contrôles - Σ groupes = total (±4 DH ; CB ±0,6) ; niveaux EV 3 = EV 1 ; EV 4 = EV 5 national ; EV 5 Σ sous-groupes = groupe, Σ groupes = dépense non alimentaire, totaux = EV 3 ; accroissement total = rapport des niveaux (arrondi des niveaux au dirham).
+    - "Écart du document : accroissement annuel 2014/2022 des soins médicaux (2,7 en EV 4, 2,8 en EV 5) et des loisirs et culture (-10,9 et -11,0)."
+
+- id: ma.hcp_ennvm_inegalites
+  titre: Part des quintiles et des déciles de dépense dans la masse des dépenses, 2001-2022 (ENNVM)
+  unite: "% de la masse des dépenses"
+  perimetre: Maroc, population, national, urbain et rural ; 2001, 2007, 2014, 2022
+  titre_ar: حصة أخماس وأعشار النفقات من كتلة النفقات، 2001-2022 (البحث الوطني حول مستوى معيشة الأسر)
+  unite_ar: "% من كتلة النفقات"
+  perimetre_ar: المغرب، السكان، على المستوى الوطني وفي الوسطين الحضري والقروي؛ 2001 و2007 و2014 و2022
+  frequence: A
+  sources:
+    - nom: HCP — Enquête nationale sur le niveau de vie des ménages 2022/2023, tabulations, feuille « Partie4-Inégalités », tableaux Inég 1 et Inég 2
+      url: https://www.hcp.ma/downloads/Niveau-de-vie-et-pauvrete-Enquete-nationale-sur-les-niveaux-de-vie-des-menages_t22411.html
+      consulte_le: 2026-12-14
+  caveats:
+    - Instantané data/series/hcp-ennvm-inegalites.csv (scripts/series_ma.py).
+    - Σ des classes = 100 à 0,3 point près (arrondis, note 4 du tableur).

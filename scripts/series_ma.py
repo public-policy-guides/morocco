@@ -421,6 +421,294 @@ def controler_acaps(lignes: list[dict], tolerance: float = 0.3) -> list[str]:
     return ecarts
 
 
+# AMO de base par régime, 2012-2023 : ACAPS PS 2023, cahier statistique, tab. 30 à 40, p. 32-35 du
+# PDF (couche texte). Colonnes creuses (AMO-Étudiants depuis 2016, AMO-TNS depuis 2021) : chaque
+# nombre est rattaché à l'année dont l'en-tête finit le plus près de sa fin. Lignes retenues :
+# cotisations, prestations et frais, totaux (tab. 30-37) ; soldes par régime (tab. 38-40).
+ACAPS_AMO_PAGES = range(32, 36)
+ACAPS_AMO_TABLEAUX = {30: ("AMO-CNSS", "ressources"), 31: ("AMO-CNSS", "depenses"),
+                      32: ("AMO-CNOPS", "ressources"), 33: ("AMO-CNOPS", "depenses"),
+                      34: ("AMO-Etudiants", "ressources"), 35: ("AMO-Etudiants", "depenses"),
+                      36: ("AMO-TNS", "ressources"), 37: ("AMO-TNS", "depenses"),
+                      38: (None, "solde_technique"), 39: (None, "solde_financier"),
+                      40: (None, "solde_global")}
+ACAPS_AMO_POSTES = {"Cotisations": "cotisations", "Prestations et frais": "prestations", "TOTAL": "total"}
+ACAPS_AMO_REGIMES = {"AMO-CNOPS": "AMO-CNOPS", "AMO-CNSS": "AMO-CNSS", "AMO-Etudiants": "AMO-Etudiants",
+                     "AMO-TNS": "AMO-TNS", "Total": "Total"}
+# Écart du document, relu sur l'image (p. 34-35) : AMO-TNS 2022, cotisations 2 467,7 mais
+# cotisations salariales 2 467,0 (autres lignes 0,0) ; le solde technique (1 984,9) suit 2 467,0.
+ACAPS_AMO_ECARTS_DOCUMENT = {("AMO-TNS", 2022)}
+_AMO_NOMBRE = re.compile(r"-\s?\d[\d.]*(?:,\d+)?|\d[\d.]*(?:,\d+)?|(?<!\S)-(?!\S)")
+
+
+def lire_acaps_amo() -> list[dict]:
+    pdf = ACAPS_PS[0]
+    pages = _texte(pdf)
+    out, tab, entetes = [], None, []
+    for page in ACAPS_AMO_PAGES:
+        for l in pages[page - 1]:
+            m = re.match(r"\s*Tableau (\d+)\.", l)
+            if m:
+                tab, entetes = int(m.group(1)), []
+                continue
+            if tab not in ACAPS_AMO_TABLEAUX:
+                continue
+            if re.fullmatch(r"\s*(?:En millions de dirhams\s+)?(20\d\d\s+)+20\d\d\s*", l):
+                entetes = [(int(x.group()), x.end()) for x in re.finditer(r"20\d\d", l)]
+                continue
+            lib = re.split(r"\s{2,}", l.strip())[0]
+            regime, cote = ACAPS_AMO_TABLEAUX[tab]
+            cle = re.sub(r"AMO-\s+", "AMO-", lib)
+            poste = (ACAPS_AMO_POSTES.get(cle) if regime else
+                     ("solde" if cle in ACAPS_AMO_REGIMES else None))
+            if not entetes or poste is None:
+                continue
+            reste = l[l.index(lib) + len(lib):]
+            decal = l.index(lib) + len(lib)
+            for x in _AMO_NOMBRE.finditer(reste):
+                fin = decal + x.end()
+                annee = min(entetes, key=lambda e: abs(e[1] - fin))[0]
+                brut = x.group().replace(" ", "")
+                if brut == "-":  # néant imprimé : pas de valeur
+                    continue
+                valeur = float(brut.replace(".", "").replace(",", "."))
+                out.append({"source": pdf, "page_pdf": page, "tableau": tab,
+                            "regime": regime or ACAPS_AMO_REGIMES[cle], "cote": cote,
+                            "poste": poste, "annee": annee, "valeur_mdh": valeur,
+                            "imprime": x.group().strip()})
+    return out
+
+
+def controler_acaps_amo(lignes: list[dict], tolerance: float = 0.15) -> list[str]:
+    """Solde technique (tab. 38) = cotisations − prestations et frais ; solde global (tab. 40) =
+    total des ressources − total des dépenses ; total des soldes = somme des régimes ; une valeur
+    par (tableau, poste, année)."""
+    ecarts, v = [], {}
+    for l in lignes:
+        k = (l["regime"], l["cote"], l["poste"], l["annee"])
+        if k in v:
+            ecarts.append(f"ACAPS AMO : doublon {k}")
+        v[k] = l["valeur_mdh"]
+    for (r, c, p, a), x in v.items():
+        if c == "solde_technique" and r != "Total":
+            cot, pre = v.get((r, "ressources", "cotisations", a)), v.get((r, "depenses", "prestations", a))
+            if (cot is not None and pre is not None and abs(cot - pre - x) > tolerance
+                    and (r, a) not in ACAPS_AMO_ECARTS_DOCUMENT):
+                ecarts.append(f"ACAPS AMO {r} {a} : solde technique {x} ≠ {cot} − {pre}")
+        if c == "solde_global" and r != "Total":
+            res, dep = v.get((r, "ressources", "total", a)), v.get((r, "depenses", "total", a))
+            if res is not None and dep is not None and abs(res - dep - x) > tolerance:
+                ecarts.append(f"ACAPS AMO {r} {a} : solde global {x} ≠ {res} − {dep}")
+        if c.startswith("solde") and r == "Total":
+            s = sum(y for (rr, cc, _, aa), y in v.items() if cc == c and aa == a and rr != "Total")
+            if abs(s - x) > tolerance:
+                ecarts.append(f"ACAPS AMO {c} {a} : Total {x} ≠ Σ {s:.1f}")
+    return ecarts
+
+
+# Effectifs et couverture de l'AMO de base, 2012-2023 : ACAPS PS 2023, tab. 26 à 29, p. 31-32 du
+# PDF (couche texte ; AMO-TADAMON absente, note 19). Tab. 28 : les lignes « Conjoints » et
+# « Enfants » suivent le régime qui les précède. Tab. 26 : le libellé « Total bénéficiaires » est
+# coupé sur trois lignes (nombres sur la ligne du milieu, sans libellé).
+ACAPS_AMO_EFF_PAGES = (31, 32)
+ACAPS_AMO_EFF_TABLEAUX = {26: "beneficiaires", 27: "assures", 28: "ayants_droit", 29: "taux_couverture"}
+ACAPS_AMO_EFF_REGIMES = {"AMO-CNOPS": "AMO-CNOPS", "AMO-Etudiants": "AMO-Etudiants", "AMO-CNSS": "AMO-CNSS",
+                         "AMO-TNS": "AMO-TNS", "Total": "Total", "Total assurés": "Total",
+                         "Total AMO": "Total", "Global": "Total"}
+_EFF_NOMBRE = re.compile(r"\d[\d.]*(?:,\d+)?%?")
+
+
+def lire_acaps_amo_effectifs() -> list[dict]:
+    pdf = ACAPS_PS[0]
+    pages = _texte(pdf)
+    out, tab, entetes, regime = [], None, [], None
+    for page in ACAPS_AMO_EFF_PAGES:
+        for l in pages[page - 1]:
+            m = re.match(r"\s*Tableau (\d+)\.", l)
+            if m:
+                tab, entetes, regime = int(m.group(1)), [], None
+                continue
+            if tab not in ACAPS_AMO_EFF_TABLEAUX:
+                continue
+            if re.fullmatch(r"\s*(20\d\d\s+)+20\d\d\s*", l):
+                entetes = [(int(x.group()), x.end()) for x in re.finditer(r"20\d\d", l)]
+                continue
+            if not entetes or not l.strip():
+                continue
+            if re.match(r"\s*\d", l):  # ligne de nombres sans libellé (Total coupé, tab. 26)
+                if tab != 26 or len(_EFF_NOMBRE.findall(l)) < 12:
+                    continue
+                lib, cle, decal = "", "Total", 0
+            else:
+                lib = re.split(r"\s{2,}", l.strip())[0]
+                decal = l.index(lib) + len(lib)
+                cle = lib
+            if cle in ACAPS_AMO_EFF_REGIMES:
+                regime, categorie = ACAPS_AMO_EFF_REGIMES[cle], "ensemble"
+            elif cle in ("Conjoints", "Enfants") and regime:
+                categorie = cle.lower()
+            else:
+                continue
+            for x in _EFF_NOMBRE.finditer(l[decal:]):
+                fin = decal + x.end()
+                annee = min(entetes, key=lambda e: abs(e[1] - fin))[0]
+                brut = x.group()
+                pct = brut.endswith("%")
+                valeur = (float(brut.rstrip("%").replace(",", ".")) if pct
+                          else float(brut.replace(".", "")))
+                out.append({"source": pdf, "page_pdf": page, "tableau": tab,
+                            "mesure": ACAPS_AMO_EFF_TABLEAUX[tab], "regime": regime,
+                            "categorie": categorie, "annee": annee, "valeur": valeur,
+                            "unite": "%" if pct else "personnes", "imprime": brut})
+    return out
+
+
+# Bénéficiaires (tab. 26) = assurés (tab. 27) + ayants droit (tab. 28) : exact pour l'AMO-CNOPS
+# (toutes années), pour l'AMO-TNS et pour le total (2012-2018, 2022-2023). Pour 2012-2018, les
+# assurés de l'AMO-Étudiants en excédent du tab. 26 (tous en 2012-2015, colonne vide au tab. 26)
+# sont comptés parmi les bénéficiaires de l'AMO-CNSS : l'égalité ne tient que pour la somme
+# CNSS + Étudiants. Écarts du document, relus sur l'image (p. 31) : en 2019, 2020 et 2021, le
+# tab. 26 est inférieur de 44 558, 48 860 et 55 914 au tab. 27 + tab. 28 (CNSS + Étudiants).
+ACAPS_AMO_EFF_ECARTS_DOCUMENT = {(g, a) for g in ("Total", "CNSS+Etudiants") for a in (2019, 2020, 2021)}
+
+
+def controler_acaps_amo_effectifs(lignes: list[dict]) -> list[str]:
+    """Totaux = Σ régimes (tab. 26-28 ; tab. 29 à 0,11 point, composantes arrondies au dixième) ;
+    ayants droit = conjoints + enfants (tab. 28) ; bénéficiaires = assurés + ayants droit pour
+    l'AMO-CNOPS, l'AMO-TNS, la somme CNSS + Étudiants et le total, hors écarts du document ;
+    une valeur par clé."""
+    ecarts, v = [], {}
+    for l in lignes:
+        k = (l["mesure"], l["regime"], l["categorie"], l["annee"])
+        if k in v:
+            ecarts.append(f"ACAPS AMO effectifs : doublon {k}")
+        v[k] = l["valeur"]
+    for (m, r, c, a), x in v.items():
+        if r == "Total" and c == "ensemble":
+            s = sum(y for (mm, rr, cc, aa), y in v.items() if mm == m and aa == a and rr != "Total" and cc == "ensemble")
+            tol = 0.11 if m == "taux_couverture" else 0.5
+            if abs(s - x) > tol:
+                ecarts.append(f"ACAPS AMO {m} {a} : Total {x:g} ≠ Σ {s:g}")
+        if m == "ayants_droit" and c == "ensemble" and r != "Total":
+            cj, en = v.get((m, r, "conjoints", a)), v.get((m, r, "enfants", a))
+            if cj is not None and en is not None and abs(cj + en - x) > 0.5:
+                ecarts.append(f"ACAPS AMO ayants droit {r} {a} : {x:g} ≠ {cj:g} + {en:g}")
+    def eff(m, regimes, a):
+        return sum(v.get((m, r, "ensemble", a), 0.0) for r in regimes)
+    groupes = {"AMO-CNOPS": ("AMO-CNOPS",), "AMO-TNS": ("AMO-TNS",),
+               "CNSS+Etudiants": ("AMO-CNSS", "AMO-Etudiants"), "Total": ("Total",)}
+    for a in sorted({k[3] for k in v}):
+        for g, rs in groupes.items():
+            if not any(("assures", r, "ensemble", a) in v for r in rs):
+                continue
+            b, t = eff("beneficiaires", rs, a), eff("assures", rs, a) + eff("ayants_droit", rs, a)
+            if abs(b - t) > 0.5 and (g, a) not in ACAPS_AMO_EFF_ECARTS_DOCUMENT:
+                ecarts.append(f"ACAPS AMO bénéficiaires {g} {a} : {b:g} ≠ assurés + ayants droit {t:g}")
+    return ecarts
+
+
+# Réserves de l'AMO de base, 2012-2023 : ACAPS PS 2023, tab. 41 à 44, p. 36 du PDF (couche texte).
+# Rupture de 2022 (note 20) : « Excédents cumulés » désigne dès 2022 les excédents non affectés, à la
+# suite de la circulaire de l'ACAPS PS/9/21 du 26 septembre 2021 ; la réserve de sécurité absorbe
+# l'essentiel des excédents. Libellé « Excédents cumulés20 » : appel de note collé (tab. 41).
+ACAPS_AMO_RES_PAGE = 36
+ACAPS_AMO_RES_TABLEAUX = {41: "AMO-CNSS", 42: "AMO-CNOPS", 43: "AMO-Etudiants", 44: "AMO-TNS"}
+ACAPS_AMO_RES_POSTES = {"Excédents cumulés": "excedents_cumules", "Réserves techniques": "reserves_techniques",
+                        "PPAP": "ppap", "Réserve de sécurité": "reserve_securite", "Total": "total"}
+
+
+def lire_acaps_amo_reserves() -> list[dict]:
+    pdf = ACAPS_PS[0]
+    out, tab, entetes = [], None, []
+    for l in _texte(pdf)[ACAPS_AMO_RES_PAGE - 1]:
+        m = re.match(r"\s*Tableau (\d+)\.", l)
+        if m:
+            tab, entetes = int(m.group(1)), []
+            continue
+        if tab not in ACAPS_AMO_RES_TABLEAUX:
+            continue
+        if re.fullmatch(r"\s*(20\d\d\s+)+20\d\d\s*", l):
+            entetes = [(int(x.group()), x.end()) for x in re.finditer(r"20\d\d", l)]
+            continue
+        if not entetes or not l.strip():
+            continue
+        lib = re.split(r"\s{2,}", l.strip())[0]
+        poste = ACAPS_AMO_RES_POSTES.get(re.sub(r"\d+$", "", lib))
+        if poste is None:
+            continue
+        decal = l.index(lib) + len(lib)
+        for x in _AMO_NOMBRE.finditer(l[decal:]):
+            brut = x.group().replace(" ", "")
+            if brut == "-":
+                continue
+            fin = decal + x.end()
+            annee = min(entetes, key=lambda e: abs(e[1] - fin))[0]
+            out.append({"source": pdf, "page_pdf": ACAPS_AMO_RES_PAGE, "tableau": tab,
+                        "regime": ACAPS_AMO_RES_TABLEAUX[tab], "poste": poste, "annee": annee,
+                        "valeur_mdh": float(brut.replace(".", "").replace(",", ".")),
+                        "imprime": x.group().strip()})
+    return out
+
+
+def controler_acaps_amo_reserves(lignes: list[dict], tolerance: float = 0.15) -> list[str]:
+    """Réserves techniques = PPAP + réserve de sécurité ; total = excédents cumulés + réserves
+    techniques ; cinq postes par (régime, année) ; une valeur par clé."""
+    ecarts, v = [], {}
+    for l in lignes:
+        k = (l["regime"], l["poste"], l["annee"])
+        if k in v:
+            ecarts.append(f"ACAPS AMO réserves : doublon {k}")
+        v[k] = l["valeur_mdh"]
+    for r, a in sorted({(k[0], k[2]) for k in v}):
+        g = {p: v.get((r, p, a)) for p in ACAPS_AMO_RES_POSTES.values()}
+        if None in g.values():
+            ecarts.append(f"ACAPS AMO réserves {r} {a} : poste manquant {g}")
+            continue
+        if abs(g["ppap"] + g["reserve_securite"] - g["reserves_techniques"]) > tolerance:
+            ecarts.append(f"ACAPS AMO réserves {r} {a} : techniques {g['reserves_techniques']} ≠ PPAP + sécurité")
+        if abs(g["excedents_cumules"] + g["reserves_techniques"] - g["total"]) > tolerance:
+            ecarts.append(f"ACAPS AMO réserves {r} {a} : total {g['total']} ≠ excédents + techniques")
+    return ecarts
+
+
+# Effectifs des régimes de retraite 2012-2023 : ACAPS PS 2023, tab. 1 à 6, p. 24-25 du PDF. Série
+# contrôlée de sources-mena (scripts/maroc_acaps_effectifs.py, couche texte, quatre écarts du
+# document relus sur l'image, diagnostic-maroc-acaps-effectifs.csv) ; figée ici telle quelle.
+SERIES_MENA = Path(os.environ.get("SERIES_MENA", RACINE.parent.parent / "sources-mena" / "sources" / "series"))
+# Écarts imprimés dans le document (relus sur l'image par sources-mena) : (tableau, groupe, année)
+ACAPS_EFFECTIFS_ECARTS_DOCUMENT = {("2", "", 2016), ("6", "", 2017)}
+
+
+def lire_acaps_effectifs() -> list[dict]:
+    out = []
+    with open(SERIES_MENA / "maroc-acaps-effectifs-retraite.csv", encoding="utf-8") as f:
+        for l in csv.DictReader(f):
+            out.append({"source": "acaps-rapport-prevoyance-sociale-2023-fr.pdf", "page_pdf": int(l["page_pdf"]),
+                        "tableau": l["tableau"], "groupe": l["groupe"], "ligne": l["ligne"],
+                        "annee": int(l["annee"]), "valeur": float(l["valeur"]), "unite": l["unite"]})
+    return out
+
+
+def controler_acaps_effectifs(lignes: list[dict]) -> list[str]:
+    """Totaux = sommes (tab. 1, 2, 5, 6 ; par groupe et toutes catégories), hors écarts du document."""
+    ecarts = []
+    v = {(l["tableau"], l["groupe"], l["ligne"], l["annee"]): l["valeur"] for l in lignes}
+    for tab in ("1", "2", "5", "6"):
+        groupes = {g for (t, g, _, _) in v if t == tab}
+        for g in groupes:
+            for a in range(2012, 2024):
+                tot = v.get((tab, g, "total", a))
+                if tot is None:
+                    continue
+                if g == "" and len(groupes) > 1:
+                    s = sum(x for (t, gg, li, aa), x in v.items() if t == tab and gg and li == "total" and aa == a)
+                else:
+                    s = sum(x for (t, gg, li, aa), x in v.items() if t == tab and gg == g and li != "total" and aa == a)
+                if s and abs(tot - s) > 0.5 and (tab, g, a) not in ACAPS_EFFECTIFS_ECARTS_DOCUMENT:
+                    ecarts.append(f"ACAPS effectifs tab. {tab} {g or 'ensemble'} {a} : total − Σ = {tot - s:.0f}")
+    return ecarts
+
+
 # Charge de compensation, SCRT de décembre : ligne « Compensation » du tableau de synthèse
 # (« charges dues et non des paiements », renvoi du tableau). L'édition de décembre 2021 porte ce
 # tableau en image : 2021 est lu dans l'édition de décembre 2022. (fichier, édition, année)
@@ -669,6 +957,204 @@ def controler_ennvm(lignes: list[dict]) -> list[str]:
     return ecarts
 
 
+# Évolution 2014-2022 (feuille Partie2, tab. EV 1 à EV 3) et concentration 2001-2022 (feuille
+# Partie4, tab. Inég 1-2). Note 2 du tableur : ces évolutions suivent la nomenclature analytique
+# antérieure à la COICOP 2022 (les niveaux ne s'enchainent pas avec SD 01). Sous-groupes imprimés
+# sous leur groupe (EV 1-2) : repérés par ENNVM_SOUS_GROUPES, exclus des sommes.
+ENNVM_EV_FEUILLE = "Partie2-Evolution de la DAMP"
+ENNVM_INEG_FEUILLE = "Partie4-Inégalités"
+ENNVM_SOUS_GROUPES = {"Hygiène", "Soins médicaux", "Enseignement", "Loisirs et culture", "Transport",
+                      "Communication"}
+# EV 5 : groupes et sous-groupes de la dépense non alimentaire, par milieu (disposition de EV 3).
+ENNVM_EV5_SOUS_GROUPES = {"Hygiène": "Hygiène et soins de santé",
+                          "Soins médicaux": "Hygiène et soins de santé",
+                          "Transport": "Transport et communication",
+                          "Communication": "Transport et communication",
+                          "Culture et loisirs": "Loisirs et culture et enseignement",
+                          "Enseignement": "Loisirs et culture et enseignement"}
+ENNVM_EV5_TOTAUX = {"Dépense alimentaire", "Dépenses non alimentaires"}
+# Écarts du document (accroissement annuel moyen 2014/2022, national) : EV 4 et EV 5 impriment
+# 2,7 et 2,8 (soins médicaux), -10,9 et -11,0 (culture et loisirs).
+ENNVM_EV4_EV5_ECARTS_DOCUMENT = {("Soins médicaux", "accroissement_annuel"),
+                                 ("Culture et loisirs", "accroissement_annuel")}
+
+
+def _nombre_xl(x) -> float:
+    return float(str(x).replace("\u202f", "").replace("\xa0", "").replace(" ", ""))
+
+
+def lire_ennvm_evolution() -> list[dict]:
+    """EV 1 (DAMP, DH courants) et EV 2 (CB, %) par groupe, milieu et année ; EV 3 (totaux :
+    dépense totale, alimentaire, non alimentaire) et EV 5 (groupes et sous-groupes, par milieu) :
+    niveaux 2014, 2019, 2022 et accroissements ; EV 4 (groupes, national) : niveaux 2014 et 2022,
+    accroissements 2014/2022."""
+    df = pd.read_excel(CORPUS / ENNVM_XLSX, sheet_name=ENNVM_EV_FEUILLE, header=None)
+    out, tab, cols, agregat = [], None, {}, None
+    base = {"source": ENNVM_XLSX, "feuille": ENNVM_EV_FEUILLE}
+    for i, r in df.iterrows():
+        c0 = str(r[0]).strip() if pd.notna(r[0]) else ""
+        m = re.match(r"Tableau (EV \d)", c0)
+        if m:
+            tab, cols, milieux = m.group(1), {}, {}
+            continue
+        if tab not in ("EV 1", "EV 2", "EV 3", "EV 4", "EV 5"):
+            continue
+        vals = {j: str(v).strip() for j, v in enumerate(r) if pd.notna(v) and str(v).strip()}
+        if tab in ("EV 1", "EV 2"):
+            if 0 not in vals and "2014" in vals.values():
+                cols = {j: (max(k for k in milieux if k <= j), int(v)) for j, v in vals.items()
+                        if re.fullmatch(r"20\d\d", v) and j < 7}
+                cols = {j: (milieux[k], a) for j, (k, a) in cols.items()}
+                continue
+            if set(vals.values()) & {"Urbain", "Rural"} and 0 not in vals:
+                milieux = {j: v for j, v in vals.items() if v in ("Urbain", "Rural", "National")}
+                continue
+            if cols and c0 and c0 not in ("DAMP",):
+                for j, (mil, a) in cols.items():
+                    if j in vals:
+                        out.append({**base, "ligne": i + 1, "tableau": tab, "agregat": c0,
+                                    "niveau": "sous-groupe" if c0 in ENNVM_SOUS_GROUPES else
+                                    ("total" if c0 == "Total" else "groupe"),
+                                    "milieu": mil, "mesure": "DAMP" if tab == "EV 1" else "CB",
+                                    "periode": str(a), "valeur": _nombre_xl(vals[j])})
+        elif tab == "EV 4":
+            if 0 not in vals and "2014/2022" in vals.values():
+                cols = {1: ("DAMP", "2014"), 2: ("DAMP", "2022"), 3: ("accroissement_total", "2014/2022"),
+                        4: ("accroissement_annuel", "2014/2022"), 5: ("accroissement_annuel_reel", "2014/2022")}
+                continue
+            if cols and c0:
+                for j, (mes, p) in cols.items():
+                    out.append({**base, "ligne": i + 1, "tableau": tab, "agregat": c0,
+                                "niveau": "total" if c0 == "Dépense totale" else "groupe",
+                                "milieu": "National", "mesure": mes, "periode": p,
+                                "valeur": _nombre_xl(vals[j])})
+        else:  # EV 3 et EV 5
+            if 0 not in vals and "2014/2019" in vals.values():
+                mes = ["DAMP"] * 3 + ["accroissement_total"] * 3 + ["accroissement_annuel"] * 3 + \
+                      ["accroissement_annuel_reel"] * 3
+                cols = {j: (mes[j - 1], vals[j]) for j in range(1, 13)}
+                continue
+            if len(vals) == 1 and 0 in vals:
+                agregat = c0
+                continue
+            if cols and c0 in ("Urbain", "Rural", "National"):
+                for j, (mes, p) in cols.items():
+                    niv = ("total" if tab == "EV 3" or agregat in ENNVM_EV5_TOTAUX else
+                           "sous-groupe" if agregat in ENNVM_EV5_SOUS_GROUPES else "groupe")
+                    out.append({**base, "ligne": i + 1, "tableau": tab, "agregat": agregat,
+                                "niveau": niv, "milieu": c0, "mesure": mes, "periode": p,
+                                "valeur": _nombre_xl(vals[j])})
+    return out
+
+
+def controler_ennvm_evolution(lignes: list[dict]) -> list[str]:
+    """EV 1 : Σ des groupes = total (±4 DH) ; EV 2 : Σ des CB = 100 (±0,6) ; EV 3 : niveaux = EV 1
+    (total, alimentation) ; accroissement total 2014/2022 = rapport des niveaux (±0,15 point)."""
+    ecarts, v, s = [], {}, {}
+    for l in lignes:
+        k = (l["tableau"], l["agregat"], l["milieu"], l["mesure"], l["periode"])
+        if k in v:
+            ecarts.append(f"ENNVM évolution : doublon {k}")
+        v[k] = l["valeur"]
+        if l["niveau"] == "groupe" and l["tableau"] in ("EV 1", "EV 2"):
+            kk = (l["tableau"], l["milieu"], l["periode"])
+            s[kk] = s.get(kk, 0.0) + l["valeur"]
+    for (t, mil, p), x in s.items():
+        tot = v.get((t, "Total", mil, "DAMP" if t == "EV 1" else "CB", p))
+        if tot is None or abs(x - tot) > (4 if t == "EV 1" else 0.6):
+            ecarts.append(f"ENNVM {t} {mil} {p} : Σ groupes {x:g} ≠ total {tot}")
+    for ag3, ag1 in (("Dépense Totale", "Total"), ("Dépense alimentaire", "Alimentation")):
+        for mil in ("Urbain", "Rural", "National"):
+            for a in ("2014", "2022"):
+                x3, x1 = v.get(("EV 3", ag3, mil, "DAMP", a)), v.get(("EV 1", ag1, mil, "DAMP", a))
+                if x3 is None or x1 is None or abs(x3 - x1) > 0.5:
+                    ecarts.append(f"ENNVM EV 3 / EV 1 {ag3} {mil} {a} : {x3} ≠ {x1}")
+    for (t, ag, mil, mes, p), x in v.items():
+        if t in ("EV 3", "EV 4", "EV 5") and mes == "accroissement_total":
+            a0, a1 = p.split("/")
+            n0, n1 = v.get((t, ag, mil, "DAMP", a0)), v.get((t, ag, mil, "DAMP", a1))
+            # tolérance : arrondi de l'accroissement (0,05) et des niveaux au dirham (±0,5 DH)
+            tol = 0.05 + 50 * (1 / n0 + n1 / n0 ** 2)
+            if abs(100 * (n1 / n0 - 1) - x) > max(tol, 0.15):
+                ecarts.append(f"ENNVM {t} {ag} {mil} {p} : accroissement {x} ≠ {100 * (n1 / n0 - 1):.2f}")
+    # EV 4 : Σ des groupes = dépense totale (±4 DH) ; = EV 5 national (niveaux et accroissements).
+    for a in ("2014", "2022"):
+        sg = sum(x for (t, ag, mil, mes, p), x in v.items()
+                 if t == "EV 4" and mes == "DAMP" and p == a and ag != "Dépense totale")
+        tot = v.get(("EV 4", "Dépense totale", "National", "DAMP", a))
+        if tot is None or abs(sg - tot) > 4:
+            ecarts.append(f"ENNVM EV 4 {a} : Σ groupes {sg:g} ≠ total {tot}")
+    for (t, ag, mil, mes, p), x in v.items():
+        if t == "EV 4" and ag != "Dépense totale":
+            ag5 = "Dépense alimentaire" if ag == "Alimentation" else ag
+            y = v.get(("EV 5", ag5, "National", mes, p))
+            if (y is None or abs(x - y) > 0.05) and (ag, mes) not in ENNVM_EV4_EV5_ECARTS_DOCUMENT:
+                ecarts.append(f"ENNVM EV 4 / EV 5 {ag} {mes} {p} : {x} ≠ {y}")
+    # EV 5 : Σ des groupes non alimentaires = dépenses non alimentaires ; Σ des sous-groupes = groupe
+    # (±4 DH) ; dépense alimentaire et non alimentaire = EV 3.
+    for mil in ("Urbain", "Rural", "National"):
+        for a in ("2014", "2019", "2022"):
+            n = lambda ag: v.get(("EV 5", ag, mil, "DAMP", a))
+            groupes = {ag for (t, ag, *_ ) in v if t == "EV 5"} - ENNVM_EV5_TOTAUX - set(ENNVM_EV5_SOUS_GROUPES)
+            sg, tot = sum(n(g) or 0 for g in groupes), n("Dépenses non alimentaires")
+            if tot is None or abs(sg - tot) > 4:
+                ecarts.append(f"ENNVM EV 5 {mil} {a} : Σ groupes {sg:g} ≠ non alimentaire {tot}")
+            for parent in set(ENNVM_EV5_SOUS_GROUPES.values()):
+                ss = sum(n(f) or 0 for f, pp in ENNVM_EV5_SOUS_GROUPES.items() if pp == parent)
+                if n(parent) is None or abs(ss - n(parent)) > 4:
+                    ecarts.append(f"ENNVM EV 5 {parent} {mil} {a} : Σ sous-groupes {ss:g} ≠ {n(parent)}")
+            for ag in ENNVM_EV5_TOTAUX:
+                x3 = v.get(("EV 3", ag, mil, "DAMP", a))
+                if x3 is None or n(ag) is None or abs(x3 - n(ag)) > 0.5:
+                    ecarts.append(f"ENNVM EV 5 / EV 3 {ag} {mil} {a} : {n(ag)} ≠ {x3}")
+    return ecarts
+
+
+def lire_ennvm_inegalites() -> list[dict]:
+    """Inég 1 (quintiles) et Inég 2 (déciles) : part de chaque classe dans la masse des dépenses
+    (%), par milieu, en 2001, 2007, 2014 et 2022 (année lue dans le libellé de ligne)."""
+    df = pd.read_excel(CORPUS / ENNVM_XLSX, sheet_name=ENNVM_INEG_FEUILLE, header=None)
+    out, tab, milieu, classes = [], None, None, {}
+    for i, r in df.iterrows():
+        vals = {j: str(v).strip() for j, v in enumerate(r) if pd.notna(v) and str(v).strip()}
+        if not vals:
+            continue
+        c0 = vals.get(0, "")
+        m = re.match(r"Tab[Il]eau (Inég \d)", c0)
+        if m:
+            tab = m.group(1)
+            continue
+        if c0 in ("National", "Urbain", "Rural") and len(vals) == 1:
+            milieu = c0
+            continue
+        if 0 not in vals and "Total" in vals.values():
+            classes = vals
+            continue
+        a = re.search(r"(20\d\d)$", c0)
+        if tab and classes and c0.startswith("Part dans la masse") and a:
+            for j, cl in classes.items():
+                out.append({"source": ENNVM_XLSX, "feuille": ENNVM_INEG_FEUILLE, "ligne": i + 1,
+                            "tableau": tab, "milieu": milieu, "classe": cl, "annee": int(a.group(1)),
+                            "part_pct": _nombre_xl(vals[j])})
+    return out
+
+
+def controler_ennvm_inegalites(lignes: list[dict]) -> list[str]:
+    """Σ des classes = 100 (±0,3, arrondis : note 4 du tableur) ; total imprimé = 100 ; 5 ou 10
+    classes par (tableau, milieu, année) ; 4 années × 3 milieux par tableau."""
+    ecarts, g = [], {}
+    for l in lignes:
+        g.setdefault((l["tableau"], l["milieu"], l["annee"]), {})[l["classe"]] = l["part_pct"]
+    for k, d in g.items():
+        n = 5 if k[0] == "Inég 1" else 10
+        s = sum(x for c, x in d.items() if c != "Total")
+        if len(d) != n + 1 or d.get("Total") != 100 or abs(s - 100) > 0.3:
+            ecarts.append(f"ENNVM {k} : {len(d) - 1} classes, Σ = {s:.1f}, total {d.get('Total')}")
+    if len(g) != 24:
+        ecarts.append(f"ENNVM inégalités : {len(g)} groupes (24 attendus)")
+    return ecarts
+
+
 def ecrire(nom: str, lignes: list[dict]) -> None:
     SORTIE.mkdir(parents=True, exist_ok=True)
     with open(SORTIE / nom, "w", newline="", encoding="utf-8") as f:
@@ -717,6 +1203,18 @@ def main() -> int:
         scrt += lus
     acaps = lire_acaps_regimes_base()
     ecrire("acaps-regimes-base.csv", acaps)
+    effectifs = lire_acaps_effectifs()
+    ecrire("acaps-effectifs-retraite.csv", effectifs)
+    ecarts_s14 += controler_acaps_effectifs(effectifs)
+    amo = lire_acaps_amo()
+    ecrire("acaps-amo-regimes.csv", amo)
+    ecarts_s14 += controler_acaps_amo(amo)
+    amo_eff = lire_acaps_amo_effectifs()
+    ecrire("acaps-amo-effectifs.csv", amo_eff)
+    ecarts_s14 += controler_acaps_amo_effectifs(amo_eff)
+    amo_res = lire_acaps_amo_reserves()
+    ecrire("acaps-amo-reserves.csv", amo_res)
+    ecarts_s14 += controler_acaps_amo_reserves(amo_res)
     ecarts = ecarts_s14 + controler_acaps(acaps) + controler(bmsfp, CONTROLES["bmsfp"]) + controler(scrt, CONTROLES["scrt"])
     ecrire("tgr-bmsfp-recettes-brutes.csv",
            [{k: l[k] for k in ("source", "edition", "page_pdf", "poste", "colonne", "valeur_mdh")}
@@ -736,6 +1234,12 @@ def main() -> int:
     ennvm = lire_ennvm()
     ecrire("hcp-ennvm-2022-structure.csv", ennvm)
     ecarts += controler_ennvm(ennvm)
+    evo = lire_ennvm_evolution()
+    ecrire("hcp-ennvm-evolution.csv", evo)
+    ecarts += controler_ennvm_evolution(evo)
+    ineg = lire_ennvm_inegalites()
+    ecrire("hcp-ennvm-inegalites.csv", ineg)
+    ecarts += controler_ennvm_inegalites(ineg)
     for e in ecarts:
         print(f"ÉCART : {e}")
     print(f"contrôles : {len(ecarts)} écart(s)")

@@ -1,0 +1,106 @@
+# Dispositif « allocations familiales de la CNSS » (Maroc, régime de sécurité sociale des salariés
+# du secteur privé, dahir portant loi 1-72-184).
+# Chapitre : site/fr/prestations_sociales/index.qmd (§ sec-prestations-sociales-af).
+# Sources : registre sources-mena, entrée « CNSS et CMR » (montants vérifiés au BO arabe, 2026-12-12).
+# Corpus : sources-mena/corpus/maroc/bo-5649-ar-2008-decret-2-08-359-cnss-af.pdf (PDF p. 7),
+# bo-6808-ar-2019-decret-2-19-750-cnss-af.pdf (PDF p. 3), bo-7453-ar-2025-decret-2-23-715-cnss-af.pdf
+# (PDF p. 5). Valeurs relues sur l'image par la session Maroc le 2026-12-14. Le BO est en arabe ;
+# les intitulés français sont des traductions de travail. La limite de six enfants n'est pas dans
+# le décret 2.08.358 (« chacun des enfants suivants ouvrant droit ») mais dans le dahir 1-72-184,
+# art. 40, al. 3 (loi 17-02) : version consolidée de l'ACAPS (2014), corpus
+# acaps-dahir-1-72-184-securite-sociale-fr.pdf, PDF p. 8-9, couche texte, relue le 2026-12-14 ;
+# dernière modification de l'art. 40 : loi 03-14 (2014), al. 3 inchangé (consolidé d'Adala au 3 mars 2025,
+# PDF p. 27, note 34, couche texte relue le 2026-12-14) ; aucun autre texte depuis la loi 17-02, loi 02-24
+# comprise (sources-mena, 2026-12-14).
+# Note documentaire : docs/notes/documentation/allocations-familiales.md.
+
+id: allocations-familiales
+titre: Allocations familiales de la CNSS
+etapes:
+  - id: dahir-1-72-184-art-40
+    periode: rédaction issue des lois 17-02 (2004) et 03-14 (en vigueur le 1er décembre 2014), inchangée au 3 mars 2025
+    portee: etape
+    statut: verifie
+    population: >
+      assurés domiciliés au Maroc justifiant de 108 jours de cotisation, continus ou non, pendant
+      six mois civils d'immatriculation ; enfant à charge résidant au Maroc
+    nature: >
+      Allocation pour chaque enfant à charge, dans la limite de six enfants déclarés à l'état
+      civil. Deux conjoints assurés : versée au mari seul ; séparation ou dissolution du mariage :
+      à la personne qui a la garde ; jamais deux fois pour le même enfant. Depuis la loi 03-14,
+      les allocations sont versées au salarié pendant qu'il perçoit l'indemnité pour perte
+      d'emploi, quel qu'en soit le montant mensuel. Date d'effet de la rédaction de 2004 non relevée.
+    textes:
+      - titre: Dahir portant loi n° 1-72-184 du 27 juillet 1972 relatif au régime de sécurité sociale, art. 40, modifié par la loi n° 17-02 (dahir n° 1-04-127 du 4 novembre 2004)
+        article: art. 40, al. 1 et 3, p. 13-14
+        jo: version consolidée de l'ACAPS (2014) ; BO de la loi 17-02 non ouvert
+        lecture: couche texte, p. 8-9 du PDF
+      - titre: Loi n° 03-14 modifiant et complétant le dahir portant loi n° 1-72-184, promulguée par le dahir n° 1-14-143 du 22 août 2014
+        article: art. 1 (art. 40, alinéa ajouté) ; art. 4 (entrée en vigueur le 1er décembre 2014)
+        jo: BO arabe n° 6290 du 11 septembre 2014, p. 6810 (référence transmise par sources-mena, BO non ouvert par la session)
+        lecture: texte consolidé d'Adala au 3 mars 2025 (corpus sources-mena, adala-dahir-1-72-184-consolide-2025-03-03-ar.pdf), PDF p. 27, note 34, couche texte
+
+  - id: decret-2-08-358
+    periode: depuis juillet 2008
+    date_effet: "2008-07-01"
+    portee: etape
+    statut: verifie
+    population: >
+      salariés assurés à la CNSS ayant perçu dans le mois un salaire au moins égal à 60 % du
+      salaire minimum légal (industrie, commerce ou agriculture) ; pour une activité saisonnière,
+      moyenne des six mois précédents
+    nature: >
+      Allocation mensuelle de 200 DH pour chacun des trois premiers enfants et de 36 DH pour
+      chacun des enfants suivants ouvrant droit. Abroge le décret 2.79.691 du 18 avril 1980.
+    textes:
+      - titre: Décret n° 2.08.358 du 9 juillet 2008 fixant le montant des allocations familiales servies par la CNSS
+        article: art. 1 à 3, p. 2235
+        jo: BO (édition générale, en arabe) n° 5649 du 21 juillet 2008
+        lecture: image, p. 7 du PDF
+
+  - id: decret-2-19-750
+    periode: depuis juillet 2019
+    date_effet: "2019-07-01"
+    portee: ajustement
+    statut: verifie
+    nature: >
+      Porte à 300 DH l'allocation de chacun des trois premiers enfants (premier alinéa de
+      l'article 1 du décret 2.08.358).
+    textes:
+      - titre: Décret n° 2.19.750 du 29 août 2019 modifiant le décret n° 2.08.358
+        article: art. 1 et 2, p. 5929
+        jo: BO (édition générale, en arabe) n° 6808 du 29 août 2019
+        lecture: image, p. 3 du PDF
+
+  - id: decret-2-23-715
+    periode: depuis janvier 2023
+    date_effet: "2023-01-01"
+    portee: ajustement
+    statut: verifie
+    nature: >
+      Porte à 100 DH l'allocation de chacun des enfants suivants ouvrant droit (second alinéa de
+      l'article 1 du décret 2.08.358). Décret du 29 octobre 2025, à effet rétroactif.
+    textes:
+      - titre: Décret n° 2.23.715 du 29 octobre 2025 modifiant le décret n° 2.08.358
+        article: art. 1, p. 8357
+        jo: BO (édition générale, en arabe) n° 7453 du 3 novembre 2025
+        lecture: image, p. 5 du PDF
+
+parametres:
+  - id: af-enfants-1-3
+    libelle: Allocation mensuelle par enfant, trois premiers enfants
+    unite: DH par mois
+    valeurs:
+      "2008-07-01": 200
+      "2019-07-01": 300
+  - id: af-enfants-suivants
+    libelle: Allocation mensuelle par enfant, enfants suivants
+    unite: DH par mois
+    valeurs:
+      "2008-07-01": 36
+      "2023-01-01": 100
+  - id: seuil-salaire
+    libelle: Salaire minimal ouvrant droit, en part du salaire minimum légal
+    unite: "%"
+    valeurs:
+      "2008-07-01": 60

@@ -149,3 +149,79 @@ Hors comptes nationaux (textes CNSS, ACAPS, titre du volume), « الاشترا�
 | Sociétés non financières | الشركات غير المالية | par analogie | a_verifier |
 | Cotisations sociales à la charge des employeurs (D.12) | المساهمات الاجتماعية على عاتق المشغّلين | non lu (SCN arabe : « مساهمات أرباب العمل الاجتماعية ») | a_verifier |
 | Salaires bruts | الأجور الإجمالية | non lu ; l'Annuaire dit « الأجور » (chapitre emploi) | a_verifier |
+
+## Santé et retraites (pages arabes, relevé du 2026-12-14)
+
+Appliqué dans `site/ar/sante/`, `site/ar/retraites/` et `data/libelles-ar.yml` (section Santé).
+Documents ouverts (couche texte, corpus sources-mena `corpus/maroc/`) : BO arabes 7147 bis (loi 27-22,
+décrets 2-22-797 et 2-22-910), 7204 (loi 60-22), 7258 (décret 2-23-690), 7383 (loi 02-24), 7399
+(décret 2-25-265) ; ACAPS RA 2023 arabe ; recueil AMO de la CNSS 2024 (arabe).
+
+| Français | Retenu | Source / remarque | Statut |
+|---|---|---|---|
+| Personnes (in)capables de cotiser | الأشخاص (غير) القادرين على تحمل واجبات الاشتراك | BO 7147 bis, 7204, 7258 | verifie |
+| … n'exerçant aucune activité | الذين لا يزاولون أي نشاط مأجور أو غير مأجور | BO 7204 | verifie |
+| RAMED | نظام المساعدة الطبية | BO 7147 bis | verifie |
+| Registre social unifié | السجل الاجتماعي الموحد | BO 7147 bis | verifie |
+| Revenu forfaitaire ; résultat net réel | الدخل الجزافي ; نظام النتيجة الصافية الحقيقية | BO 7147 bis | verifie |
+| Salaire minimum légal | الحد الأدنى القانوني للأجر | BO 7147 bis | verifie |
+| Code de la couverture médicale de base | مدونة التغطية الصحية الأساسية | recueil AMO CNSS 2024 | verifie |
+| Mutuelles | التعاضديات | ACAPS RA 2023 | verifie |
+| Jours d'assurance ; pension de vieillesse | يوما من التأمين ; معاش الشيخوخة | BO 7383 | verifie |
+| Pensions d'invalidité et de vieillesse | رواتب الزمانة والشيخوخة | BO 7399 | verifie |
+| Hausse des pensions servies par la CNSS | الزيادة في المعاشات التي يصرفها الصندوق الوطني للضمان الاجتماعي | BO 7147 bis (2-22-910) | verifie |
+| AMO Tadamon ; AMO Chamil | أمو تضامن ; أمو الشامل | usage courant ; « الشامل » non trouvé dans la couche texte | a_verifier |
+| CNOPS | الصندوق الوطني لمنظمات الاحتياط الاجتماعي | RA ACAPS 2023 ar, p. PDF 57 (image, 2026-12-14) | verifie |
+| AMO-CNSS ; AMO-TNS ; AMO-CNOPS ; AMO-Étudiants | الصندوق الوطني للضمان الاجتماعي-النظام الخاص بأجراء القطاع الخاص ; …-نظام العمال غير الأجراء ; الصندوق الوطني لمنظمات الاحتياط الاجتماعي - النظام الخاص بأجراء القطاع العام ; … - النظام الخاص بالطلبة | RA ACAPS 2023 ar, p. PDF 57 (image) | verifie |
+| Solde financier ; solde global ; charges techniques d'exploitation | الرصيد المالي ; الرصيد الإجمالي ; التكاليف التقنية للاستغلال | RA ACAPS 2023 ar, couche texte (glyphes « م »/« ال » corrigés) | verifie |
+| Dotation à la réserve de sécurité | المخصص لاحتياطي الأمان | non lu | a_verifier |
+| Réserves techniques ; réserves | الاحتياطيات التقنية ; الاحتياطيات | RA ACAPS 2023 ar, p. PDF 58 (image, 2026-12-14) | verifie |
+| Réserve de sécurité | احتياطي الأمان | non lu (proposition) | a_verifier |
+| Excédents cumulés ; excédents non affectés | الفوائض المتراكمة ; الفوائض غير المخصصة | non lu (proposition) | a_verifier |
+| Placements affectés ; titres de taux | التوظيفات المخصصة ; سندات ذات فائدة | non lu (proposition) | a_verifier |
+| Tarif national de référence | التعريفة الوطنية المرجعية | non lu | a_verifier |
+| Limite d'âge ; retenue ; salaire de référence ; pension minimale ; pension proportionnelle | حد السن ; الاقتطاع ; الأجرة المرجعية ; الحد الأدنى للمعاش ; المعاش النسبي | BO 6496 arabe non ouvert | a_verifier |
+| CIMR ; RCAR, régime complémentaire | الصندوق المهني المغربي للتقاعد ; النظام الجماعي لمنح رواتب التقاعد – النظام التكميلي | RA ACAPS 2023 ar, p. PDF 57, tableau 16, « الأنظمة التكميلية » (image, 2026-12-14) | verifie |
+| Cour des comptes | المجلس الأعلى للحسابات | non lu | a_verifier |
+| Assurés (AMO) ; taux de couverture de la population | المؤمَّنون ; نسبة تغطية السكان | « المؤمَّنين » déjà employé page santé ; le RA ACAPS 2023 ar, p. PDF 57, tableau 16, porte « المساهمون » et « المستفيدون » pour l'AMO (image) ; « المؤمَّنون » et « نسبة التغطية » non lus (2026-12-14) | a_verifier |
+| Rapport démographique ; taux de préfinancement | المؤشر الديموغرافي ; نسبة التمويل المسبق | « المؤشرات الديموغرافية » (pluriel, intitulé) lu dans le RA ACAPS 2023 ar, p. PDF 57 (image) ; graphie « ديموغرافي » adoptée le 2026-12-14 ; le singulier « المؤشر الديموغرافي » et « نسبة التمويل المسبق » non lus | a_verifier |
+| Actifs cotisants ; retraités ; total ; régimes de base, complémentaires | المساهمون النشيطون ; المتقاعدون ; المجموع ; الأنظمة الأساسية، التكميلية | RA ACAPS 2023 ar, p. PDF 57, tableau 16 (image ; NB : « المتقاعدون » y porte 1 420 757, total des bénéficiaires) | verifie |
+| Population active occupée ; salarié ; secteur public, privé | السكان النشيطون المشتغلون ; المستأجر ; القطاع العام، الخاص | Annuaire statistique 2024 (bilingue), définitions « Emploi et salaires », couche texte | verifie |
+| Non-salariés ; salariés du secteur privé | العمال غير الأجراء ; أجراء القطاع الخاص | rapport EEP PLF 2026 ar (couche texte) ; « الأشخاص غير الأجراء » : titre de la loi 98-15 (recueils CNSS ar) | verifie |
+| Salariés du secteur public ; actifs couverts ; évasion sociale | أجراء القطاع العام ; المشمولون بالتغطية ; التهرب الاجتماعي | formés par analogie, non lus | a_verifier |
+| Libellés des comptes nationaux de la santé 2022 | voir `data/libelles-ar.yml` | pas d'édition arabe | a_verifier |
+
+## Consommation (page arabe, relevé du 2026-12-14)
+
+Appliqué dans `site/ar/consommation/`, `data/libelles-ar.yml` (section Consommation) et `catalog.yml`
+(`*_ar` de ma.hcp_ennvm_structure ; aussi ma.ms_cns_2022). Documents ouverts : note arabe du HCP sur
+les principaux résultats de l'ENNVM 2022/2023 (https://www.hcp.ma/file/243293/, fichier .docx de
+6,5 k caractères, SHA-256 2db353f7…c5658c5c, lu le 2026-12-14 ; copie dans /tmp seulement, à verser
+au corpus par sources-mena) ; Annuaire statistique du Maroc 2024, IPC par groupe (couche texte,
+p. de la table « الرقم الاستدلالي للأثمان عند الاستهلاك »).
+
+| Français | Retenu | Source / remarque | Statut |
+|---|---|---|---|
+| ENNVM | البحث الوطني حول مستوى معيشة الأسر | note arabe HCP | verifie |
+| DAMP | متوسط النفقة السنوية للفرد | note arabe HCP | verifie |
+| Indice de Gini ; milieu urbain / rural | مؤشر جيني ; الوسط الحضري / القروي | note arabe HCP | verifie |
+| Revenu annuel moyen des ménages ; salaires ; transferts publics et privés | متوسط الدخل السنوي للأسر ; الأجور ; التحويلات العمومية والخاصة | note arabe HCP | verifie |
+| Groupes 1, 3, 4, 5, 6, 7, 10 | formes de l'IPC (المواد الغذائية والمشروبات غير الكحولية…) | Annuaire 2024 | verifie |
+| Groupes 2, 8, 9, 11 à 14 (COICOP 2018) | voir `data/libelles-ar.yml` | pas de tabulation arabe | a_verifier |
+| Quintile ; coefficients budgétaires | الخُمس ; حصص الميزانية | la note dit « حصة … من إجمالي ميزانية الأسر » | a_verifier |
+| Emploi indépendant ; activités de location | الشغل المستقل ; أنشطة الكراء | non lus | a_verifier |
+
+NB : la note arabe donne pour les « النفقات الغذائية » 38,2 % en 2022, la page (tableau SD 01,
+groupe 1) 33,4 % : TRANCHÉ le 2026-12-14 : 38,2 % est la part de l'alimentation dans l'ancienne nomenclature
+analytique (tableau EV 2, note 2 du tableur), 33,4 % celle du groupe 1 de la COICOP 2022.
+
+Évolution 2014-2022 (tab. EV 1-3) et inégalités (Inég 1-2), 2026-12-14 :
+
+| Français | Retenu | Source / remarque | Statut |
+|---|---|---|---|
+| Alimentation ; habitation et énergie ; hygiène ; soins médicaux ; transport ; communication ; équipements ménagers ; loisirs et culture | النفقات الغذائية ; السكن والطاقة ; الوقاية ; الرعاية الصحية ; النقل ; التواصل ; التجهيزات المنزلية ; الترفيه والثقافة | note arabe HCP | verifie |
+| National (milieu) | المستوى الوطني | note arabe HCP (« على المستوى الوطني ») | verifie |
+| Habillement ; hygiène et soins médicaux ; enseignement, culture et loisirs ; transport et communication ; autres biens et services | الملابس ; الوقاية والرعاية الصحية ; التعليم والثقافة والترفيه ; النقل والتواصل ; سلع وخدمات أخرى | composés des formes ci-dessus, non lus | a_verifier |
+| En termes nominaux / réels ; % par an | بالقيمة الاسمية / بالقيمة الحقيقية ; % سنويًا | non lus | a_verifier |
+| Accroissement total (ENNVM, EV 4) | التغير الإجمالي | note arabe ENNVM 2022/2023 : « ارتفعت ... بمعدل سنوي » (pas de terme neutre ; certains groupes reculent) ; forgé | a_verifier |
+| Décile ; masse des dépenses | العُشر ; كتلة النفقات | non lus | a_verifier |

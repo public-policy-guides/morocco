@@ -53,7 +53,7 @@
       TVA à l'importation, TIC tabacs et énergie (le BMSFP arabe de la TGR les trancherait).
       `cotisations_sociales` et `prestations_sociales` FAITS (88e) : formes de l'Annuaire 22-14
       (« المساهمات والتعويضات الاجتماعية », D.62) ; cadre corrigé en conséquence ; a_verifier : D.12,
-      salaires bruts, sociétés non financières. Reste : retraites, sante, consommation… (si contenu) ; `site/ar/references.json` est une COPIE de
+      salaires bruts, sociétés non financières. `retraites`, `sante` et `consommation` FAITS (2026-12-14, voir ci-dessous) : tous les volumes ont leur page arabe ; `site/ar/references.json` est une COPIE de
       `site/fr/references.json` (à resynchroniser à chaque ajout de référence ; lacune socle ?) ;
       l'arabe n'a pas le filtre d'insécables (`filtres: []`) : espaces des milliers écrits en
       U+00A0 dans le .qmd, sinon l'ordre bidi inverse les groupes ;
@@ -71,12 +71,172 @@
       `lire_ennvm`/`controler_ennvm` (SD 01, SD 12) → data/series/ms-cns-2022.csv,
       hcp-ennvm-2022-structure.csv ; tableaux_ma `cns`, `ennvm` ; catalog ma.ms_cns_2022,
       ma.hcp_ennvm_structure ; 9 références (site/fr et site/ar/references.json) ; 8 témoins.
-- [ ] Suites des trois volumes (TODO dans les pages) : ACAPS PS 2023 tab. 1-4 (effectifs
-      2012-2023, p. 24-25) en série ; taux CNSS long terme 11,89 % à vérifier au BO 4988 ; loi
-      02-24 art. 12-14 (âges) ; paramètres RCAR, CIMR ; écart fiche ACAPS CMR « 26 ans » / loi
+- [x] 2026-12-14 : effectifs des régimes de retraite 2012-2023 (ACAPS PS 2023, tab. 1-4, p. 24-25,
+      colonnes relues sur l'image) : `data/series/acaps-effectifs-retraite.csv` (552 valeurs, figé depuis
+      la série contrôlée de sources-mena `maroc-acaps-effectifs-retraite.csv`, commit 7ebd4a7) ;
+      `series_ma.py` `lire_acaps_effectifs`/`controler_acaps_effectifs` (0 écart hors 2 écarts du
+      document) ; `tableaux_ma.acaps_effectifs` ; catalog ma.acaps_effectifs_retraite ; §
+      sec-retraites-effectifs fr + ar (4 tableaux, 1 figure) ; 10 libellés ar ; 6 témoins (65 passed).
+- [x] 2026-12-14 : AMO de base par régime 2012-2023 (ACAPS PS 2023, tab. 30-40, p. 32-35, toutes
+      valeurs confrontées à l'image) : `series_ma.py` `lire_acaps_amo` (colonnes rattachées par
+      position) / `controler_acaps_amo` (solde technique = cotisations − prestations et frais ; solde
+      global = ressources − dépenses ; total = Σ régimes ; 0 écart hors AMO-TNS 2022, écart du document
+      2 467,7 / 2 467,0) → `data/series/acaps-amo-regimes.csv` (281 valeurs) ; `tableaux_ma.acaps_amo` ;
+      catalog ma.acaps_amo_regimes ; § sec-sante-acaps-regimes fr + ar (4 tableaux, 1 figure) ; 4
+      libellés ar (noms des régimes lus sur l'image du RA ACAPS 2023 ar p. 57 : CNOPS désormais
+      verifie) ; 4 témoins (69 passed). Reports : tab. 26-29 [FAIT 2026-12-14] et 41-44 (réserves)
+      non repris ; « المخصص لاحتياطي الأمان » a_verifier.
+- [x] 2026-12-14 : effectifs et couverture de l'AMO 2012-2023 (ACAPS PS 2023, tab. 26-29, p. 31-32,
+      relus sur l'image) : `series_ma.lire_acaps_amo_effectifs` / `controler_acaps_amo_effectifs` (totaux =
+      Σ ; ayants droit = conjoints + enfants ; bénéficiaires = assurés + ayants droit pour CNOPS, TNS,
+      CNSS + Étudiants et total ; écarts du document 2019-2021 : 44 558, 48 860, 55 914 ; 2012-2018 :
+      excédent d'étudiants assurés compté à la CNSS) → `data/series/acaps-amo-effectifs.csv` (218 valeurs) ;
+      `tableaux_ma.acaps_amo_effectifs` ; catalog ma.acaps_amo_effectifs ; § sec-sante-acaps-effectifs fr +
+      ar (4 tableaux, 1 figure) ; 8 témoins (81 passed). Reports : tab. 41-44 (réserves) ; « المؤمَّنون »,
+      « نسبة التغطية » a_verifier ; contradiction apparente à relire : la page dit (p. 5, notes 3-4) que le
+      rapport ne tient pas compte des effectifs de l'AMO-TNS, alors que le cahier (tab. 26-29) les imprime
+      pour 2023 (3 302 935, inclus dans les 16,4 millions) — relire les notes 3-4 de la p. 5.
+      [FAIT 2026-12-14 : note 3 périmée ; p. 15 : +38,0 % « à la suite de l'intégration des données du
+      régime AMO-TNS » (3,3 M, 20,1 %) ; phrase de § sec-sante-acaps fr + ar récrite.]
+- [x] 2026-12-14 : réserves de l'AMO 2012-2023 (ACAPS PS 2023, tab. 41-44, p. 36, relus sur l'image) :
+      `series_ma.lire_acaps_amo_reserves` / `controler_acaps_amo_reserves` (techniques = PPAP + sécurité ;
+      total = excédents + techniques ; 0 écart) → `data/series/acaps-amo-reserves.csv` (175 valeurs) ;
+      `tableaux_ma.acaps_amo_reserves` ; catalog ma.acaps_amo_reserves ; § sec-sante-acaps-reserves fr + ar
+      (2 tableaux, 1 figure) ; rupture 2022 (note 20, circulaire PS/9/21) ; agrégats p. 16 (54,4 Md ; 50,9 Md ;
+      93,6 %) ; « الاحتياطيات التقنية » lu sur l'image du RA ACAPS 2023 ar p. 58 (verifie ; montants 2023
+      recoupés). 10 témoins (91 passed). Reports : développement du sigle PPAP non trouvé dans le rapport
+      (non écrit) ; vocabulaire ar a_verifier : « احتياطي الأمان », « الفوائض المتراكمة / غير المخصصة »,
+      « التوظيفات المخصصة », « سندات ذات فائدة » ; texte de la circulaire PS/9/21 non lu.
+- [x] 2026-12-14 : régimes complémentaires (ACAPS PS 2023, tab. 5-6, p. 25, relus sur l'image ; écart du
+      document tab. 6 total 2017 176 106 / Σ 176 123) : § sec-retraites-complementaires fr + ar (2 tableaux),
+      libellés ar CIMR et RCAR-RC lus sur l'image du RA ACAPS 2023 ar p. 57 (tableau 16) → verifie ;
+      4 témoins (73 passed). ATTAKMILI absent du cahier statistique.
+- [x] 2026-12-14 : RCAR-RG 2021 expliqué (loi 01.21, cadres des AREF à la CMR-RPC ; réf. acaps-ps-2021 p. 13 n. 6) ;
+      orphelins CNSS 2019 : « élargissement probable, non documenté » (réf. acaps-dps-2017 p. 13 n. 9) ;
+      § sec-retraites-effectifs fr + ar. Piste restante : rapports démographiques CNSS 2019-2021 (cnss.ma).
+- [ ] Effectifs retraite, report :
+      onglet Sources des pages arabes : `nom` de la source en français (pas de `nom_ar` au catalogue,
+      toutes séries ; report socle).
+- [ ] Suites des trois volumes (TODO dans les pages) : taux CNSS long terme 11,89 % [FAIT 2026-12-14 sur le recueil CNSS p. 73 ; image du BO 4988 non ouverte] ; loi
+      02-24 art. 12-14 (âges) [FAIT 2026-12-14 : art. 7, 13, 14 dans § sec-retraites-cnss fr + ar, art. 13-14 relus
+      sur l'image du BO 7383 p. 1529 ; art. 7-12 à effet du 1/1/2023 ; vocabulaire arabe repris du texte ; âge
+      légal de 60 ans de l'art. 53 du dahir de 1972 non lu, non affirmé] ; paramètres RCAR, CIMR ; écart fiche ACAPS CMR « 26 ans » / loi
       « 24 ans » (la page suit la loi) ; ENNVM EV 1-5 et Inég 1-2 ; textes AMO au BO (65-00,
-      98-15, 09-21, 27-22) ; ACAPS AMO par régime (p. 16-17, tab. 31 et 33) ; glossaire
-      (glossaire.yml vide) ; pages arabes des trois volumes.
+      98-15, 09-21, 27-22) ; glossaire
+      [FAIT 2026-12-14 : 18 entrées (10 valide, 8 provisoire), agent terminologue vérifié, 44 ancres #g-
+      fr + ar dans 5 volumes ; 2 définitions fr corrigées (pension minimale, plafond). Reports : termes ar
+      provisoire à attester (أمو تضامن, أمو الشامل, الحد الأدنى للمعاش, المعاش النسبي, « سقف الاشتراك » forgé
+      par l'agent, نسبة التغطية, المؤشر الديموغرافي, الخُمس ; BO ar 6496 et 7204 à ouvrir) ; notions écartées :
+      solde technique, indice de Gini ; volumes cadre, caisses, compensation, fiscalité sans entrées
+      (FAIT le 2026-12-14 : +12 entrées, 24 ancres fr + ar, voir ci-dessous) ;
+      _glossaire.qmd de ces volumes à régénérer au prochain rendu] ; pages arabes des trois volumes.
+- [x] 2026-12-14 : réponse sources-mena wt_0w9ey7aomp87 (à wt_6asawk38xuj8) versée : aide spéciale de l'art. 16
+      (décret 2-25-1064, BO 7468 : 500 DH/mois, compte CDG, 10 000 DH minimum à la majorité, vigueur 3 mois après
+      le 25/12/2025, date du 25/3/2026 déduite) ; ASD ~4 M ménages, > 41,82 MMDH déc. 2023-août 2025 (EEP PLF 2026
+      p. 45) ; § ASD fr + ar, dispositif, réf. bo-7468-2025. Reports : dépenses annuelles 2024-2025 (annonces :
+      note de présentation PLF 2026, rapport DB 2025 à capturer par sources-mena) ; BO fr 7253 introuvable ;
+      harmoniser ديسمبر / دجنبر dans les pages arabes (décision humaine).
+- [x] 2026-12-14 : montants ASD vérifiés (wt_zgpz4tk8it0p) : note PLF 2026 p. 94 (44,6 MMDH dus déc. 2023-sept. 2025,
+      détail ; 19,2 MMDH janv.-sept. 2025 ; 26 puis 29 MMDH/an) et note PLF 2027 p. 50 (fin sept. 2026 : > 4 M
+      ménages, 61 % enfance, 5,77 M enfants, > 71 MMDH ; rentrée 670/739/740 M DH ; aide spéciale 36 M DH en 2026) ;
+      réf. mef-note-plf2026, mef-note-plf2027 ; remplace le 41,82 MMDH de l'EEP (prestations_sociales fr + ar).
+      Reports : dépense de 2024 seule non trouvée (RA-DB 2025) ; registre sources-mena à compléter pour la note
+      PLF 2027 (signalé wt_zl3xwzp60ahi) ; dispositifs/aide-sociale-directe.yml sans montants agrégés ;
+      سبتمبر (1) / شتنبر à harmoniser dans prestations_sociales ar (avec ديسمبر / دجنبر).
+- [x] 2026-12-14 : lignée AF, art. 40 du dahir 1-72-184 (message sources-mena) : loi 03-14 ajoutée
+      (dispositifs/allocations-familiales.yml, § AF fr + ar, référence adala-dahir-1-72-184-2025) ; note 34 et
+      limite de six enfants relues dans la couche texte d'Adala p. 27 ; BO 6290 p. 6810 non ouvert.
+- [x] 2026-12-14 : ENNVM EV 4 (groupes, national) et EV 5 (groupes et sous-groupes par milieu, 2014-2019-2022) :
+      lecteur étendu, contrôles (EV 4 = EV 5 national ; Σ sous-groupes = groupe ; Σ groupes = non alimentaire ;
+      EV 5 = EV 3 ; accroissement avec tolérance d'arrondi des niveaux) ; 2 écarts du document (EV 4 / EV 5,
+      0,1 point : soins médicaux, loisirs et culture) ; csv 888 valeurs ; `tableaux_ma.ennvm_croissance_groupes` ;
+      § sec-consommation-evolution fr + ar (+1 tableau) ; 107 passed ; « التغير الإجمالي » a_verifier (forgé).
+      Report : EV 5 par milieu non présenté en tableau (données au csv).
+- [x] 2026-12-14 : glossaire des volumes cadre, caisses, compensation, fiscalité (agent terminologue, vérifié) :
+      +12 entrées (30 au total) : pib, revenu-disponible-brut, acaps, cnss, cmr, solde-technique,
+      charge-compensation, subvention-produits, tva, ir (valide) ; scrt, recettes-fiscales (provisoire : termes
+      ar « وضعية تحملات وموارد الخزينة » repris de la presse, « المداخيل الجبائية » sans source officielle ouverte) ;
+      24 ancres #g- (fr + ar) ; locator de cnss corrigé. Reports : définitions tirées des pages et des sources
+      citées, PDF non rouverts ; notions écartées faute de source dans le dépôt : indice de Gini, dépense fiscale,
+      TOFE / solde budgétaire ; Caisse de compensation (seulement dans un TODO de la page) ; IS (hors prose).
+- [x] 2026-12-14 : ENNVM évolution 2014-2022 (EV 1-3) et concentration 2001-2022 (Inég 1-2), tableur HCP :
+      `series_ma.lire_ennvm_evolution` / `lire_ennvm_inegalites` + contrôles (Σ groupes = total ; EV 3 = EV 1 ;
+      accroissement = rapport des niveaux ; Σ classes = 100 ; 0 écart, perturbation détectée) →
+      `data/series/hcp-ennvm-evolution.csv` (288), `hcp-ennvm-inegalites.csv` (204) ; `tableaux_ma.ennvm_evolution`,
+      `ennvm_croissance`, `ennvm_inegalites` ; catalog ma.hcp_ennvm_evolution, ma.hcp_ennvm_inegalites ;
+      § sec-consommation-evolution fr + ar (3 tableaux) et § sec-consommation-inegalites (+2 tableaux) ;
+      10 témoins (101 passed). Écart 38,2 % / 33,4 % d'alimentation TRANCHÉ (ancienne nomenclature, note 2).
+      Libellés ar de l'ancienne nomenclature : 8 lus dans la note arabe HCP (verifie), 5 composés + « nominal /
+      réel », « العُشر », « كتلة النفقات » a_verifier. Reports : EV 4-5 (accroissements par groupe) FAIT le 2026-12-14 (voir ci-dessous) ;
+      croissance par quintile de la note arabe (+1,1 %/an pour les 20 % les moins aisés) non reprise.
+- [x] 2026-12-14 (session Maroc, non commité) : `dispositifs/amo.yml` (11 étapes, 3 paramètres) et
+      `dispositifs/aide-sociale-directe.yml` (5 étapes, 9 paramètres), validés par `socle.dispositif`,
+      `tests/test_dispositifs.py`. Valeurs relues sur l'image par la session : BO 5344 p. 610-611,
+      BO 6310 p. 8008, BO 6745 p. 151, BO 7147 bis p. 7679, 7681, 7691, BO 7253 p. 10223-10224 et
+      10237-10239, BO 7258 p. 11291, BO 7321 p. 4864, recueils CNSS (sécurité sociale p. 73 ; AMO
+      p. 79, 81). Versés : santé § « Les régimes de l'AMO et leurs cotisations » (2 tableaux) ;
+      retraites : 2-22-910 (+5 % au 1/1/2020, minimum 100 DH) et 11,89 % (TODO retiré) ;
+      prestations § « L'aide sociale directe » (fr et ar) ; cotisations § « Les taux du régime
+      général de la CNSS » (fr et ar ; 11,89 % cité sur le recueil CNSS 2024, p. 73). 13 références
+      (site/fr et site/ar). `socle-verifier-tout` OK, parité 0, 57 tests.
+- [x] 2026-12-14 — Allocations familiales de la CNSS versées au volume prestations (fr et ar,
+      § sec-prestations-sociales-af, tbl-prestations-af) ; dispositifs/allocations-familiales.yml
+      (3 étapes, 3 paramètres) ; test test_af_montants ; références bo-5649-2008, bo-6808-2019,
+      bo-7453-2025. Relus sur l'image : 2.08.358 (BO 5649 p. 2235 : 200 / 36 DH, droit si salaire
+      ≥ 60 % du SMIG/SMAG, saisonniers : moyenne sur 6 mois, effet 1/7/2008, abroge 2.79.691) ;
+      2.19.750 (BO 6808 p. 5929 : 300 DH × 3, effet 1/7/2019) ; 2.23.715 (BO 7453 p. 8357 : 100 DH
+      par enfant suivant, effet 1/1/2023). Parité 0, rendu du volume propre.
+- [x] 2026-12-14 : AF, limite de six enfants et conditions (108 jours sur 6 mois, enfant résidant,
+      versement au mari, garde, pas de double versement) : dahir 1-72-184 art. 40 (loi 17-02), lu
+      dans la consolidation ACAPS 2014 (PDF p. 8-9, couche texte) ; § AF fr et ar, étape
+      dahir-1-72-184-art-40 d'allocations-familiales.yml, note docs/notes/documentation/
+      allocations-familiales.md, clé acaps-dahir-1-72-184 versée par socle-bibliographie.
+- [ ] AF : modifications de l'art. 40 après 2014 non cherchées ; BO de la loi 17-02 et texte arabe
+      du dahir non ouverts (vocabulaire arabe du § = traduction de travail, à relire) ; date d'effet
+      de la rédaction de 2004 non relevée (d'où aucun paramètre « nombre maximal d'enfants »).
+- [ ] Socle (à signaler à socle-socio-fiscal) : socle-bibliographie réécrit references.json avec
+      indent=1 (diff de tout le fichier) ; rétabli ici à indent=2 à la main. Proposer de garder
+      l'indentation existante. Le modèle Parametre n'a pas de date d'effet « non relevée ».
+- [x] 2026-12-14, d'après le relevé de sources-mena (2026-12-14) : loi 27-22 (p. 7673-7677,
+      art. 7 vigueur à publication) et décret 2-22-797 art. 17 et 20 (p. 7680, relu sur l'image :
+      RAMED → Tadamon d'office au 1/12/2022, 2-08-177 abrogé) versés à amo.yml et sante (fr) ;
+      AMO Chamil : effet 1/1/2024 écrit comme DÉDUIT (loi 60-22 art. 17) ; taux 70/90 % datés
+      de 2005 (2-09-299 et 2-14-706 ne touchent que l'art. 1). Reste : BO 5542 (2-07-233), humain.
+- [ ] Suites AMO / ASD : loi 65-00 (art. 46-48, 107,
+      148) et loi 60-22 en OCR/couche texte seulement, non reprises ; revenus forfaitaires du
+      BO 7043 bis (couche texte) non repris ; image du BO 4988 (taux CNSS) ;
+      éditions françaises des BO arabes ; texte réglementaire fixant l'aide aux enfants en
+      institution (loi 58-23 art. 16 relu sur l'image le 2026-12-14, p. 10225 : montant renvoyé à un
+      texte réglementaire, absent du décret 2-23-1067 ; écrit fr + ar, étape loi-58-23-art-16 dans
+      aide-sociale-directe.yml, test) ; bénéficiaires et dépenses de l'ASD (demandés à sources-mena,
+      wt_6asawk38xuj8, 2026-12-14 ; wt_5gs2zex1z5jp et wt_3okgslfyv4mq annulés, restés en boîte) ; blocs engendrés
+      (`socle-engendrer`, plans `docs/notes/*-plan.yml`) non posés : tableaux écrits à la main ;
+      étape « revenus-forfaitaires » d'amo.yml reprise des lectures sur l'image de sources-mena
+      (95e-96e), non refaites ici. Allocations familiales CNSS (2.19.750, 2.23.715) toujours à
+      verser (prestations).
+- [x] 2026-12-14 : pages arabes `site/ar/sante/index.qmd` et `site/ar/retraites/index.qmd`
+      (traductions des pages fr ; `structure-ar.yml` : `edition: fr` → chapitres ; rendu par
+      socle-assembler, contrôles OK, parité 8 paires 0). Termes : BO arabes 7147 bis, 7204, 7258,
+      7383, 7399 et ACAPS RA 2023 ar (corpus sources-mena) ; 32 libellés des tableaux des comptes
+      de la santé ajoutés à `data/libelles-ar.yml` (pas d'édition arabe : a_verifier). Voir
+      `docs/notes/vocabulaire-ar.md` § Santé et retraites.
+- [ ] Vocabulaire arabe santé / retraites a_verifier : CNOPS (« الصندوق الوطني لمنظمات الاحتياط
+      الاجتماعي », non lu dans le corpus), « التعريفة الوطنية المرجعية », libellés des comptes de la
+      santé ; termes de la loi 71-14 et 72-14 (BO 6496 arabe non ouvert : « حد السن »,
+      « الاقتطاع », « الأجرة المرجعية », « الحد الأدنى للمعاش ») ; CIMR « الصندوق المهني المغربي
+      للتقاعد », « المجلس الأعلى للحسابات ». Relecture par un locuteur.
+- [x] 2026-12-14 : page arabe `site/ar/consommation/index.qmd` (structure-ar.yml sans plus aucun
+      `edition: fr`) ; 18 libellés ENNVM dans `data/libelles-ar.yml` ; `*_ar` de ma.hcp_ennvm_structure et
+      ma.ms_cns_2022 dans `catalog.yml` ; espaces des milliers en U+00A0 dans les trois nouvelles pages.
+      Contrôles OK, 59 passed, parité 9 paires 0.
+- [x] (2026-12-14 : FAIT par sources-mena, wt_nb183sz7zmnw ; écart expliqué : 38,2 % = COICOP 01 + 11 (restauration,
+      4,8 %, 982 DH) ; § sec-consommation-evolution fr + ar) Verser au corpus sources-mena la note arabe ENNVM 2022/2023 (https://www.hcp.ma/file/243293/,
+      .docx, SHA-256 2db353f76135ddd3a9bac7b8c25c33db5df9cb09db904452dbca91e4c5658c5c) ; écart
+      « النفقات الغذائية » 38,2 % (note) / 33,4 % (SD 01, groupe 1) à expliquer.
+- [ ] Report socle : `socle-structurer` / `socle-assembler` n'amorcent pas `rtl.scss`,
+      `legendes.scss`, `precis-ar.csl`, `references.json` d'un nouveau volume arabe (copiés à la main
+      depuis `site/ar/prestations_sociales/`, le 2026-12-14) ; `socle-rendre` écrit `guide-ar.csl`
+      alors que les `_quarto.yml` citent `precis-ar.csl`.
 - [ ] Golden de contenu non capturé (`socle-golden capturer`, sur une sortie `--optimiser`).
 - [ ] CI : actions en Node.js 20 dépréciées (checkout@v4, setup-uv@v5, ssh-agent@v0.9.0) : à
       monter dans le gabarit du workflow du socle (`socle-deployer installer`).

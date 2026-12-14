@@ -56,6 +56,11 @@ def val(nom, **filtres):
      dict(poste="recettes_fiscales", colonne="2024", edition="décembre 2024"), 300147),
     # ACAPS PS 2023, tab. 10 : total des cotisations 2023
     ("acaps-regimes-base.csv", dict(tableau="cotisations", regime="TOTAL", annee=2023), 67287.1),
+    # ACAPS PS 2023, tab. 30, 33, 36, 40 (relus sur l'image, p. 32-35) ; 36 : écart du document
+    ("acaps-amo-regimes.csv", dict(tableau=30, poste="cotisations", annee=2023), 11206.1),
+    ("acaps-amo-regimes.csv", dict(tableau=33, poste="prestations", annee=2021), 6645.6),
+    ("acaps-amo-regimes.csv", dict(tableau=36, poste="cotisations", annee=2022), 2467.7),
+    ("acaps-amo-regimes.csv", dict(tableau=40, regime="AMO-TNS", annee=2023), -270.5),
 ])
 def test_temoin(nom, filtres, attendu):
     assert val(nom, **filtres) == attendu
@@ -122,3 +127,104 @@ def valeur(nom, **filtres):
 ])
 def test_temoins_sante_consommation(nom, filtres, attendu):
     assert valeur(nom, **filtres) == pytest.approx(attendu)
+
+
+@pytest.mark.parametrize("tableau,groupe,ligne,annee,attendu", [
+    # ACAPS PS 2023, cahier statistique, relus sur l'image (p. 24-25 du PDF)
+    (1, "", "total", 2023, 4827189),
+    (1, "", "rcar_rg", 2021, 118649),
+    (2, "orphelins", "cnss", 2019, 37342),
+    (2, "", "total", 2016, 988100),       # total imprimé, ≠ somme (écart du document)
+    (3, "", "taux_couverture", 2023, 49.12),
+    (4, "", "rcar_rg", 2015, 1.52),       # imprimé, ≠ quotient 1,60 (écart du document)
+    (5, "", "cimr", 2023, 430265),
+    (5, "", "rcar_rc", 2020, 21123),
+    (6, "retraites", "rcar_rc", 2012, 1334),
+    (6, "", "total", 2017, 176106),      # total imprimé, ≠ somme 176 123 (écart du document)
+])
+def test_acaps_effectifs(tableau, groupe, ligne, annee, attendu):
+    d = pd.read_csv(S / "acaps-effectifs-retraite.csv").fillna({"groupe": ""})
+    d = d[(d.tableau == tableau) & (d.groupe == groupe) & (d.ligne == ligne) & (d.annee == annee)]
+    assert len(d) == 1
+    assert d["valeur"].iloc[0] == pytest.approx(attendu)
+
+
+@pytest.mark.parametrize("mesure,regime,categorie,annee,attendu", [
+    # ACAPS PS 2023, cahier statistique, tab. 26-29, relus sur l'image (p. 31-32 du PDF)
+    ("beneficiaires", "Total", "ensemble", 2023, 16416769),
+    ("beneficiaires", "AMO-TNS", "ensemble", 2023, 3302935),
+    ("assures", "AMO-CNOPS", "ensemble", 2019, 1313459),      # imprimé sans séparateur
+    ("assures", "AMO-Etudiants", "ensemble", 2012, 2739),     # colonne vide au tab. 26
+    ("ayants_droit", "AMO-CNSS", "enfants", 2023, 3880576),
+    ("beneficiaires", "Total", "ensemble", 2021, 11326085),   # ≠ assurés + ayants droit (écart du document)
+    ("taux_couverture", "Total", "ensemble", 2023, 44.28),
+    ("taux_couverture", "AMO-TNS", "ensemble", 2023, 8.9),
+])
+def test_acaps_amo_effectifs(mesure, regime, categorie, annee, attendu):
+    d = pd.read_csv(S / "acaps-amo-effectifs.csv")
+    d = d[(d.mesure == mesure) & (d.regime == regime) & (d.categorie == categorie) & (d.annee == annee)]
+    assert len(d) == 1
+    assert d["valeur"].iloc[0] == pytest.approx(attendu)
+
+
+# ACAPS PS 2023, tab. 41-44, p. 36 : témoins relus sur l'image (2026-12-14).
+@pytest.mark.parametrize("regime, poste, annee, attendu", [
+    ("AMO-CNSS", "total", 2012, 13099.0),
+    ("AMO-CNSS", "total", 2023, 47657.7),
+    ("AMO-CNSS", "excedents_cumules", 2021, 38787.9),
+    ("AMO-CNSS", "reserve_securite", 2022, 39826.2),
+    ("AMO-CNOPS", "excedents_cumules", 2023, -1281.4),
+    ("AMO-CNOPS", "total", 2020, 10725.8),
+    ("AMO-Etudiants", "reserve_securite", 2022, 374.0),
+    ("AMO-TNS", "total", 2021, 45.6),
+    ("AMO-TNS", "reserves_techniques", 2023, 711.3),
+])
+def test_acaps_amo_reserves(regime, poste, annee, attendu):
+    d = pd.read_csv(S / "acaps-amo-reserves.csv")
+    d = d[(d.regime == regime) & (d.poste == poste) & (d.annee == annee)]
+    assert len(d) == 1
+    assert d["valeur_mdh"].iloc[0] == pytest.approx(attendu)
+
+
+def test_acaps_amo_reserves_controles():
+    import sys; sys.path.insert(0, str(S.parents[1] / "scripts"))
+    import series_ma
+    lignes = series_ma.lire_acaps_amo_reserves()
+    assert len(lignes) == 175
+    assert series_ma.controler_acaps_amo_reserves(lignes) == []
+
+
+# HCP ENNVM 2022/2023, tableur : EV 1-5 (feuille Partie2) et Inég 1-2 (feuille Partie4).
+@pytest.mark.parametrize("tableau, agregat, milieu, mesure, periode, attendu", [
+    ("EV 1", "Total", "National", "DAMP", "2014", 15876),
+    ("EV 1", "Alimentation", "Urbain", "DAMP", "2022", 8752),
+    ("EV 2", "Alimentation", "National", "CB", "2022", 38.2),
+    ("EV 2", "Loisirs et culture", "National", "CB", "2014", 1.9),
+    ("EV 3", "Dépense Totale", "National", "DAMP", "2019", 20389),
+    ("EV 3", "Dépense Totale", "Rural", "accroissement_annuel_reel", "2019/2022", -4.4),
+    ("EV 4", "Culture et loisirs", "National", "DAMP", "2022", 109),
+    ("EV 4", "Hygiène", "National", "accroissement_annuel_reel", "2014/2022", 6.2),
+    ("EV 4", "Dépense totale", "National", "DAMP", "2014", 15876),
+    ("EV 5", "Habillement", "Urbain", "DAMP", "2019", 1068),
+    ("EV 5", "Habitation et énergie", "Urbain", "accroissement_total", "2019/2022", 31.5),
+    ("EV 5", "Hygiène et soins de santé", "Rural", "DAMP", "2022", 1232),
+])
+def test_ennvm_evolution(tableau, agregat, milieu, mesure, periode, attendu):
+    d = pd.read_csv(S / "hcp-ennvm-evolution.csv", dtype={"periode": str})
+    d = d[(d.tableau == tableau) & (d.agregat == agregat) & (d.milieu == milieu) & (d.mesure == mesure)
+          & (d.periode == periode)]
+    assert len(d) == 1
+    assert d["valeur"].iloc[0] == pytest.approx(attendu)
+
+
+@pytest.mark.parametrize("tableau, milieu, classe, annee, attendu", [
+    ("Inég 1", "National", "C5", 2022, 48.1),
+    ("Inég 1", "Rural", "C5", 2022, 40.0),
+    ("Inég 2", "National", "D10", 2022, 33.0),
+    ("Inég 2", "National", "D1", 2001, 2.6),
+])
+def test_ennvm_inegalites(tableau, milieu, classe, annee, attendu):
+    d = pd.read_csv(S / "hcp-ennvm-inegalites.csv")
+    d = d[(d.tableau == tableau) & (d.milieu == milieu) & (d.classe == classe) & (d.annee == annee)]
+    assert len(d) == 1
+    assert d["part_pct"].iloc[0] == pytest.approx(attendu)

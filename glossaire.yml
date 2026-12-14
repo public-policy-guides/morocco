@@ -1,2 +1,732 @@
 # Glossaire du recueil (socle.glossaire) : source des annexes `_glossaire.qmd` et des infobulles.
-entries: []
+# Amorcé le 2026-12-14 sur les volumes retraites, santé, prestations sociales, cotisations
+# sociales et consommation. Termes arabes : docs/notes/vocabulaire-ar.md (statut verifie) ou
+# formes des pages arabes tirées d'un texte arabe officiel ; une entrée dont le terme arabe n'est
+# pas attesté reste `provisoire`.
+
+entries:
+- id: amo
+  acronyme: AMO
+  statut: valide
+  source_definition: {ref: bo-5058-2002, locator: loi n° 65-00}
+  references:
+  - bo-5058-2002
+  - bo-5344-2005
+  - acaps-ps-2023
+  voir_aussi:
+  - amo-tns
+  - amo-tadamon
+  - amo-chamil
+  - taux-couverture
+  fr:
+    terme: Assurance maladie obligatoire de base
+    definition: >-
+      Assurance maladie instituée par la loi n° 65-00 portant code de la couverture médicale de
+      base (2002). Gérée par la CNSS pour les salariés du secteur privé et par la CNOPS pour le
+      secteur public, elle s'étend ensuite aux travailleurs non salariés, aux personnes qui ne
+      peuvent pas cotiser et aux personnes sans activité capables de cotiser ; ses taux de
+      cotisation sont fixés par décret.
+    synonymes: [Assurance maladie obligatoire, AMO de base]
+  ar:
+    terme: التأمين الإجباري الأساسي عن المرض
+    definition: >-
+      تأمين عن المرض أحدثه القانون رقم 65.00 بمثابة مدونة التغطية الصحية الأساسية (2002). يدبّره
+      الصندوق الوطني للضمان الاجتماعي بالنسبة لأجراء القطاع الخاص والصندوق الوطني لمنظمات الاحتياط
+      الاجتماعي بالنسبة للقطاع العام، ثم امتد إلى العمال غير الأجراء، وإلى الأشخاص غير القادرين على
+      تحمل واجبات الاشتراك، وإلى الأشخاص القادرين على تحمل واجبات الاشتراك الذين لا يزاولون أي نشاط؛
+      وتُحدَّد نسب الاشتراك فيه بمرسوم.
+    synonymes: [التأمين الإجباري عن المرض]
+
+- id: amo-tns
+  acronyme: AMO-TNS
+  statut: valide
+  source_definition: {ref: bo-6586-2017, locator: loi n° 98-15}
+  references:
+  - bo-6745-2019
+  - bo-7147bis-2022
+  - acaps-ps-2023
+  voir_aussi:
+  - amo
+  fr:
+    terme: AMO des travailleurs non salariés
+    definition: >-
+      Régime de l'assurance maladie obligatoire étendu aux travailleurs non salariés par la loi
+      n° 98-15 de 2017. La cotisation est de 6,37 % d'un revenu forfaitaire fixé catégorie par
+      catégorie, multiple du salaire minimum annuel.
+    synonymes: []
+  ar:
+    terme: نظام العمال غير الأجراء
+    definition: >-
+      نظام للتأمين الإجباري الأساسي عن المرض امتد إلى العمال غير الأجراء بموجب القانون رقم 98.15
+      لسنة 2017. ويبلغ الاشتراك فيه 6,37 % من دخل جزافي يُحدَّد فئةً فئةً، وهو مضاعَف للحد الأدنى
+      القانوني السنوي للأجر.
+    synonymes: []
+
+- id: amo-tadamon
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: bo-7147bis-2022, locator: 'décret 2-22-797, art. 9 à 11, 17 et 20'}
+  references:
+  - bo-7147bis-2022
+  - ms-cns-2022
+  voir_aussi:
+  - amo
+  - amo-chamil
+  - registre-social-unifie
+  fr:
+    terme: AMO Tadamon
+    definition: >-
+      Régime de l'assurance maladie obligatoire des personnes incapables de cotiser, inscrites au
+      registre social unifié avec un indice qui ne dépasse pas 9,3264284. Il remplace le régime
+      d'assistance médicale (RAMED) depuis le 1er décembre 2022 ; l'État paie la cotisation, soit
+      6,37 % d'un forfait égal au salaire minimum annuel.
+    synonymes: [AMO-Solidaire, régime solidaire]
+  ar:
+    terme: أمو تضامن
+    definition: >-
+      نظام للتأمين الإجباري الأساسي عن المرض خاص بالأشخاص غير القادرين على تحمل واجبات الاشتراك،
+      المقيدين بالسجل الاجتماعي الموحد والذين لا يتجاوز مؤشرهم 9,3264284. ويحلّ محلَّ نظام المساعدة
+      الطبية ابتداء من فاتح ديسمبر 2022؛ وتؤدّي الدولة الاشتراك، أي 6,37 % من مبلغ جزافي يساوي الحد
+      الأدنى القانوني السنوي للأجر.
+    synonymes: [النظام التضامني]
+
+- id: amo-chamil
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: bo-7258-2023, locator: 'décret 2-23-690, art. 6'}
+  references:
+  - bo-7204-2023
+  - bo-7258-2023
+  voir_aussi:
+  - amo
+  - amo-tadamon
+  - registre-social-unifie
+  fr:
+    terme: AMO Chamil
+    definition: >-
+      Régime de l'assurance maladie obligatoire créé par la loi n° 60-22 pour les personnes
+      capables de cotiser qui n'exercent aucune activité, inscrites au registre social unifié avec
+      un indice supérieur à 9,3264284. La cotisation mensuelle croît par tranches de l'indice, de
+      144 à 1 164 DH.
+    synonymes: [AMO Achamil]
+  ar:
+    terme: أمو الشامل
+    definition: >-
+      نظام للتأمين الإجباري الأساسي عن المرض أحدثه القانون رقم 60.22 لفائدة الأشخاص القادرين على
+      تحمل واجبات الاشتراك الذين لا يزاولون أي نشاط، المقيدين بالسجل الاجتماعي الموحد والذين يتجاوز
+      مؤشرهم 9,3264284. ويرتفع الاشتراك الشهري حسب أشطر المؤشر، من 144 إلى 1 164 درهمًا.
+    synonymes: []
+
+- id: registre-social-unifie
+  acronyme: null
+  statut: valide
+  source_definition: {ref: bo-7253-2023, locator: 'loi 58-23, art. 3'}
+  references:
+  - bo-7147bis-2022
+  - bo-7258-2023
+  voir_aussi:
+  - aide-sociale-directe
+  - amo-tadamon
+  - amo-chamil
+  fr:
+    terme: Registre social unifié
+    definition: >-
+      Registre où s'inscrivent les familles et dont l'indice ouvre ou ferme l'accès aux dispositifs
+      ciblés : l'AMO Tadamon jusqu'à 9,3264284, le barème de l'AMO Chamil au-delà, et l'aide
+      sociale directe sous le seuil de 9,743001.
+    synonymes: []
+  ar:
+    terme: السجل الاجتماعي الموحد
+    definition: >-
+      سجل تُقيَّد فيه الأسر، ويحدد مؤشره الاستفادة من الأنظمة الموجَّهة: أمو تضامن إلى غاية 9,3264284،
+      وجدول اشتراك أمو الشامل فوق ذلك، والدعم الاجتماعي المباشر تحت العتبة المحددة في 9,743001.
+    synonymes: []
+
+- id: aide-sociale-directe
+  acronyme: null
+  statut: valide
+  source_definition: {ref: bo-7253-2023, locator: 'loi 58-23, art. 1 à 4'}
+  references:
+  - bo-7253-2023
+  - bo-7321-2024
+  voir_aussi:
+  - registre-social-unifie
+  - allocations-familiales
+  fr:
+    terme: Aide sociale directe
+    definition: >-
+      Régime créé par la loi n° 58-23 de 2023, qui comprend trois aides : une protection contre les
+      risques liés à l'enfance pour les familles qui ont des enfants à charge, une aide forfaitaire
+      pour les familles sans enfant ou dont les enfants ont 21 ans ou plus, et une aide aux enfants
+      orphelins ou abandonnés placés en institution. La famille doit résider au Maroc et être
+      inscrite au registre social unifié avec un indice sous le seuil de 9,743001.
+    synonymes: []
+  ar:
+    terme: الدعم الاجتماعي المباشر
+    definition: >-
+      نظام أحدثه القانون رقم 58.23 لسنة 2023، يشمل ثلاث إعانات: إعانات للحماية من المخاطر المرتبطة
+      بالطفولة للأسر التي لها أولاد تتكفل بهم، وإعانة جزافية للأسر التي ليس لها أولاد أو يتجاوز عمر
+      أولادها إحدى وعشرين سنة، وإعانة خاصة للأطفال اليتامى والأطفال المهملين نزلاء مؤسسات الرعاية
+      الاجتماعية. ويُشترط أن تكون الأسرة مقيمة بالمغرب ومقيدة بالسجل الاجتماعي الموحد وأن تستجيب
+      للعتبة المحددة في 9,743001.
+    synonymes: []
+
+- id: allocations-familiales
+  acronyme: null
+  statut: valide
+  source_definition: {ref: bo-5649-2008, locator: 'décret 2.08.358, art. 1 et 2'}
+  references:
+  - acaps-dahir-1-72-184
+  - cnss-recueil-ss-2024
+  - bo-7453-2025
+  voir_aussi:
+  - aide-sociale-directe
+  fr:
+    terme: Allocations familiales
+    definition: >-
+      Allocation mensuelle que la CNSS verse aux salariés du secteur privé pour chaque enfant à
+      charge, dans la limite de six enfants, si l'assuré a perçu dans le mois un salaire au moins
+      égal à 60 % du salaire minimum légal. Elle est financée par une cotisation de l'employeur de
+      6,40 % du salaire brut, sans plafond.
+    synonymes: [allocation familiale]
+  ar:
+    terme: التعويضات العائلية
+    definition: >-
+      تعويض شهري يؤديه الصندوق الوطني للضمان الاجتماعي لأجراء القطاع الخاص عن كل ولد مكفول، في حدود
+      ستة أولاد، إذا تقاضى المؤمن له خلال الشهر أجرة تعادل ما لا يقل عن نسبة 60 % من الحد الأدنى
+      القانوني للأجر. ويُموَّل باشتراك يتحمّله المشغل بنسبة 6,40 % من الأجرة الإجمالية، دون سقف.
+    synonymes: [التعويض العائلي]
+
+- id: regimes-base
+  acronyme: null
+  statut: valide
+  source_definition: {ref: acaps-ps-2023, locator: p. 4 du PDF}
+  references:
+  - acaps-ps-2023
+  voir_aussi:
+  - regimes-complementaires
+  - rapport-demographique
+  fr:
+    terme: Régimes de base
+    definition: >-
+      Régimes de retraite auxquels s'ajoutent les régimes complémentaires facultatifs. L'ACAPS en
+      compte sept : les pensions civiles et les pensions militaires de la CMR, le régime général du
+      RCAR, le régime de la sécurité sociale et celui des travailleurs non salariés de la CNSS, et
+      les régimes internes de Bank Al-Maghrib et de l'ONEE.
+    synonymes: [régime de base]
+  ar:
+    terme: الأنظمة الأساسية
+    definition: >-
+      أنظمة التقاعد التي تُضاف إليها الأنظمة التكميلية الاختيارية. وتحصي هيئة مراقبة التأمينات
+      والاحتياط الاجتماعي سبعة منها: نظاما المعاشات المدنية والمعاشات العسكرية للصندوق المغربي للتقاعد،
+      والنظام العام للنظام الجماعي لمنح رواتب التقاعد، ونظام الضمان الاجتماعي ونظام المعاشات الخاص
+      بالعمال غير الأجراء للصندوق الوطني للضمان الاجتماعي، والنظامان الداخليان لبنك المغرب وللمكتب
+      الوطني للكهرباء والماء الصالح للشرب.
+    synonymes: [النظام الأساسي]
+
+- id: regimes-complementaires
+  acronyme: null
+  statut: valide
+  source_definition: {ref: acaps-ps-2023, locator: p. 4 du PDF}
+  references:
+  - acaps-ps-2023
+  - cimr-ra-2024
+  voir_aussi:
+  - regimes-base
+  fr:
+    terme: Régimes complémentaires
+    definition: >-
+      Régimes de retraite facultatifs qui s'ajoutent aux régimes de base : celui de la CIMR, le
+      régime complémentaire du RCAR et le régime ATTAKMILI, géré par la CMR pour les affiliés des
+      pensions civiles et militaires.
+    synonymes: [régime complémentaire]
+  ar:
+    terme: الأنظمة التكميلية
+    definition: >-
+      أنظمة تقاعد اختيارية تُضاف إلى الأنظمة الأساسية: نظام الصندوق المهني المغربي للتقاعد، والنظام
+      التكميلي للنظام الجماعي لمنح رواتب التقاعد، ونظام « التكميلي » الذي يدبّره الصندوق المغربي
+      للتقاعد لفائدة المنخرطين في نظامي المعاشات المدنية والعسكرية.
+    synonymes: [النظام التكميلي]
+
+- id: duree-assurance
+  acronyme: null
+  statut: valide
+  source_definition: {ref: bo-7383-2025, locator: art. 53 nouveau}
+  references:
+  - bo-7383-2025
+  - bo-7399-2025
+  voir_aussi:
+  - pension-proportionnelle
+  - pension-minimale
+  fr:
+    terme: Durée d'assurance
+    definition: >-
+      Nombre de jours d'assurance dont justifie l'assuré de la CNSS. Depuis la loi n° 02-24 de
+      2025, 1 320 jours ouvrent droit à la pension de vieillesse, contre 3 240 auparavant ; le
+      montant minimum de la pension est fixé par tranche de jours d'assurance.
+    synonymes: [jours d'assurance]
+  ar:
+    terme: مدة التأمين
+    definition: >-
+      عدد أيام التأمين التي يثبتها المؤمَّن له لدى الصندوق الوطني للضمان الاجتماعي. ومنذ القانون رقم
+      02.24 لسنة 2025، تخوّل 1320 يومًا من التأمين الحق في معاش الشيخوخة، بعدما كانت 3240 يومًا؛
+      ويُحدَّد المبلغ الأدنى للمعاش حسب شطر أيام التأمين.
+    synonymes: [أيام التأمين]
+
+- id: pension-proportionnelle
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: bo-7383-2025, locator: art. 53 nouveau}
+  references:
+  - bo-7383-2025
+  voir_aussi:
+  - duree-assurance
+  - pension-minimale
+  fr:
+    terme: Pension proportionnelle
+    definition: >-
+      Pension de vieillesse que la CNSS sert, depuis la loi n° 02-24 de 2025, à l'assuré qui
+      justifie d'au moins 1 320 et de moins de 3 240 jours d'assurance.
+    synonymes: []
+  ar:
+    terme: المعاش النسبي
+    definition: >-
+      معاش الشيخوخة الذي يصرفه الصندوق الوطني للضمان الاجتماعي، منذ القانون رقم 02.24 لسنة 2025،
+      للمؤمَّن له الذي يتوفر على 1320 يومًا من التأمين على الأقل وأقل من 3240 يومًا.
+    synonymes: []
+
+- id: pension-minimale
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: bo-6496-2016, locator: 'loi 71-14, art. 1 (art. 13) et art. 3'}
+  references:
+  - bo-6496-2016
+  - bo-7399-2025
+  voir_aussi:
+  - duree-assurance
+  - pension-proportionnelle
+  fr:
+    terme: Pension minimale
+    definition: >-
+      Montant le plus bas auquel une pension est servie. Au régime des pensions civiles, il est
+      de 1 500 DH par mois depuis le 1er janvier 2018 après 10 ans de service, montant repris pour
+      les pensions militaires et le RCAR ; à la CNSS, la pension de vieillesse minimale va de 600 à 1 000 DH par mois selon la
+      tranche de jours d'assurance.
+    synonymes: [minimum de pension]
+  ar:
+    terme: الحد الأدنى للمعاش
+    definition: >-
+      المبلغ الذي لا يُصرف معاش دونه. ففي نظام المعاشات المدنية، يبلغ 1 500 درهم في الشهر ابتداء من
+      فاتح يناير 2018 بعد 10 سنوات من الخدمة، وهو المبلغ نفسه في نظام المعاشات العسكرية وفي النظام
+      الجماعي لمنح رواتب التقاعد؛ وفي
+      الصندوق الوطني للضمان الاجتماعي، يتراوح الحد الأدنى لمعاش الشيخوخة بين 600 و1 000 درهم في الشهر
+      حسب شطر أيام التأمين.
+    synonymes: [الحد الأدنى لمعاش الشيخوخة]
+
+- id: plafond-cotisation
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: cnss-recueil-ss-2024, locator: p. 73}
+  references:
+  - cnss-recueil-ss-2024
+  - bo-6310-2014
+  voir_aussi:
+  - allocations-familiales
+  fr:
+    terme: Plafond de cotisation
+    definition: >-
+      Montant du salaire au-delà duquel la part excédentaire n'est pas soumise à cotisation. Au régime général de la
+      CNSS, les prestations à court et à long terme sont assises sur le salaire plafonné à 6 000 DH
+      par mois ; les prestations familiales et l'AMO n'ont pas de plafond.
+    synonymes: [salaire plafonné]
+  ar:
+    terme: سقف الاشتراك
+    definition: >-
+      مبلغ الأجرة الذي لا يُستحق اشتراك فيما يتجاوزه. ففي النظام العام للصندوق الوطني للضمان
+      الاجتماعي، تُحتسب اشتراكات التعويضات القصيرة الأمد والطويلة الأمد على الأجرة في حدود سقف
+      6 000 درهم في الشهر؛ أما التعويضات العائلية والتأمين عن المرض فلا سقف لهما.
+    synonymes: [السقف]
+
+- id: reserves-techniques
+  acronyme: null
+  statut: valide
+  source_definition: {ref: acaps-ps-2023, locator: 'tableaux 41 à 44, p. 36 du PDF'}
+  references:
+  - acaps-ps-2023
+  voir_aussi:
+  - amo
+  fr:
+    terme: Réserves techniques
+    definition: >-
+      Part des réserves d'un régime de l'AMO de base distincte des excédents cumulés ; le cahier
+      statistique de l'ACAPS y range la réserve de sécurité et la ligne « PPAP ».
+    synonymes: []
+  ar:
+    terme: الاحتياطيات التقنية
+    definition: >-
+      جزء احتياطيات نظام من أنظمة التأمين الإجباري الأساسي عن المرض المتميز عن الفوائض المتراكمة؛
+      ويُدرج فيه الملحق الإحصائي لهيئة مراقبة التأمينات والاحتياط الاجتماعي احتياطي الأمان وسطر
+      « PPAP ».
+    synonymes: []
+
+- id: taux-couverture
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: acaps-ps-2023, locator: 'tableaux 3 et 29, p. 25 et 32 du PDF'}
+  references:
+  - acaps-ps-2023
+  voir_aussi:
+  - amo
+  - regimes-base
+  fr:
+    terme: Taux de couverture
+    definition: >-
+      Part d'une population couverte par un régime. Pour l'AMO de base, l'ACAPS rapporte les
+      bénéficiaires, assurés et ayants droit, à la population ; pour la retraite, les actifs occupés
+      couverts par les régimes de base aux actifs occupés.
+    synonymes: [couverture des actifs occupés, taux de couverture de la population]
+  ar:
+    terme: نسبة التغطية
+    definition: >-
+      حصة السكان المشمولين بنظام ما. ففي التأمين الإجباري الأساسي عن المرض، تنسب هيئة مراقبة التأمينات
+      والاحتياط الاجتماعي المستفيدين، أي المؤمَّنين وذوي حقوقهم، إلى السكان؛ وفي التقاعد، تنسب
+      النشيطين المشتغلين المشمولين بتغطية الأنظمة الأساسية إلى مجموع النشيطين المشتغلين.
+    synonymes: [نسبة تغطية السكان]
+
+- id: rapport-demographique
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: acaps-ps-2023, locator: 'p. 9 du PDF ; tableau 4, p. 25 du PDF'}
+  references:
+  - acaps-ps-2023
+  voir_aussi:
+  - regimes-base
+  fr:
+    terme: Rapport démographique
+    definition: >-
+      Nombre de cotisants par retraité d'un régime de retraite. Le rapport publié par l'ACAPS est,
+      à l'arrondi près, le quotient des cotisants par les seuls retraités principaux.
+    synonymes: []
+  ar:
+    terme: المؤشر الديموغرافي
+    definition: >-
+      عدد المساهمين لكل متقاعد في نظام للتقاعد. والمؤشر الذي تنشره هيئة مراقبة التأمينات والاحتياط
+      الاجتماعي هو، مع التقريب، حاصل قسمة المساهمين على المتقاعدين الأصليين وحدهم.
+    synonymes: []
+
+- id: damp
+  acronyme: DAMP
+  statut: valide
+  source_definition: {ref: hcp-ennvm-2022-tabulations, locator: tableau SD 01}
+  references:
+  - hcp-ennvm-2022-tabulations
+  - hcp-ennvm-2022-rapport
+  voir_aussi:
+  - quintile
+  fr:
+    terme: Dépense annuelle moyenne par personne
+    definition: >-
+      Dépense annuelle des ménages rapportée au nombre de personnes, mesurée par l'enquête
+      nationale sur le niveau de vie des ménages du HCP ; elle atteint 20 658 dirhams en 2022.
+    synonymes: []
+  ar:
+    terme: متوسط النفقة السنوية للفرد
+    definition: >-
+      النفقة السنوية للأسر منسوبةً إلى عدد الأفراد، كما يقيسها البحث الوطني حول مستوى معيشة الأسر
+      للمندوبية السامية للتخطيط؛ وقد بلغ 20 658 درهمًا سنة 2022.
+    synonymes: []
+
+- id: quintile
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: hcp-ennvm-2022-tabulations, locator: tableau SD 12}
+  references:
+  - hcp-ennvm-2022-tabulations
+  voir_aussi:
+  - damp
+  fr:
+    terme: Quintile
+    definition: >-
+      Chacun des cinq groupes de même effectif qui partagent la population, rangée par dépense par
+      personne croissante : C1 regroupe le cinquième le moins aisé, C5 le cinquième le plus aisé.
+    synonymes: [cinquième]
+  ar:
+    terme: الخُمس
+    definition: >-
+      كل فئة من الفئات الخمس المتساوية العدد التي تقسّم السكان، مرتّبين حسب النفقة للفرد تصاعديًا:
+      تضم C1 الخُمس الأقل يسرًا، وC5 الخُمس الأكثر يسرًا.
+    synonymes: [الأخماس]
+
+- id: pib
+  acronyme: PIB
+  statut: valide
+  source_definition: {ref: hcp-b111, locator: tableau B111}
+  references:
+  - hcp-secteurs-2025
+  voir_aussi:
+  - revenu-disponible-brut
+  fr:
+    terme: Produit intérieur brut
+    definition: >-
+      Grandeur centrale des comptes nationaux du Haut-Commissariat au Plan, en base 2014 ; la
+      consommation finale, l'investissement et les exportations, moins les importations, le
+      redonnent.
+    synonymes: []
+  ar:
+    terme: الناتج الداخلي الإجمالي
+    definition: >-
+      المقدار المحوري في الحسابات الوطنية للمندوبية السامية للتخطيط، حسب سنة الأساس 2014؛ ويعطيه
+      مجموع الاستهلاك النهائي والاستثمار والصادرات، ناقص الواردات.
+    synonymes: [الناتج الداخلي الخام]
+
+- id: revenu-disponible-brut
+  acronyme: null
+  statut: valide
+  source_definition: {ref: hcp-b451, locator: tableau B451}
+  references:
+  - hcp-secteurs-2025
+  voir_aussi:
+  - pib
+  - ir
+  fr:
+    terme: Revenu disponible brut des ménages
+    definition: >-
+      Solde du compte de distribution secondaire du revenu des ménages : au solde des revenus
+      primaires s'ajoutent les prestations sociales et les autres transferts reçus, et se
+      retranchent les impôts courants, les cotisations sociales et les autres transferts versés.
+    synonymes: []
+  ar:
+    terme: الدخل المتاح الإجمالي للأسر
+    definition: >-
+      رصيد حساب التوزيع الثانوي لدخل الأسر: يُضاف إلى رصيد المداخيل الأولية التعويضات الاجتماعية
+      والتحويلات الأخرى المحصّلة، وتُطرح منه الضرائب الجارية والمساهمات الاجتماعية والتحويلات
+      الأخرى المدفوعة.
+    synonymes: [إجمالي الدخل المتاح للأسر]
+
+- id: acaps
+  acronyme: ACAPS
+  statut: valide
+  source_definition: {ref: acaps-ra-2023, locator: rapport d'activité 2023}
+  references:
+  - acaps-ps-2023
+  voir_aussi:
+  - cnss
+  - cmr
+  fr:
+    terme: Autorité de contrôle des assurances et de la prévoyance sociale
+    definition: >-
+      Autorité qui contrôle le secteur des assurances et de la prévoyance sociale ; elle publie
+      chaque année un rapport sur la prévoyance sociale, dont l'annexe statistique donne les
+      cotisations et les prestations des régimes de base.
+    synonymes: [autorité de contrôle]
+  ar:
+    terme: هيئة مراقبة التأمينات والاحتياط الاجتماعي
+    definition: >-
+      هيئة تراقب قطاع التأمينات والاحتياط الاجتماعي؛ تنشر كل سنة تقريرًا حول الاحتياط الاجتماعي،
+      يقدّم ملحقه الإحصائي اشتراكات وتعويضات الأنظمة الأساسية.
+    synonymes: [هيئة المراقبة]
+
+- id: cnss
+  acronyme: CNSS
+  statut: valide
+  source_definition: {ref: acaps-ps-2023, locator: "p. 5 du PDF, note 5"}
+  references:
+  - acaps-ra-2023
+  - mef-eep-plf2026
+  voir_aussi:
+  - cmr
+  - solde-technique
+  fr:
+    terme: Caisse nationale de sécurité sociale
+    definition: >-
+      Caisse du régime général de sécurité sociale, qui couvre trois branches : la branche long
+      terme (retraite, invalidité, survivants), les allocations familiales et la branche court
+      terme ; elle gère aussi l'assurance maladie obligatoire des salariés du secteur privé.
+    synonymes: []
+  ar:
+    terme: الصندوق الوطني للضمان الاجتماعي
+    definition: >-
+      صندوق النظام العام للضمان الاجتماعي، ويغطي ثلاثة فروع: فرع التعويضات الطويلة الأمد
+      (التقاعد والعجز والمتوفّى عنهم)، والتعويضات العائلية، وفرع التعويضات القصيرة الأمد؛ ويدبّر
+      كذلك التأمين الإجباري الأساسي عن المرض لأجراء القطاع الخاص.
+    synonymes: []
+
+- id: cmr
+  acronyme: CMR
+  statut: valide
+  source_definition: {ref: mef-eep-plf2026, locator: fiche signalétique de la CMR}
+  references:
+  - acaps-ps-2023
+  voir_aussi:
+  - cnss
+  - solde-technique
+  fr:
+    terme: Caisse marocaine des retraites
+    definition: >-
+      Caisse de retraite des agents du secteur public ; sa fiche signalétique couvre les
+      pensions civiles et militaires, alors que le rapport de l'ACAPS ne retient que le régime
+      des pensions civiles.
+    synonymes: []
+  ar:
+    terme: الصندوق المغربي للتقاعد
+    definition: >-
+      صندوق تقاعد أعوان القطاع العام؛ تغطي بطاقته الوصفية المعاشات المدنية والعسكرية، بينما لا
+      يأخذ تقرير الهيئة سوى نظام المعاشات المدنية.
+    synonymes: []
+
+- id: solde-technique
+  acronyme: null
+  statut: valide
+  source_definition: {ref: mef-eep-plf2026, locator: fiches signalétiques de la CMR et de la CNSS}
+  references:
+  - mef-eep-plf2019
+  voir_aussi:
+  - cmr
+  - cnss
+  fr:
+    terme: Solde technique
+    definition: >-
+      Solde que la fiche signalétique d'une caisse publie en regard de ses cotisations et de ses
+      prestations ; celui de la CMR est négatif chaque année de 2015 à 2024.
+    synonymes: []
+  ar:
+    terme: الناتج التقني
+    definition: >-
+      الرصيد الذي تنشره البطاقة الوصفية لصندوق ما إلى جانب اشتراكاته وخدماته؛ وهو سالب كل سنة من
+      2015 إلى 2024 بالنسبة للصندوق المغربي للتقاعد.
+    synonymes: [الرصيد التقني]
+
+- id: scrt
+  acronyme: SCRT
+  statut: provisoire
+  source_definition: {ref: mef-scrt-2024-12, locator: en-tête}
+  references:
+  - mef-scrt-2023-12
+  voir_aussi:
+  - charge-compensation
+  - recettes-fiscales
+  fr:
+    terme: Situation des charges et ressources du Trésor
+    definition: >-
+      Situation publiée par la Direction du Trésor et des Finances extérieures ; elle donne des
+      recettes nettes et hors TVA des collectivités territoriales, et inscrit la compensation
+      parmi les dépenses ordinaires, en charges dues.
+    synonymes: []
+  ar:
+    terme: وضعية تحملات وموارد الخزينة
+    definition: >-
+      وضعية تنشرها مديرية الخزينة والمالية الخارجية؛ تقدّم مداخيل صافية وخارج الضريبة على القيمة
+      المضافة للجماعات الترابية، وتقيّد المقاصة ضمن النفقات العادية بالتحملات المستحقة.
+    synonymes: [وضعية الخزينة]
+
+- id: charge-compensation
+  acronyme: null
+  statut: valide
+  source_definition: {ref: mef-compensation-plf2027, locator: table des matières}
+  references:
+  - mef-scrt-2024-12
+  voir_aussi:
+  - scrt
+  - subvention-produits
+  fr:
+    terme: Charge de compensation
+    definition: >-
+      Dépense de l'État qui soutient le prix de produits de base (gaz butane, sucre, blé tendre
+      et farine nationale) ; le rapport sur la compensation la détaille par produit.
+    synonymes: [dépenses de compensation]
+  ar:
+    terme: نفقات المقاصة
+    definition: >-
+      نفقات الدولة المخصّصة لدعم أسعار مواد أساسية (غاز البوتان والسكر والقمح اللين والدقيق
+      الوطني)؛ ويفصّلها التقرير حول المقاصة حسب المادة.
+    synonymes: []
+
+- id: subvention-produits
+  acronyme: null
+  statut: valide
+  source_definition: {ref: hcp-b441, locator: tableau B441}
+  references:
+  - hcp-secteurs-2025
+  voir_aussi:
+  - charge-compensation
+  fr:
+    terme: Subventions sur les produits
+    definition: >-
+      Subventions que les administrations publiques versent selon la quantité ou la valeur des
+      produits ; les comptes nationaux les inscrivent en ressources du compte d'affectation des
+      revenus primaires, avec un signe négatif.
+    synonymes: [subventions sur les produits (D.31)]
+  ar:
+    terme: الإعانات المتعلقة بالمنتجات
+    definition: >-
+      إعانات تدفعها الإدارات العمومية بحسب كمية المنتجات أو قيمتها؛ تقيّدها الحسابات الوطنية في
+      موارد حساب تخصيص المداخيل الأولية بإشارة سالبة.
+    synonymes: []
+
+- id: recettes-fiscales
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: tgr-bmsfp-2025-12, locator: p. 3}
+  references:
+  - mef-scrt-2024-12
+  voir_aussi:
+  - scrt
+  - tva
+  fr:
+    terme: Recettes fiscales brutes et nettes
+    definition: >-
+      Le bulletin de la TGR les donne pour leur montant brut, sans déduire les remboursements,
+      dégrèvements et restitutions fiscaux ; la SCRT les donne nettes. Les deux séries ne
+      s'enchaînent pas.
+    synonymes: []
+  ar:
+    terme: المداخيل الجبائية
+    definition: >-
+      تقدّمها نشرة الخزينة العامة للمملكة بمبلغها الإجمالي دون خصم الاسترجاعات والإعفاءات
+      والإرجاعات الضريبية، وتقدّمها وضعية الخزينة صافية؛ ولا تتعاقب السلسلتان.
+    synonymes: []
+
+- id: tva
+  acronyme: TVA
+  statut: valide
+  source_definition: {ref: tgr-bmsfp-2025-12, locator: p. 3}
+  references:
+  - mef-scrt-2024-12
+  voir_aussi:
+  - recettes-fiscales
+  - ir
+  fr:
+    terme: Taxe sur la valeur ajoutée
+    definition: >-
+      Impôt indirect dont le bulletin de la TGR distingue la part perçue à l'intérieur et celle
+      perçue à l'importation ; une part revient aux collectivités territoriales et
+      n'entre pas dans les recettes de l'État.
+    synonymes: []
+  ar:
+    terme: الضريبة على القيمة المضافة
+    definition: >-
+      ضريبة غير مباشرة تميّز نشرة الخزينة العامة للمملكة بين ما يُحصَّل منها في الداخل وما يُحصَّل
+      عند الاستيراد؛ ويعود جزء منها إلى الجماعات الترابية ويُستثنى من مداخيل الدولة.
+    synonymes: []
+
+- id: ir
+  acronyme: IR
+  statut: valide
+  source_definition: {ref: hcp-b451, locator: tableau B451}
+  references:
+  - tgr-bmsfp-2025-12
+  voir_aussi:
+  - revenu-disponible-brut
+  - tva
+  fr:
+    terme: Impôt sur le revenu
+    definition: >-
+      Impôt direct payé par les ménages, compté parmi les impôts courants sur le revenu et le
+      patrimoine du compte de distribution secondaire de leur revenu.
+    synonymes: []
+  ar:
+    terme: الضريبة على الدخل
+    definition: >-
+      ضريبة مباشرة تؤدّيها الأسر، تُحتسب ضمن الضرائب الجارية على الدخل والممتلكات في حساب التوزيع
+      الثانوي لدخلها.
+    synonymes: []

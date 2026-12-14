@@ -8,7 +8,7 @@ Ce volume est une ébauche. Il ne donne pour l'instant que le rendement des imp�
 
 ## Deux publications, deux champs {#sec-fiscalite-deux-champs}
 
-La Trésorerie générale du Royaume (TGR) publie chaque mois un bulletin de statistiques des finances publiques. Les recettes fiscales y sont présentées « pour leur montant brut, compte non tenu du montant émis au titre des remboursements, dégrèvements et restitutions fiscaux », hors TVA des collectivités territoriales [@tgr-bmsfp-2025-12].
+La Trésorerie générale du Royaume (TGR) publie chaque mois un bulletin de statistiques des finances publiques. Les [recettes fiscales](#g-recettes-fiscales) y sont présentées « pour leur montant brut, compte non tenu du montant émis au titre des remboursements, dégrèvements et restitutions fiscaux », hors [TVA](#g-tva) des collectivités territoriales [@tgr-bmsfp-2025-12].
 
 La Situation des charges et ressources du Trésor (SCRT), publiée par la Direction du Trésor et des Finances extérieures, donne au contraire des recettes « nettes et hors TVA des collectivités territoriales » (en-tête des éditions de décembre 2022 à 2024) [@mef-scrt-2024-12].
 
@@ -63,7 +63,7 @@ Chaque édition donne l'année écoulée et la précédente. Une année est pris
 
 ## Les impôts sur le revenu payés par les ménages {#sec-fiscalite-menages}
 
-Les comptes nationaux donnent un autre angle : les impôts courants sur le revenu et le patrimoine payés par les ménages, au compte de distribution secondaire de leur revenu. Ils couvrent l'impôt sur le revenu et les autres impôts courants des ménages, quel que soit l'organisme qui les perçoit [@hcp-b451; @hcp-secteurs-2025].
+Les comptes nationaux donnent un autre angle : les impôts courants sur le revenu et le patrimoine payés par les ménages, au compte de distribution secondaire de leur revenu. Ils couvrent l'[impôt sur le revenu](#g-ir) et les autres impôts courants des ménages, quel que soit l'organisme qui les perçoit [@hcp-b451; @hcp-secteurs-2025].
 
 ```{python}
 #| output: asis

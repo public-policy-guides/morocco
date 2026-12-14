@@ -2,9 +2,27 @@
 
 Les taux, les assiettes et le produit des cotisations des régimes de sécurité sociale.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que le produit des cotisations, reçues par les administrations publiques et versées par les ménages, vu par les comptes nationaux.
+Ce volume est une ébauche. Il donne les taux de cotisation du régime général de la CNSS, puis le produit des cotisations, reçues par les administrations publiques et versées par les ménages, vu par les comptes nationaux.
 
-<!-- TODO (documentaliste) : taux et assiettes (CNSS, CMR, RCAR, AMO) sur les textes du BO ; produit par régime (ACAPS, volume « caisses »). -->
+<!-- TODO (documentaliste) : image du BO 4988 (décret 2-01-2723) non ouverte, taux lus sur le recueil consolidé de la CNSS ; taux CMR (28 %) et RCAR sur les textes du BO ; formation professionnelle 1,6 % (décret 2-73-633, recueil p. 59, non relu) ; produit par régime (ACAPS, volume « caisses »). -->
+
+## Les taux du régime général de la CNSS {#sec-cotisations-sociales-taux-cnss}
+
+Le décret n° 2-01-2723 du 12 mars 2002, modifié, fixe les cotisations dues à la Caisse nationale de sécurité sociale (CNSS) pour les salariés du secteur privé [@cnss-recueil-ss-2024, p. 73]. L'[assurance maladie obligatoire](#g-amo) (AMO), gérée par la même caisse, relève d'un autre décret [@bo-6310-2014, p. 8008].
+
+| Branche | Assiette | Employeur | Salarié | Total |
+|---|---|---:|---:|---:|
+| Prestations familiales | salaire brut mensuel total | 6,40 % | — | 6,40 % |
+| Prestations à court terme : indemnité pour perte d'emploi | salaire plafonné à 6 000 DH par mois | 0,38 % | 0,19 % | 0,57 % |
+| Prestations à court terme : autres | salaire plafonné à 6 000 DH par mois | 0,67 % | 0,33 % | 1,00 % |
+| Prestations à long terme (pensions) | salaire plafonné à 6 000 DH par mois | 7,93 % | 3,96 % | 11,89 % |
+| AMO (depuis le 1^er^ janvier 2016) | ensemble des rémunérations | 4,11 % | 2,26 % | 6,37 % |
+
+: Taux de cotisation du régime général de la CNSS, 2024 {#tbl-cotisations-taux-cnss .striped}
+
+Source : décret n° 2-01-2723 du 12 mars 2002 (Bulletin officiel n° 4988 du 21 mars 2002), art. 1 à 4, texte consolidé du recueil de la CNSS [@cnss-recueil-ss-2024, p. 73] ; AMO : décret n° 2-14-707 [@bo-6310-2014, p. 8008]. Le taux des prestations familiales s'applique depuis le 1^er^ janvier 2009 ; celui de la perte d'emploi ne s'applique pas à l'assuré volontaire. AMO : 4,52 % à parts égales, plus 1,85 % à la charge des seuls employeurs ; la répartition 4,11 % et 2,26 % est calculée.
+
+Au total, l'employeur paie 19,49 % jusqu'au [plafond](#g-plafond-cotisation) et le salarié 6,74 % (calculé). Au-delà de 6 000 DH par mois, seules les cotisations des prestations familiales et de l'AMO restent dues : les deux décrets ne leur fixent pas de plafond.
 
 ## Les cotisations reçues par les administrations publiques {#sec-cotisations-sociales-d61}
 

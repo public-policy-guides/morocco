@@ -72,7 +72,10 @@ parties:
     - _glossaire.qmd
   - slug: retraites
     titre: التقاعد
-    edition: fr
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
   - slug: prestations_sociales
     titre: الخدمات الاجتماعية
     chapitres:
@@ -85,11 +88,17 @@ parties:
   volumes:
   - slug: sante
     titre: الصحة
-    edition: fr
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
 - titre: V. الاستهلاك والادّخار
   compte: utilisation_revenu
   resume: ما تستهلكه الأسر وما تدّخره.
   volumes:
   - slug: consommation
     titre: الاستهلاك ومستوى المعيشة
-    edition: fr
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd

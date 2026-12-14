@@ -2,7 +2,7 @@
 
 La population, les comptes de la nation et leurs bases successives, les prix et les finances publiques : les grandeurs contre lesquelles se lisent les autres volumes.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que le produit intérieur brut, ses emplois et le revenu disponible des ménages, en base 2014.
+Ce volume est une ébauche. Il ne donne pour l'instant que le [produit intérieur brut](#g-pib), ses emplois et le [revenu disponible](#g-revenu-disponible-brut) des ménages, en base 2014.
 
 <!-- TODO (documentaliste) : population (recensements du HCP), bases antérieures des comptes (1998, 2007) et rétropolation, prix, finances publiques. -->
 

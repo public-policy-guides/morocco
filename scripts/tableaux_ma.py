@@ -220,6 +220,83 @@ def acaps(tableau: str) -> pd.DataFrame:
     return t.reset_index(names="Régime")
 
 
+REGIMES_ACAPS = {"cnss": "CNSS", "cmr_rpc": "CMR-RPC", "rcar_rg": "RCAR-RG",
+                 "regimes_internes": "Régimes internes", "cimr": "CIMR", "rcar_rc": "RCAR-RC",
+                 "total": "Total"}
+# Libellés imprimés (tab. 3 et 4, p. 25 du PDF)
+COUVERTURE_ACAPS = {"salaries_public": "Salariés du secteur public (CMR, RCAR et RI)",
+                    "salaries_prives_cnss": "Salariés du secteur privé couverts par la CNSS",
+                    "salaries_prives_non_couverts": "Salariés du secteur privé non couverts (évasion sociale)",
+                    "non_salaries": "Non-salariés", "actifs_occupes": "Actifs occupés",
+                    "actifs_occupes_couverts": "Actifs occupés couverts",
+                    "taux_couverture": "Taux de couverture des régimes de base (%)"}
+
+
+def acaps_effectifs(tableau: int, groupe: str = "") -> pd.DataFrame:
+    """ACAPS PS 2023, tab. 1 (cotisants), 2 (bénéficiaires ; `groupe` : retraites, conjoints,
+    orphelins, ou "" pour le total), 3 (couverture), 4 (rapport démographique), 5 et 6 (cotisants
+    et bénéficiaires des régimes complémentaires, mêmes groupes que le tab. 2) : régimes en
+    lignes, années en colonnes."""
+    d = lire("acaps-effectifs-retraite.csv").fillna({"groupe": ""})
+    d = d[(d.tableau == tableau) & (d.groupe == groupe)]
+    t = d.pivot_table(index="ligne", columns="annee", values="valeur", sort=False)
+    t.columns = [str(c) for c in t.columns]
+    noms = COUVERTURE_ACAPS if tableau == 3 else REGIMES_ACAPS
+    if "total" in t.index:
+        t = pd.concat([t.drop("total"), t.loc[["total"]]])
+    t.index = [noms.get(i, i) for i in t.index]
+    if tableau == 4:
+        t.index = ["Ensemble des régimes" if i == "Total" else i for i in t.index]
+    return t.reset_index(names="En millions" if tableau == 3 else "Régime")
+
+
+def acaps_amo(poste: str) -> pd.DataFrame:
+    """ACAPS PS 2023, tab. 30-40 : `poste` = cotisations, prestations (prestations et frais),
+    ressources, depenses (totaux), solde_technique, solde_financier, solde_global. Régimes en
+    lignes, années en colonnes ; aucun total calculé (les soldes portent le total imprimé)."""
+    d = lire("acaps-amo-regimes.csv")
+    if poste in ("ressources", "depenses"):
+        d = d[(d.cote == poste) & (d.poste == "total")]
+    elif poste.startswith("solde"):
+        d = d[d.cote == poste]
+    else:
+        d = d[d.poste == poste]
+    t = d.pivot_table(index="regime", columns="annee", values="valeur_mdh", sort=False)
+    ordre = [r for r in ("AMO-CNSS", "AMO-CNOPS", "AMO-Etudiants", "AMO-TNS", "Total") if r in t.index]
+    t = t.loc[ordre]
+    t.columns = [str(c) for c in t.columns]
+    t.index = [{"AMO-Etudiants": "AMO-Étudiants"}.get(i, i) for i in t.index]
+    return t.reset_index(names="Régime")
+
+
+def acaps_amo_effectifs(mesure: str) -> pd.DataFrame:
+    """ACAPS PS 2023, tab. 26-29 : `mesure` = beneficiaires, assures, ayants_droit (régimes
+    seuls, sans le détail conjoints / enfants) ou taux_couverture (%). Régimes en lignes, années en
+    colonnes ; totaux imprimés."""
+    d = lire("acaps-amo-effectifs.csv")
+    d = d[(d.mesure == mesure) & (d.categorie == "ensemble")]
+    t = d.pivot_table(index="regime", columns="annee", values="valeur", sort=False)
+    ordre = [r for r in ("AMO-CNOPS", "AMO-CNSS", "AMO-Etudiants", "AMO-TNS", "Total") if r in t.index]
+    t = t.loc[ordre]
+    t.columns = [str(c) for c in t.columns]
+    t.index = [{"AMO-Etudiants": "AMO-Étudiants", "Total": "Ensemble" if mesure == "taux_couverture" else "Total"}.get(i, i)
+               for i in t.index]
+    return t.reset_index(names="Régime")
+
+
+def acaps_amo_reserves(poste: str) -> pd.DataFrame:
+    """ACAPS PS 2023, tab. 41-44 : `poste` = excedents_cumules, reserves_techniques, ppap,
+    reserve_securite ou total (millions de dirhams). Régimes en lignes, années en colonnes ; pas
+    de total des régimes (non imprimé)."""
+    d = lire("acaps-amo-reserves.csv")
+    d = d[d.poste == poste]
+    t = d.pivot_table(index="regime", columns="annee", values="valeur_mdh", sort=False)
+    t = t.loc[[r for r in ("AMO-CNOPS", "AMO-CNSS", "AMO-Etudiants", "AMO-TNS") if r in t.index]]
+    t.columns = [str(c) for c in t.columns]
+    t.index = [{"AMO-Etudiants": "AMO-Étudiants"}.get(i, i) for i in t.index]
+    return t.reset_index(names="Régime")
+
+
 def scrt_compensation() -> pd.DataFrame:
     """Ligne « Compensation » de la SCRT : une ligne par année réalisée, une colonne par édition
     de décembre (les prévisions de loi de finances sont écartées)."""
@@ -310,6 +387,75 @@ def _groupe_court(g: str) -> str:
     if g.startswith("Dépense annuelle"):
         return "Dépense annuelle par personne"
     return ENNVM_GROUPES_COURTS.get(g.split("-")[0], g.replace(" (S)", ""))
+
+
+ENNVM_EV_COURTS = {"Equipements ménagers": "Équipements ménagers",
+                   "Autres dépenses de biens et services": "Autres biens et services",
+                   "Culture et loisirs": "Loisirs et culture", "Dépense totale": "Total"}
+
+
+def ennvm_evolution(mesure: str = "DAMP") -> pd.DataFrame:
+    """ENNVM, tab. EV 1 (DAMP, DH courants) ou EV 2 (CB, %), 2014 et 2022, ancienne nomenclature
+    analytique (note 2 du tableur) : groupes et sous-groupes en lignes (« dont » pour les
+    sous-groupes), colonnes « milieu année »."""
+    d = lire("hcp-ennvm-evolution.csv")
+    d = d[d.tableau.isin(["EV 1", "EV 2"]) & (d.mesure == mesure)]
+    d = d.assign(col=d.milieu.map(traduire) + " " + d.periode.astype(str),
+                 lib=[("— " if n == "sous-groupe" else "") + ENNVM_EV_COURTS.get(a, a)
+                      for a, n in zip(d.agregat, d.niveau)])
+    t = d.pivot_table(index="lib", columns="col", values="valeur", sort=False)
+    t = t[list(dict.fromkeys(d.col))]
+    t.columns.name = None
+    t = t.reset_index(names="Groupe de dépense")
+    t["Groupe de dépense"] = [("— " + traduire(x[2:])) if x.startswith("— ") else traduire(x)
+                              for x in t["Groupe de dépense"]]
+    return t
+
+
+def ennvm_croissance_groupes() -> pd.DataFrame:
+    """ENNVM, tab. EV 4 (national) : dépense annuelle moyenne par personne par groupe en 2014 et en
+    2022 (DH courants), accroissement total, annuel moyen nominal et réel 2014/2022 (%)."""
+    d = lire("hcp-ennvm-evolution.csv")
+    d = d[d.tableau == "EV 4"]
+    noms = {("DAMP", "2014"): "2014", ("DAMP", "2022"): "2022",
+            ("accroissement_total", "2014/2022"): "Accroissement total 2014/2022 (%)",
+            ("accroissement_annuel", "2014/2022"): "Nominal 2014/2022 (%/an)",
+            ("accroissement_annuel_reel", "2014/2022"): "Réel 2014/2022 (%/an)"}
+    d = d.assign(col=[noms[(m, str(p))] for m, p in zip(d.mesure, d.periode)],
+                 lib=[ENNVM_EV_COURTS.get(a, a) for a in d.agregat])
+    t = d.pivot_table(index="lib", columns="col", values="valeur", sort=False)
+    t = t[list(noms.values())]
+    t.columns.name = None
+    t = t.reset_index(names="Groupe de dépense")
+    t["Groupe de dépense"] = [traduire(x) for x in t["Groupe de dépense"]]
+    return t
+
+
+def ennvm_croissance() -> pd.DataFrame:
+    """ENNVM, tab. EV 3 : accroissement annuel moyen nominal et réel (%) de la dépense totale par
+    personne, par période (2014/2019, 2019/2022, 2014/2022) et par milieu."""
+    d = lire("hcp-ennvm-evolution.csv")
+    d = d[(d.tableau == "EV 3") & (d.agregat == "Dépense Totale")]
+    noms = {"accroissement_annuel": "Nominal {p} (%/an)",
+            "accroissement_annuel_reel": "Réel {p} (%/an)"}
+    d = d[d.mesure.isin(noms)]
+    d = d.assign(col=[noms[m].format(p=p) for m, p in zip(d.mesure, d.periode)])
+    t = d.pivot_table(index="milieu", columns="col", values="valeur", sort=False)
+    t = t[list(dict.fromkeys(d.col))]
+    t.columns.name = None
+    return t.reset_index(names="Milieu")
+
+
+def ennvm_inegalites(tableau: str = "Inég 1", milieu: str = "National") -> pd.DataFrame:
+    """ENNVM, tab. Inég 1 (quintiles) ou Inég 2 (déciles) : part de chaque classe dans la masse
+    des dépenses (%), 2001, 2007, 2014, 2022 ; années en lignes, classes en colonnes (total imprimé)."""
+    d = lire("hcp-ennvm-inegalites.csv")
+    d = d[(d.tableau == tableau) & (d.milieu == milieu)]
+    t = d.pivot_table(index="annee", columns="classe", values="part_pct", sort=False)
+    t = t[list(dict.fromkeys(d.classe))]
+    t.columns.name = None
+    t.index = [str(i) for i in t.index]
+    return t.reset_index(names="Année")
 
 
 def ennvm(tableau: str, mesure: str, milieu: str = "Ensemble") -> pd.DataFrame:
