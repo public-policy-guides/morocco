@@ -23,10 +23,7 @@ site/_fig/
 site/.figcache/
 
 # navigation et infobulles déposées par socle-structurer / socle-assembler
-**/_socle_infobulles.html
-**/_socle_fil.html
-**/_socle_accueil.html
-**/filtres/insecables.lua
+**/_socle_*
 
 # annexe glossaire par volume (glossaire_annexe: par_volume), régénérée
 /site/fr/*/_glossaire.qmd

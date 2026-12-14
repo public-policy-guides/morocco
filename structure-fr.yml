@@ -2,25 +2,18 @@
 # Volumes : catalogue du socle (assets/plans/volumes-types.yml), rangés par compte
 # (gabarit sequence-comptes) ; titres et chapôs génériques, à réécrire pour le pays.
 site:
-  titre: Repères socio-fiscaux — Maroc
-  sous_titre: Recueil historique, juridique et économique
+  titre: Guide des politiques publiques — Maroc
+  sous_titre: Histoire, textes, données et analyse des politiques publiques
   auteur: Mahdi Ben Jelloul
+  # CSL, thème, filtres, renvois, libellés, licence, portail : défauts du socle par langue
+  couleur_principale: '#1b6b4f'
   langue: fr
   langues:
   - fr
   - ar
   langue_defaut: fr
-  csl: precis.csl
   glossaire: ../glossaire.yml
   glossaire_annexe: par_volume
-  filtres:
-  - socle:insecables
-  theme:
-  - cosmo
-  - legendes.scss
-  crossref:
-    fig: Figure
-    tbl: Tableau
   include_after_body:
   - _glossaire.infobulles.html
   bibliography:
@@ -28,9 +21,7 @@ site:
   - ../references.json
   objet: ''
   gabarit_parties: sequence-comptes
-  comptes_vides: a_venir
-  libelle_a_venir: à venir
-  titre_parties: Les parties
+  comptes_vides: masquer
   pages_generales:
   - index
 parties:

@@ -9,7 +9,8 @@ book:
   title: Le cadre
   author: Mahdi Ben Jelloul
   page-footer:
-    center: '[Repères socio-fiscaux — Maroc](../index.html)'
+    center: '[Guide des politiques publiques — Maroc](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)
+      · [Tous les pays](https://public-policy-guides.github.io/)'
   chapters:
   - index.qmd
   appendices:
@@ -17,12 +18,12 @@ book:
 bibliography:
 - references.json
 - ../references.json
-csl: precis.csl
+csl: _socle_guide.csl
 format:
   html:
     theme:
     - cosmo
-    - legendes.scss
+    - _socle_theme.scss
     include-after-body:
     - _glossaire.infobulles.html
     - _socle_infobulles.html

@@ -1,6 +1,6 @@
 ---
-title: Repères socio-fiscaux — Maroc
-subtitle: Recueil historique, juridique et économique
+title: Guide des politiques publiques — Maroc
+subtitle: Histoire, textes, données et analyse des politiques publiques
 format:
   html:
     include-in-header: _socle_accueil.html
@@ -23,10 +23,6 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 - [Le cadre](./cadre/)
 
   La population, les comptes de la nation et leurs bases successives, les prix et les finances publiques : les grandeurs contre lesquelles se lisent les autres volumes.
-
-### Compte de production {.compte-vide}
-
-[à venir]{.a-venir}
 
 ### II. Les revenus du travail et de l'activité {#partie-2}
 
@@ -83,17 +79,5 @@ Ce que les ménages consomment et épargnent.
 - [La consommation et le niveau de vie](./consommation/)
 
   Les enquêtes sur la consommation et les niveaux de vie des ménages, la pauvreté et les inégalités.
-
-### Comptes d'accumulation (capital et financier) {.compte-vide}
-
-[à venir]{.a-venir}
-
-### Compte du reste du monde {.compte-vide}
-
-[à venir]{.a-venir}
-
-### La synthèse {.compte-vide}
-
-[à venir]{.a-venir}
 
 :::
