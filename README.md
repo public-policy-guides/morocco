@@ -1,4 +1,4 @@
-# Morocco — tax and benefit guide
+# Public Policy Guide — Morocco
 
 **Site: <https://public-policy-guides.github.io/morocco/>** · part of [Public Policy Guides](https://public-policy-guides.github.io/)
 

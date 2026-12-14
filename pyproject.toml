@@ -1,7 +1,7 @@
 [project]
 name = "reperes-socio-fiscaux-maroc"
 version = "0.1.0"
-description = "Repères socio-fiscaux : Maroc. Bâti sur le cœur socle-socio-fiscal."
+description = "Public Policy Guide — Morocco: history, texts, data and analysis of public policy. Built on socle-socio-fiscal."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "AGPL-3.0-or-later" }
