@@ -1162,5 +1162,59 @@
     },
     "publisher": "Autorité de contrôle des assurances et de la prévoyance sociale (ACAPS)",
     "title-short": "ACAPS, prévoyance sociale 2017"
+  },
+  {
+    "type": "legislation",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "id": "bo-7567-2026",
+    "title": "Décret n° 2.26.838 du 25 novembre 2026 modifiant le décret n° 2.23.1067 du 1er décembre 2023 pris pour l'application de la loi n° 58.23 relative au régime de l'aide sociale directe",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7567",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "note": "BO du 7 décembre 2026, p. 8986. Copie : corpus sources-mena, bo-7567-ar-2026.pdf (PDF p. 4).",
+    "title-short": "BO 7567 (2026)"
+  },
+  {
+    "type": "report",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "id": "cdc-rapport-2025-2026",
+    "title": "Rapport annuel de la Cour des comptes au titre de 2025-2026",
+    "container-title": "Bulletin officiel (édition générale, en arabe), n° 7567 bis",
+    "publisher": "Cour des comptes",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "note": "BO n° 7567 bis du 8 décembre 2026. Copie : corpus sources-mena, bo-7567-bis-ar-2026-cour-des-comptes-rapport-2025-2026.pdf.",
+    "title-short": "Cour des comptes, rapport 2025-2026"
   }
 ]

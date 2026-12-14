@@ -152,6 +152,19 @@
       0,1 point : soins médicaux, loisirs et culture) ; csv 888 valeurs ; `tableaux_ma.ennvm_croissance_groupes` ;
       § sec-consommation-evolution fr + ar (+1 tableau) ; 107 passed ; « التغير الإجمالي » a_verifier (forgé).
       Report : EV 5 par milieu non présenté en tableau (données au csv).
+- [x] 2026-12-14 (relais 7) : messages sources-mena wt_7b3jgnafqt7i et wt_cdo8ukrdf34f versés, relus par pdftotext :
+      décret 2.26.838 du 25/11/2026 (BO ar 7567 du 7/12/2026, p. 8986) : plancher et aide forfaitaire 600 DH,
+      sans date d'effet (date du 7/12/2026 retenue = publication, commentée) ; étape au dispositif ASD,
+      § ASD fr + ar, réf. bo-7567-2026. Cour des comptes, rapport 2025-2026 (BO 7567 bis, p. 9171-9172) :
+      liquidé 24,216 / 24,821 MMDH (2024 / 2025, = forfait + enfance + naissance ; rentrée à part), bénéficiaires,
+      dus MEF 24,891 / 25,521 / 18,175 (janv.-août 2026) ; réf. cdc-rapport-2025-2026. Le report « dépense de
+      2024 » est levé.
+- [ ] Loi 41.26 (aide exceptionnelle temporaire aux ménages sortis de l'ASD par un emploi déclaré) et décret
+      2.26.434 (conseil du 22/7/2026) : BO recherchés par sources-mena ; à verser (étape ASD) quand signalés.
+- [ ] PLF 2027 (projet NON voté, corpus/maroc/mef-corps-plf2027-fr.pdf) : barème IR art. 73-I cible au
+      1/1/2031 (0 ≤ 60 000 DH, 10 % ≤ 150 000, 20 % ≤ 500 000, 30 % au-delà ; PDF p. 9, vigueur p. 25 § 6) et
+      transitoire art. 247-XXXXVII 2027-2030 (p. 14-15). À verser dans fiscalité seulement après publication
+      de la loi de finances 2027 au BO (attendue fin décembre 2026) ; relire alors le texte voté.
 - [x] 2026-12-14 : glossaire des volumes cadre, caisses, compensation, fiscalité (agent terminologue, vérifié) :
       +12 entrées (30 au total) : pib, revenu-disponible-brut, acaps, cnss, cmr, solde-technique,
       charge-compensation, subvention-produits, tva, ir (valide) ; scrt, recettes-fiscales (provisoire : termes

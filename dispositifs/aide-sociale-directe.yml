@@ -157,6 +157,20 @@ etapes:
         jo: BO (édition générale, en arabe) n° 7468 du 25 décembre 2025
         lecture: couche texte (art. 1 à 16) ; art. 12-13 relus sur l'image le 2026-12-14
 
+  - id: decret-2-26-838
+    periode: depuis décembre 2026 (publication du 7 décembre 2026)
+    date_effet: "2026-12-07"  # date de publication : le décret ne fixe pas de date d'effet
+    portee: ajustement
+    statut: verifie
+    nature: >
+      Le décret 2.26.838 relève à 600 DH par mois le montant minimum versé au chef de famille
+      (art. 2, al. 2, du décret 2-23-1067) et l'aide forfaitaire (annexe, point b).
+    textes:
+      - titre: Décret n° 2.26.838 du 25 novembre 2026 modifiant le décret n° 2.23.1067
+        article: art. 1 et 2, p. 8986
+        jo: BO (édition générale, en arabe) n° 7567 du 7 décembre 2026
+        lecture: couche texte, p. 4 du PDF (relue le 2026-12-14) ; image relue par sources-mena
+
 parametres:
   - id: aide-speciale
     libelle: Aide spéciale aux enfants en institution
@@ -209,11 +223,13 @@ parametres:
     unite: DH par mois
     valeurs:
       "2023-12-01": 500
+      "2026-12-07": 600
   - id: plancher-famille
     libelle: Montant minimum versé au chef de famille
     unite: DH par mois
     valeurs:
       "2023-12-01": 500
+      "2026-12-07": 600
   - id: seuil
     libelle: Seuil d'éligibilité (indice du registre social unifié)
     valeurs:

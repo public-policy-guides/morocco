@@ -67,3 +67,9 @@
 {"ts":1797268652717,"kind":"ngram","n":3,"tokens":["handoff","au","maximum"],"weight":1}
 {"ts":1797268654900,"kind":"slash","value":"/toggle-allow-git","weight":1}
 {"ts":1797269813956,"kind":"slash","value":"/commit","weight":1}
+{"ts":1797269823091,"kind":"slash","value":"/new","weight":1}
+{"ts":1797269830339,"kind":"slash","value":"/toggle-allow-git","weight":1}
+{"ts":1797274138403,"kind":"ngram","n":3,"tokens":["je","te","suis"],"weight":1}
+{"ts":1797274138403,"kind":"ngram","n":3,"tokens":["te","suis","go"],"weight":1}
+{"ts":1797275331789,"kind":"slash","value":"/commit","weight":1}
+{"ts":1797275333962,"kind":"slash","value":"/toggle-allow-git","weight":1}
