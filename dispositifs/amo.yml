@@ -24,12 +24,21 @@ etapes:
       obligatoire de base, gérée par la Caisse nationale de sécurité sociale (CNSS) pour les
       salariés du secteur privé et par la Caisse nationale des organismes de prévoyance sociale
       (CNOPS) pour le secteur public. Les taux de cotisation sont fixés par décret.
+    # Traductions arabes : titre lu dans le recueil des textes de l'AMO de la CNSS (cnss-recueil-textes-amo-2024-11-ar.pdf, couche texte, 2026-12-15), p. 7 (le BO 5058 arabe est une image sans couche texte) ; intitulé initial de la loi lu dans le titre de la loi 27.22 (BO 7147 bis).
+    traductions:
+      ar:
+        periode: "منذ 2002"
+        nature: "يُحدث القانون رقم 65.00 بمثابة مدونة التغطية الصحية الأساسية التأمين الإجباري الأساسي عن المرض، ويتولى تدبيره الصندوق الوطني للضمان الاجتماعي بالنسبة لأجراء القطاع الخاص، والصندوق الوطني لمنظمات الاحتياط الاجتماعي بالنسبة للقطاع العام. وتُحدَّد نسب الاشتراك بمرسوم."
     textes:
       - titre: Loi n° 65-00 portant code de la couverture médicale de base, promulguée par le dahir n° 1-02-296 du 3 octobre 2002
         article: p. 1333
         jo: BO (édition de traduction officielle, en français) n° 5058 du 21 novembre 2002
         lecture: page de garde sur l'image (registre sources-mena, 94e) ; corps du texte en OCR seulement
         cle: bo-5058-2002
+        traductions:
+          ar:
+            titre: "القانون رقم 65.00 بمثابة مدونة التغطية الصحية الأساسية، الصادر بتنفيذه الظهير الشريف رقم 1.02.296 بتاريخ 25 من رجب 1423 (3 أكتوبر 2002)"
+            article: "ص. 1333"
 
   - id: decrets-2005
     periode: depuis août 2005
@@ -48,17 +57,30 @@ etapes:
       égales, chaque part étant comprise entre 70 et 400 DH par mois ; 2,5 % des pensions de base,
       dans les mêmes bornes ; 5 % pour les assurés volontaires du RCAR. Les décrets ne fixant pas
       d'autre date, la date d'effet retenue est celle de la publication.
+    # Traductions arabes : titre du décret 2.05.734 lu dans le recueil des textes de l'AMO de la CNSS (cnss-recueil-textes-amo-2024-11-ar.pdf, couche texte, 2026-12-15), p. 80-81 ; décret 2.05.735 (CNOPS) absent du corpus arabe : titre traduit du français.
+    traductions:
+      ar:
+        periode: "منذ غشت 2005"
+        nature: "تحدد مراسيم 18 يوليوز 2005 الاشتراكات. الصندوق الوطني للضمان الاجتماعي: 4 % من مجموع أجور أجراء القطاع الخاص، مناصفة بين المشغل والأجير، تضاف إليها 1 % من الأجر الإجمالي الشهري على عاتق مجموع المشغلين الخاضعين وحدهم؛ و4 % من المعاشات الأساسية إذا بلغت 910 دراهم في الشهر في القطاع الفلاحي أو 1 289 درهمًا في القطاعات الأخرى؛ و4 % بالنسبة للمؤمَّن لهم اختياريًا؛ وبالنسبة للبحارة الصيادين بالمحاصة، 1,2 % (سفن الصيد بالجر) أو 1,5 % (مراكب صيد السردين والصيد بالخيط) من المبلغ الإجمالي لبيع السمك. الصندوق الوطني لمنظمات الاحتياط الاجتماعي: 5 % من أجور الموظفين والأعوان العموميين، مناصفة، على أن تتراوح كل حصة بين 70 و400 درهم في الشهر؛ و2,5 % من المعاشات الأساسية، في الحدود نفسها؛ و5 % بالنسبة للمؤمَّن لهم اختياريًا في النظام الجماعي لمنح رواتب التقاعد. ولما كانت المراسيم لا تحدد تاريخًا آخر، اعتُمد تاريخ النشر تاريخًا للسريان."
     textes:
       - titre: Décret n° 2-05-734 du 18 juillet 2005 fixant le taux de cotisation due à la Caisse nationale de sécurité sociale au titre du régime de l'assurance maladie obligatoire de base
         article: art. 1 à 4, p. 610-611
         jo: BO (édition de traduction officielle, en français) n° 5344 du 18 août 2005
         lecture: image, p. 6-7 du PDF
         cle: bo-5344-2005
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.05.734 الصادر في 11 من جمادى الآخرة 1426 (18 يوليوز 2005) بتحديد نسبة الاشتراك الواجب أداؤه للصندوق الوطني للضمان الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض"
+            article: "المواد 1 إلى 4، ص. 610-611"
       - titre: Décret n° 2-05-735 du 18 juillet 2005 fixant le taux de cotisation due à la Caisse nationale des organismes de prévoyance sociale au titre du régime de l'assurance maladie obligatoire de base
         article: art. 1 à 3, p. 611
         jo: BO (édition de traduction officielle, en français) n° 5344 du 18 août 2005
         lecture: image, p. 7 du PDF
         cle: bo-5344-2005
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.05.735 بتاريخ 18 يوليوز 2005 بتحديد نسبة الاشتراك الواجب أداؤه للصندوق الوطني لمنظمات الاحتياط الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض"
+            article: "المواد 1 إلى 3، ص. 611"
 
   - id: majoration-2007
     periode: depuis juillet 2007
@@ -68,12 +90,21 @@ etapes:
     nature: >
       La majoration à la charge exclusive des employeurs passe de 1 % à 1,85 % de la rémunération
       brute mensuelle. Date d'effet : publication (aucune autre date relevée).
+    # Traductions arabes : date du décret 2.07.233 lue dans le recueil des textes de l'AMO de la CNSS (cnss-recueil-textes-amo-2024-11-ar.pdf, couche texte, 2026-12-15), p. 81 (renvoi en note) ; « بتغيير المرسوم رقم 2.05.734 » traduit du français.
+    traductions:
+      ar:
+        periode: "منذ يوليوز 2007"
+        nature: "ترتفع المساهمة الإضافية على عاتق المشغلين وحدهم من 1 % إلى 1,85 % من الأجر الإجمالي الشهري. تاريخ السريان: النشر (لم يُرصد أي تاريخ آخر)."
     textes:
       - titre: Décret n° 2-07-233 du 28 juin 2007 modifiant le décret n° 2-05-734
         article: art. 1, al. 2 nouveau du décret n° 2-05-734
         jo: BO n° 5542 du 12 juillet 2007 ; recueil des textes de l'AMO de la CNSS (19 novembre 2024), p. 81
         lecture: image du recueil (texte consolidé) ; BO 5542 non ouvert
         cle: cnss-recueil-amo-2024
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.07.233 بتاريخ 12 جمادى الآخرة 1428 (28 يونيو 2007) بتغيير المرسوم رقم 2.05.734"
+            article: "المادة 1، الفقرة 2 الجديدة من المرسوم رقم 2.05.734"
 
   - id: taux-2016
     periode: depuis janvier 2016
@@ -84,12 +115,21 @@ etapes:
       Le taux de la CNSS passe à 4,52 % des rémunérations, à parts égales, plus 1,85 % à la charge
       exclusive des employeurs, soit 6,37 % ; 4,52 % des pensions de base ; 4,52 % pour les
       assurés volontaires ; marins pêcheurs à la part, 1,36 % ou 1,70 % du produit brut.
+    # Traductions arabes : titre du décret 2.14.707 lu sur l'image du BO arabe n° 6310, p. 8008 (PDF p. 12), 2026-12-15 ; mois harmonisés sur la forme actuelle du BO (نونبر، يوليوز ; l'image porte نوفمبر، يوليو).
+    traductions:
+      ar:
+        periode: "منذ يناير 2016"
+        nature: "ترتفع نسبة الصندوق الوطني للضمان الاجتماعي إلى 4,52 % من الأجور، مناصفة، تضاف إليها 1,85 % على عاتق المشغلين وحدهم، أي 6,37 %؛ و4,52 % من المعاشات الأساسية؛ و4,52 % بالنسبة للمؤمَّن لهم اختياريًا؛ وبالنسبة للبحارة الصيادين بالمحاصة، 1,36 % أو 1,70 % من المبلغ الإجمالي."
     textes:
       - titre: Décret n° 2-14-707 du 10 novembre 2014 modifiant le décret n° 2-05-734
         article: art. 1 et 2, p. 8008
         jo: BO (édition générale, en arabe) n° 6310 du 20 novembre 2014
         lecture: image, p. 12 du PDF
         cle: bo-6310-2014
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.14.707 الصادر في 16 من محرم 1436 (10 نونبر 2014) بتغيير المرسوم رقم 2.05.734 بتاريخ 11 من جمادى الآخرة 1426 (18 يوليوز 2005) بتحديد نسب الاشتراك الواجب أداؤه للصندوق الوطني للضمان الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض"
+            article: "المادتان 1 و2، ص. 8008"
 
   - id: loi-98-15
     periode: depuis 2017
@@ -101,12 +141,21 @@ etapes:
       La loi 98-15 étend l'assurance maladie obligatoire aux travailleurs non salariés. La
       cotisation porte sur un revenu forfaitaire fixé par catégorie ; le retard de paiement est
       majoré de 1 % par mois, dans la limite d'une mensualité par an.
+    # Traductions arabes : titre lu dans le recueil des textes des professionnels de la CNSS (cnss-recueil-textes-professionnels-tns-2024-11-ar.pdf, couche texte, 2026-12-15), p. 9 (le BO 6586 arabe est une image sans couche texte).
+    traductions:
+      ar:
+        periode: "منذ 2017"
+        nature: "يمدد القانون رقم 98.15 التأمين الإجباري الأساسي عن المرض إلى العمال غير الأجراء. ويُحتسب الاشتراك على أساس دخل جزافي يُحدَّد حسب كل فئة؛ ويُضاف إلى التأخر في الأداء 1 % عن كل شهر، في حدود قسط شهري واحد في السنة."
     textes:
       - titre: Loi n° 98-15 relative au régime de l'assurance maladie obligatoire de base des catégories des professionnels, des travailleurs indépendants et des personnes non salariées exerçant une activité libérale, promulguée par le dahir n° 1-17-15 du 23 juin 2017
         article: art. 27, p. 3960 et suiv.
         jo: BO (édition générale, en arabe) n° 6586 du 13 juillet 2017
         lecture: page de garde et art. 27 sur l'image (registre sources-mena) ; reste en OCR
         cle: bo-6586-2017
+        traductions:
+          ar:
+            titre: "القانون رقم 98.15 المتعلق بنظام التأمين الإجباري الأساسي عن المرض الخاص بفئات المهنيين والعمال المستقلين والأشخاص غير الأجراء الذين يزاولون نشاطا خاصا، الصادر بتنفيذه الظهير الشريف رقم 1.17.15 بتاريخ 28 من رمضان 1438 (23 يونيو 2017)"
+            article: "المادة 27، ص. 3960 وما يليها"
 
   - id: taux-independants-2019
     periode: depuis janvier 2019
@@ -117,12 +166,21 @@ etapes:
     nature: >
       La cotisation des travailleurs non salariés est de 6,37 % du revenu forfaitaire de leur
       catégorie, celle des titulaires de pension de 4,52 % du montant global des pensions.
+    # Traductions arabes : titre lu dans le recueil des textes des professionnels de la CNSS (cnss-recueil-textes-professionnels-tns-2024-11-ar.pdf, couche texte, 2026-12-15), p. 45 (le BO 6745 arabe est une image sans couche texte).
+    traductions:
+      ar:
+        periode: "منذ يناير 2019"
+        nature: "يبلغ اشتراك العمال غير الأجراء 6,37 % من الدخل الجزافي لفئتهم، واشتراك أصحاب المعاشات 4,52 % من المبلغ الإجمالي للمعاشات."
     textes:
       - titre: Décret n° 2-18-623 du 17 janvier 2019 fixant les taux de cotisation due à la CNSS au titre de l'AMO des professionnels, travailleurs indépendants et personnes non salariées
         article: art. 1 et 2, p. 151
         jo: BO (édition générale, en arabe) n° 6745 du 21 janvier 2019
         lecture: image, p. 15 du PDF
         cle: bo-6745-2019
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.18.623 الصادر في 10 جمادى الأولى 1440 (17 يناير 2019) بتحديد نسب الاشتراكات الواجب أداؤها للصندوق الوطني للضمان الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض الخاص بفئات المهنيين والعمال المستقلين والأشخاص غير الأجراء الذين يزاولون نشاطا خاصا"
+            article: "المادتان 1 و2، ص. 151"
 
   - id: revenus-forfaitaires
     periode: 2019-2023
@@ -137,26 +195,60 @@ etapes:
       véhicule ; agriculteurs de 0,65 à 6 fois selon neuf classes ; artistes 1 fois ; personnes
       tenant une comptabilité 1 fois au résultat net simplifié et, au résultat net réel, de
       2 fois (bénéfice jusqu'à 50 000 DH) à 6 fois (plus de 200 000 DH).
+    # Traductions arabes : dates et catégories lues aux BO arabes n° 6919, 7056, 7071 et 7147 bis (sommaires, couche texte) et, pour le décret 2.19.769, dans le recueil des textes des professionnels de la CNSS (cnss-recueil-textes-professionnels-tns-2024-11-ar.pdf, couche texte, 2026-12-15), p. 60 (2026-12-15).
+    traductions:
+      ar:
+        periode: "2019-2023"
+        nature: "تحدد مراسيم خاصة بكل فئة الدخل الجزافي مضاعفًا للحد الأدنى السنوي للأجر (الحد الأدنى القانوني للأجر في القطاعات غير الفلاحية مضروبًا في المدة القانونية السنوية للشغل): العدول والمفوضون القضائيون 1,9 مرة؛ وسائقو سيارات الأجرة مرة واحدة، و1,3 مرة إذا كانوا مالكين للسيارة؛ والفلاحون من 0,65 إلى 6 مرات حسب تسعة أصناف؛ والفنانون مرة واحدة؛ والأشخاص الذين يمسكون محاسبة مرة واحدة في نظام النتيجة الصافية المبسطة، وفي نظام النتيجة الصافية الحقيقية من مرتين (ربح لا يتجاوز 50 000 درهم) إلى 6 مرات (أكثر من 200 000 درهم)."
     textes:
       - titre: Décret n° 2-19-769 du 3 octobre 2019 (adouls)
         article: art. 4, p. 10034
         jo: BO (en arabe) n° 6823 du 21 octobre 2019
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.19.769 الصادر في 4 صفر 1441 (3 أكتوبر 2019) (العدول)"
+            article: "المادة 4، ص. 10034"
+            jo: "النشرة العربية للجريدة الرسمية عدد 6823 بتاريخ 21 أكتوبر 2019"
       - titre: Décret n° 2-20-658 (huissiers de justice)
         article: art. 5, p. 4853
         jo: BO (en arabe) n° 6919 du 21 septembre 2020
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.20.658 الصادر في 29 من محرم 1442 (18 شتنبر 2020) (المفوضون القضائيون)"
+            article: "المادة 5، ص. 4853"
+            jo: "النشرة العربية للجريدة الرسمية عدد 6919 بتاريخ 21 شتنبر 2020"
       - titre: Décret n° 2-21-1018 (chauffeurs de taxi)
         article: art. 4, p. 149
         jo: BO (en arabe) n° 7056 du 13 janvier 2022
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.21.1018 الصادر في فاتح جمادى الآخرة 1443 (4 يناير 2022) (سائقو سيارات الأجرة)"
+            article: "المادة 4، ص. 149"
+            jo: "النشرة العربية للجريدة الرسمية عدد 7056 بتاريخ 13 يناير 2022"
       - titre: Décret n° 2-21-1019 du 4 janvier 2022 (agriculteurs)
         article: p. 150-153
         jo: BO (en arabe) n° 7056 du 13 janvier 2022
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.21.1019 الصادر في فاتح جمادى الآخرة 1443 (4 يناير 2022) (الفلاحون)"
+            article: "ص. 150-153"
+            jo: "النشرة العربية للجريدة الرسمية عدد 7056 بتاريخ 13 يناير 2022"
       - titre: Décret n° 2-22-139 (artistes)
         article: art. 4, p. 1112
         jo: BO (en arabe) n° 7071 du 7 mars 2022
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.22.139 الصادر في فاتح شعبان 1443 (4 مارس 2022) (الفنانون)"
+            article: "المادة 4، ص. 1112"
+            jo: "النشرة العربية للجريدة الرسمية عدد 7071 بتاريخ 7 مارس 2022"
       - titre: Décret n° 2-22-858 du 25 novembre 2022 (personnes physiques tenant une comptabilité)
         article: p. 7684-7685
         jo: BO (en arabe) n° 7147 bis du 30 novembre 2022
         cle: bo-7147bis-2022
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.22.858 الصادر في 30 من ربيع الآخر 1444 (25 نونبر 2022) (الأشخاص الذاتيون الذين يمسكون محاسبة)"
+            article: "ص. 7684-7685"
 
   - id: loi-cadre-09-21
     periode: depuis 2021
@@ -166,11 +258,20 @@ etapes:
     nature: >
       La loi-cadre 09-21 relative à la protection sociale fixe l'objectif de généraliser
       l'assurance maladie obligatoire de base.
+    # Traductions arabes : titre lu dans le recueil des textes des professionnels de la CNSS (cnss-recueil-textes-professionnels-tns-2024-11-ar.pdf, couche texte, 2026-12-15), p. 19 (BO arabe 6975 absent du corpus).
+    traductions:
+      ar:
+        periode: "منذ 2021"
+        nature: "يحدد القانون الإطار رقم 09.21 المتعلق بالحماية الاجتماعية هدف تعميم التأمين الإجباري الأساسي عن المرض."
     textes:
       - titre: Loi-cadre n° 09-21 relative à la protection sociale, promulguée par le dahir n° 1-21-30 du 23 mars 2021
         article: p. 1505
         jo: BO (édition de traduction officielle, en français) n° 7132 du 6 octobre 2022 (édition arabe n° 6975 du 5 avril 2021, non ouverte)
         cle: bo-7132-2022
+        traductions:
+          ar:
+            titre: "القانون الإطار رقم 09.21 المتعلق بالحماية الاجتماعية، الصادر بتنفيذه الظهير الشريف رقم 1.21.30 بتاريخ 9 شعبان 1442 (23 مارس 2021)"
+            article: "ص. 1505"
 
   - id: tadamon-2022
     periode: depuis décembre 2022
@@ -189,22 +290,39 @@ etapes:
       et ajoute l'art. 120 bis (la CNSS paie directement les soins dans le secteur public au taux
       de l'art. 10, l'État prend en charge le reste des prestations listées) ; elle entre en
       vigueur à sa publication (art. 7).
+    # Traductions arabes : titres lus au BO arabe n° 7147 bis (sommaire, PDF p. 1-2, et textes, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "منذ دجنبر 2022"
+        nature: "يحل محلَّ نظام المساعدة الطبية التأمينُ الإجباري الأساسي عن المرض الخاص بالأشخاص غير القادرين على تحمل واجبات الاشتراك (« أمو تضامن »)، ويتولى تدبيره الصندوق الوطني للضمان الاجتماعي. وتؤدي الدولة كل شهر اشتراكًا قدره 6,37 % من مبلغ جزافي يساوي مرة واحدة الحد الأدنى السنوي للأجر. ويُفتح النظام للأشخاص الذين لا يتجاوز مؤشرهم في السجل الاجتماعي الموحد 9,3264284. ويُسجَّل المستفيدون من نظام المساعدة الطبية بحكم القانون في فاتح دجنبر 2022 (المرسوم رقم 2.22.797، المادة 17)، ويُنسخ المرسوم رقم 2.08.177 المتعلق بنظام المساعدة الطبية (المادة 20). ويغيّر القانون رقم 27.22 اسم القانون رقم 65.00 إلى « القانون المتعلق بالتأمين الإجباري الأساسي عن المرض »، وينسخ مواده 3 و37 و60، ويضيف المادة 120 المكررة (يؤدي الصندوق الوطني للضمان الاجتماعي مباشرة مصاريف العلاجات في القطاع العام بالنسبة المحددة في المادة 10، وتتحمل الدولة باقي الخدمات المدرجة في القائمة)؛ ويدخل حيز التنفيذ بمجرد نشره (المادة 7)."
     textes:
       - titre: Loi n° 27-22 modifiant et complétant la loi n° 65-00, promulguée par le dahir n° 1-22-65 du 25 novembre 2022
         article: art. 1 à 7, p. 7673-7677
         jo: BO (en arabe) n° 7147 bis du 30 novembre 2022
         lecture: image, relue par sources-mena (2026-12-14)
         cle: bo-7147bis-2022
+        traductions:
+          ar:
+            titre: "القانون رقم 27.22 القاضي بتغيير وتتميم القانون رقم 65.00 بمثابة مدونة التغطية الصحية الأساسية، الصادر بتنفيذه الظهير الشريف رقم 1.22.65 بتاريخ 30 من ربيع الآخر 1444 (25 نونبر 2022)"
+            article: "المواد 1 إلى 7، ص. 7673-7677"
       - titre: Décret n° 2-22-797 du 29 novembre 2022 pris pour l'application de la loi n° 65-00 en ce qui concerne l'AMO des personnes incapables de s'acquitter des cotisations
         article: art. 9 à 11, p. 7679 ; art. 17 et 20, p. 7680
         jo: BO (en arabe) n° 7147 bis du 30 novembre 2022
         lecture: image, p. 9 et 10 du PDF
         cle: bo-7147bis-2022
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.22.797 الصادر في 4 جمادى الأولى 1444 (29 نونبر 2022) بتطبيق القانون رقم 65.00 المتعلق بالتأمين الإجباري الأساسي عن المرض، فيما يخص نظام التأمين الإجباري الأساسي عن المرض الخاص بالأشخاص غير القادرين على تحمل واجبات الاشتراك"
+            article: "المواد 9 إلى 11، ص. 7679؛ المادتان 17 و20، ص. 7680"
       - titre: Décret n° 2-22-923 du 30 novembre 2022 fixant le seuil du régime
         article: art. 1, p. 7681
         jo: BO (en arabe) n° 7147 bis du 30 novembre 2022
         lecture: image, p. 11 du PDF
         cle: bo-7147bis-2022
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.22.923 الصادر في 5 جمادى الأولى 1444 (30 نونبر 2022) بتحديد عتبة نظام التأمين الإجباري الأساسي عن المرض الخاص بالأشخاص غير القادرين على تحمل واجبات الاشتراك"
+            article: "المادة 1، ص. 7681"
 
   - id: chamil-2023
     periode: depuis janvier 2024 (date déduite)
@@ -220,16 +338,28 @@ etapes:
       en vigueur le 1er du mois suivant la publication des textes d'application (art. 17, p. 5158) ;
       le décret 2-23-690 (BO 7258 du 21 décembre 2023) n'a pas de date propre : effet au
       1er janvier 2024, DÉDUIT.
+    # Traductions arabes : titres lus aux BO arabes n° 7204 et 7258 (sommaires et textes, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "منذ يناير 2024 (تاريخ مستنتج)"
+        nature: "يُحدث القانون رقم 60.22 التأمين الإجباري الأساسي عن المرض الخاص بالأشخاص القادرين على تحمل واجبات الاشتراك الذين لا يزاولون أي نشاط، ويتولى تدبيره الصندوق الوطني للضمان الاجتماعي. ويحدد المرسوم رقم 2.23.690 اشتراكًا شهريًا حسب مؤشر السجل الاجتماعي الموحد: 144 درهمًا فوق 9,3264284 وإلى غاية 9,5124369، ثم 176 و224 و287 و355 و454 و611 درهمًا، و1 164 درهمًا فوق 11,013068. ويدخل القانون حيز التنفيذ في اليوم الأول من الشهر الموالي لنشر النصوص التطبيقية (المادة 17، ص. 5158)؛ وليس للمرسوم رقم 2.23.690 (الجريدة الرسمية عدد 7258 بتاريخ 21 دجنبر 2023) تاريخ خاص به: السريان في فاتح يناير 2024، تاريخ مستنتَج."
     textes:
       - titre: Loi n° 60-22 relative au régime de l'AMO des personnes capables de s'acquitter des cotisations qui n'exercent aucune activité, promulguée par le dahir n° 1-23-41 du 25 mai 2023
         jo: BO (en arabe) n° 7204 du 15 juin 2023
         lecture: couche texte
         cle: bo-7204-2023
+        traductions:
+          ar:
+            titre: "القانون رقم 60.22 المتعلق بنظام التأمين الإجباري الأساسي عن المرض الخاص بالأشخاص القادرين على تحمل واجبات الاشتراك الذين لا يزاولون أي نشاط مأجور أو غير مأجور، الصادر بتنفيذه الظهير الشريف رقم 1.23.41 بتاريخ 5 ذي القعدة 1444 (25 ماي 2023)"
       - titre: Décret n° 2-23-690 du 15 décembre 2023 pris pour l'application de la loi n° 60-22
         article: art. 6, p. 11290-11291
         jo: BO (en arabe) n° 7258 du 21 décembre 2023
         lecture: image du tableau, p. 9 du PDF
         cle: bo-7258-2023
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.23.690 الصادر في فاتح جمادى الآخرة 1445 (15 دجنبر 2023) بتطبيق القانون رقم 60.22 المتعلق بنظام التأمين الإجباري الأساسي عن المرض الخاص بالأشخاص القادرين على تحمل واجبات الاشتراك الذين لا يزاولون أي نشاط مأجور أو غير مأجور"
+            article: "المادة 6، ص. 11290-11291"
 
   - id: couverture-cnss
     periode: texte consolidé, état au 19 novembre 2024
@@ -244,12 +374,21 @@ etapes:
       (BO 5801 du 4 janvier 2010) et 2-14-706 (BO 6310, p. 8007, effet au 1er janvier 2015 :
       optique, soins dentaires, orthodontie des enfants) ne modifient que l'art. 1 (groupes de
       prestations) [relevé de sources-mena, 2026-12-14].
+    # Traductions arabes : titre lu dans le recueil des textes de l'AMO de la CNSS (cnss-recueil-textes-amo-2024-11-ar.pdf, couche texte, 2026-12-15), p. 79.
+    traductions:
+      ar:
+        periode: "نص مدمج، الوضعية في 19 نونبر 2024"
+        nature: "يسترجع الصندوق الوطني للضمان الاجتماعي 70 % من التعريفة الوطنية المرجعية؛ وتُرفع النسبة إلى 90 % بالنسبة للأمراض الخطيرة أو المسببة للعجز التي تستلزم علاجات طويلة الأمد أو باهظة التكلفة، عندما تُقدَّم العلاجات في المستشفيات أو المؤسسات العمومية للصحة أو المصالح الصحية التابعة للدولة. وترجع هاتان النسبتان (المادة 2) إلى سنة 2005؛ ولا يغيّر المرسومان رقم 2.09.299 (الجريدة الرسمية عدد 5801 بتاريخ 4 يناير 2010) ورقم 2.14.706 (الجريدة الرسمية عدد 6310، ص. 8007، السريان في فاتح يناير 2015: البصريات، وعلاجات الأسنان، وتقويم أسنان الأطفال) إلا المادة 1 (مجموعات الخدمات) [رصد sources-mena، 2026-12-14]."
     textes:
       - titre: Décret n° 2-05-737 du 18 juillet 2005 fixant les taux de couverture des prestations médicales à la charge de la CNSS, modifié par les décrets n° 2-09-299 et 2-14-706 (texte consolidé)
         article: art. 2
         jo: BO n° 5344 du 18 août 2005 ; recueil des textes de l'AMO de la CNSS (19 novembre 2024), p. 79
         lecture: image du recueil
         cle: bo-5344-2005
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.05.737 الصادر في 11 من جمادى الآخرة 1426 (18 يوليوز 2005) بتحديد نسب تغطية الخدمات الطبية التي يتحملها الصندوق الوطني للضمان الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض، كما غُيّر وتُمّم بالمرسومين رقم 2.09.299 ورقم 2.14.706 (نص مدمج)"
+            article: "المادة 2"
 
 parametres:
   - id: taux-cnss-salaries

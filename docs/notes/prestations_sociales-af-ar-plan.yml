@@ -1,5 +1,5 @@
 # Plan des blocs engendrés (socle-engendrer) du dispositif allocations-familiales, édition arabe.
-# Même schéma que prestations_sociales-af-plan.yml ; libellés repris du tableau arabe fait main ; registre non repris (nature/période non traduites).
+# Même schéma que prestations_sociales-af-plan.yml ; libellés repris du tableau arabe fait main ; registre : traductions ar de periode, nature et des textes dans le dispositif.
 chapitre: {titre: "التعويض العائلي الممنوح من لدن الصندوق الوطني للضمان الاجتماعي", ancre: sec-prestations-sociales-af, prefixe: af}
 dispositif: dispositifs/allocations-familiales.yml
 qmd: site/ar/prestations_sociales/index.qmd
@@ -12,4 +12,5 @@ sections:
     titre: "التعويض العائلي"
     blocs:
       - {type: tableau_valeurs, ids: [af-enfants-1-3, af-enfants-suivants], label: tbl-prestations-af, legende: "المبلغ الشهري للتعويض العائلي الممنوح من لدن الصندوق الوطني للضمان الاجتماعي", unite: "بالدرهم عن كل ولد في الشهر", entete: "ابتداء من", libelles: {af-enfants-1-3: "عن كل ولد من الأولاد الثلاثة الأوائل", af-enfants-suivants: "عن كل ولد من الأولاد التالين"}}
+      - {type: registre, titre: "التعويض العائلي الممنوح من لدن الصندوق الوطني للضمان الاجتماعي: النصوص تاريخًا بتاريخ، 1996-2025"}
 base_legislative: false

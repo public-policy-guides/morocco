@@ -30,12 +30,21 @@ etapes:
     nature: >
       Âges limites des allocations familiales (art. 6 du décret 2-72-541 relatif aux prestations
       de la CNSS).
+    # Traductions arabes : titres lus dans le recueil de la CNSS (PDF p. 79, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "صيغة ناتجة عن المرسوم رقم 2.96.319 بتاريخ 9 شتنبر 1996 (تاريخ السريان غير مرصود)"
+        nature: "السن القصوى للتعويضات العائلية (الفصل 6 من المرسوم رقم 2.72.541 بشأن التعويضات التي يدفعها الصندوق الوطني للضمان الاجتماعي)."
     textes:
       - titre: Décret n° 2-72-541 du 30 décembre 1972 relatif aux prestations servies par la CNSS, art. 6 modifié par le décret n° 2-96-319 du 9 septembre 1996
         article: art. 6, p. 79
         jo: BO n° 3140 du 3 janvier 1973 (texte initial) ; recueil consolidé de la CNSS (2024) ; BO du décret 2-96-319 non ouvert
         lecture: couche texte du recueil (sources-mena/corpus/maroc/cnss-recueil-textes-securite-sociale-2024-11-ar.pdf, PDF p. 79), relue le 2026-12-14
         cle: cnss-recueil-ss-2024
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.72.541 بتاريخ 23 ذي القعدة 1392 (30 دجنبر 1972) بشأن التعويضات التي يدفعها الصندوق الوطني للضمان الاجتماعي، كما غُيّر وتُمّم فصله 6 بالمرسوم رقم 2.96.319 بتاريخ 24 ربيع الثاني 1417 (9 شتنبر 1996)"
+            article: "الفصل 6، ص. 79"
 
   - id: decret-2-08-358
     periode: depuis juillet 2008
@@ -49,6 +58,10 @@ etapes:
     nature: >
       Allocation mensuelle de 200 DH pour chacun des trois premiers enfants et de 36 DH pour
       chacun des enfants suivants ouvrant droit. Abroge le décret 2.79.691 du 18 avril 1980.
+    traductions:
+      ar:
+        periode: "منذ يوليوز 2008"
+        nature: "تعويض شهري قدره 200 درهم عن كل ولد من الأولاد الثلاثة الأوائل و36 درهمًا عن كل ولد من الأولاد التالين الذين يخوّلون الحق فيه. ونسخ المرسوم رقم 2.79.691 بتاريخ 18 أبريل 1980."
     textes:
       - titre: Décret n° 2.08.358 du 9 juillet 2008 fixant le montant des allocations familiales servies par la CNSS
         article: art. 1 à 3, p. 2235
@@ -74,17 +87,30 @@ etapes:
       à la personne qui a la garde ; jamais deux fois pour le même enfant. Depuis la loi 03-14,
       les allocations sont versées au salarié pendant qu'il perçoit l'indemnité pour perte
       d'emploi, quel qu'en soit le montant mensuel. Date d'effet de la rédaction de 2004 non relevée.
+    # Traductions arabes : intitulés lus dans la version consolidée d'Adala (PDF p. 1, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "منذ دجنبر 2014 (صيغة ناتجة عن القانونين رقم 17.02 لسنة 2004 ورقم 03.14، لم تتغير إلى غاية 3 مارس 2025)"
+        nature: "يُمنح التعويض عن كل ولد مكفول، في حدود ستة أولاد مصرَّح بهم في الحالة المدنية. وإذا كان الزوجان معًا مؤمَّنًا لهما، يُصرف للزوج وحده؛ وفي حالة الانفصال أو انحلال ميثاق الزوجية، يُصرف للشخص الذي تؤول إليه الحضانة؛ ولا يُصرف مرتين عن الولد نفسه. ومنذ القانون رقم 03.14، تؤدى التعويضات العائلية للأجير خلال المدة التي يستفيد فيها من التعويض عن فقدان الشغل، كيفما كان مبلغه الشهري. وتاريخ سريان صيغة 2004 غير مرصود."
     textes:
       - titre: Dahir portant loi n° 1-72-184 du 27 juillet 1972 relatif au régime de sécurité sociale, art. 40, modifié par la loi n° 17-02 (dahir n° 1-04-127 du 4 novembre 2004)
         article: art. 40, al. 1 et 3, p. 13-14
         jo: version consolidée de l'ACAPS (2014) ; BO de la loi 17-02 non ouvert
         lecture: couche texte, p. 8-9 du PDF
         cle: acaps-dahir-1-72-184
+        traductions:
+          ar:
+            titre: "الظهير الشريف بمثابة قانون رقم 1.72.184 بتاريخ 15 جمادى الثانية 1392 (27 يوليوز 1972) يتعلق بنظام الضمان الاجتماعي، كما غُيّر فصله 40 بالقانون رقم 17.02 الصادر بتنفيذه الظهير الشريف رقم 1.04.127 بتاريخ 21 من رمضان 1425 (4 نونبر 2004)"
+            article: "الفصل 40، الفقرتان 1 و3، ص. 13-14"
       - titre: Loi n° 03-14 modifiant et complétant le dahir portant loi n° 1-72-184, promulguée par le dahir n° 1-14-143 du 22 août 2014
         article: art. 1 (art. 40, alinéa ajouté) ; art. 4 (entrée en vigueur le 1er décembre 2014)
         jo: BO arabe n° 6290 du 11 septembre 2014, p. 6810 (référence transmise par sources-mena, BO non ouvert par la session)
         lecture: texte consolidé d'Adala au 3 mars 2025 (corpus sources-mena, adala-dahir-1-72-184-consolide-2025-03-03-ar.pdf), PDF p. 27, note 34, couche texte
         cle: adala-dahir-1-72-184-2025
+        traductions:
+          ar:
+            titre: "القانون رقم 03.14 الصادر بتنفيذه الظهير الشريف رقم 1.14.143 بتاريخ 25 من شوال 1435 (22 غشت 2014)"
+            article: "المادة 1 (فقرة مضافة إلى الفصل 40)؛ المادة 4 (الدخول حيز التنفيذ في فاتح دجنبر 2014)"
 
   - id: decret-2-19-750
     periode: depuis juillet 2019
@@ -94,6 +120,10 @@ etapes:
     nature: >
       Porte à 300 DH l'allocation de chacun des trois premiers enfants (premier alinéa de
       l'article 1 du décret 2.08.358).
+    traductions:
+      ar:
+        periode: "منذ يوليوز 2019"
+        nature: "يرفع إلى 300 درهم التعويض عن كل ولد من الأولاد الثلاثة الأوائل (الفقرة الأولى من المادة 1 من المرسوم رقم 2.08.358)."
     textes:
       - titre: Décret n° 2.19.750 du 29 août 2019 modifiant le décret n° 2.08.358
         article: art. 1 et 2, p. 5929
@@ -113,6 +143,10 @@ etapes:
     nature: >
       Porte à 100 DH l'allocation de chacun des enfants suivants ouvrant droit (second alinéa de
       l'article 1 du décret 2.08.358). Décret du 29 octobre 2025, à effet rétroactif.
+    traductions:
+      ar:
+        periode: "منذ يناير 2023"
+        nature: "يرفع إلى 100 درهم التعويض عن كل ولد من الأولاد التالين الذين يخوّلون الحق فيه (الفقرة الثانية من المادة 1 من المرسوم رقم 2.08.358). مرسوم بتاريخ 29 أكتوبر 2025، بأثر رجعي."
     textes:
       - titre: Décret n° 2.23.715 du 29 octobre 2025 modifiant le décret n° 2.08.358
         article: art. 1, p. 8357

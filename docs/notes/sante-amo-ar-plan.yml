@@ -1,0 +1,15 @@
+# Plan des blocs engendrés (socle-engendrer) du dispositif amo, édition arabe.
+# Même schéma que sante-amo-plan.yml ; registre : traductions ar de periode, nature et des textes dans le dispositif.
+chapitre: {titre: "التأمين الإجباري الأساسي عن المرض", ancre: sec-sante-regimes, prefixe: amo}
+dispositif: dispositifs/amo.yml
+qmd: site/ar/sante/index.qmd
+date_etat: "2026-12-15"
+mois: {ar: [يناير, فبراير, مارس, أبريل, ماي, يونيو, يوليوز, غشت, شتنبر, أكتوبر, نونبر, دجنبر]}
+premier_jour: {ar: فاتح}
+sections:
+  - id: textes
+    type: autre
+    titre: "التأمين الإجباري الأساسي عن المرض"
+    blocs:
+      - {type: registre, titre: "التأمين الإجباري الأساسي عن المرض: النصوص تاريخًا بتاريخ، 2002-2024"}
+base_legislative: false

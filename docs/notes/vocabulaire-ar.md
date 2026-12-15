@@ -294,3 +294,16 @@ Source : BO ar 7568 bis (loi 60-26), pdftotext par colonne (corpus sources-mena)
 | Activités non agricoles / agricoles | النشاطات غير الفلاحية / النشاطات الفلاحية | décrets 2.23.799, 2.24.1122 | verifie |
 | Avantages en nature (salariés agricoles) | المنافع العينية الممنوحة لأجراء القطاع الفلاحي | décret 2.14.343 | verifie |
 | Organisme assureur (AMO) | الهيئة المؤمنة | loi 37.25, BO 7433 p. 6756 | verifie |
+
+## Registres arabes des dispositifs (2026-12-15)
+
+Termes employés dans les traductions `nature`/`periode` des dispositifs (AF, ASD, AMO, IR) sans forme arabe lue dans une source.
+
+| Français | Arabe | Source | Statut |
+|---|---|---|---|
+| Chalutiers, sardiniers, palangriers | سفن الصيد بالجر / مراكب صيد السردين والصيد بالخيط | forgé (dispositifs/amo.yml) | a_verifier |
+| Palier (du barème) | الشطر | forgé | a_verifier |
+| Plateforme de l'ANSS | منصة الوكالة الوطنية للدعم الاجتماعي | forgé | a_verifier |
+| BO (édition en arabe) | النشرة العربية للجريدة الرسمية | forgé (déjà employé dans les pages ar) | a_verifier |
+| RCAR (régime général) | النظام الجماعي لمنح رواتب التقاعد | d'après la forme RCAR-RC du RA ACAPS 2023 ar p. 57 | a_verifier |
+| Rédaction issue de… (date d'effet non relevée) | صيغة ناتجة عن… (تاريخ السريان غير مرصود) | forgé | a_verifier |

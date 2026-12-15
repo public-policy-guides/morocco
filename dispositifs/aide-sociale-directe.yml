@@ -34,12 +34,21 @@ etapes:
         إعانات للحماية من المخاطر المرتبطة بالطفولة ؛ إعانة جزافية تقدم للأسر لدعم قدرتها
         الشرائية والحد من الهشاشة والحماية من المخاطر المرتبطة بالشيخوخة
       texte: loi 58-23, art. 1
+    # Traductions arabes : titres lus au BO arabe n° 7253 (ظهير 1.23.87, PDF p. 3, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "منذ دجنبر 2023"
+        nature: "يُحدث القانون رقم 58.23 ثلاث إعانات: إعانات الحماية من المخاطر المرتبطة بالطفولة، وهي منحة شهرية عن كل ولد دون سن الواحدة والعشرين في حدود ستة أولاد، مع دعم تكميلي عن كل ولد في وضعية إعاقة وعن كل ولد يتيم من جهة الأب (في حدود ثلاثة أولاد) ومنحة عن الولادتين الأولى والثانية؛ وإعانة جزافية للأسر التي ليس لها أولاد أو التي بلغ أولادها سن الواحدة والعشرين أو أكثر؛ وإعانة للأطفال اليتامى والأطفال المهملين نزلاء مؤسسات الرعاية الاجتماعية. ويُشترط للاستفادة الإقامة بالمغرب، والتقييد في السجل الاجتماعي الموحد (القانون رقم 72.18)، ومؤشر دون عتبة تُحدَّد بمرسوم. ولا تُجمع الإعانات فيما بينها، ولا مع صندوق التكافل العائلي، ولا، بالنسبة للولد نفسه، مع التعويضات العائلية. وتُستحق ابتداء من شهر تقديم الطلب."
     textes:
       - titre: Loi n° 58-23 relative au régime de l'aide sociale directe, promulguée par le dahir n° 1-23-87 du 30 novembre 2023
         article: art. 1 à 9, p. 10223-10224
         jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
         lecture: image, p. 3-4 du PDF
         cle: bo-7253-2023
+        traductions:
+          ar:
+            titre: "القانون رقم 58.23 المتعلق بنظام الدعم الاجتماعي المباشر، الصادر بتنفيذه الظهير الشريف رقم 1.23.87 بتاريخ 16 من جمادى الأولى 1445 (30 نونبر 2023)"
+            article: "المواد 1 إلى 9، ص. 10223-10224"
 
   - id: loi-58-23-art-16
     periode: depuis décembre 2023
@@ -54,17 +63,26 @@ etapes:
       réglementaire. Les sommes sont versées sur un compte ouvert au nom de l'enfant, qui n'en
       dispose qu'à sa majorité légale ; le chef de famille ne peut percevoir ni l'allocation
       mensuelle ni le complément pour cet enfant. Le décret 2-23-1067 ne fixe pas ce montant ;
-      il est fixé par le décret 2-25-1064 de décembre 2025 (étape decret-2-25-1064).
+      il est fixé par le décret 2-25-1064 de décembre 2025.
     ce_que_cherche:
       citation: >
         تودع المبالغ المستحقة للطفل في حساب يتم فتحه باسمه
       texte: loi 58-23, art. 16
+    # Traductions arabes : titres lus au BO arabe n° 7253 (PDF p. 3, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "منذ دجنبر 2023"
+        nature: "إعانة خاصة يُحيل القانون في تحديد مبالغها وشروطها وكيفياتها إلى نص تنظيمي. وتودع المبالغ في حساب يُفتح باسم الطفل، ولا يتصرف فيها إلا بعد بلوغه سن الرشد القانونية؛ ولا يجوز لرب الأسرة الاستفادة من المنحة الشهرية ولا من الدعم التكميلي عن هذا الطفل. ولا يحدد المرسوم رقم 2.23.1067 هذا المبلغ؛ وإنما يحدده المرسوم رقم 2.25.1064 الصادر في دجنبر 2025."
     textes:
-      - titre: Loi n° 58-23 relative au régime de l'aide sociale directe, art. 16
+      - titre: Loi n° 58-23 relative au régime de l'aide sociale directe
         article: art. 16, p. 10225
         jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
         lecture: image, p. 5 du PDF (relue le 2026-12-14)
         cle: bo-7253-2023
+        traductions:
+          ar:
+            titre: "القانون رقم 58.23 المتعلق بنظام الدعم الاجتماعي المباشر"
+            article: "المادة 16، ص. 10225"
 
   - id: decrets-2023
     periode: depuis décembre 2023
@@ -82,6 +100,11 @@ etapes:
       pour la deuxième ; aide forfaitaire de 500 DH par mois. Le montant versé au chef de famille
       ne peut être inférieur à 500 DH par mois. Est exclue toute famille dont un membre a été
       déclaré à la sécurité sociale dans les 12 mois précédant la demande.
+    # Traductions arabes : titres lus au BO arabe n° 7253 (sommaire, PDF p. 2, et PDF p. 19, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "منذ دجنبر 2023"
+        nature: "يحدد المرسوم رقم 2.23.1068 عتبة الاستفادة في 9,743001 (مؤشر السجل الاجتماعي الموحد). ويحدد المرسوم رقم 2.23.1067 المبالغ ابتداء من دجنبر 2023: في الشهر وعن كل ولد متمدرس أو دون 6 سنوات أو في وضعية إعاقة، 200 درهم عن كل ولد من الأولاد الثلاثة الأوائل و36 درهمًا من الرابع إلى السادس؛ وعن كل ولد غير متمدرس، 150 درهمًا و24 درهمًا؛ ودعم تكميلي قدره 150 درهمًا عن كل يتيم من جهة الأب (الأولاد الثلاثة الأوائل، دون 6 سنوات أو متمدرس) و100 درهم عن كل ولد في وضعية إعاقة؛ ومنحة ولادة قدرها 2 000 درهم عن الولادة الأولى و1 000 درهم عن الثانية؛ وإعانة جزافية قدرها 500 درهم في الشهر. ولا يمكن أن يقل المبلغ الممنوح لرب الأسرة عن 500 درهم في الشهر. وتُستثنى كل أسرة صُرِّح بأحد أفرادها في الضمان الاجتماعي خلال الاثني عشر شهرًا السابقة للطلب."
     textes:
       - titre: Décret n° 2-23-1067 du 1er décembre 2023 pris pour l'application de la loi n° 58-23
         article: art. 2, art. 8 et annexe, p. 10237-10238
@@ -97,6 +120,10 @@ etapes:
         jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
         lecture: image, p. 19 du PDF
         cle: bo-7253-2023
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.23.1068 الصادر في 17 من جمادى الأولى 1445 (فاتح دجنبر 2023) بتحديد عتبة الاستفادة من نظام الدعم الاجتماعي المباشر"
+            article: "المادة 1، ص. 10239"
 
   - id: rentree-2024
     periode: depuis juillet 2024 (aide versée en septembre)
@@ -107,12 +134,21 @@ etapes:
       Le décret 2-24-706 ajoute une aide de rentrée par enfant scolarisé dans un établissement
       public : 200 DH au primaire et au collège, 300 DH au lycée, versée en septembre de chaque
       année et non comptée dans le total des aides de la famille.
+    # Traductions arabes : titre lu sur l'image de la page 4864 du BO arabe n° 7321 (sources-mena, cnss-decret-2-24-706-ar.pdf, 2026-12-15).
+    traductions:
+      ar:
+        periode: "منذ يوليوز 2024 (تُصرف الإعانة في شتنبر)"
+        nature: "يضيف المرسوم رقم 2.24.706 إعانة بمناسبة الدخول المدرسي عن كل ولد متمدرس في مؤسسة للتعليم العمومي: 200 درهم للسلك الابتدائي والثانوي الإعدادي، و300 درهم للسلك الثانوي التأهيلي، تُصرف في شهر شتنبر من كل سنة ولا تدخل في احتساب مجموع الإعانات الممنوحة للأسرة."
     textes:
       - titre: Décret n° 2-24-706 du 25 juillet 2024 complétant l'annexe du décret n° 2-23-1067
         article: art. 1, p. 4864
         jo: BO (édition générale, en arabe) n° 7321 du 29 juillet 2024
         lecture: image (copie de la liste des textes de la CNSS)
         cle: bo-7321-2024
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.24.706 الصادر في 19 من محرم 1446 (25 يوليوز 2024) بتتميم الملحق بالمرسوم رقم 2.23.1067"
+            article: "المادة 1، ص. 4864"
 
   - id: bareme-2025
     periode: "2025"
@@ -123,11 +159,20 @@ etapes:
       Deuxième palier du barème inscrit dès 2023 à l'annexe du décret 2-23-1067 : 250 DH par mois
       pour chacun des trois premiers enfants scolarisés, de moins de 6 ans ou handicapés, 175 DH
       par enfant non scolarisé ; le complément d'orphelin descend à 125 DH.
+    # Traductions arabes : titres lus au BO arabe n° 7253 (sommaire, PDF p. 2, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "2025"
+        nature: "الشطر الثاني من الجدول المدرج منذ 2023 في ملحق المرسوم رقم 2.23.1067: 250 درهمًا في الشهر عن كل ولد من الأولاد الثلاثة الأوائل المتمدرسين أو دون 6 سنوات أو في وضعية إعاقة، و175 درهمًا عن كل ولد غير متمدرس؛ وينخفض الدعم التكميلي لليتيم إلى 125 درهمًا."
     textes:
       - titre: Décret n° 2-23-1067 du 1er décembre 2023, annexe
         article: p. 10238
         jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
         cle: bo-7253-2023
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.23.1067 الصادر في 17 من جمادى الأولى 1445 (فاتح دجنبر 2023)، الملحق"
+            article: "ص. 10238"
 
   - id: bareme-2026
     periode: "2026"
@@ -138,11 +183,20 @@ etapes:
       Troisième palier du barème de 2023 : 300 DH par mois pour chacun des trois premiers enfants
       scolarisés, de moins de 6 ans ou handicapés, 200 DH par enfant non scolarisé ; complément
       d'orphelin de 100 DH.
+    # Traductions arabes : titres lus au BO arabe n° 7253 (sommaire, PDF p. 2, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "2026"
+        nature: "الشطر الثالث من جدول 2023: 300 درهم في الشهر عن كل ولد من الأولاد الثلاثة الأوائل المتمدرسين أو دون 6 سنوات أو في وضعية إعاقة، و200 درهم عن كل ولد غير متمدرس؛ ودعم تكميلي لليتيم قدره 100 درهم."
     textes:
       - titre: Décret n° 2-23-1067 du 1er décembre 2023, annexe
         article: p. 10238
         jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
         cle: bo-7253-2023
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.23.1067 الصادر في 17 من جمادى الأولى 1445 (فاتح دجنبر 2023)، الملحق"
+            article: "ص. 10238"
 
   - id: decret-2-25-1064
     periode: depuis mars 2026 (trois mois après la publication du 25 décembre 2025)
@@ -162,12 +216,21 @@ etapes:
       annuel est inférieur (art. 1). Demande déposée par le directeur de l'établissement sur la
       plateforme de l'ANSS (art. 4) ; l'allocation mensuelle et le complément sont suspendus dès
       l'acceptation (art. 9). Entrée en vigueur trois mois après la publication (art. 15).
+    # Traductions arabes : titres lus au BO arabe n° 7468 (sommaire et texte, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "منذ مارس 2026 (ثلاثة أشهر بعد النشر في 25 دجنبر 2025)"
+        nature: "إعانة خاصة قدرها 500 درهم في الشهر (المادة 11)، تودع في حساب يُفتح باسم الطفل لدى صندوق الإيداع والتدبير؛ ويسحب الطفل، أو نائبه الشرعي، مجموعها عند بلوغه سن الرشد القانونية (المادة 12)؛ ولا يمكن أن يقل المبلغ المسلَّم عند بلوغ سن الرشد عن 10 000 درهم (المادة 13). وتحول المنحة الدراسية دون الاستفادة من الإعانة، إلا بصرف الفرق إذا كان مبلغها السنوي أقل (المادة 1). ويودع مدير المؤسسة الطلب في منصة الوكالة الوطنية للدعم الاجتماعي (المادة 4)؛ ويُوقف صرف المنحة الشهرية والدعم التكميلي ابتداء من قبول الطلب (المادة 9). ويدخل المرسوم حيز التنفيذ بعد ثلاثة أشهر من نشره (المادة 15)."
     textes:
       - titre: Décret n° 2-25-1064 du 23 décembre 2025 relatif au bénéfice de l'aide spéciale (ASD)
         article: art. 1, 4, 9, 11 à 13 et 15, p. 9966-9967
         jo: BO (édition générale, en arabe) n° 7468 du 25 décembre 2025
         lecture: couche texte (art. 1 à 16) ; art. 12-13 relus sur l'image le 2026-12-14
         cle: bo-7468-2025
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.25.1064 الصادر في 2 رجب 1447 (23 دجنبر 2025) يتعلق بالاستفادة من الإعانة الخاصة الممنوحة في إطار نظام الدعم الاجتماعي المباشر"
+            article: "المواد 1 و4 و9 و11 إلى 13 و15، ص. 9966-9967"
 
   - id: loi-41-26
     periode: depuis juillet 2026 (publication du décret 2.26.434 le 30 juillet 2026)
@@ -192,17 +255,30 @@ etapes:
         الاجتماعي المباشر وفقدت الحق في هذه الاستفادة بسبب التصريح بأحد الزوجين أو برب الأسرة
         بنظام الضمان الاجتماعي الجاري به العمل في القطاع الخاص
       texte: loi 58-23, art. 16 bis (loi 41.26, art. 1)
+    # Traductions arabes : titres lus aux BO arabes n° 7523 et 7530 (sommaires et textes, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "منذ يوليوز 2026 (نشر المرسوم رقم 2.26.434 في 30 يوليوز 2026)"
+        nature: "يضيف القانون رقم 41.26 إلى القانون رقم 58.23 منحة استثنائية (المادة 16 المكررة)، تُخوَّل مرة واحدة، لمدة تُحدَّد بنص تنظيمي، ويعادل مبلغها مبلغ الإعانات التي كان من الممكن أن تستفيد منها الأسرة. وإذا فقد أحد الزوجين أو رب الأسرة عمله، تستعيد الأسرة الإعانة دون شرط الاثني عشر شهرًا بلا تصريح في الضمان الاجتماعي (المادة 7، البند 2)؛ ولا يمكنها أن تستأنف الاستفادة من المنحة الاستثنائية إلا في حدود المدة المحددة (المادة 16 المكررة مرتين). وتعهد المادة 17 بتدبير المنحة إلى الهيئة المحدثة لتدبير الإعانة. ويحدد المرسوم رقم 2.26.434 المدة في 12 شهرًا، متصلة أو منفصلة (المادة 10 المكررة من المرسوم رقم 2.23.1067)."
     textes:
       - titre: Loi n° 41.26 modifiant et complétant la loi n° 58.23 relative au régime de l'aide sociale directe, promulguée par le dahir n° 1.26.23 du 25 juin 2026
         article: art. 1 à 3, p. 4200-4201
         jo: BO (édition générale, en arabe) n° 7523 du 6 juillet 2026
         lecture: couche texte, p. 22-23 du PDF (relue le 2026-12-14) ; image relue par sources-mena
         cle: bo-7523-2026
+        traductions:
+          ar:
+            titre: "القانون رقم 41.26 بتغيير وتتميم القانون رقم 58.23 المتعلق بنظام الدعم الاجتماعي المباشر، الصادر بتنفيذه الظهير الشريف رقم 1.26.23 بتاريخ 9 محرم 1448 (25 يونيو 2026)"
+            article: "المواد 1 إلى 3، ص. 4200-4201"
       - titre: Décret n° 2.26.434 du 23 juillet 2026 complétant le décret n° 2.23.1067
         article: art. 1 (art. 10 bis du décret 2.23.1067), p. 4852
         jo: BO (édition générale, en arabe) n° 7530 du 30 juillet 2026
         lecture: couche texte, p. 6 du PDF (relue le 2026-12-14) ; image relue par sources-mena
         cle: bo-7530-2026
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.26.434 الصادر في 8 صفر 1448 (23 يوليوز 2026) بتتميم المرسوم رقم 2.23.1067"
+            article: "المادة 1 (المادة 10 المكررة من المرسوم رقم 2.23.1067)، ص. 4852"
 
   - id: decret-2-26-838
     periode: depuis décembre 2026 (publication du 7 décembre 2026)
@@ -212,12 +288,21 @@ etapes:
     nature: >
       Le décret 2.26.838 relève à 600 DH par mois le montant minimum versé au chef de famille
       (art. 2, al. 2, du décret 2-23-1067) et l'aide forfaitaire (annexe, point b).
+    # Traductions arabes : titres lus au BO arabe n° 7567 (sommaire et texte, couche texte, 2026-12-15).
+    traductions:
+      ar:
+        periode: "منذ دجنبر 2026 (النشر في 7 دجنبر 2026)"
+        nature: "يرفع المرسوم رقم 2.26.838 إلى 600 درهم في الشهر الحد الأدنى للمبلغ الممنوح لرب الأسرة (المادة 2، الفقرة 2، من المرسوم رقم 2.23.1067) والإعانة الجزافية (الملحق، البند ب)."
     textes:
       - titre: Décret n° 2.26.838 du 25 novembre 2026 modifiant le décret n° 2.23.1067
         article: art. 1 et 2, p. 8986
         jo: BO (édition générale, en arabe) n° 7567 du 7 décembre 2026
         lecture: couche texte, p. 4 du PDF (relue le 2026-12-14) ; image relue par sources-mena
         cle: bo-7567-2026
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.26.838 الصادر في 15 من جمادى الآخرة 1448 (25 نونبر 2026) بتغيير المرسوم رقم 2.23.1067"
+            article: "المادتان 1 و2، ص. 8986"
 
 parametres:
   - id: duree-prime-exceptionnelle
