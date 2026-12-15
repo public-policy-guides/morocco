@@ -264,3 +264,33 @@ Les éditions anciennes du CGI (2008-2022) n'ont été lues qu'en français ; fo
 | Sociétés exerçant une activité industrielle | الشركات المزاولة لنشاط صناعي | CGI ar 2025, art. 19 / 247 (« الشركات المزاولة لنشاط صناعي ») | verifie |
 | Zones franches d'exportation ; banques offshore | مناطق التصدير الحرة ; البنوك الحرة | forgé (CGI ar 2025 non sondé pour ces termes) | a_verifier |
 | Résultat courant hors amortissements (cotisation minimale) | النتيجة الجارية دون احتساب الاستهلاكات | forgé | a_verifier |
+
+## Fiscalité : LF 2027, art. 247-XXXXVIII, 247-XXXXIX, TVA 91, 92-I-57°, 99-B (page arabe, relevé du 2026-12-15)
+
+Source : BO ar 7568 bis (loi 60-26), pdftotext par colonne (corpus sources-mena), p. 9544-9547, 9555, 9564, 9567.
+
+| Français | Arabe | Source | Statut |
+|:--|:--|:--|:--|
+| Personnes ne faisant pas partie du personnel permanent de l'employeur | أشخاص لا ينتمون لمستخدمي المشغل الدائمين | BO 7568 bis p. 9555 | verifie |
+| Voyageurs, représentants et placiers de commerce ou d'industrie | الجوالون والممثلون والعراضون التجاريون أو الصناعيون | BO 7568 bis p. 9544 (art. 58-II-B) | verifie |
+| Cachets des artistes | الأجور الممنوحة للفنانين | BO 7568 bis p. 9544 (art. 60-II) | verifie |
+| Libératoire (retenue) | تبرئ الاقتطاعات ... من الضريبة على الدخل | BO 7568 bis p. 9555 | verifie |
+| Résultat net simplifié ; contribution professionnelle unique ; auto-entrepreneur | النتيجة الصافية المبسطة ; المساهمة المهنية الموحدة ; المقاول الذاتي | BO 7568 bis p. 9555 | verifie |
+| Moyens de paiement électronique | وسائل الأداء الإلكتروني | BO 7568 bis p. 9555 | verifie |
+| Fonds d'Héritage (FIFA) | صندوق الإرث | BO 7568 bis p. 9546, 9564 ; nom fr : PLF 2027 fr (corps) | verifie (ar) ; fr du PLF |
+| Préparations de viande ni cuites, ni fumées, ni séchées | التحضيرات المكونة من اللحم المذكور غير المطبوخة أو المدخنة أو المجففة | BO 7568 bis p. 9546 (citée) ; traduction fr à confronter à l'édition fr | a_verifier (fr) |
+| Honoraires des médecins non soumis à la taxe professionnelle ; enseignants non permanents | أتعاب الأطباء غير الخاضعين للرسم المهني ; المدرسون غير الدائمين | forgé d'après CGI fr 2026 p. 123 | a_verifier |
+| Produits des placements à revenu fixe | حاصلات التوظيفات ذات الدخل الثابت | forgé (« الحاصلات » lu au BO p. 9544, art. 73-II-F-1°) | a_verifier |
+| Gains de jeux de hasard en ligne de source étrangère | أرباح ألعاب الحظ عبر الإنترنت من مصدر أجنبي | forgé | a_verifier |
+| Commerçants autres que les professionnels de la pêche (art. 99-B-1°) | التجار غير المهنيين المزاولين لنشاط الصيد البحري (BO) ; rendu « التجار لا المهنيون المزاولون » | BO 7568 bis p. 9547 ; lecture du « غير » à confirmer sur l'édition fr | a_verifier |
+
+## Salaire minimum légal (2026-12-15, décrets au BO ar)
+
+| Français | Arabe | Source | Statut |
+|---|---|---|---|
+| Salaire minimum légal | الحد الأدنى القانوني للأجر | décrets 2.14.343 à 2.25.983 (BO 6272 p. 5716 … 7469 p. 10038) | verifie |
+| Salaires minima (2004, 2008) | الأجور الدنيا / الأجرة الدنيا | décrets 2.04.421 (BO 5219 p. 2508), 2.08.292 (BO 5649 p. 2233) | verifie |
+| Industrie, commerce et professions libérales | قطاعات الصناعة والتجارة والمهن الحرة | décret 2.14.343, 2.22.606 | verifie |
+| Activités non agricoles / agricoles | النشاطات غير الفلاحية / النشاطات الفلاحية | décrets 2.23.799, 2.24.1122 | verifie |
+| Avantages en nature (salariés agricoles) | المنافع العينية الممنوحة لأجراء القطاع الفلاحي | décret 2.14.343 | verifie |
+| Organisme assureur (AMO) | الهيئة المؤمنة | loi 37.25, BO 7433 p. 6756 | verifie |

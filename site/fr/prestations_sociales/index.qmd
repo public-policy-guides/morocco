@@ -54,6 +54,30 @@ L'âge limite de l'enfant relève du décret n° 2-72-541 du 30 décembre 1972 (
 
 Source : décret n° 2.08.358 du 9 juillet 2008, art. 1 et 3 [@bo-5649-2008, p. 2235] ; décret n° 2.19.750 du 29 août 2019, qui modifie le premier alinéa de l'article 1 [@bo-6808-2019, p. 5929] ; décret n° 2.23.715 du 29 octobre 2025, qui modifie le second alinéa avec effet au 1^er^ janvier 2023 [@bo-7453-2025, p. 8357]. Avec la limite de six enfants, ce second montant vaut du quatrième au sixième enfant. Le montant des enfants suivants est donc resté de 36 DH de 2008 à 2022, et sa hausse a été fixée près de trois ans après sa date d'effet.
 
+### Le salaire minimum légal {#sec-prestations-sociales-smig}
+
+La condition de 60 % renvoie au salaire minimum légal, fixé par décret sous deux formes : un montant horaire dans l'industrie, le commerce et les professions libérales (SMIG), et un montant journalier payé en espèces aux salariés agricoles (SMAG). Depuis le code du travail (loi n° 65-99), les montants sont fixés par décret sur proposition de l'autorité gouvernementale chargée de l'emploi, après consultation des organisations professionnelles d'employeurs et des organisations syndicales de salariés les plus représentatives (décret n° 2.08.374 du 9 juillet 2008, pris pour l'application de l'article 356 du code) [@bo-5649-2008, p. 2233]. Chaque décret fixe une ou deux hausses ; depuis 2014, chacun abroge le précédent. Les décrets de 2004 à 2014 précisent que la hausse du SMAG ne peut en aucun cas conduire à supprimer ou à réduire les avantages en nature accordés aux salariés agricoles ; depuis 2023, ils parlent d'activités non agricoles et d'activités agricoles.
+
+| À compter du | SMIG (DH par heure) | SMAG (DH par jour) | Décret |
+|---|---:|---:|---|
+| 1^er^ juillet 2004 | 9,66 | 50,00 | 2.04.421 |
+| 1^er^ juillet 2008 | 10,14 | 52,50 | 2.08.292 |
+| 1^er^ juillet 2009 | 10,64 | 55,12 | 2.08.292 |
+| 1^er^ juillet 2011 | 11,70 | 60,63 | 2.11.247 |
+| 1^er^ juillet 2012 | 12,24 | 63,39 | 2.11.247 |
+| 1^er^ juillet 2014 | 12,85 | 66,56 | 2.14.343 |
+| 1^er^ juillet 2015 | 13,46 | 69,73 | 2.14.343 |
+| 1^er^ juillet 2019 | 14,13 | 73,22 | 2.19.424 |
+| 1^er^ juillet 2020 | 14,81 | 76,70 | 2.19.424 |
+| 1^er^ septembre 2022 | 15,55 | 84,37 | 2.22.606 |
+| 1^er^ septembre 2023 | 16,29 | 88,58 | 2.23.799 |
+| 1^er^ janvier 2025 (SMIG), 1^er^ avril 2025 (SMAG) | 17,10 | 93,00 | 2.24.1122 |
+| 1^er^ janvier 2026 (SMIG), 1^er^ avril 2026 (SMAG) | 17,92 | 97,44 | 2.25.983 |
+
+: Salaire minimum légal dans l'industrie, le commerce et les professions libérales (SMIG) et dans l'agriculture (SMAG), 2004-2026 {#tbl-prestations-smig .striped}
+
+Source : décret n° 2.04.421 du 4 juin 2004, art. 2 [@bo-5219-2004, p. 2508] ; décret n° 2.08.292 du 9 juillet 2008, art. 1 et 2 [@bo-5649-2008, p. 2233-2234] ; décret n° 2.11.247 du 1^er^ juillet 2011 [@bo-5959-2011, p. 3306] ; décret n° 2.14.343 du 24 juin 2014, art. 1 et 2 [@bo-6272-2014, p. 5716] ; décret n° 2.19.424 du 26 juin 2019 [@bo-6790-2019, p. 4597] ; décret n° 2.22.606 du 7 septembre 2022, art. 1 et 2 [@bo-7125-2022, p. 6045] ; décret n° 2.23.799 du 13 octobre 2023, art. 1 [@bo-7240-2023, p. 8037] ; décret n° 2.24.1122 du 3 janvier 2025 [@bo-7367-2025, p. 62] ; décret n° 2.25.983 du 29 décembre 2025 [@bo-7469-2025, p. 10038]. Le décret de 2004 fixe d'abord, à son article 1, 9,22 DH par heure et 47,77 DH par jour, sans date d'effet propre ; le tableau retient la hausse du 1^er^ juillet 2004 (art. 2). Le décret de 2008 fixe pour le textile et l'habillement un SMIG distinct, rattrapé par étapes : 9,90 DH au 1^er^ juillet 2008, 10,14 DH en 2009, 10,39 DH en 2010 et 10,64 DH en 2011 (art. 3). Le décret de 2022 n'applique le nouveau SMIG au secteur du tourisme qu'à compter du 1^er^ janvier 2023. Depuis 2025, le SMAG augmente trois mois après le SMIG. Les montants sont lus dans l'édition arabe du Bulletin officiel : sur l'image pour les décrets de 2004, 2008, 2011 et 2019, dans la couche texte pour les autres.
+
 ## Les prestations versées par les administrations publiques {#sec-prestations-sociales-d62}
 
 Dans les comptes nationaux du Haut-Commissariat au Plan (HCP), les prestations sociales autres que les transferts sociaux en nature figurent dans les emplois des administrations publiques, au compte de distribution secondaire du revenu. Le HCP les publie dans un tableur pour 2014 à 2020 [@hcp-b441], puis dans ses rapports annuels [@hcp-secteurs-2022; @hcp-provisoires-2024; @hcp-secteurs-2025].

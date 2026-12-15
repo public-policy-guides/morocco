@@ -981,3 +981,10 @@
 {"ts":1797335593954,"kind":"ngram","n":3,"tokens":["le","guid","maroc"],"weight":1}
 {"ts":1797335995071,"kind":"slash","value":"/new","weight":1}
 {"ts":1797336221595,"kind":"slash","value":"/commit","weight":1}
+{"ts":1797336235601,"kind":"slash","value":"/new","weight":1}
+{"ts":1797336240366,"kind":"slash","value":"/toggle-allow-git","weight":1}
+{"ts":1797336910303,"kind":"slash","value":"/new","weight":1}
+{"ts":1797336913312,"kind":"slash","value":"/toggle-allow-git","weight":1}
+{"ts":1797337389665,"kind":"slash","value":"/new","weight":1}
+{"ts":1797337393396,"kind":"slash","value":"/toggle-allow-git","weight":1}
+{"ts":1797337437655,"kind":"slash","value":"/commit","weight":1}
