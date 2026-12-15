@@ -340,10 +340,11 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       BO 7154 bis p. 2155, 2170), pensions de base 57-27° (BO 7362 p. 2980, 2993), encadré PLF 2027 (Cour p. 9190-9191).
       Réf. bo-7154bis-2022, bo-7362-2024, bo-7465bis-2025 (site/{fr,ar}/references.json). Vocabulaire ar : CGI 2025 ar.
       [ ] Barème 2010-2024 complet : BO 5800 bis (LF 2010) non lu (sgg.gov.ma injoignable) — demandé à sources-mena : wt_rxq38050j9qz.
-      [ ] Frais professionnels avant 2023 (20 %, 30 000 DH : presse seulement) — non affirmé.
+      [x] Frais professionnels LF 2010 (20 %, 30 000 DH) : BO 5800 bis p. 1741, versé. Le CGI 2026 (p. 98, note 335) rattache 20 % à la LF 40-08 (2009) puis la LF 2023 : aucune LF intermédiaire citée. [ ] LF 2009 (BO 5695 bis, ar seulement) non lue.
       [x] 2026-12-15 Glossaire (terminologue) : barème progressif, taux marginal, charges de famille, frais professionnels (4 entrées valide, ancres fr + ar ; termes ar sondés dans le CGI arabe 2025, art. 73-74). Commité (960def6).
       [x] Clés dgi-cgi-2025-ar, dgi-cgi-2026, bo-7259bis-2023, mef-depenses-fiscales-plf2026 créées (2026-12-15). [ ] Remplir source_traduction des 4 entrées du glossaire IR (dgi-cgi-2025-ar). « Revenu net imposable » : pas d'entrée (non employé).
       [ ] LF 2027 au BO : remplacer l'encadré PLF par le texte voté (barème transitoire art. 247-XXXXVII).
+- [x] 2026-12-15 Mois en arabe harmonisés sur la forme du BO (دجنبر, شتنبر, غشت, نونبر, يوليوز ; 27 remplacements, pages ar + glossaire ; accord utilisateur).
 - [x] 2026-12-15 : volume fiscalité fr développé (rédacteur) d'après docs/notes/documentation/fiscalite.md : Présentation,
       § 2026 (tbl-fiscalite-2026), IS (taux 19-I, calendrier 247-XXXVII-A + retenue dividendes, cotisation minimale),
       TVA (art. 98 abrogé, 99 réécrit, calendrier 247-XXXXI), lignée IR (CGI 2007, LF 2010 / 2009, bornes 30 000 DH et 38 %,
@@ -353,7 +354,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       [ ] Relecture par un locuteur : formes a_verifier (النظام الجبائي المرجعي, الخسارة الأولية في المداخيل, مؤسسات التمويل الأصغر,
           المنتجات المحتوية على السكر, abréviations ض.ق.م/ض.ش/ض.د/ر.د.ا) ; rapport arabe sur les dépenses fiscales : REÇU (wt_ihzmg1omn8rm), clé mef-depenses-fiscales-plf2026-ar ; النظام الضريبي المرجعي, الخسائر الحاصلة مباشرة في الموارد الجبائية, الرسوم الداخلية على الاستهلاك verifie et corrigés (page ar, glossaire, vocabulaire) ; depense-fiscale → valide. Restent a_verifier : microfinance, produits sucrés, abréviations, بعديًّا.
       [x] 2026-12-15 Barème LF 2010 lu sur l'image (BO 5800 bis, p. 1742 ; wt_d5qdp2ygjxz2) : tbl-fiscalite-bareme-2010 fr + ar, clé bo-5800bis-2009 (sans URL) ; discordance tranchée (LF 2010).
-      [ ] Barème 2011-2024 inchangé : affirmé d'après cdc / note PLF 2026 ; lire les LF 2011-2024 pour le confirmer. N° de l'article de la LF (7, d'après le CGI) non relu au BO. Frais pro 20 % / 30 000 DH : BO 5800 bis p. 1741 (OCR sources-mena, image non relue).
+      [ ] Barème 2011-2024 inchangé : affirmé d'après cdc / note PLF 2026 ; indice : le CGI 2026 (p. 119, notes 416-417) ne cite que les LF 2010 et 2025 pour l'art. 73-I. Lecture des LF 2011-2024 non demandée (coût élevé, indice concordant) — à relancer si besoin. N° de l'article de la LF (7, d'après le CGI) non relu au BO. [x] Frais pro LF 2010 (art. 59-I-A : 20 %, plafond 30 000 DH) lus sur l'image p. 1741, versés § sec-fiscalite-ir-frais fr + ar.
       [ ] Taux IS / TVA / cotisation minimale 2007-2022 (LF 2008 à 2022) ; CGI 2007 (BO 5487 bis) à relire sur l'image.
       [ ] Cotisation minimale : écart « progressive 2023-2026 » (note PLF 2026) / 0,25 % d'emblée (LF 2023) — exposé sans trancher.
       [ ] LF 2026 (IS microfinance, TVA pâtes) cités par le CGI 2026 : relire au BO 7465 bis et citer la LF.

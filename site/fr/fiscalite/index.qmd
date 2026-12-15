@@ -166,7 +166,7 @@ Les montants de 2025 sont lus dans la loi de finances 2025 [@bo-7362-2024, p. 29
 
 ### Les frais professionnels des salariés {#sec-fiscalite-ir-frais}
 
-Le revenu salarial imposable se calcule après une déduction forfaitaire des frais inhérents à la fonction ou à l'emploi (article 59-I). La loi de finances n° 50-22 pour 2023 (article 6) la fixe à 35 % pour un revenu brut annuel imposable n'excédant pas 78 000 dirhams et à 25 % au-delà, sans que la déduction puisse excéder 35 000 dirhams ; certaines catégories professionnelles gardent des taux propres, sous le même plafond [@bo-7154bis-2022, p. 2155]. Ces règles s'appliquent aux revenus acquis à compter du 1^er^ janvier 2023 [@bo-7154bis-2022, p. 2170].
+Le revenu salarial imposable se calcule après une déduction forfaitaire des frais inhérents à la fonction ou à l'emploi (article 59-I). Dans la rédaction que publie la loi de finances n° 48-09 pour 2010, elle est de 20 % pour les salariés ne relevant pas de catégories professionnelles particulières, sans pouvoir excéder 30 000 dirhams [@bo-5800bis-2009, p. 1741] ; le code rattache ce taux à la loi de finances n° 40-08 pour 2009 [@dgi-cgi-2026, p. 98, note 335]. La loi de finances n° 50-22 pour 2023 (article 6) la porte à 35 % pour un revenu brut annuel imposable n'excédant pas 78 000 dirhams et à 25 % au-delà, sans que la déduction puisse excéder 35 000 dirhams ; certaines catégories professionnelles gardent des taux propres, sous le même plafond [@bo-7154bis-2022, p. 2155]. Ces règles s'appliquent aux revenus acquis à compter du 1^er^ janvier 2023 [@bo-7154bis-2022, p. 2170].
 
 ### Les pensions des régimes de base {#sec-fiscalite-ir-pensions}
 

@@ -22,6 +22,7 @@ format:
     - cosmo
     - rtl.scss
     - legendes.scss
+    - _socle_theme.scss
     include-after-body:
     - _glossaire.infobulles.html
     - _socle_infobulles.html
