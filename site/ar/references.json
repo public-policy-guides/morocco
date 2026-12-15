@@ -1270,5 +1270,87 @@
     },
     "note": "BO du 30 juillet 2026, p. 4852. Copie : corpus sources-mena, bo-7530-ar-2026.pdf (PDF p. 6).",
     "title-short": "BO 7530 (2026)"
+  },
+  {
+    "id": "bo-7154bis-2022",
+    "type": "legislation",
+    "title": "Loi de finances n° 50-22 pour l'année budgétaire 2023",
+    "container-title": "Bulletin officiel (édition générale, en français)",
+    "number": "7154 bis",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          23
+        ]
+      ]
+    },
+    "note": "BO n° 7154 bis du 23 décembre 2022. Art. 6 (code général des impôts). Copie : corpus sources-mena, sgg-bo-7154bis-lf2023-fr.pdf.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "title-short": "LF 2023 (BO 7154 bis)"
+  },
+  {
+    "id": "bo-7362-2024",
+    "type": "legislation",
+    "title": "Loi de finances n° 60-24 pour l'année budgétaire 2025, promulguée par le dahir n° 1-24-65 du 13 décembre 2024",
+    "container-title": "Bulletin officiel (édition générale, en français)",
+    "number": "7362",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          19
+        ]
+      ]
+    },
+    "URL": "https://www.sgg.gov.ma/BO/FR/2873/2024/BO_7362_fr.pdf",
+    "note": "BO n° 7362 du 19 décembre 2024. Art. 8 (code général des impôts). Copie : corpus sources-mena, sgg-bo-7362-lf2025-fr.pdf.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "title-short": "LF 2025 (BO 7362)"
+  },
+  {
+    "id": "bo-7465bis-2025",
+    "type": "legislation",
+    "title": "Loi de finances n° 50-25 pour l'année budgétaire 2026",
+    "container-title": "Bulletin officiel (édition générale, en français)",
+    "number": "7465 bis",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          16
+        ]
+      ]
+    },
+    "note": "BO n° 7465 bis du 16 décembre 2025. Art. 7 (code général des impôts). Copie : corpus sources-mena, sgg-bo-7465bis-lf2026-fr.pdf.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "title-short": "LF 2026 (BO 7465 bis)"
   }
 ]

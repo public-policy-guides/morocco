@@ -169,7 +169,7 @@
       AMO 2024-2025 (BO p. 9165, 9166, 9168) → santé § sec-sante-cdc fr + ar ; CMR pensions civiles déficit
       technique 9,8 / 7,2 / 5,4 MMDH (2023-2025), réserves épuisées vers 2030 (BO p. 9301) → retraites
       § projections fr + ar.
-- [ ] Cour des comptes 2025-2026, fiscalité (PDF p. 124-126, BO p. 9190-9192, non relu) : charges de famille IR
+- [x] 2026-12-15 : VERSÉ dans fiscalité § sec-fiscalite-ir (voir ci-dessous). Cour des comptes 2025-2026, fiscalité (PDF p. 124-126, BO p. 9190-9192) : charges de famille IR
       500 puis 600 DH/personne (plafond 3 600) en LF 2026 ; PLF 2027 frais professionnels 45 % plafonnés à
       35 000 DH. À verser avec le chapitre du barème IR (fiscalité n'a pas encore de § IR) ; relire alors la LF
       2026 au BO plutôt que la Cour.
@@ -334,3 +334,12 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
 - [ ] Sources de la revue openfisca à cataloguer (registre sources-mena) : liste docs/notes/revue-openfisca/sources-a-cataloguer.csv
       (18 textes au 2026-12-14 ; à compléter avec les lots irpro et is_tva_enr), PDF dans ~/projets/depot-sources-maroc/
       (SHA256SUMS). Transmis : wt_7582orhw29xg. Lacunes : BO 5800 bis, 5695 bis, 5959, 6790 non obtenus.
+- [x] 2026-12-15 : § sec-fiscalite-ir fr + ar (décision « A ») : barème 73-I 2025 (LF 60-24 art. 8, BO 7362 p. 2982,
+      effet p. 2994), charges de famille 74-I 360/2 160 → 500/3 000 → 600/3 600 (BO 7362 p. 2982 ; LF 50-25, BO 7465 bis
+      p. 3831, 3833 ; Cour des comptes p. 9190), frais professionnels 59-I 35 %/25 %, 78 000, plafond 35 000 (LF 50-22,
+      BO 7154 bis p. 2155, 2170), pensions de base 57-27° (BO 7362 p. 2980, 2993), encadré PLF 2027 (Cour p. 9190-9191).
+      Réf. bo-7154bis-2022, bo-7362-2024, bo-7465bis-2025 (site/{fr,ar}/references.json). Vocabulaire ar : CGI 2025 ar.
+      [ ] Barème 2010-2024 complet : BO 5800 bis (LF 2010) non lu (sgg.gov.ma injoignable) — demandé à sources-mena : wt_rxq38050j9qz.
+      [ ] Frais professionnels avant 2023 (20 %, 30 000 DH : presse seulement) — non affirmé.
+      [ ] Glossaire (terminologue) : barème progressif, charges de famille, frais professionnels, taux marginal.
+      [ ] LF 2027 au BO : remplacer l'encadré PLF par le texte voté (barème transitoire art. 247-XXXXVII).

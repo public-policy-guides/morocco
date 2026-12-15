@@ -2,9 +2,58 @@
 
 Les impôts sur le revenu, sur les sociétés et sur la consommation : leurs barèmes, leur lignée législative et leur rendement.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que le rendement des impôts de l'État, selon deux publications du ministère de l'Économie et des Finances qui n'ont pas le même champ, et les impôts sur le revenu payés par les ménages selon les comptes nationaux.
+Ce volume est une ébauche. Il donne le barème de l'impôt sur le revenu et ses retouches depuis 2023, le rendement des impôts de l'État selon deux publications du ministère de l'Économie et des Finances qui n'ont pas le même champ, et les impôts sur le revenu payés par les ménages selon les comptes nationaux.
 
-<!-- TODO (documentaliste) : Code général des impôts et lois de finances (BO), barèmes de l'IR et de l'IS, taux de TVA ; dépenses fiscales (rapport annexé au PLF 2026, capturé dans sources-mena). -->
+<!-- TODO (documentaliste) : barème de l'IR avant 2025 (LF 2010, BO 5800 bis, non lu) ; IS et TVA (lois de finances 2023-2026, déjà lues : voir docs/notes/backlog.md) ; dépenses fiscales (rapport annexé au PLF 2026, capturé dans sources-mena) ; loi de finances 2027 une fois publiée au BO. -->
+
+## Le barème de l'impôt sur le revenu {#sec-fiscalite-ir}
+
+L'[impôt sur le revenu](#g-ir) se calcule par un barème progressif, fixé à l'article 73-I du code général des impôts. Les lois de finances réécrivent cet article et les déductions qui l'entourent. Depuis 2023, trois d'entre elles ont allégé l'impôt des salariés et des retraités : la loi de finances 2023 a relevé la déduction des frais professionnels, celle de 2025 a refondu le barème et la réduction pour charges de famille, celle de 2026 a encore relevé cette réduction.
+
+### Le barème de 2025 {#sec-fiscalite-ir-bareme}
+
+La loi de finances n° 60-24 pour 2025 (article 8) fixe le barème suivant [@bo-7362-2024, p. 2982]. Il s'applique aux revenus autres que fonciers acquis à compter du 1^er^ janvier 2025 [@bo-7362-2024, p. 2994].
+
+| Tranche de revenu annuel (dirhams) | Taux |
+|:-----------------------------------|-----:|
+| jusqu'à 40 000                     | exonérée |
+| de 40 001 à 60 000                 | 10 % |
+| de 60 001 à 80 000                 | 20 % |
+| de 80 001 à 100 000                | 30 % |
+| de 100 001 à 180 000               | 34 % |
+| au-delà de 180 000                 | 37 % |
+
+: Barème de l'impôt sur le revenu, article 73-I du code général des impôts, depuis 2025 {#tbl-fiscalite-ir-bareme}
+
+La réforme a porté la tranche exonérée de 30 000 à 40 000 dirhams, élargi les autres tranches et abaissé le taux marginal de 38 % à 37 % [@cdc-rapport-2025-2026, p. 9190]. Le barème antérieur, en vigueur depuis la loi de finances 2010, n'a pas encore été relu au Bulletin officiel ; ses tranches intermédiaires ne sont donc pas reproduites ici.
+
+### La réduction pour charges de famille {#sec-fiscalite-ir-famille}
+
+L'article 74-I déduit de l'impôt dû une somme fixe par personne à charge, dans la limite de six personnes selon la Cour des comptes [@cdc-rapport-2025-2026, p. 9190].
+
+| Revenus acquis à compter du | Par personne à charge (dirhams) | Plafond (dirhams) | Source |
+|:----------------------------|------:|------:|:-------|
+| avant 2025                  | 360 | 2 160 | Cour des comptes |
+| 1^er^ janvier 2025          | 500 | 3 000 | LF 2025, art. 8 |
+| 1^er^ janvier 2026          | 600 | 3 600 | LF 2026, art. 7 |
+
+: Réduction d'impôt pour charges de famille, article 74-I du code général des impôts {#tbl-fiscalite-ir-famille}
+
+Les montants de 2025 sont lus dans la loi de finances 2025 [@bo-7362-2024, p. 2982, 2994], ceux de 2026 dans la loi de finances n° 50-25, applicable à compter du 1^er^ janvier 2026 [@bo-7465bis-2025, p. 3831, 3833]. Les montants antérieurs sont ceux que cite la Cour des comptes [@cdc-rapport-2025-2026, p. 9190].
+
+### Les frais professionnels des salariés {#sec-fiscalite-ir-frais}
+
+Le revenu salarial imposable se calcule après une déduction forfaitaire des frais inhérents à la fonction ou à l'emploi (article 59-I). La loi de finances n° 50-22 pour 2023 (article 6) la fixe à 35 % pour un revenu brut annuel imposable n'excédant pas 78 000 dirhams et à 25 % au-delà, sans que la déduction puisse excéder 35 000 dirhams ; certaines catégories professionnelles gardent des taux propres, sous le même plafond [@bo-7154bis-2022, p. 2155]. Ces règles s'appliquent aux revenus acquis à compter du 1^er^ janvier 2023 [@bo-7154bis-2022, p. 2170].
+
+### Les pensions des régimes de base {#sec-fiscalite-ir-pensions}
+
+La loi de finances 2025 exonère les pensions de retraite et rentes viagères versées par les régimes de retraite de base, à l'exclusion des régimes complémentaires (article 57-27°) [@bo-7362-2024, p. 2980]. L'exonération vaut pour les pensions acquises à compter du 1^er^ janvier 2026 ; pour celles de 2025, l'impôt dû est réduit de moitié, à titre transitoire [@bo-7362-2024, p. 2993].
+
+::: {.callout-note}
+## Le projet de loi de finances 2027
+
+Le projet de loi de finances 2027 poursuit la réforme : à l'horizon 2031, une tranche exonérée portée à 60 000 dirhams, trois tranches taxées à 10 %, 20 % et 30 % ; la déduction des frais professionnels passerait à 45 % pour tous les salariés, plafonnée à 35 000 dirhams [@cdc-rapport-2025-2026, p. 9190-9191]. Ce n'est qu'un projet : ce volume en donnera le texte voté une fois la loi publiée au Bulletin officiel.
+:::
 
 ## Deux publications, deux champs {#sec-fiscalite-deux-champs}
 
