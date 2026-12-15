@@ -310,3 +310,27 @@
       sur la compensation annexés aux PLF 2026-2027 (registre sources-mena, entrée « Rapport sur la
       compensation », 2026-12-13) → catalog.yml et page compensation, après le push du socle. Champ
       différent de D.31 (HCP) : deux séries côte à côte, sans les enchaîner.
+
+## Revue d'openfisca-morocco (2026-12-14)
+
+Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
+- [x] Ticket publié 2026-12-14 : https://github.com/MasterSwords1/openfisca-morocco/issues/131 (offre de PR). [ ] Suivre la réponse ; préparer la PR sur les points retenus.
+- [x] Limites d'âge des AF (décret 2-72-541 art. 6) : versées (recueil CNSS p. 79), § AF fr + ar, 2026-12-14.
+- [x] Aide de rentrée ASD : le décret 2-24-706 ne fixe pas de limite de six enfants (image relue) ; à signaler dans le ticket.
+- [ ] SMIG : 7 décrets lus au BO (/tmp/smig, agent) ; 2.11.247 et 2.19.424 non trouvés. Transmis à sources-mena (wt_kqb9f4yr5ecq, local/w1:p1#mhvi). Verser une table SMIG (§ AF, condition 60 %) quand le registre les aura.
+- [ ] Pistes openfisca-morocco pour un futur § législation IR / TVA / IS du volume fiscalité (rien repris) :
+      barème IR 2010 (LF, BO fr 5800 bis) et 2025 (LF, BO fr 7362 bis : seuil 40 000, 37 % au sommet),
+      frais professionnels, charges de famille, revenus catégoriels (dividendes 11,25 % 2026, 10 % 2027) ;
+      TVA (BO 5382 bis 2006, OCR dans leur docs/evidence) ; IS, cotisation minimale. À faire lire au BO
+      par sources-mena avant tout versement ; décider d'abord si le recueil documente la législation fiscale.
+- [x] 2026-12-15 : revue des sources de TOUS les paramètres d'openfisca-morocco FAITE (synthèse dans revue-openfisca-morocco-2026-12-14.md). [x] Commentaire publié sur issues/131 le 2026-12-15 (issuecomment-7725182898). [ ] Catalogues JSON TVA non audités.
+      4 agents chercheur-sources en cours (src-ir, src-irpro, src-is-tva, src-travail), consigne
+      /tmp/ofma-src/CONSIGNE.md, livrables /tmp/ofma-src/<lot>.csv. À faire au retour : sondage, synthèse dans
+      docs/notes/revue-openfisca-morocco-2026-12-14.md, commentaire sur issues/131, transmission à sources-mena.
+      NB : /tmp est volatil — copier les CSV dans docs/notes/revue-openfisca/ au retour.
+- [ ] DÉCIDÉ (utilisateur, 2026-12-14) : OUTIL MAROC POUR LES SOURCES = catalogue du BO marocain + recherche et serveur MCP comme pour la Tunisie (modèle JORT tunisien : catalogue SQLite + profil
+      maroc.json pour ~/projets/jort-comptoir). Porté par sources-mena / socle, pas par cette session. Demande
+      envoyée : wt_pg4xj45c51d6 (en file). Session Maroc : tester le catalogue quand il existera.
+- [ ] Sources de la revue openfisca à cataloguer (registre sources-mena) : liste docs/notes/revue-openfisca/sources-a-cataloguer.csv
+      (18 textes au 2026-12-14 ; à compléter avec les lots irpro et is_tva_enr), PDF dans ~/projets/depot-sources-maroc/
+      (SHA256SUMS). Transmis : wt_7582orhw29xg. Lacunes : BO 5800 bis, 5695 bis, 5959, 6790 non obtenus.

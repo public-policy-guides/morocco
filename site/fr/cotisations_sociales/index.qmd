@@ -4,7 +4,7 @@ Les taux, les assiettes et le produit des cotisations des régimes de sécurité
 
 Ce volume est une ébauche. Il donne les taux de cotisation du régime général de la CNSS, puis le produit des cotisations, reçues par les administrations publiques et versées par les ménages, vu par les comptes nationaux.
 
-<!-- TODO (documentaliste) : image du BO 4988 (décret 2-01-2723) non ouverte, taux lus sur le recueil consolidé de la CNSS ; taux CMR (28 %) et RCAR sur les textes du BO ; formation professionnelle 1,6 % (décret 2-73-633, recueil p. 59, non relu) ; produit par régime (ACAPS, volume « caisses »). -->
+<!-- TODO (documentaliste) : image du BO 4988 (décret 2-01-2723) non ouverte, taux lus sur le recueil consolidé de la CNSS ; taux CMR (28 %) et RCAR sur les textes du BO ; formation professionnelle : BO du décret 2-86-820 non ouvert ; produit par régime (ACAPS, volume « caisses »). -->
 
 ## Les taux du régime général de la CNSS {#sec-cotisations-sociales-taux-cnss}
 
@@ -23,6 +23,8 @@ Le décret n° 2-01-2723 du 12 mars 2002, modifié, fixe les cotisations dues à
 Source : décret n° 2-01-2723 du 12 mars 2002 (Bulletin officiel n° 4988 du 21 mars 2002), art. 1 à 4, texte consolidé du recueil de la CNSS [@cnss-recueil-ss-2024, p. 73] ; AMO : décret n° 2-14-707 [@bo-6310-2014, p. 8008]. Le taux des prestations familiales s'applique depuis le 1^er^ janvier 2009 ; celui de la perte d'emploi ne s'applique pas à l'assuré volontaire. AMO : 4,52 % à parts égales, plus 1,85 % à la charge des seuls employeurs ; la répartition 4,11 % et 2,26 % est calculée.
 
 Au total, l'employeur paie 19,49 % jusqu'au [plafond](#g-plafond-cotisation) et le salarié 6,74 % (calculé). Au-delà de 6 000 DH par mois, seules les cotisations des prestations familiales et de l'AMO restent dues : les deux décrets ne leur fixent pas de plafond.
+
+La CNSS perçoit en outre, pour le compte de l'Office de la formation professionnelle et de la promotion du travail, la taxe de formation professionnelle : 1,6 % de la masse salariale, à la charge des seuls employeurs, assise sur l'ensemble des rémunérations brutes, avantages en nature compris (décret n° 2-73-633 du 22 mai 1974, art. 3 à 6 ; taux fixé par le décret n° 2-86-820 du 31 décembre 1986) [@cnss-recueil-ss-2024, p. 74].
 
 ## Les cotisations reçues par les administrations publiques {#sec-cotisations-sociales-d61}
 

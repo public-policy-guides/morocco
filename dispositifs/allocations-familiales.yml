@@ -40,6 +40,25 @@ etapes:
         jo: BO arabe n° 6290 du 11 septembre 2014, p. 6810 (référence transmise par sources-mena, BO non ouvert par la session)
         lecture: texte consolidé d'Adala au 3 mars 2025 (corpus sources-mena, adala-dahir-1-72-184-consolide-2025-03-03-ar.pdf), PDF p. 27, note 34, couche texte
 
+  - id: decret-2-72-541-art-6
+    periode: rédaction issue du décret n° 2-96-319 du 9 septembre 1996 (date d'effet non relevée)
+    portee: etape
+    statut: verifie
+    population: >
+      enfants résidant au Maroc : jusqu'à 12 ans (enfant effectivement à charge), 18 ans
+      (apprentissage), 21 ans (études au Maroc ou à l'étranger), sans limite (enfant handicapé au
+      sens de la loi 07-92, qualité acquise avant l'âge limite) ; fille ou sœur de l'assuré ou de
+      son épouse de moins de 21 ans tenant le ménage et élevant au moins deux enfants de moins de
+      12 ans dont la mère travaille ou a une incapacité d'au moins 70 %
+    nature: >
+      Âges limites des allocations familiales (art. 6 du décret 2-72-541 relatif aux prestations
+      de la CNSS).
+    textes:
+      - titre: Décret n° 2-72-541 du 30 décembre 1972 relatif aux prestations servies par la CNSS, art. 6 modifié par le décret n° 2-96-319 du 9 septembre 1996
+        article: art. 6, p. 79
+        jo: BO n° 3140 du 3 janvier 1973 (texte initial) ; recueil consolidé de la CNSS (2024) ; BO du décret 2-96-319 non ouvert
+        lecture: couche texte du recueil (sources-mena/corpus/maroc/cnss-recueil-textes-securite-sociale-2024-11-ar.pdf, PDF p. 79), relue le 2026-12-14
+
   - id: decret-2-08-358
     periode: depuis juillet 2008
     date_effet: "2008-07-01"
