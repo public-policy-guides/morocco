@@ -41,6 +41,8 @@ Les régimes [Tadamon](#g-amo-tadamon) et [Chamil](#g-amo-chamil) se partagent l
 
 Source : décret n° 2-23-690 du 15 décembre 2023, art. 6 [@bo-7258-2023, p. 11291]. Le seuil de 9,743001 est aussi celui de l'aide sociale directe (volume sur les prestations sociales).
 
+{{< include _gen/amo-textes-registre.md >}}
+
 ## La dépense de santé en 2022 {#sec-sante-depense}
 
 La dépense totale de santé atteint 81,7 milliards de dirhams en 2022, contre 60,9 milliards en 2018 : 6,1 % du produit intérieur brut, contre 5,5 % en 2018, et 2 227 dirhams par habitant, contre 1 730 dirhams [@ms-cns-2022, p. 46-48 du PDF]. La dépense courante, hors investissement, en représente 76,6 milliards [@ms-cns-2022, p. 47 du PDF].

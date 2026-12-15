@@ -1,0 +1,13 @@
+# Plan des blocs engendrés (socle-engendrer) du dispositif amo, édition française.
+# La prose du chapitre est écrite à la main dans site/fr/sante/index.qmd ; ce plan ne sert qu'aux blocs _gen/.
+chapitre: {titre: "L'assurance maladie obligatoire", ancre: sec-sante-regimes, prefixe: amo}
+dispositif: dispositifs/amo.yml
+qmd: site/fr/sante/index.qmd
+date_etat: "2026-12-15"
+sections:
+  - id: textes
+    type: autre
+    titre: "L'assurance maladie obligatoire"
+    blocs:
+      - {type: registre, titre: "Assurance maladie obligatoire : textes date par date, 2002-2024"}
+base_legislative: false

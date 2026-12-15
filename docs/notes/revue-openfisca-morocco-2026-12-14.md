@@ -70,3 +70,12 @@ PDF : ~/projets/depot-sources-maroc/. Sondages de la session Maroc : BO 7362 bis
 - Mineur : TVA 7 % LF 2005 p. 2127 (pas 2126).
 Non lus : LF 2008-2010 (BO 5591 bis, 5695 bis, 5800 bis), SMIG 2011 et 2019, coefficients CPU 2021.
 Non traité : catalogues JSON TVA (data/, ~5 Mo).
+
+## Réponse du mainteneur (2026-12-15, issues/131 fermé)
+
+Corrections fusionnées : PR #135 (ASD, SMIG, taxe de formation), #136 (TVA, dividendes), #137 (régimes professionnels, v0.18.34), #138 (code du travail, v0.18.35).
+- Retenus : 1 (décret 2.26.838, BO 7567 p. 8986 ; 600 DH daté 2027-01-01 par choix de modélisation, 500 DH en 2026), 2 (plancher : décret 2-23-1067 art. 2 al. 2, BO 7253 p. 10237), 3 (six enfants : loi 58-23 art. 2), 5 (taxe de formation : décret 2-73-633, BO 3213), 6 (SMIG : BO de 2.14.343, 2.22.606, 2.23.799, 2.24.1122, 2.25.983).
+- TVA : BO 7259 bis p. 2931 et 2938-2939 ; 7 % : BO 5278 bis p. 2127. Dividendes 12,5 % au 1/1/2025 : BO 7362 p. 2989 ; seuil art. 160 bis 40 000 DH : p. 2986 ; option foncière 20 % : 1/1/2025 (p. 2993). Régimes pro : lois 65-20 (BO 6944 bis p. 2048, 2057), 76-21 (BO 7049 bis p. 2618), 80-18 (BO 6736 bis p. 1972). smig.heures_mensuelles : code du travail art. 184 (2 288 h/an).
+- Code du travail : en vigueur le 8 juin 2004 (art. 589, BO 5167 du 8/12/2003), lu par le mainteneur ; non relu par nous.
+- Refusés : 4 (plancher de 10 000 DH à la majorité : non calculé) ; 7 et dates historiques (AF avant 2023, AMO avant 2016, IS, cotisation minimale, enregistrement) : extension de modélisation hors périmètre.
+- Restent « unverified » chez eux : SMIG 2.04.421, 2.08.292, 2.11.247, 2.19.424, que nous avons lus (bo-5219-2004, bo-5649-2008, bo-5959-2011, bo-6790-2019). Barème 2009 non repris.

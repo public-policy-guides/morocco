@@ -17,29 +17,6 @@
 id: allocations-familiales
 titre: Allocations familiales de la CNSS
 etapes:
-  - id: dahir-1-72-184-art-40
-    periode: rédaction issue des lois 17-02 (2004) et 03-14 (en vigueur le 1er décembre 2014), inchangée au 3 mars 2025
-    portee: etape
-    statut: verifie
-    population: >
-      assurés domiciliés au Maroc justifiant de 108 jours de cotisation, continus ou non, pendant
-      six mois civils d'immatriculation ; enfant à charge résidant au Maroc
-    nature: >
-      Allocation pour chaque enfant à charge, dans la limite de six enfants déclarés à l'état
-      civil. Deux conjoints assurés : versée au mari seul ; séparation ou dissolution du mariage :
-      à la personne qui a la garde ; jamais deux fois pour le même enfant. Depuis la loi 03-14,
-      les allocations sont versées au salarié pendant qu'il perçoit l'indemnité pour perte
-      d'emploi, quel qu'en soit le montant mensuel. Date d'effet de la rédaction de 2004 non relevée.
-    textes:
-      - titre: Dahir portant loi n° 1-72-184 du 27 juillet 1972 relatif au régime de sécurité sociale, art. 40, modifié par la loi n° 17-02 (dahir n° 1-04-127 du 4 novembre 2004)
-        article: art. 40, al. 1 et 3, p. 13-14
-        jo: version consolidée de l'ACAPS (2014) ; BO de la loi 17-02 non ouvert
-        lecture: couche texte, p. 8-9 du PDF
-      - titre: Loi n° 03-14 modifiant et complétant le dahir portant loi n° 1-72-184, promulguée par le dahir n° 1-14-143 du 22 août 2014
-        article: art. 1 (art. 40, alinéa ajouté) ; art. 4 (entrée en vigueur le 1er décembre 2014)
-        jo: BO arabe n° 6290 du 11 septembre 2014, p. 6810 (référence transmise par sources-mena, BO non ouvert par la session)
-        lecture: texte consolidé d'Adala au 3 mars 2025 (corpus sources-mena, adala-dahir-1-72-184-consolide-2025-03-03-ar.pdf), PDF p. 27, note 34, couche texte
-
   - id: decret-2-72-541-art-6
     periode: rédaction issue du décret n° 2-96-319 du 9 septembre 1996 (date d'effet non relevée)
     portee: etape
@@ -58,6 +35,7 @@ etapes:
         article: art. 6, p. 79
         jo: BO n° 3140 du 3 janvier 1973 (texte initial) ; recueil consolidé de la CNSS (2024) ; BO du décret 2-96-319 non ouvert
         lecture: couche texte du recueil (sources-mena/corpus/maroc/cnss-recueil-textes-securite-sociale-2024-11-ar.pdf, PDF p. 79), relue le 2026-12-14
+        cle: cnss-recueil-ss-2024
 
   - id: decret-2-08-358
     periode: depuis juillet 2008
@@ -76,6 +54,37 @@ etapes:
         article: art. 1 à 3, p. 2235
         jo: BO (édition générale, en arabe) n° 5649 du 21 juillet 2008
         lecture: image, p. 7 du PDF
+        cle: bo-5649-2008
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.08.358 الصادر في 5 رجب 1429 (9 يوليوز 2008)"
+            article: "المواد 1 إلى 3، ص. 2235"
+
+  - id: dahir-1-72-184-art-40
+    periode: depuis décembre 2014 (rédaction issue des lois 17-02 de 2004 et 03-14, inchangée au 3 mars 2025)
+    date_effet: "2014-12-01"
+    portee: etape
+    statut: verifie
+    population: >
+      assurés domiciliés au Maroc justifiant de 108 jours de cotisation, continus ou non, pendant
+      six mois civils d'immatriculation ; enfant à charge résidant au Maroc
+    nature: >
+      Allocation pour chaque enfant à charge, dans la limite de six enfants déclarés à l'état
+      civil. Deux conjoints assurés : versée au mari seul ; séparation ou dissolution du mariage :
+      à la personne qui a la garde ; jamais deux fois pour le même enfant. Depuis la loi 03-14,
+      les allocations sont versées au salarié pendant qu'il perçoit l'indemnité pour perte
+      d'emploi, quel qu'en soit le montant mensuel. Date d'effet de la rédaction de 2004 non relevée.
+    textes:
+      - titre: Dahir portant loi n° 1-72-184 du 27 juillet 1972 relatif au régime de sécurité sociale, art. 40, modifié par la loi n° 17-02 (dahir n° 1-04-127 du 4 novembre 2004)
+        article: art. 40, al. 1 et 3, p. 13-14
+        jo: version consolidée de l'ACAPS (2014) ; BO de la loi 17-02 non ouvert
+        lecture: couche texte, p. 8-9 du PDF
+        cle: acaps-dahir-1-72-184
+      - titre: Loi n° 03-14 modifiant et complétant le dahir portant loi n° 1-72-184, promulguée par le dahir n° 1-14-143 du 22 août 2014
+        article: art. 1 (art. 40, alinéa ajouté) ; art. 4 (entrée en vigueur le 1er décembre 2014)
+        jo: BO arabe n° 6290 du 11 septembre 2014, p. 6810 (référence transmise par sources-mena, BO non ouvert par la session)
+        lecture: texte consolidé d'Adala au 3 mars 2025 (corpus sources-mena, adala-dahir-1-72-184-consolide-2025-03-03-ar.pdf), PDF p. 27, note 34, couche texte
+        cle: adala-dahir-1-72-184-2025
 
   - id: decret-2-19-750
     periode: depuis juillet 2019
@@ -90,6 +99,11 @@ etapes:
         article: art. 1 et 2, p. 5929
         jo: BO (édition générale, en arabe) n° 6808 du 29 août 2019
         lecture: image, p. 3 du PDF
+        cle: bo-6808-2019
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.19.750 الصادر في 27 من ذي الحجة 1440 (29 غشت 2019)، بتغيير المرسوم رقم 2.08.358"
+            article: "المادتان 1 و2، ص. 5929"
 
   - id: decret-2-23-715
     periode: depuis janvier 2023
@@ -104,6 +118,11 @@ etapes:
         article: art. 1, p. 8357
         jo: BO (édition générale, en arabe) n° 7453 du 3 novembre 2025
         lecture: image, p. 5 du PDF
+        cle: bo-7453-2025
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.23.715 الصادر في 6 جمادى الأولى 1447 (29 أكتوبر 2025)، بتغيير المرسوم رقم 2.08.358"
+            article: "المادة 1، ص. 8357"
 
 parametres:
   - id: af-enfants-1-3
@@ -122,4 +141,4 @@ parametres:
     libelle: Salaire minimal ouvrant droit, en part du salaire minimum légal
     unite: "%"
     valeurs:
-      "2008-07-01": 60
+      "2008-07-01": 0.60

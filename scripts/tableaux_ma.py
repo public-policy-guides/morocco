@@ -1,6 +1,8 @@
 """Tableaux des pages, lus dans data/series/ (instantanés écrits par scripts/series_ma.py).
 
-Aucun calcul : les tableaux reprennent les valeurs publiées. Appel depuis une page de volume ::
+Aucun calcul : les tableaux reprennent les valeurs publiées. L'outillage générique (langue,
+libellés traduits, enveloppe `tableau_riche`) vient du socle ; ce module garde les lecteurs
+propres au Maroc. Appel depuis une page de volume ::
 
     import sys; sys.path.insert(0, "../../../scripts")
     import tableaux_ma as tm
@@ -11,25 +13,70 @@ from __future__ import annotations
 from pathlib import Path
 
 import pandas as pd
-from IPython.display import Markdown
 from socle import figtools_riche as fr
 from socle import quarto
 
 RACINE = Path(__file__).resolve().parent.parent
 SERIES = RACINE / "data" / "series"
-_CATALOGUE: list[str] = []
-
-# Langue de la page : dossier `site/<langue>/<volume>/` d'où Quarto exécute le code.
-LIBELLES = RACINE / "data" / "libelles-ar.yml"
 POLICE_AR = RACINE / "scripts" / "fonts" / "NotoNaskhArabic-Regular.ttf"  # licence OFL, comme le précis tunisien
 
+try:  # socle publié avec `socle.libelles` / `socle.tableaux`
+    from socle import libelles
+    from socle.libelles import langue_depuis_cwd as langue
+    from socle.libelles import traduire
+    from socle.libelles import traduire_df as _traduire_df
+    from socle.tableaux import tableau_riche
 
-def langue() -> str:
-    parts = Path.cwd().parts
-    for i in range(len(parts) - 2, -1, -1):
-        if parts[i] == "site" and parts[i + 1] in ("fr", "ar"):
-            return parts[i + 1]
-    return "fr"
+    libelles.set_libelles(RACINE / "data")  # data/libelles-<langue>.yml
+except ImportError:  # REPLI : socle installé plus ancien — à supprimer une fois le socle publié
+    from IPython.display import Markdown
+
+    _CATALOGUE: list[str] = []
+
+    def langue() -> str:
+        parts = Path.cwd().parts
+        for i in range(len(parts) - 2, -1, -1):
+            if parts[i] == "site" and parts[i + 1] in ("fr", "ar"):
+                return parts[i + 1]
+        return "fr"
+
+    def traduire(s):
+        if langue() != "ar" or not isinstance(s, str):
+            return s
+        import yaml
+        table = yaml.safe_load((RACINE / "data" / "libelles-ar.yml").read_text(encoding="utf-8")) or {}
+        base = s.rstrip("*")
+        return table.get(base, base) + s[len(base):]
+
+    def _traduire_df(df):
+        if langue() != "ar":
+            return df
+        df = df.rename(columns={c: traduire(c) for c in df.columns})
+        obj = df.select_dtypes(exclude="number").columns
+        return df.assign(**{c: df[c].map(traduire) for c in obj})
+
+    def _variantes_langue() -> None:
+        import yaml
+        for s in yaml.safe_load((RACINE / "catalog.yml").read_text(encoding="utf-8")):
+            extra = {k: v for k, v in s.items() if k.endswith("_ar")}
+            for sid in dict.fromkeys((s["id"], s["id"].replace(".", "-").replace("_", "-"))):
+                if extra:
+                    fr.register_provenance(sid, **{**fr.meta(sid), **extra})
+
+    def tableau_riche(df, series, *, slug, caption, decimales=0, fig=None, sources_md="",
+                      note_lecture="", catalogue=None):
+        if catalogue is not None and not _CATALOGUE:
+            _CATALOGUE.extend(fr.charger_catalogue(catalogue))
+            _variantes_langue()
+        nums = df.select_dtypes("number").columns
+        df = df.assign(**{c: df[c].round(decimales) for c in nums})
+        if decimales == 0:
+            df = df.assign(**{c: df[c].astype("Int64") for c in nums})
+        df = _traduire_df(df)
+        return Markdown(quarto.figure_tabs(
+            fig, df, slug=slug, caption=caption,
+            series_ids=(series,) if isinstance(series, str) else tuple(series),
+            generated="{{< meta date >}}", sources_md=sources_md, note_lecture=note_lecture))
 
 
 fr.set_lang_resolver(langue)
@@ -37,60 +84,16 @@ if POLICE_AR.exists():
     fr.set_font_ar(POLICE_AR)
 
 
-def _libelles_ar() -> dict[str, str]:
-    import yaml
-    return yaml.safe_load(LIBELLES.read_text(encoding="utf-8")) or {}
-
-
-def traduire(s: str) -> str:
-    """Libellé de tableau ou de figure dans la langue de la page : table `data/libelles-ar.yml`
-    (français → arabe) ; un libellé absent de la table reste en français. Les marques « * »
-    des années sont gardées."""
-    if langue() != "ar" or not isinstance(s, str):
-        return s
-    base = s.rstrip("*")
-    return _libelles_ar().get(base, base) + s[len(base):]
-
-
-def _traduire_df(df: pd.DataFrame) -> pd.DataFrame:
-    if langue() != "ar":
-        return df
-    df = df.rename(columns={c: traduire(c) for c in df.columns})
-    obj = df.select_dtypes(exclude="number").columns
-    return df.assign(**{c: df[c].map(traduire) for c in obj})
-
-
 def lire(nom: str) -> pd.DataFrame:
     return pd.read_csv(SERIES / nom)
 
 
 def riche(df: pd.DataFrame, serie: str | tuple[str, ...], *, slug: str, caption: str, decimales: int = 0,
-          fig=None, sources_md: str = "", note_lecture: str = "") -> Markdown:
-    """Tableau riche du socle (onglets Données, Sources ; figure en tête si `fig`), provenance
-    tirée de catalog.yml (`serie` : id du catalogue). Chunk `#| output: asis`. Numéroté
-    `tbl-<slug>` sans figure, `fig-<slug>` avec."""
-    if not _CATALOGUE:
-        _CATALOGUE.extend(fr.charger_catalogue(RACINE / "catalog.yml"))
-        _variantes_langue()
-    nums = df.select_dtypes("number").columns
-    df = df.assign(**{c: df[c].round(decimales) for c in nums})
-    if decimales == 0:
-        df = df.assign(**{c: df[c].astype("Int64") for c in nums})
-    df = _traduire_df(df)
-    return Markdown(quarto.figure_tabs(
-        fig, df, slug=slug, caption=caption, series_ids=(serie,) if isinstance(serie, str) else tuple(serie), generated="{{< meta date >}}",
-        sources_md=sources_md, note_lecture=note_lecture))
-
-
-def _variantes_langue() -> None:
-    """Champs `titre_ar`, `unite_ar`, `perimetre_ar` du catalogue (ignorés par `socle.serie`),
-    ajoutés à la provenance déclarée : l'onglet Sources les lit dans la langue de la page."""
-    import yaml
-    for s in yaml.safe_load((RACINE / "catalog.yml").read_text(encoding="utf-8")):
-        extra = {k: v for k, v in s.items() if k.endswith("_ar")}
-        if extra:
-            for sid in dict.fromkeys((s["id"], s["id"].replace(".", "-").replace("_", "-"))):
-                fr.register_provenance(sid, **{**fr.meta(sid), **extra})
+          fig=None, sources_md: str = "", note_lecture: str = ""):
+    """Tableau riche du socle (provenance tirée de catalog.yml ; `serie` : id du catalogue)."""
+    return tableau_riche(df, serie, slug=slug, caption=caption, decimales=decimales, fig=fig,
+                         sources_md=sources_md, note_lecture=note_lecture,
+                         catalogue=RACINE / "catalog.yml")
 
 
 def figure(df: pd.DataFrame, *, ylabel: str, lignes: list[str] | None = None,

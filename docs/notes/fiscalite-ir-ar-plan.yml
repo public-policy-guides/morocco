@@ -1,0 +1,18 @@
+# Plan des blocs engendrés (socle-engendrer) du dispositif impot-revenu, édition arabe.
+# Même schéma que fiscalite-ir-plan.yml ; légendes reprises des tableaux arabes faits main ; registre non repris.
+chapitre: {titre: "جدول حساب الضريبة على الدخل", ancre: sec-fiscalite-ir, prefixe: ir}
+dispositif: dispositifs/impot-revenu.yml
+qmd: site/ar/fiscalite/index.qmd
+date_etat: "2026-12-15"
+mois: {ar: [يناير, فبراير, مارس, أبريل, ماي, يونيو, يوليوز, غشت, شتنبر, أكتوبر, نونبر, دجنبر]}
+premier_jour: {ar: فاتح}
+sections:
+  - id: textes
+    type: autre
+    titre: "جدول حساب الضريبة على الدخل"
+    blocs:
+      - {id: bareme-2027, type: tableau_valeurs, ids: [bareme], orientation: parametres_en_lignes, dates: ["2027-01-01", "2028-01-01", "2029-01-01", "2030-01-01", "2031-01-01"], format_date: annee, label: tbl-fiscalite-ir-2027, legende: "جدول حساب الضريبة على الدخل حسب قانون المالية لسنة 2027: الجداول الانتقالية 2027-2030 (المادة 247-XXXXVII) والجدول المستهدف (المادة 73-I)", unite: "بالدرهم", entete: "الشريحة"}
+      - {id: bareme-2010, type: tableau_valeurs, ids: [bareme], orientation: parametres_en_lignes, dates: ["2010"], format_date: annee, label: tbl-fiscalite-bareme-2010, legende: "جدول الضريبة على الدخل كما حدّده قانون المالية لسنة 2010 (المادة 73-I من المدونة العامة للضرائب)", unite: "بالدرهم", entete: "الشريحة"}
+      - {id: bareme-2025, type: tableau_valeurs, ids: [bareme], orientation: parametres_en_lignes, dates: ["2025"], format_date: annee, label: tbl-fiscalite-ir-bareme, legende: "جدول حساب الضريبة على الدخل، المادة 73-I من المدونة العامة للضرائب، منذ 2025", unite: "بالدرهم", entete: "الشريحة"}
+      - {id: famille, type: tableau_valeurs, ids: [charges-famille, charges-famille-plafond], label: tbl-fiscalite-ir-famille, legende: "الخصم من الضريبة عن الأعباء العائلية، المادة 74-I من المدونة العامة للضرائب", unite: "بالدرهم", entete: "الدخول المكتسبة ابتداء من", libelles: {charges-famille: "عن كل شخص", charges-famille-plafond: "السقف"}}
+base_legislative: false

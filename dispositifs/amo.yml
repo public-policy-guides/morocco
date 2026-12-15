@@ -29,6 +29,7 @@ etapes:
         article: p. 1333
         jo: BO (édition de traduction officielle, en français) n° 5058 du 21 novembre 2002
         lecture: page de garde sur l'image (registre sources-mena, 94e) ; corps du texte en OCR seulement
+        cle: bo-5058-2002
 
   - id: decrets-2005
     periode: depuis août 2005
@@ -52,29 +53,12 @@ etapes:
         article: art. 1 à 4, p. 610-611
         jo: BO (édition de traduction officielle, en français) n° 5344 du 18 août 2005
         lecture: image, p. 6-7 du PDF
+        cle: bo-5344-2005
       - titre: Décret n° 2-05-735 du 18 juillet 2005 fixant le taux de cotisation due à la Caisse nationale des organismes de prévoyance sociale au titre du régime de l'assurance maladie obligatoire de base
         article: art. 1 à 3, p. 611
         jo: BO (édition de traduction officielle, en français) n° 5344 du 18 août 2005
         lecture: image, p. 7 du PDF
-
-  - id: couverture-cnss
-    periode: texte consolidé, état au 19 novembre 2024
-    portee: etape
-    rupture_de: loi-65-00
-    statut: verifie
-    nature: >
-      La CNSS rembourse 70 % du tarif national de référence ; le taux est porté à 90 % pour les
-      maladies graves ou invalidantes nécessitant des soins de longue durée ou coûteux, lorsque
-      les soins sont donnés dans les hôpitaux, les établissements publics de santé ou les
-      services de santé de l'État. Ces taux (art. 2) datent de 2005 ; les décrets 2-09-299
-      (BO 5801 du 4 janvier 2010) et 2-14-706 (BO 6310, p. 8007, effet au 1er janvier 2015 :
-      optique, soins dentaires, orthodontie des enfants) ne modifient que l'art. 1 (groupes de
-      prestations) [relevé de sources-mena, 2026-12-14].
-    textes:
-      - titre: Décret n° 2-05-737 du 18 juillet 2005 fixant les taux de couverture des prestations médicales à la charge de la CNSS, modifié par les décrets n° 2-09-299 et 2-14-706 (texte consolidé)
-        article: art. 2
-        jo: BO n° 5344 du 18 août 2005 ; recueil des textes de l'AMO de la CNSS (19 novembre 2024), p. 79
-        lecture: image du recueil
+        cle: bo-5344-2005
 
   - id: majoration-2007
     periode: depuis juillet 2007
@@ -89,6 +73,7 @@ etapes:
         article: art. 1, al. 2 nouveau du décret n° 2-05-734
         jo: BO n° 5542 du 12 juillet 2007 ; recueil des textes de l'AMO de la CNSS (19 novembre 2024), p. 81
         lecture: image du recueil (texte consolidé) ; BO 5542 non ouvert
+        cle: cnss-recueil-amo-2024
 
   - id: taux-2016
     periode: depuis janvier 2016
@@ -104,6 +89,7 @@ etapes:
         article: art. 1 et 2, p. 8008
         jo: BO (édition générale, en arabe) n° 6310 du 20 novembre 2014
         lecture: image, p. 12 du PDF
+        cle: bo-6310-2014
 
   - id: loi-98-15
     periode: depuis 2017
@@ -120,6 +106,7 @@ etapes:
         article: art. 27, p. 3960 et suiv.
         jo: BO (édition générale, en arabe) n° 6586 du 13 juillet 2017
         lecture: page de garde et art. 27 sur l'image (registre sources-mena) ; reste en OCR
+        cle: bo-6586-2017
 
   - id: taux-independants-2019
     periode: depuis janvier 2019
@@ -135,6 +122,7 @@ etapes:
         article: art. 1 et 2, p. 151
         jo: BO (édition générale, en arabe) n° 6745 du 21 janvier 2019
         lecture: image, p. 15 du PDF
+        cle: bo-6745-2019
 
   - id: revenus-forfaitaires
     periode: 2019-2023
@@ -168,6 +156,7 @@ etapes:
       - titre: Décret n° 2-22-858 du 25 novembre 2022 (personnes physiques tenant une comptabilité)
         article: p. 7684-7685
         jo: BO (en arabe) n° 7147 bis du 30 novembre 2022
+        cle: bo-7147bis-2022
 
   - id: loi-cadre-09-21
     periode: depuis 2021
@@ -181,6 +170,7 @@ etapes:
       - titre: Loi-cadre n° 09-21 relative à la protection sociale, promulguée par le dahir n° 1-21-30 du 23 mars 2021
         article: p. 1505
         jo: BO (édition de traduction officielle, en français) n° 7132 du 6 octobre 2022 (édition arabe n° 6975 du 5 avril 2021, non ouverte)
+        cle: bo-7132-2022
 
   - id: tadamon-2022
     periode: depuis décembre 2022
@@ -204,14 +194,17 @@ etapes:
         article: art. 1 à 7, p. 7673-7677
         jo: BO (en arabe) n° 7147 bis du 30 novembre 2022
         lecture: image, relue par sources-mena (2026-12-14)
+        cle: bo-7147bis-2022
       - titre: Décret n° 2-22-797 du 29 novembre 2022 pris pour l'application de la loi n° 65-00 en ce qui concerne l'AMO des personnes incapables de s'acquitter des cotisations
         article: art. 9 à 11, p. 7679 ; art. 17 et 20, p. 7680
         jo: BO (en arabe) n° 7147 bis du 30 novembre 2022
         lecture: image, p. 9 et 10 du PDF
+        cle: bo-7147bis-2022
       - titre: Décret n° 2-22-923 du 30 novembre 2022 fixant le seuil du régime
         article: art. 1, p. 7681
         jo: BO (en arabe) n° 7147 bis du 30 novembre 2022
         lecture: image, p. 11 du PDF
+        cle: bo-7147bis-2022
 
   - id: chamil-2023
     periode: depuis janvier 2024 (date déduite)
@@ -231,10 +224,32 @@ etapes:
       - titre: Loi n° 60-22 relative au régime de l'AMO des personnes capables de s'acquitter des cotisations qui n'exercent aucune activité, promulguée par le dahir n° 1-23-41 du 25 mai 2023
         jo: BO (en arabe) n° 7204 du 15 juin 2023
         lecture: couche texte
+        cle: bo-7204-2023
       - titre: Décret n° 2-23-690 du 15 décembre 2023 pris pour l'application de la loi n° 60-22
         article: art. 6, p. 11290-11291
         jo: BO (en arabe) n° 7258 du 21 décembre 2023
         lecture: image du tableau, p. 9 du PDF
+        cle: bo-7258-2023
+
+  - id: couverture-cnss
+    periode: texte consolidé, état au 19 novembre 2024
+    portee: etape
+    rupture_de: loi-65-00
+    statut: verifie
+    nature: >
+      La CNSS rembourse 70 % du tarif national de référence ; le taux est porté à 90 % pour les
+      maladies graves ou invalidantes nécessitant des soins de longue durée ou coûteux, lorsque
+      les soins sont donnés dans les hôpitaux, les établissements publics de santé ou les
+      services de santé de l'État. Ces taux (art. 2) datent de 2005 ; les décrets 2-09-299
+      (BO 5801 du 4 janvier 2010) et 2-14-706 (BO 6310, p. 8007, effet au 1er janvier 2015 :
+      optique, soins dentaires, orthodontie des enfants) ne modifient que l'art. 1 (groupes de
+      prestations) [relevé de sources-mena, 2026-12-14].
+    textes:
+      - titre: Décret n° 2-05-737 du 18 juillet 2005 fixant les taux de couverture des prestations médicales à la charge de la CNSS, modifié par les décrets n° 2-09-299 et 2-14-706 (texte consolidé)
+        article: art. 2
+        jo: BO n° 5344 du 18 août 2005 ; recueil des textes de l'AMO de la CNSS (19 novembre 2024), p. 79
+        lecture: image du recueil
+        cle: bo-5344-2005
 
 parametres:
   - id: taux-cnss-salaries
@@ -242,18 +257,18 @@ parametres:
     unite: "%"
     champ: rémunérations
     valeurs:
-      "2005-08-18": 5
-      "2007-07-12": 5.85
-      "2016-01-01": 6.37
+      "2005-08-18": 0.05
+      "2007-07-12": 0.0585
+      "2016-01-01": 0.0637
   - id: taux-cnops
     libelle: Cotisation AMO à la CNOPS, agents du secteur public
     unite: "%"
     champ: rémunérations, chaque part entre 70 et 400 DH par mois
     valeurs:
-      "2005-08-18": 5
+      "2005-08-18": 0.05
   - id: taux-independants
     libelle: Cotisation AMO des travailleurs non salariés
     unite: "%"
     champ: revenu forfaitaire de la catégorie
     valeurs:
-      "2019-01-21": 6.37
+      "2019-01-21": 0.0637

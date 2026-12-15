@@ -39,6 +39,7 @@ etapes:
         article: art. 1 à 9, p. 10223-10224
         jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
         lecture: image, p. 3-4 du PDF
+        cle: bo-7253-2023
 
   - id: loi-58-23-art-16
     periode: depuis décembre 2023
@@ -63,6 +64,7 @@ etapes:
         article: art. 16, p. 10225
         jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
         lecture: image, p. 5 du PDF (relue le 2026-12-14)
+        cle: bo-7253-2023
 
   - id: decrets-2023
     periode: depuis décembre 2023
@@ -85,10 +87,16 @@ etapes:
         article: art. 2, art. 8 et annexe, p. 10237-10238
         jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
         lecture: image, p. 17-18 du PDF
+        cle: bo-7253-2023
+        traductions:
+          ar:
+            titre: "المرسوم رقم 2.23.1067 الصادر في 17 من جمادى الأولى 1445 (فاتح دجنبر 2023)"
+            article: "المادتان 2 و8 والملحق، ص. 10237-10238"
       - titre: Décret n° 2-23-1068 du 1er décembre 2023 fixant le seuil d'éligibilité au régime de l'aide sociale directe
         article: art. 1, p. 10239
         jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
         lecture: image, p. 19 du PDF
+        cle: bo-7253-2023
 
   - id: rentree-2024
     periode: depuis juillet 2024 (aide versée en septembre)
@@ -104,6 +112,7 @@ etapes:
         article: art. 1, p. 4864
         jo: BO (édition générale, en arabe) n° 7321 du 29 juillet 2024
         lecture: image (copie de la liste des textes de la CNSS)
+        cle: bo-7321-2024
 
   - id: bareme-2025
     periode: "2025"
@@ -118,6 +127,7 @@ etapes:
       - titre: Décret n° 2-23-1067 du 1er décembre 2023, annexe
         article: p. 10238
         jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
+        cle: bo-7253-2023
 
   - id: bareme-2026
     periode: "2026"
@@ -132,6 +142,7 @@ etapes:
       - titre: Décret n° 2-23-1067 du 1er décembre 2023, annexe
         article: p. 10238
         jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
+        cle: bo-7253-2023
 
   - id: decret-2-25-1064
     periode: depuis mars 2026 (trois mois après la publication du 25 décembre 2025)
@@ -156,6 +167,7 @@ etapes:
         article: art. 1, 4, 9, 11 à 13 et 15, p. 9966-9967
         jo: BO (édition générale, en arabe) n° 7468 du 25 décembre 2025
         lecture: couche texte (art. 1 à 16) ; art. 12-13 relus sur l'image le 2026-12-14
+        cle: bo-7468-2025
 
   - id: loi-41-26
     periode: depuis juillet 2026 (publication du décret 2.26.434 le 30 juillet 2026)
@@ -185,10 +197,12 @@ etapes:
         article: art. 1 à 3, p. 4200-4201
         jo: BO (édition générale, en arabe) n° 7523 du 6 juillet 2026
         lecture: couche texte, p. 22-23 du PDF (relue le 2026-12-14) ; image relue par sources-mena
+        cle: bo-7523-2026
       - titre: Décret n° 2.26.434 du 23 juillet 2026 complétant le décret n° 2.23.1067
         article: art. 1 (art. 10 bis du décret 2.23.1067), p. 4852
         jo: BO (édition générale, en arabe) n° 7530 du 30 juillet 2026
         lecture: couche texte, p. 6 du PDF (relue le 2026-12-14) ; image relue par sources-mena
+        cle: bo-7530-2026
 
   - id: decret-2-26-838
     periode: depuis décembre 2026 (publication du 7 décembre 2026)
@@ -203,6 +217,7 @@ etapes:
         article: art. 1 et 2, p. 8986
         jo: BO (édition générale, en arabe) n° 7567 du 7 décembre 2026
         lecture: couche texte, p. 4 du PDF (relue le 2026-12-14) ; image relue par sources-mena
+        cle: bo-7567-2026
 
 parametres:
   - id: duree-prime-exceptionnelle
@@ -223,6 +238,7 @@ parametres:
   - id: enfant-scolarise-1-3
     libelle: Allocation mensuelle par enfant scolarisé, de moins de 6 ans ou handicapé, trois premiers enfants
     unite: DH par mois
+    etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
     valeurs:
       "2023-12-01": 200
       "2025": 250
@@ -230,11 +246,13 @@ parametres:
   - id: enfant-scolarise-4-6
     libelle: Allocation mensuelle par enfant scolarisé, de moins de 6 ans ou handicapé, du 4e au 6e enfant
     unite: DH par mois
+    etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
     valeurs:
       "2023-12-01": 36
   - id: enfant-non-scolarise-1-3
     libelle: Allocation mensuelle par enfant non scolarisé, trois premiers enfants
     unite: DH par mois
+    etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
     valeurs:
       "2023-12-01": 150
       "2025": 175
@@ -242,11 +260,13 @@ parametres:
   - id: enfant-non-scolarise-4-6
     libelle: Allocation mensuelle par enfant non scolarisé, du 4e au 6e enfant
     unite: DH par mois
+    etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
     valeurs:
       "2023-12-01": 24
   - id: complement-orphelin
     libelle: Complément mensuel par orphelin de père (trois premiers enfants)
     unite: DH par mois
+    etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
     valeurs:
       "2023-12-01": 150
       "2025": 125
@@ -254,17 +274,20 @@ parametres:
   - id: complement-handicap
     libelle: Complément mensuel par enfant handicapé
     unite: DH par mois
+    etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
     valeurs:
       "2023-12-01": 100
   - id: aide-forfaitaire
     libelle: Aide forfaitaire
     unite: DH par mois
+    etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
     valeurs:
       "2023-12-01": 500
       "2026-12-07": 600
   - id: plancher-famille
     libelle: Montant minimum versé au chef de famille
     unite: DH par mois
+    etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
     valeurs:
       "2023-12-01": 500
       "2026-12-07": 600

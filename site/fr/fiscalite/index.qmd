@@ -143,18 +143,7 @@ L'[impôt sur le revenu](#g-ir) se calcule par un [barème progressif](#g-bareme
 
 L'article 73-I appartient au code général des impôts institué par la loi de finances n° 43-06 pour 2007, qui réunit depuis lors l'impôt sur le revenu, l'impôt sur les sociétés et la TVA dans un même code [@bo-5487bis-2007]. Avant 2025, le barème en vigueur est celui que l'article 7 de la loi de finances n° 48-09 pour 2010 a donné à l'article 73-I [@dgi-cgi-2026, p. 119] ; l'édition arabe 2025 du même code rattache cette modification à la loi de finances pour 2009 [@dgi-cgi-2025-ar, p. 120], mais c'est bien la loi de finances pour 2010, publiée au Bulletin officiel du 31 décembre 2009, qui fixe ce barème [@bo-5800bis-2009, p. 1742]. La loi de finances n° 40-08 pour 2009, publiée au Bulletin officiel du 31 décembre 2008 dans sa seule édition arabe, avait réécrit l'article 73-I un an plus tôt : pour les revenus acquis à compter du 1^er^ janvier 2009, elle exonérait les revenus jusqu'à 28 000 dirhams et appliquait 12 % de 28 001 à 40 000 dirhams, 24 % de 40 001 à 50 000, 34 % de 50 001 à 60 000, 38 % de 60 001 à 150 000 et 40 % au-delà [@bo-5695bis-2008, pp. 4562, 4577]. Le barème de 2010, appliqué jusqu'aux revenus de 2024, exonère les revenus jusqu'à 30 000 dirhams et a un [taux marginal](#g-taux-marginal) de 38 % [@cdc-rapport-2025-2026, p. 9190; @mef-note-plf2026, p. 99 du PDF]. Les éditions du code publiées par la Direction générale des impôts reproduisent ce barème à l'identique de 2010 à 2022 [@dgi-cgi-2010, p. 66; @dgi-cgi-2012, p. 72; @dgi-cgi-2015, p. 84; @dgi-cgi-2018, p. 113; @dgi-cgi-2022, p. 114].
 
-| Tranche de revenu annuel (dirhams) | Taux |
-|:-----------------------------------|-----:|
-| jusqu'à 30 000                     | exonérée |
-| de 30 001 à 50 000                 | 10 % |
-| de 50 001 à 60 000                 | 20 % |
-| de 60 001 à 80 000                 | 30 % |
-| de 80 001 à 180 000                | 34 % |
-| au-delà de 180 000                 | 38 % |
-
-: Barème de l'impôt sur le revenu fixé par la loi de finances pour 2010 (article 73-I du code général des impôts) {#tbl-fiscalite-bareme-2010}
-
-Source : loi de finances n° 48-09 pour 2010 [@bo-5800bis-2009, p. 1742].
+{{< include _gen/ir-bareme-2010.md >}}
 
 Le ministère de l'Économie et des Finances rattache la refonte de 2025 au dialogue social et la range parmi les engagements du « dialogue social central : accord du 29 avril 2024 », qui prévoit « le relèvement de la première tranche du revenu annuel exonérée, le réaménagement des autres tranches en vue de les élargir et de réduire les taux d'imposition qui leur sont appliqués, la réduction du taux marginal d'imposition de 38 % à 37 % et la révision de la déduction annuelle pour charges de famille, en relevant son montant à 500 dirhams au lieu de 360 dirhams » [@mef-note-plf2026, p. 99 du PDF].
 
@@ -162,16 +151,7 @@ Le ministère de l'Économie et des Finances rattache la refonte de 2025 au dial
 
 La loi de finances n° 60-24 pour 2025 (article 8) fixe le barème suivant [@bo-7362-2024, p. 2982]. Il s'applique aux revenus autres que fonciers acquis à compter du 1^er^ janvier 2025 [@bo-7362-2024, p. 2994].
 
-| Tranche de revenu annuel (dirhams) | Taux |
-|:-----------------------------------|-----:|
-| jusqu'à 40 000                     | exonérée |
-| de 40 001 à 60 000                 | 10 % |
-| de 60 001 à 80 000                 | 20 % |
-| de 80 001 à 100 000                | 30 % |
-| de 100 001 à 180 000               | 34 % |
-| au-delà de 180 000                 | 37 % |
-
-: Barème de l'impôt sur le revenu, article 73-I du code général des impôts, depuis 2025 {#tbl-fiscalite-ir-bareme}
+{{< include _gen/ir-bareme-2025.md >}}
 
 La réforme a porté la tranche exonérée de 30 000 à 40 000 dirhams, élargi les autres tranches et abaissé le taux marginal de 38 % à 37 % [@cdc-rapport-2025-2026, p. 9190].
 
@@ -179,14 +159,7 @@ La réforme a porté la tranche exonérée de 30 000 à 40 000 dirhams, élargi 
 
 L'article 74-I déduit de l'impôt dû une somme fixe par personne à charge, dans la limite de six personnes selon la Cour des comptes [@cdc-rapport-2025-2026, p. 9190].
 
-| Revenus acquis à compter du | Par personne à charge (dirhams) | Plafond (dirhams) | Source |
-|:----------------------------|------:|------:|:-------|
-| 1^er^ janvier 2009          | 360 | 2 160 | LF 2009 |
-| 1^er^ janvier 2025          | 500 | 3 000 | LF 2025, art. 8 |
-| 1^er^ janvier 2026          | 600 | 3 600 | LF 2026, art. 7 |
-| 1^er^ janvier 2027          | 700 | 4 200 | LF 2027, art. 7 |
-
-: Réduction d'impôt pour charges de famille, article 74-I du code général des impôts {#tbl-fiscalite-ir-famille}
+{{< include _gen/ir-famille.md >}}
 
 Les montants de 2025 sont lus dans la loi de finances 2025 [@bo-7362-2024, p. 2982, 2994], ceux de 2026 dans la loi de finances n° 50-25, applicable à compter du 1^er^ janvier 2026 [@bo-7465bis-2025, p. 3831, 3833], ceux de 2027 dans la loi de finances n° 60-26, pour les revenus acquis à compter du 1^er^ janvier 2027 [@bo-7568bis-2026, pp. 9545, 9567]. Les montants de 2009 sont lus dans la loi de finances n° 40-08 pour 2009, pour les revenus acquis à compter du 1^er^ janvier 2009 [@bo-5695bis-2008, pp. 4563, 4577] ; la Cour des comptes cite les mêmes montants pour la période antérieure à 2025 [@cdc-rapport-2025-2026, p. 9190].
 
@@ -202,23 +175,17 @@ La loi de finances 2025 exonère les pensions de retraite et rentes viagères ve
 
 La loi de finances n° 60-26 pour 2027, promulguée par le dahir n° 1-26-95 du 10 décembre 2026 et publiée au Bulletin officiel du 11 décembre 2026, réécrit encore l'article 73-I (article 7 de la loi) [@bo-7568bis-2026, pp. 9530, 9541, 9544]. Le barème cible exonère les revenus jusqu'à 60 000 dirhams et ne compte plus que trois taux : 10 % de 60 001 à 150 000 dirhams, 20 % de 150 001 à 500 000 dirhams, 30 % au-delà [@bo-7568bis-2026, p. 9544]. Il ne s'applique qu'à compter du 1^er^ janvier 2031 ; d'ici là, un barème transitoire fixé pour chaque année par le nouvel article 247-XXXXVII abaisse le taux marginal par paliers [@bo-7568bis-2026, pp. 9554-9555, 9567].
 
-| Tranche (dirhams)          | 2027 | 2028 | 2029 | 2030 | À compter de 2031 |
-|:---------------------------|-----:|-----:|-----:|-----:|------:|
-| exonérée jusqu'à           | 60 000 | 60 000 | 60 000 | 60 000 | 60 000 |
-| taux de 10 % jusqu'à       | 80 000 | 100 000 | 130 000 | 150 000 | 150 000 |
-| taux de 20 % jusqu'à       | 100 000 | — | 200 000 | 200 000 | 500 000 |
-| taux intermédiaire         | 34 % jusqu'à 180 000 | 25 % jusqu'à 200 000 | — | — | — |
-| taux au-delà               | 37 % | 37 % | 35 % | 30 % | 30 % |
+{{< include _gen/ir-bareme-2027.md >}}
 
-: Barème de l'impôt sur le revenu selon la loi de finances 2027 : barèmes transitoires 2027-2030 (article 247-XXXXVII) et barème cible (article 73-I) {#tbl-fiscalite-ir-2027}
-
-Source : loi de finances n° 60-26 pour 2027, article 7 [@bo-7568bis-2026, pp. 9544, 9554-9555]. Note de lecture : en 2027, la tranche de 60 001 à 80 000 dirhams est taxée à 10 %, celle de 80 001 à 100 000 à 20 %, celle de 100 001 à 180 000 à 34 % et le surplus à 37 % ; « — » : pas de tranche à ce taux cette année-là.
+Note de lecture : en 2027, la tranche de 60 001 à 80 000 dirhams est taxée à 10 %, celle de 80 001 à 100 000 à 20 %, celle de 100 001 à 180 000 à 34 % et le surplus à 37 % ; « — » : pas de tranche à ce taux cette année-là.
 
 La loi abaisse aussi le taux de 30 % de l'article 73-II-G, qui frappe des revenus soumis à un taux spécifique. Dans le code de 2026, ce taux s'applique notamment aux rémunérations et indemnités versées à des personnes qui ne font pas partie du personnel permanent de l'employeur, aux honoraires des médecins non soumis à la taxe professionnelle qui opèrent en clinique et aux rémunérations des enseignants vacataires, aux produits des placements à revenu fixe perçus par des personnes physiques, aux cachets des artistes, aux remises des voyageurs, représentants et placiers de commerce ou d'industrie, au surplus du chiffre d'affaires visé à l'article 45 *bis*-II (8°) et aux gains de jeux de hasard en ligne de source étrangère [@dgi-cgi-2026, pp. 123-124]. Le nouvel article 247-XXXXVIII ramène ce taux, dans sa rédaction en vigueur au 31 décembre 2026 et à l'exception du 8°, à 28 % en 2027, 26 % en 2028, 24 % en 2029 et 22 % en 2030 ; les retenues à ces taux libèrent de l'impôt sur le revenu, sauf celles qui frappent les rémunérations et indemnités versées aux personnes étrangères au personnel permanent de l'employeur [@bo-7568bis-2026, p. 9555]. À compter du 1^er^ janvier 2031, le G est abrogé [@bo-7568bis-2026, p. 9545] : les articles 58-II et 60-II renvoient désormais les rémunérations occasionnelles, les remises des représentants de commerce et les cachets des artistes au taux de 20 % du F [@bo-7568bis-2026, p. 9544], et ces articles s'appliquent dans leur nouvelle rédaction à partir de cette date [@bo-7568bis-2026, p. 9567].
 
 L'article 247-XXXXIX accorde enfin, à titre transitoire, aux personnes physiques qui déterminent leur revenu professionnel selon le régime du résultat net simplifié (article 38), de la contribution professionnelle unique (article 40-I) ou de l'auto-entrepreneur (article 42 *bis*) une réduction de 50 % de la part de leur base imposable qui correspond au chiffre d'affaires réalisé par des moyens de paiement électronique ; elle vaut pour le chiffre d'affaires réalisé du 1^er^ janvier 2027 au 31 décembre 2031 [@bo-7568bis-2026, p. 9555].
 
 La même loi relève la réduction pour charges de famille à 700 dirhams par personne, dans la limite de 4 200 dirhams (@sec-fiscalite-ir-famille), et la déduction des frais professionnels à 45 % (@sec-fiscalite-ir-frais). Le texte cité est celui de l'édition arabe du Bulletin officiel ; l'édition de traduction officielle en français n'a pas été consultée.
+
+{{< include _gen/ir-textes-registre.md >}}
 
 ## Les dépenses fiscales {#sec-fiscalite-depenses}
 

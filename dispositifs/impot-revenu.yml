@@ -1,0 +1,209 @@
+# Dispositif « impôt sur le revenu » (Maroc) : barème de l'article 73-I du code général des impôts,
+# réduction pour charges de famille (art. 74-I), déduction des frais professionnels (art. 59-I).
+# Chapitre : site/fr/fiscalite/index.qmd (§ sec-fiscalite-ir et sous-sections).
+# Valeurs : celles déjà versées dans le chapitre, relues sur l'image ou la couche texte des BO
+# (corpus sources-mena) ; pages citées dans site/fr/references.json. Dates = revenus acquis à
+# compter du 1er janvier de l'année (datation « revenus »).
+# Taux en fraction (convention du socle : 0.10 = 10 %). Barème : [[seuil bas, taux], …], le seuil
+# étant la borne exclue de la tranche (« de 30 001 à 50 000 » → 30000).
+# Rupture fondatrice de l'IR (loi 17-89) : non documentée dans le recueil ; aucune rupture classée.
+
+id: impot-revenu
+titre: Impôt sur le revenu
+etapes:
+  - id: cgi-2007
+    periode: depuis janvier 2007
+    date_effet: "2007-01-01"
+    portee: etape
+    statut: verifie
+    nature: >
+      Le code général des impôts réunit l'impôt sur le revenu, l'impôt sur les sociétés et la TVA ;
+      le barème de l'impôt sur le revenu est à l'article 73-I.
+    textes:
+      - titre: Loi de finances n° 43-06 pour l'année budgétaire 2007
+        article: art. 5 (code général des impôts)
+        jo: BO n° 5487 bis du 1er janvier 2007
+        lecture: texte décodé, page lue
+        cle: bo-5487bis-2007
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 43-06 للسنة المالية 2007"
+            article: "المادة 5 (المدونة العامة للضرائب)"
+
+  - id: lf-2009
+    periode: revenus de 2009
+    date_effet: "2009-01-01"
+    portee: ajustement
+    statut: verifie
+    nature: >
+      Barème réécrit : revenus exonérés jusqu'à 28 000 DH, taux de 12 % à 40 %. Réduction pour
+      charges de famille de 360 DH par personne, plafonnée à 2 160 DH. Frais professionnels : 20 %,
+      plafonnés à 28 000 DH.
+    textes:
+      - titre: Loi de finances n° 40-08 pour l'année budgétaire 2009 (dahir n° 1-08-147 du 30 décembre 2008)
+        article: art. 59-I, 73-I, 74-I, pp. 4562-4563, 4577
+        jo: BO (en arabe) n° 5695 bis du 31 décembre 2008
+        lecture: image
+        cle: bo-5695bis-2008
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 40-08 للسنة المالية 2009"
+            article: "المواد 59-I و73-I و74-I، ص. 4562-4563، 4577"
+
+  - id: lf-2010
+    periode: revenus de 2010 (date d'effet non relevée)
+    date_effet: "2010-01-01"
+    portee: ajustement
+    statut: verifie
+    nature: >
+      Barème réécrit : revenus exonérés jusqu'à 30 000 DH, taux marginal de 38 % ; appliqué jusqu'aux
+      revenus de 2024. Plafond des frais professionnels porté à 30 000 DH, taux inchangé (20 %).
+    textes:
+      - titre: Loi de finances n° 48-09 pour l'année budgétaire 2010
+        article: art. 59-I-A et 73-I, pp. 1741-1742
+        jo: BO n° 5800 bis du 31 décembre 2009
+        lecture: image
+        cle: bo-5800bis-2009
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 48-09 للسنة المالية 2010"
+            article: "المادتان 59-I و73-I، ص. 1741-1742"
+
+  - id: lf-2023
+    periode: revenus de 2023
+    date_effet: "2023-01-01"
+    portee: ajustement
+    statut: verifie
+    nature: >
+      Frais professionnels : 35 % pour un revenu brut annuel imposable n'excédant pas 78 000 DH,
+      25 % au-delà, plafond de 35 000 DH.
+    textes:
+      - titre: Loi de finances n° 50-22 pour l'année budgétaire 2023
+        article: art. 6 (art. 59-I du CGI), pp. 2155, 2170
+        jo: BO n° 7154 bis du 23 décembre 2022
+        lecture: couche texte
+        cle: bo-7154bis-2022
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 50-22 للسنة المالية 2023"
+            article: "المادة 6 (المادة 59-I من المدونة العامة للضرائب)، ص. 2155، 2170"
+
+  - id: lf-2025
+    periode: revenus de 2025
+    date_effet: "2025-01-01"
+    portee: ajustement
+    statut: verifie
+    nature: >
+      Barème refondu : revenus exonérés jusqu'à 40 000 DH, taux marginal ramené de 38 % à 37 %.
+      Réduction pour charges de famille portée à 500 DH par personne, plafonnée à 3 000 DH.
+    textes:
+      - titre: Loi de finances n° 60-24 pour l'année budgétaire 2025 (dahir n° 1-24-65 du 13 décembre 2024)
+        article: art. 8 (art. 73-I et 74-I du CGI), pp. 2982, 2994
+        jo: BO n° 7362 du 19 décembre 2024
+        lecture: couche texte
+        cle: bo-7362-2024
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60-24 للسنة المالية 2025"
+            article: "المادة 8 (المادتان 73-I و74-I من المدونة العامة للضرائب)، ص. 2982، 2994"
+
+  - id: lf-2026
+    periode: revenus de 2026
+    date_effet: "2026-01-01"
+    portee: ajustement
+    statut: verifie
+    nature: Réduction pour charges de famille portée à 600 DH par personne, plafonnée à 3 600 DH.
+    textes:
+      - titre: Loi de finances n° 50-25 pour l'année budgétaire 2026
+        article: art. 7 (art. 74-I du CGI), pp. 3831, 3833
+        jo: BO n° 7465 bis du 16 décembre 2025
+        lecture: couche texte
+        cle: bo-7465bis-2025
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 50-25 للسنة المالية 2026"
+            article: "المادة 7 (المادة 74-I من المدونة العامة للضرائب)، ص. 3831، 3833"
+
+  - id: lf-2027
+    periode: revenus de 2027 (barème cible à compter de 2031)
+    date_effet: "2027-01-01"
+    portee: etape
+    statut: verifie
+    nature: >
+      Barème cible à trois taux (10 %, 20 %, 30 %), revenus exonérés jusqu'à 60 000 DH, applicable
+      à compter de 2031 ; barèmes transitoires fixés année par année pour 2027-2030 (art.
+      247-XXXXVII). Réduction pour charges de famille portée à 700 DH par personne, plafonnée à
+      4 200 DH. Frais professionnels : 45 %, plafond de 35 000 DH, taux de 25 % abrogé.
+    textes:
+      - titre: Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026)
+        article: art. 7 (art. 59-I, 73-I, 74-I et 247-XXXXVII du CGI), pp. 9544-9545, 9554-9555, 9567
+        jo: BO (en arabe) n° 7568 bis du 11 décembre 2026
+        lecture: couche texte
+        cle: bo-7568bis-2026
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60-26 للسنة المالية 2027"
+            article: "المادة 7 (المواد 59-I و73-I و74-I و247-XXXXVII من المدونة العامة للضرائب)، ص. 9544-9545، 9554-9555، 9567"
+
+parametres:
+  - id: bareme
+    type: bareme
+    datation: revenus
+    libelle: Barème de l'impôt sur le revenu (art. 73-I ; 247-XXXXVII pour 2027-2030)
+    champ: revenu net imposable annuel, en dirhams
+    unite: DH
+    glossaire: bareme-progressif
+    etapes: {"2028-01-01": lf-2027, "2029-01-01": lf-2027, "2030-01-01": lf-2027, "2031-01-01": lf-2027}
+    valeurs:
+      "2009-01-01": [[0, 0.0], [28000, 0.12], [40000, 0.24], [50000, 0.34], [60000, 0.38], [150000, 0.40]]
+      "2010": [[0, 0.0], [30000, 0.10], [50000, 0.20], [60000, 0.30], [80000, 0.34], [180000, 0.38]]
+      "2025-01-01": [[0, 0.0], [40000, 0.10], [60000, 0.20], [80000, 0.30], [100000, 0.34], [180000, 0.37]]
+      "2027-01-01": [[0, 0.0], [60000, 0.10], [80000, 0.20], [100000, 0.34], [180000, 0.37]]
+      "2028-01-01": [[0, 0.0], [60000, 0.10], [100000, 0.25], [200000, 0.37]]
+      "2029-01-01": [[0, 0.0], [60000, 0.10], [130000, 0.20], [200000, 0.35]]
+      "2030-01-01": [[0, 0.0], [60000, 0.10], [150000, 0.20], [200000, 0.30]]
+      "2031-01-01": [[0, 0.0], [60000, 0.10], [150000, 0.20], [500000, 0.30]]
+  - id: charges-famille
+    datation: revenus
+    libelle: Réduction d'impôt par personne à charge (art. 74-I)
+    unite: DH par an
+    glossaire: charges-famille
+    valeurs:
+      "2009-01-01": 360
+      "2025-01-01": 500
+      "2026-01-01": 600
+      "2027-01-01": 700
+  - id: charges-famille-plafond
+    datation: revenus
+    libelle: Plafond de la réduction pour charges de famille (art. 74-I)
+    unite: DH par an
+    valeurs:
+      "2009-01-01": 2160
+      "2025-01-01": 3000
+      "2026-01-01": 3600
+      "2027-01-01": 4200
+  - id: frais-pro-taux
+    datation: revenus
+    libelle: Déduction des frais professionnels, cas général (art. 59-I)
+    champ: salariés hors catégories professionnelles particulières ; jusqu'à 78 000 DH de revenu brut annuel imposable de 2023 à 2026
+    unite: "%"
+    glossaire: frais-professionnels
+    valeurs:
+      "2009-01-01": 0.20
+      "2023-01-01": 0.35
+      "2027-01-01": 0.45
+  - id: frais-pro-taux-au-dela
+    datation: revenus
+    libelle: Déduction des frais professionnels au-delà de 78 000 DH de revenu brut annuel imposable (art. 59-I)
+    unite: "%"
+    valeurs:
+      "2023-01-01": 0.25
+      "2027-01-01": null
+  - id: frais-pro-plafond
+    datation: revenus
+    libelle: Plafond de la déduction des frais professionnels (art. 59-I)
+    unite: DH par an
+    valeurs:
+      "2009-01-01": 28000
+      "2010": 30000
+      "2023-01-01": 35000
