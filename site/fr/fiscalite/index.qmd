@@ -10,7 +10,7 @@ Entre 2023 et 2026, l'État conduit trois réformes qui se suivent d'année en a
 Chaque impôt a sa propre date d'effet. Un taux de l'impôt sur les sociétés vaut pour les « exercices ouverts » à compter d'une date : un exercice ouvert le 1^er^ juillet 2025 relève des taux de 2025 jusqu'à sa clôture en 2026. Un taux de TVA vaut pour les opérations réalisées à compter d'une date. Un barème de l'impôt sur le revenu vaut pour les revenus « acquis » à compter d'une date. Une loi de finances est désignée par l'année budgétaire qu'elle régit (la loi de finances 2023 est publiée en décembre 2022).
 :::
 
-<!-- TODO (documentaliste) : barème de l'IR de 2010 à 2024 (LF 2010, loi 48-09, BO 5800 bis) et note discordante du CGI arabe 2025 (LF 2009) ; taux de l'IS, de la TVA et de la cotisation minimale entre 2007 et 2022 (LF 2008 à 2022, citées en note du CGI 2026) ; articles de la LF 2026 (IS microfinance, TVA pâtes alimentaires) à relire au BO 7465 bis ; quotités des TIC (dahir 1-77-340 consolidé) ; série longue des dépenses fiscales (rapports annexés aux PLF depuis 2006) ; loi de finances 2027 une fois publiée au BO. -->
+<!-- TODO (documentaliste) : lois de finances 2016, 2018, 2019 et 2020 à relire au BO (taux de l'IS et cotisation minimale, lus ici dans les éditions du CGI) ; articles de la LF 2026 (IS microfinance, TVA pâtes alimentaires) à relire au BO 7465 bis ; quotités des TIC (dahir 1-77-340 consolidé) ; série longue des dépenses fiscales (rapports annexés aux PLF depuis 2006). -->
 
 ## Le dispositif en 2026 {#sec-fiscalite-2026}
 
@@ -31,6 +31,27 @@ Les [taxes intérieures de consommation](#g-tic) n'ont pas leur texte dans le co
 ## L'impôt sur les sociétés {#sec-fiscalite-is}
 
 L'impôt sur les sociétés frappe le bénéfice net des sociétés. Son taux est fixé à l'article 19 du code général des impôts. La loi de finances n° 50-22 pour 2023, promulguée par le dahir n° 1-22-75 du 13 décembre 2022 et publiée au Bulletin officiel n° 7154 bis du 23 décembre 2022, réécrit cet article et ouvre un régime transitoire de quatre exercices, de 2023 à 2026 [@bo-7154bis-2022, p. 2153, pp. 2164-2165].
+
+### Les taux de 2007 à 2022 {#sec-fiscalite-is-histoire}
+
+Le code général des impôts de 2007 fixe le taux normal de l'impôt sur les sociétés à 35 %, et à 39,6 % pour les établissements de crédit et organismes assimilés, Bank Al-Maghrib, la Caisse de dépôt et de gestion et les sociétés d'assurances et de réassurance [@bo-5487bis-2007, p. 19]. La loi de finances n° 38-07 pour 2008 ramène ces taux à 30 % et à 37 % (article 8) [@dgi-cgi-2008, p. 28] ; le taux de 37 % ne change plus jusqu'au 31 décembre 2022 [@dgi-cgi-2022, p. 50]. La loi de finances n° 115-12 pour 2013 ajoute aux taux spécifiques un taux de 10 % pour les sociétés dont le bénéfice fiscal n'excède pas 300 000 dirhams (article 9) [@dgi-cgi-2014, p. 36].
+
+La loi de finances n° 70-15 pour 2016 remplace le taux normal unique par un barème selon le montant du bénéfice net, à quatre taux de 10 % à 31 % (article 8) [@dgi-cgi-2017, p. 36]. Le code qualifie ces taux de « proportionnels » dans ses éditions 2015-2017 et 2022, de « progressifs » dans ses éditions 2018 à 2021. La loi de finances n° 68-17 pour 2018 réduit le barème à trois taux, 10 %, 20 % et 31 % [@dgi-cgi-2018, p. 48] ; la tranche médiane passe à 17,50 % dans l'édition du 1^er^ janvier 2019, d'après l'article 7 de la loi de finances n° 80-18 [@dgi-cgi-2019, p. 49], puis revient à 20 % par l'article 6 de la loi de finances n° 70-19 pour 2020. Cette dernière ramène aussi de 31 % à 28 % le taux des sociétés industrielles dont le bénéfice net reste sous 100 millions de dirhams [@dgi-cgi-2021, pp. 49-50]. La loi de finances n° 76-21 pour 2022 revient aux « taux proportionnels du barème » et abaisse le taux des sociétés industrielles à 26 %, pour les exercices ouverts à compter du 1^er^ janvier 2022 [@bo-7049bis-2021, pp. 2618, 2629].
+
+| Exercices | Taux normal ou barème (bénéfice net, dirhams) | Établissements de crédit et assurances |
+|:----------|:----------|-----:|
+| 2007 | 35 % | 39,6 % |
+| 2008-2012 | 30 % | 37 % |
+| 2013-2015 | 30 % ; 10 % si le bénéfice fiscal n'excède pas 300 000 | 37 % |
+| 2016-2017 | 10 % jusqu'à 300 000 ; 20 % de 300 001 à 1 000 000 ; 30 % de 1 000 001 à 5 000 000 ; 31 % au-delà | 37 % |
+| 2018 | 10 % jusqu'à 300 000 ; 20 % de 300 001 à 1 000 000 ; 31 % au-delà | 37 % |
+| 2019 | 10 % ; 17,50 % ; 31 % (mêmes tranches) | 37 % |
+| 2020-2021 | 10 % ; 20 % ; 31 % (mêmes tranches) ; sociétés industrielles : 28 % au lieu de 31 % | 37 % |
+| 2022 | 10 % ; 20 % ; 31 % (mêmes tranches) ; sociétés industrielles : 26 % au lieu de 31 % | 37 % |
+
+: Taux normal de l'impôt sur les sociétés, article 19-I du code général des impôts, 2007-2022 {#tbl-fiscalite-is-histoire}
+
+Source : [@bo-5487bis-2007, p. 19; @dgi-cgi-2008, p. 28; @dgi-cgi-2012, p. 32; @dgi-cgi-2014, pp. 35-36; @dgi-cgi-2015, p. 35; @dgi-cgi-2017, p. 36; @dgi-cgi-2018, p. 48; @dgi-cgi-2019, p. 49; @dgi-cgi-2021, pp. 49-50; @dgi-cgi-2022, pp. 49-50; @bo-7049bis-2021, p. 2618]. Note de lecture : valeurs lues dans les éditions du code publiées par la Direction générale des impôts, qui indiquent en note la loi de finances à l'origine de chaque modification ; seules les lois de finances 2007 et 2022 ont été lues au Bulletin officiel. Les éditions 2009, 2013, 2016 et 2020 n'ont pas été consultées : une ligne de plusieurs années suppose l'absence de changement entre deux éditions identiques. Le tableau omet les taux spécifiques (zones franches, banques offshore, exportateurs, Casablanca Finance City), sauf le taux de 10 % de 2013-2015.
 
 ### Les taux cibles de la loi de finances 2023 {#sec-fiscalite-is-taux}
 
@@ -71,7 +92,7 @@ Le régime transitoire couvre les exercices ouverts jusqu'au 31 décembre 2026 ;
 
 ### La cotisation minimale {#sec-fiscalite-is-cotisation}
 
-La [cotisation minimale](#g-cotisation-minimale) (article 144 du code général des impôts) est un minimum d'impôt calculé en proportion du chiffre d'affaires, dû par les sociétés comme par les contribuables à l'impôt sur le revenu imposés sur leur résultat net. La loi de finances 2023 en fixe le taux à 0,25 % ; 0,15 % pour les ventes des entreprises commerciales qui portent sur certains produits ; 4 % pour les professions définies aux articles 89-I-12° et 91-VI-1° [@bo-7154bis-2022, p. 2158]. Ces taux valent pour les exercices ouverts à compter du 1^er^ janvier 2023 [@bo-7154bis-2022, p. 2170]. Selon la Cour des comptes, le taux de droit commun était auparavant de 0,50 % du chiffre d'affaires [@cdc-rapport-2025-2026, p. 9190].
+La [cotisation minimale](#g-cotisation-minimale) (article 144 du code général des impôts) est un minimum d'impôt calculé en proportion du chiffre d'affaires, dû par les sociétés comme par les contribuables à l'impôt sur le revenu imposés sur leur résultat net. La loi de finances 2023 en fixe le taux à 0,25 % ; 0,15 % pour les ventes des entreprises commerciales qui portent sur certains produits ; 4 % pour les professions définies aux articles 89-I-12° et 91-VI-1° [@bo-7154bis-2022, p. 2158]. Ces taux valent pour les exercices ouverts à compter du 1^er^ janvier 2023 [@bo-7154bis-2022, p. 2170]. Selon la Cour des comptes, le taux de droit commun était auparavant de 0,50 % du chiffre d'affaires [@cdc-rapport-2025-2026, p. 9190]. Le code de 2007 fixe en effet la cotisation à 0,50 %, à 0,25 % pour les ventes de produits pétroliers, de gaz, de beurre, d'huile, de sucre, de farine, d'eau et d'électricité, et à 6 % pour les professions libérales, avec un minimum de 1 500 dirhams pour les sociétés [@bo-5487bis-2007, p. 69]. Le taux de droit commun est de 0,75 % dans l'édition du code du 1^er^ janvier 2019 [@dgi-cgi-2019, p. 241], de 0,50 % dans l'édition 2021, porté à 0,60 % pour les entreprises dont le résultat courant hors amortissements est déficitaire deux exercices consécutifs après la période d'exonération [@dgi-cgi-2021, p. 250], et l'édition 2022 ajoute un taux de 0,40 % pour les entreprises dont ce résultat est positif [@dgi-cgi-2022, p. 252].
 
 En 2026, le taux de 0,15 % s'applique aux ventes de produits pétroliers, de gaz, de beurre, d'huile, de sucre, de farine, d'eau, d'électricité et de médicaments. La cotisation ne peut être inférieure à 3 000 dirhams pour les sociétés et à 1 500 dirhams pour les contribuables à l'impôt sur le revenu imposés selon le régime du résultat net réel ou simplifié [@dgi-cgi-2026, pp. 268-270].
 
@@ -82,6 +103,8 @@ La note de présentation du projet de loi de finances 2026 range la cotisation m
 La [TVA](#g-tva) frappe la vente de biens et de services et l'importation ; le vendeur la facture et en déduit la taxe payée sur ses achats. La Cour des comptes résume la réforme engagée par la loi de finances 2024 : les taux ont été ramenés à deux, 10 % et 20 %, au lieu des quatre en vigueur, 7 %, 10 %, 14 % et 20 %, selon une mise en œuvre progressive sur trois ans à compter de 2024 [@cdc-rapport-2025-2026, p. 9190].
 
 ### De quatre taux à deux {#sec-fiscalite-tva-taux}
+
+Le code de 2007 fixe le taux normal à 20 % (article 98) et trois taux réduits (article 99) : 7 % avec droit à déduction, notamment pour l'eau livrée aux réseaux de distribution publique, la location des compteurs, le gaz et les huiles de pétrole, les produits pharmaceutiques, les fournitures scolaires, le sucre raffiné et les aliments du bétail ; 10 % pour la restauration et l'hôtellerie, les huiles alimentaires, le sel, le riz, les pâtes et les opérations de banque et de crédit ; 14 % pour le beurre, le thé, les travaux immobiliers, le transport et l'énergie électrique [@bo-5487bis-2007, pp. 49-50]. Les quatre niveaux restent les mêmes dans les éditions du code de 2008 à 2022 [@dgi-cgi-2008, p. 95; @dgi-cgi-2022, p. 170] ; la liste des opérations soumises à chacun change d'une loi de finances à l'autre.
 
 La loi de finances n° 55-23 pour 2024, promulguée par le dahir n° 1-23-91 du 14 décembre 2023 et publiée au Bulletin officiel n° 7259 bis du 25 décembre 2023, réécrit les articles de la TVA dans son article 6, avec effet au 1^er^ janvier 2024 [@bo-7259bis-2023, p. 2928]. Elle abroge l'article 98, qui fixait le taux normal [@bo-7259bis-2023, p. 2939; @dgi-cgi-2026, p. 179], et réécrit l'article 99 sous le titre « Taux normal de la taxe » : « Le taux de la taxe sur la valeur ajoutée est fixé à : A) 20 % ; B) 10 % », ce dernier taux s'appliquant avec [droit à déduction](#g-droit-deduction) à une liste d'opérations et sans droit à déduction aux prestations des agents démarcheurs ou courtiers d'assurances [@bo-7259bis-2023, pp. 2931-2932]. Une opération « avec droit à déduction » permet au vendeur de déduire la taxe qui a grevé ses achats ; « sans droit à déduction », elle ne le permet pas.
 
@@ -114,9 +137,9 @@ L'électricité, le compteur d'électricité et le transport hors transport urba
 
 ## Le barème de l'impôt sur le revenu {#sec-fiscalite-ir}
 
-L'[impôt sur le revenu](#g-ir) se calcule par un [barème progressif](#g-bareme-progressif), fixé à l'article 73-I du code général des impôts. Les lois de finances réécrivent cet article et les déductions qui l'entourent. Depuis 2023, trois d'entre elles ont allégé l'impôt des salariés et des retraités : la loi de finances 2023 a relevé la déduction des [frais professionnels](#g-frais-professionnels), celle de 2025 a refondu le barème et la [réduction pour charges de famille](#g-charges-famille), celle de 2026 a encore relevé cette réduction.
+L'[impôt sur le revenu](#g-ir) se calcule par un [barème progressif](#g-bareme-progressif), fixé à l'article 73-I du code général des impôts. Les lois de finances réécrivent cet article et les déductions qui l'entourent. Depuis 2023, trois d'entre elles ont allégé l'impôt des salariés et des retraités : la loi de finances 2023 a relevé la déduction des [frais professionnels](#g-frais-professionnels), celle de 2025 a refondu le barème et la [réduction pour charges de famille](#g-charges-famille), celle de 2026 a encore relevé cette réduction. La loi de finances 2027 ouvre une nouvelle étape, qui conduit le barème vers un taux marginal de 30 % en 2031 (@sec-fiscalite-ir-2027).
 
-L'article 73-I appartient au code général des impôts institué par la loi de finances n° 43-06 pour 2007, qui réunit depuis lors l'impôt sur le revenu, l'impôt sur les sociétés et la TVA dans un même code. <!-- TODO (bibliographe) : clé et page pour le CGI d'origine (LF 43-06, BO 5487 bis), à poser quand ses chiffres auront été relus sur l'image. --> Avant 2025, le barème en vigueur est celui que l'article 7 de la loi de finances n° 48-09 pour 2010 a donné à l'article 73-I [@dgi-cgi-2026, p. 119] ; l'édition arabe 2025 du même code rattache cette modification à la loi de finances pour 2009 [@dgi-cgi-2025-ar, p. 120], mais c'est bien la loi de finances pour 2010, publiée au Bulletin officiel du 31 décembre 2009, qui fixe ce barème [@bo-5800bis-2009, p. 1742]. Appliqué jusqu'aux revenus de 2024, il exonère les revenus jusqu'à 30 000 dirhams et a un [taux marginal](#g-taux-marginal) de 38 % [@cdc-rapport-2025-2026, p. 9190; @mef-note-plf2026, p. 99 du PDF].
+L'article 73-I appartient au code général des impôts institué par la loi de finances n° 43-06 pour 2007, qui réunit depuis lors l'impôt sur le revenu, l'impôt sur les sociétés et la TVA dans un même code [@bo-5487bis-2007]. Avant 2025, le barème en vigueur est celui que l'article 7 de la loi de finances n° 48-09 pour 2010 a donné à l'article 73-I [@dgi-cgi-2026, p. 119] ; l'édition arabe 2025 du même code rattache cette modification à la loi de finances pour 2009 [@dgi-cgi-2025-ar, p. 120], mais c'est bien la loi de finances pour 2010, publiée au Bulletin officiel du 31 décembre 2009, qui fixe ce barème [@bo-5800bis-2009, p. 1742]. Appliqué jusqu'aux revenus de 2024, il exonère les revenus jusqu'à 30 000 dirhams et a un [taux marginal](#g-taux-marginal) de 38 % [@cdc-rapport-2025-2026, p. 9190; @mef-note-plf2026, p. 99 du PDF]. Les éditions du code publiées par la Direction générale des impôts reproduisent ce barème à l'identique de 2010 à 2022 [@dgi-cgi-2010, p. 66; @dgi-cgi-2012, p. 72; @dgi-cgi-2015, p. 84; @dgi-cgi-2018, p. 113; @dgi-cgi-2022, p. 114].
 
 | Tranche de revenu annuel (dirhams) | Taux |
 |:-----------------------------------|-----:|
@@ -159,24 +182,37 @@ L'article 74-I déduit de l'impôt dû une somme fixe par personne à charge, da
 | avant 2025                  | 360 | 2 160 | Cour des comptes |
 | 1^er^ janvier 2025          | 500 | 3 000 | LF 2025, art. 8 |
 | 1^er^ janvier 2026          | 600 | 3 600 | LF 2026, art. 7 |
+| 1^er^ janvier 2027          | 700 | 4 200 | LF 2027, art. 7 |
 
 : Réduction d'impôt pour charges de famille, article 74-I du code général des impôts {#tbl-fiscalite-ir-famille}
 
-Les montants de 2025 sont lus dans la loi de finances 2025 [@bo-7362-2024, p. 2982, 2994], ceux de 2026 dans la loi de finances n° 50-25, applicable à compter du 1^er^ janvier 2026 [@bo-7465bis-2025, p. 3831, 3833]. Les montants antérieurs sont ceux que cite la Cour des comptes [@cdc-rapport-2025-2026, p. 9190].
+Les montants de 2025 sont lus dans la loi de finances 2025 [@bo-7362-2024, p. 2982, 2994], ceux de 2026 dans la loi de finances n° 50-25, applicable à compter du 1^er^ janvier 2026 [@bo-7465bis-2025, p. 3831, 3833], ceux de 2027 dans la loi de finances n° 60-26, pour les revenus acquis à compter du 1^er^ janvier 2027 [@bo-7568bis-2026, pp. 9545, 9567]. Les montants antérieurs sont ceux que cite la Cour des comptes [@cdc-rapport-2025-2026, p. 9190].
 
 ### Les frais professionnels des salariés {#sec-fiscalite-ir-frais}
 
-Le revenu salarial imposable se calcule après une déduction forfaitaire des frais inhérents à la fonction ou à l'emploi (article 59-I). Dans la rédaction que publie la loi de finances n° 48-09 pour 2010, elle est de 20 % pour les salariés ne relevant pas de catégories professionnelles particulières, sans pouvoir excéder 30 000 dirhams [@bo-5800bis-2009, p. 1741] ; le code rattache ce taux à la loi de finances n° 40-08 pour 2009 [@dgi-cgi-2026, p. 98, note 335]. La loi de finances n° 50-22 pour 2023 (article 6) la porte à 35 % pour un revenu brut annuel imposable n'excédant pas 78 000 dirhams et à 25 % au-delà, sans que la déduction puisse excéder 35 000 dirhams ; certaines catégories professionnelles gardent des taux propres, sous le même plafond [@bo-7154bis-2022, p. 2155]. Ces règles s'appliquent aux revenus acquis à compter du 1^er^ janvier 2023 [@bo-7154bis-2022, p. 2170].
+Le revenu salarial imposable se calcule après une déduction forfaitaire des frais inhérents à la fonction ou à l'emploi (article 59-I). Dans la rédaction que publie la loi de finances n° 48-09 pour 2010, elle est de 20 % pour les salariés ne relevant pas de catégories professionnelles particulières, sans pouvoir excéder 30 000 dirhams [@bo-5800bis-2009, p. 1741] ; le code rattache ce taux à la loi de finances n° 40-08 pour 2009 [@dgi-cgi-2026, p. 98, note 335]. La loi de finances n° 50-22 pour 2023 (article 6) la porte à 35 % pour un revenu brut annuel imposable n'excédant pas 78 000 dirhams et à 25 % au-delà, sans que la déduction puisse excéder 35 000 dirhams ; certaines catégories professionnelles gardent des taux propres, sous le même plafond [@bo-7154bis-2022, p. 2155]. Ces règles s'appliquent aux revenus acquis à compter du 1^er^ janvier 2023 [@bo-7154bis-2022, p. 2170]. La loi de finances n° 60-26 pour 2027 (article 7) porte la déduction à 45 % pour les salariés qui n'appartiennent pas aux catégories professionnelles particulières, toujours dans la limite de 35 000 dirhams, et abroge le taux de 25 % ; elle s'applique aux revenus acquis à compter du 1^er^ janvier 2027 [@bo-7568bis-2026, pp. 9544, 9567].
 
 ### Les pensions des régimes de base {#sec-fiscalite-ir-pensions}
 
-La loi de finances 2025 exonère les pensions de retraite et rentes viagères versées par les régimes de retraite de base, à l'exclusion des régimes complémentaires (article 57-27°) [@bo-7362-2024, p. 2980]. L'exonération vaut pour les pensions acquises à compter du 1^er^ janvier 2026 ; pour celles de 2025, l'impôt dû est réduit de moitié, à titre transitoire [@bo-7362-2024, p. 2993].
+La loi de finances 2025 exonère les pensions de retraite et rentes viagères versées par les régimes de retraite de base, à l'exclusion des régimes complémentaires (article 57-27°) [@bo-7362-2024, p. 2980]. L'exonération vaut pour les pensions acquises à compter du 1^er^ janvier 2026 ; pour celles de 2025, l'impôt dû est réduit de moitié, à titre transitoire [@bo-7362-2024, p. 2993]. La loi de finances n° 60-26 pour 2027 étend l'exonération aux pensions et rentes viagères servies dans le cadre des contrats collectifs d'assurance retraite complémentaire, aux conditions de l'article 28-III, et seulement lorsqu'elles proviennent de primes ou cotisations versées périodiquement dans des contrats financés à la fois par l'employeur et par le salarié [@bo-7568bis-2026, p. 9543] ; la mesure vaut pour les pensions et rentes acquises à compter du 1^er^ janvier 2027 [@bo-7568bis-2026, p. 9567].
 
-::: {.callout-note}
-## Le projet de loi de finances 2027
+### La loi de finances 2027 {#sec-fiscalite-ir-2027}
 
-Le projet de loi de finances 2027 poursuit la réforme : à l'horizon 2031, une tranche exonérée portée à 60 000 dirhams, trois tranches taxées à 10 %, 20 % et 30 % ; la déduction des frais professionnels passerait à 45 % pour tous les salariés, plafonnée à 35 000 dirhams [@cdc-rapport-2025-2026, p. 9190-9191]. Ce n'est qu'un projet : ce volume en donnera le texte voté une fois la loi publiée au Bulletin officiel.
-:::
+La loi de finances n° 60-26 pour 2027, promulguée par le dahir n° 1-26-95 du 10 décembre 2026 et publiée au Bulletin officiel du 11 décembre 2026, réécrit encore l'article 73-I (article 7 de la loi) [@bo-7568bis-2026, pp. 9530, 9541, 9544]. Le barème cible exonère les revenus jusqu'à 60 000 dirhams et ne compte plus que trois taux : 10 % de 60 001 à 150 000 dirhams, 20 % de 150 001 à 500 000 dirhams, 30 % au-delà [@bo-7568bis-2026, p. 9544]. Il ne s'applique qu'à compter du 1^er^ janvier 2031 ; d'ici là, un barème transitoire fixé pour chaque année par le nouvel article 247-XXXXVII abaisse le taux marginal par paliers [@bo-7568bis-2026, pp. 9554-9555, 9567].
+
+| Tranche (dirhams)          | 2027 | 2028 | 2029 | 2030 | À compter de 2031 |
+|:---------------------------|-----:|-----:|-----:|-----:|------:|
+| exonérée jusqu'à           | 60 000 | 60 000 | 60 000 | 60 000 | 60 000 |
+| taux de 10 % jusqu'à       | 80 000 | 100 000 | 130 000 | 150 000 | 150 000 |
+| taux de 20 % jusqu'à       | 100 000 | — | 200 000 | 200 000 | 500 000 |
+| taux intermédiaire         | 34 % jusqu'à 180 000 | 25 % jusqu'à 200 000 | — | — | — |
+| taux au-delà               | 37 % | 37 % | 35 % | 30 % | 30 % |
+
+: Barème de l'impôt sur le revenu selon la loi de finances 2027 : barèmes transitoires 2027-2030 (article 247-XXXXVII) et barème cible (article 73-I) {#tbl-fiscalite-ir-2027}
+
+Source : loi de finances n° 60-26 pour 2027, article 7 [@bo-7568bis-2026, pp. 9544, 9554-9555]. Note de lecture : en 2027, la tranche de 60 001 à 80 000 dirhams est taxée à 10 %, celle de 80 001 à 100 000 à 20 %, celle de 100 001 à 180 000 à 34 % et le surplus à 37 % ; « — » : pas de tranche à ce taux cette année-là.
+
+La même loi relève la réduction pour charges de famille à 700 dirhams par personne, dans la limite de 4 200 dirhams (@sec-fiscalite-ir-famille), et la déduction des frais professionnels à 45 % (@sec-fiscalite-ir-frais). Le texte cité est celui de l'édition arabe du Bulletin officiel ; l'édition de traduction officielle en français n'a pas été consultée.
 
 ## Les dépenses fiscales {#sec-fiscalite-depenses}
 

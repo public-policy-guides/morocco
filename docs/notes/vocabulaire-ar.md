@@ -253,3 +253,14 @@ pages imprimées) et la note de présentation du PLF 2026 en arabe (`plf2026-not
 | Institutions de microfinance ; associations de microcrédit | مؤسسات التمويل الأصغر ; جمعيات القروض الصغرى | forgé (CGI ar 2025 : « جمعيات السلفات الصغيرة ») ; LF 2026 ar non lue | a_verifier |
 | Produits contenant du sucre (TIC) | المنتجات المحتوية على السكر | forgé ; LF 2023 ar non lue | a_verifier |
 | Abréviations de tableau ض.ق.م, ض.ش, ض.د, ر.د.ا | — | forgées pour la note de lecture | a_verifier |
+
+## Fiscalité : taux 2007-2022 (page arabe, relevé du 2026-12-15)
+
+Les éditions anciennes du CGI (2008-2022) n'ont été lues qu'en français ; formes arabes tirées du CGI ar 2025 quand elles y figurent.
+
+| Français | Arabe retenu | Source | Statut |
+|:--|:--|:--|:--|
+| Taux proportionnels du barème ; taux progressifs | الأسعار النسبية للجدول ; الأسعار التصاعدية | « الجدول التصاعدي » et « الجدول النسبي » attestés au CGI ar 2025 (autres articles) ; art. 19 des éditions 2015-2022 non lu en arabe | a_verifier |
+| Sociétés exerçant une activité industrielle | الشركات المزاولة لنشاط صناعي | CGI ar 2025, art. 19 / 247 (« الشركات المزاولة لنشاط صناعي ») | verifie |
+| Zones franches d'exportation ; banques offshore | مناطق التصدير الحرة ; البنوك الحرة | forgé (CGI ar 2025 non sondé pour ces termes) | a_verifier |
+| Résultat courant hors amortissements (cotisation minimale) | النتيجة الجارية دون احتساب الاستهلاكات | forgé | a_verifier |
