@@ -890,8 +890,9 @@ entries:
 
 - id: depense-fiscale
   acronyme: null
-  statut: provisoire
+  statut: valide
   source_definition: {ref: mef-depenses-fiscales-plf2026, locator: p. 2}
+  source_traduction: {ref: mef-depenses-fiscales-plf2026-ar, locator: "titre (« تقرير حول النفقات الجبائية ») ; sommaire, PDF p. 5"}
   references:
   - mef-depenses-fiscales-plf2026
   voir_aussi:
@@ -908,7 +909,7 @@ entries:
   ar:
     terme: النفقة الجبائية
     definition: >-
-      إجراء جبائي يخرج عن النظام الجبائي المرجعي (إعفاء، سعر مخفّض، تخفيض، تسهيل في الخزينة) ويخفّف
+      إجراء جبائي يخرج عن النظام الضريبي المرجعي (إعفاء، سعر مخفّض، تخفيض، تسهيل في الخزينة) ويخفّف
       الضريبة مقارنةً بهذا المعيار. وتُقدَّر كلفته كلّ سنة في تقرير يُرفق بمشروع قانون المالية.
     synonymes: [النفقات الجبائية]
 
@@ -963,7 +964,7 @@ entries:
     definition: >-
       سعر ضريبة أدنى من سعرها العادي، يُخصَّص لبعض العمليات أو السلع أو الخاضعين للضريبة، مثل سعر
       10 % للضريبة على القيمة المضافة (المادة 99 من المدونة العامة للضرائب). وحين يخرج عن النظام
-      الجبائي المرجعي، يُعدّ نفقةً جبائية.
+      الضريبي المرجعي، يُعدّ نفقةً جبائية.
     synonymes: [الأسعار المخفضة]
 
 - id: retenue-source

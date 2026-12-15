@@ -118,7 +118,7 @@ de la TGR ni édition arabe de la SCRT ouverts (tgr.gov.ma injoignable).
 | Impôts directs (et taxes assimilées) ; indirects | الضرائب المباشرة (والرسوم المماثلة) ; الضرائب غير المباشرة | Annuaire 21-3 | verifie |
 | IS ; IR ; TVA | الضريبة على الشركات ; الضريبة على الدخل ; الضريبة على القيمة المضافة | Annuaire 21-3, EEP PLF 2026 ar p. PDF 46 | verifie |
 | Droits de douane ; d'importation | الرسوم الجمركية ; رسوم الاستيراد | Annuaire 21-3 | verifie |
-| Taxe intérieure de consommation | رسوم داخلية على الاستهلاك (page : الرسوم الداخلية على الاستهلاك) | Annuaire 21-3 ; presse TGR : « الضريبة الداخلية على الاستهلاك » | verifie |
+| Taxe intérieure de consommation | رسوم داخلية على الاستهلاك (page : الرسوم الداخلية على الاستهلاك) | rapport arabe dépenses fiscales PLF 2026, sommaire § 3.5 (p. 41) ; Annuaire 21-3 ; presse TGR : « الضريبة الداخلية على الاستهلاك » | verifie |
 | Droits d'enregistrement et de timbre | رسوم التسجيل والتمبر | Annuaire 21-3 (BO : « التنبر » ?) | verifie |
 | Taxe professionnelle ; taxe d'habitation | الضريبة المهنية (Annuaire) / الرسم المهني (loi 47-06) ; رسم السكن | Annuaire, loi 47-06 art. 1 | verifie |
 | Trésorerie générale du Royaume | الخزينة العامة للمملكة | BO ar 7453 | verifie |
@@ -247,9 +247,9 @@ pages imprimées) et la note de présentation du PLF 2026 en arabe (`plf2026-not
 | Produits pharmaceutiques ; fournitures scolaires ; eau à usage domestique | المنتجات الصيدلية ; الأدوات المدرسية ; الماء المخصص للاستعمال المنزلي | CGI ar art. 91-92 | verifie |
 | OPCVM ; logement social ; habitation principale ; assurance-vie | هيئات التوظيف الجماعي للقيم المنقولة ; السكن الاجتماعي ; السكنى الرئيسية ; التأمين على الحياة | CGI ar | verifie |
 | Taxe sur les contrats d'assurances ; TSAV ; droits d'enregistrement | الرسم على عقود التأمين ; الضريبة الخصوصية السنوية على السيارات ; واجبات التسجيل | CGI ar (préambule, livre III) | verifie |
-| Dépense fiscale ; rapport sur les dépenses fiscales | النفقات الجبائية ; التقرير حول النفقات الجبائية | intitulé arabe du rapport (finances.gov.ma/ar), rapport arabe non lu | annonce |
-| Régime fiscal de référence ; norme de référence | النظام الجبائي المرجعي ; المعيار المرجعي | forgé (rapport arabe non lu) | a_verifier |
-| Perte initiale en recette ; ex post | الخسارة الأولية في المداخيل ; بعديًّا | forgé | a_verifier |
+| Dépense fiscale ; rapport sur les dépenses fiscales | النفقات الجبائية ; تقرير حول النفقات الجبائية | rapport arabe PLF 2026, couverture et sommaire (PDF p. 1, 5 ; sources-mena wt_ihzmg1omn8rm, relu) | verifie |
+| Régime fiscal de référence ; norme de référence | النظام الضريبي المرجعي ; النظام المرجعي | rapport arabe PLF 2026, sommaire partie 1 (PDF p. 5) et § 4 (p. 6 = PDF p. 14) ; « الجبائي » écarté | verifie |
+| Perte initiale en recette ; ex post | الخسائر الحاصلة مباشرة في الموارد الجبائية ; كلفة الفارق مقارنة مع النظام المرجعي (« الخسارة الأولية في المداخيل » écarté : absent) ; بعديًّا (forgé) | rapport arabe PLF 2026, § 4 « مناهج التقييم », p. 6 (PDF p. 14) | verifie (بعديًّا : a_verifier) |
 | Institutions de microfinance ; associations de microcrédit | مؤسسات التمويل الأصغر ; جمعيات القروض الصغرى | forgé (CGI ar 2025 : « جمعيات السلفات الصغيرة ») ; LF 2026 ar non lue | a_verifier |
 | Produits contenant du sucre (TIC) | المنتجات المحتوية على السكر | forgé ; LF 2023 ar non lue | a_verifier |
 | Abréviations de tableau ض.ق.م, ض.ش, ض.د, ر.د.ا | — | forgées pour la note de lecture | a_verifier |

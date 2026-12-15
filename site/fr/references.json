@@ -1380,6 +1380,23 @@
     "title-short": "LF 2026 (BO 7465 bis)"
   },
   {
+    "id": "bo-5800bis-2009",
+    "type": "legislation",
+    "title": "Bulletin officiel n° 5800 bis du 31 décembre 2009 : loi de finances n° 48-09 pour l'année budgétaire 2010",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Scan (78 p.), sgg.gov.ma ; corpus sources-mena bo-5800-bis-fr-2009-lf-2010.pdf. Art. 73-I (barème) p. 1742 (PDF p. 10), lu sur l'image.",
+    "number": "5800 bis"
+  },
+  {
     "id": "bo-7259bis-2023",
     "type": "legislation",
     "title": "Loi de finances n° 55-23 pour l'année budgétaire 2024, promulguée par le dahir n° 1-23-91 du 30 joumada I 1445 (14 décembre 2023)",
@@ -1495,5 +1512,31 @@
         ]
       ]
     }
+  },
+  {
+    "id": "mef-depenses-fiscales-plf2026-ar",
+    "type": "report",
+    "title": "تقرير حول النفقات الجبائية، مشروع قانون المالية لسنة 2026",
+    "URL": "https://web.archive.org/web/20260610180059id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-depenses-fiscales_Ar.pdf",
+    "note": "Copie de l'Internet Archive (127 p.) ; corpus sources-mena mef-depenses-fiscales-plf2026-ar.pdf (SHA-256 52081101…). Pages imprimées = pages PDF − 8 ; pagination distincte de l'édition française.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "publisher": "وزارة الاقتصاد والمالية",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "language": "ar",
+    "title-short": "تقرير حول النفقات الجبائية 2026"
   }
 ]

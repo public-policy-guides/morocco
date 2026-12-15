@@ -341,7 +341,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       Réf. bo-7154bis-2022, bo-7362-2024, bo-7465bis-2025 (site/{fr,ar}/references.json). Vocabulaire ar : CGI 2025 ar.
       [ ] Barème 2010-2024 complet : BO 5800 bis (LF 2010) non lu (sgg.gov.ma injoignable) — demandé à sources-mena : wt_rxq38050j9qz.
       [ ] Frais professionnels avant 2023 (20 %, 30 000 DH : presse seulement) — non affirmé.
-      [x] 2026-12-15 Glossaire (terminologue) : barème progressif, taux marginal, charges de famille, frais professionnels (4 entrées valide, ancres fr + ar ; termes ar sondés dans le CGI arabe 2025, art. 73-74). NON COMMITÉ.
+      [x] 2026-12-15 Glossaire (terminologue) : barème progressif, taux marginal, charges de famille, frais professionnels (4 entrées valide, ancres fr + ar ; termes ar sondés dans le CGI arabe 2025, art. 73-74). Commité (960def6).
       [x] Clés dgi-cgi-2025-ar, dgi-cgi-2026, bo-7259bis-2023, mef-depenses-fiscales-plf2026 créées (2026-12-15). [ ] Remplir source_traduction des 4 entrées du glossaire IR (dgi-cgi-2025-ar). « Revenu net imposable » : pas d'entrée (non employé).
       [ ] LF 2027 au BO : remplacer l'encadré PLF par le texte voté (barème transitoire art. 247-XXXXVII).
 - [x] 2026-12-15 : volume fiscalité fr développé (rédacteur) d'après docs/notes/documentation/fiscalite.md : Présentation,
@@ -349,10 +349,11 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       TVA (art. 98 abrogé, 99 réécrit, calendrier 247-XXXXI), lignée IR (CGI 2007, LF 2010 / 2009, bornes 30 000 DH et 38 %,
       dialogue social 29 avril 2024), dépenses fiscales (méthode, T4 par impôt 2024-2025, mesures de tête, effets des réformes).
       [x] 2026-12-15 Porté en arabe (site/ar/fiscalite/index.qmd, 299 l., mêmes ids et clés ; vocabulaire lu dans le CGI ar 2025,
-          relevé docs/notes/vocabulaire-ar.md § « Fiscalité développée » ; citations du MEF paraphrasées). NON COMMITÉ.
+          relevé docs/notes/vocabulaire-ar.md § « Fiscalité développée » ; citations du MEF paraphrasées). Commité (960def6).
       [ ] Relecture par un locuteur : formes a_verifier (النظام الجبائي المرجعي, الخسارة الأولية في المداخيل, مؤسسات التمويل الأصغر,
-          المنتجات المحتوية على السكر, abréviations ض.ق.م/ض.ش/ض.د/ر.د.ا) ; rapport arabe sur les dépenses fiscales à capturer (sources-mena) — demandé 2026-12-15 : wt_pz9y3aijhfta (en file).
-      [ ] Barème IR 2010-2024 et discordance LF 2010 (CGI 2026, note 417) / LF 2009 (CGI ar 2025) : lire le BO.
+          المنتجات المحتوية على السكر, abréviations ض.ق.م/ض.ش/ض.د/ر.د.ا) ; rapport arabe sur les dépenses fiscales : REÇU (wt_ihzmg1omn8rm), clé mef-depenses-fiscales-plf2026-ar ; النظام الضريبي المرجعي, الخسائر الحاصلة مباشرة في الموارد الجبائية, الرسوم الداخلية على الاستهلاك verifie et corrigés (page ar, glossaire, vocabulaire) ; depense-fiscale → valide. Restent a_verifier : microfinance, produits sucrés, abréviations, بعديًّا.
+      [x] 2026-12-15 Barème LF 2010 lu sur l'image (BO 5800 bis, p. 1742 ; wt_d5qdp2ygjxz2) : tbl-fiscalite-bareme-2010 fr + ar, clé bo-5800bis-2009 (sans URL) ; discordance tranchée (LF 2010).
+      [ ] Barème 2011-2024 inchangé : affirmé d'après cdc / note PLF 2026 ; lire les LF 2011-2024 pour le confirmer. N° de l'article de la LF (7, d'après le CGI) non relu au BO. Frais pro 20 % / 30 000 DH : BO 5800 bis p. 1741 (OCR sources-mena, image non relue).
       [ ] Taux IS / TVA / cotisation minimale 2007-2022 (LF 2008 à 2022) ; CGI 2007 (BO 5487 bis) à relire sur l'image.
       [ ] Cotisation minimale : écart « progressive 2023-2026 » (note PLF 2026) / 0,25 % d'emblée (LF 2023) — exposé sans trancher.
       [ ] LF 2026 (IS microfinance, TVA pâtes) cités par le CGI 2026 : relire au BO 7465 bis et citer la LF.
@@ -364,9 +365,9 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       [x] 2026-12-15 Glossaire : impot-societes, cotisation-minimale (valide), depense-fiscale (provisoire : terme ar « annonce »), ancres fr + ar ;
           source_traduction (CGI ar 2025) posée pour bareme-progressif, charges-famille, frais-professionnels ; taux-marginal : fait (mef-note-plf2026-ar).
       [x] 2026-12-15 Glossaire : droit-deduction, retenue-source (valide ; CGI fr 2026 / ar 2025), taux-reduit, tic (provisoire), ancres fr + ar
-          (fiscalite l. 3, 29, 51, 86). NON COMMITÉ.
+          (fiscalite l. 3, 29, 51, 86). Commité (960def6).
           [ ] taux-reduit : aucun texte ne définit la notion (définition tirée de l'usage du rapport, p. 48) ; le CGI range le 10 % sous « Taux normal » (art. 99).
           [x] 2026-12-15 Clé mef-note-plf2026-ar créée (fr = ar ; copie IA 20260610190846, SHA-256 identique au corpus ; pages imprimées = PDF − 10) ;
-              source_traduction posée pour tic (p. 130, variante p. 135) et taux-marginal (p. 92, 120 : « سعر الضريبة الهامشي »). NON COMMITÉ.
+              source_traduction posée pour tic (p. 130, variante p. 135) et taux-marginal (p. 92, 120 : « سعر الضريبة الهامشي »). Commité (960def6).
           [ ] tic : énumération des produits (tabacs, boissons) à sonder dans le dahir 1-77-340 ; statut reste provisoire.
           [ ] Reste : régime fiscal de référence (pas d'entrée).
