@@ -1121,6 +1121,32 @@
     "title-short": "Note de présentation, PLF 2026"
   },
   {
+    "id": "mef-note-plf2026-ar",
+    "type": "report",
+    "title": "مذكرة تقديم مشروع قانون المالية لسنة 2026",
+    "URL": "https://web.archive.org/web/20260610190846id_/https://www.finances.gov.ma/Publication/db/2026/Note-presentation_Ar.pdf",
+    "note": "Copie de l'Internet Archive (177 p.) ; identique à corpus sources-mena plf2026-note-presentation-ar.pdf (SHA-256 4991f226…). Pages imprimées = pages PDF − 10.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "publisher": "وزارة الاقتصاد والمالية",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "language": "ar",
+    "title-short": "مذكرة تقديم مشروع قانون المالية 2026"
+  },
+  {
     "id": "mef-note-plf2027",
     "type": "report",
     "title": "Note de présentation du projet de loi de finances pour l'année 2027",
@@ -1352,5 +1378,122 @@
       ]
     },
     "title-short": "LF 2026 (BO 7465 bis)"
+  },
+  {
+    "id": "bo-7259bis-2023",
+    "type": "legislation",
+    "title": "Loi de finances n° 55-23 pour l'année budgétaire 2024, promulguée par le dahir n° 1-23-91 du 30 joumada I 1445 (14 décembre 2023)",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          25
+        ]
+      ]
+    },
+    "number": "7259 bis",
+    "URL": "https://www.sgg.gov.ma/BO/FR/2873/2023/BO_7259-bis_fr.pdf",
+    "note": "BO n° 7259 bis du 25 décembre 2023. Art. 6 (code général des impôts). Copie : corpus sources-mena, sgg-bo-7259bis-lf2024-fr.pdf (IA du 2 décembre 2024, finances.gov.ma/Publication/db/2023/BO_7259-bis_fr.pdf).",
+    "title-short": "LF 2024 (BO 7259 bis)",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "dgi-cgi-2026",
+    "type": "legislation",
+    "title": "Code général des impôts, édition 2026 (texte consolidé avec notes de modification)",
+    "author": [
+      {
+        "literal": "Direction générale des impôts"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.tax.gov.ma/",
+    "note": "Copie : corpus sources-mena, dgi-cgi-2026-fr.pdf (775 p., copie Internet Archive du 23 octobre 2026 de tax.gov.ma/wps/wcm/connect/08712531-…/CGI+2026+FR.pdf). Pages imprimées = pages PDF + 1.",
+    "title-short": "CGI 2026",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "dgi-cgi-2025-ar",
+    "type": "legislation",
+    "title": "المدونة العامة للضرائب، نسخة 2025",
+    "author": [
+      {
+        "literal": "المديرية العامة للضرائب"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "language": "ar",
+    "URL": "https://www.tax.gov.ma/",
+    "note": "Copie : corpus sources-mena, dgi-cgi-2025-ar.pdf (768 p., IA du 5 septembre 2025, CGI+2025+AR.pdf). Le texte extrait perd les hamza : relire les termes sur l'image.",
+    "title-short": "CGI 2025 (ar)",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mef-depenses-fiscales-plf2026",
+    "type": "report",
+    "title": "Rapport sur les dépenses fiscales, projet de loi de finances pour l'année 2026",
+    "author": [
+      {
+        "literal": "Ministère de l'Économie et des Finances"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          10
+        ]
+      ]
+    },
+    "URL": "https://web.archive.org/web/20261017215710id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-depenses-fiscales_Fr.pdf",
+    "note": "Copie : corpus sources-mena, mef-depenses-fiscales-plf2026-fr.pdf (176 p.). Pages imprimées = pages PDF − 7. Date d'émission à vérifier (le PLF est déposé en octobre 2025).",
+    "title-short": "Dépenses fiscales PLF 2026",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    }
   }
 ]

@@ -225,3 +225,31 @@ analytique (tableau EV 2, note 2 du tableur), 33,4 % celle du groupe 1 de la COI
 | En termes nominaux / réels ; % par an | بالقيمة الاسمية / بالقيمة الحقيقية ; % سنويًا | non lus | a_verifier |
 | Accroissement total (ENNVM, EV 4) | التغير الإجمالي | note arabe ENNVM 2022/2023 : « ارتفعت ... بمعدل سنوي » (pas de terme neutre ; certains groupes reculent) ; forgé | a_verifier |
 | Décile ; masse des dépenses | العُشر ; كتلة النفقات | non lus | a_verifier |
+
+## Fiscalité développée : IS, TVA, dépenses fiscales (page arabe, relevé du 2026-12-15)
+
+Lu dans المدونة العامة للضرائب 2025 en arabe (corpus sources-mena `dgi-cgi-2025-ar.pdf`, texte pdftotext ;
+pages imprimées) et la note de présentation du PLF 2026 en arabe (`plf2026-note-presentation-ar.pdf`).
+
+| Français | Retenu | Source / remarque | Statut |
+|---|---|---|---|
+| Taux normal ; taux réduit | السعر العادي للضريبة ; السعر المخفض | CGI ar art. 19-I (p. 49), 99 (p. 184) ; « السعر المخفض » lu à l'art. 164-II (p. 320), absent de l'art. 99 (terminologue, 2026-12-15) | verifie |
+| Exercices ouverts ; bénéfice net ; produits non courants | السنوات المحاسبية المفتوحة ; الربح الصافي ; العائدات غير الجارية | CGI ar art. 19, 247-XXXVII-A (p. 474-477) | verifie |
+| Établissements de crédit et organismes assimilés ; CDG ; entreprises d'assurances et de réassurance | مؤسسات الائتمان والهيئات المعتبرة في حكمها ; صندوق الإيداع والتدبير ; مقاولات التأمين وإعادة التأمين | CGI ar art. 247-XXXVII-A-6 | verifie |
+| Zones d'accélération industrielle ; Casablanca Finance City | مناطق التسريع الصناعي ; القطب المالي للدار البيضاء | CGI ar art. 19-I | verifie |
+| Immobilisations corporelles ; acomptes provisionnels | المستعقرات المجسدة ; الدفعات المقدمة على الحساب | CGI ar art. 19-I ; acomptes : livre des procédures (recouvrement), relevé au texte | verifie |
+| Retenue à la source sur les dividendes | الحجز في المنبع على عوائد الأسهم وحصص المشاركة | CGI ar art. 13 ; note PLF 2026 ar (« الأرباح الموزعة ») | verifie |
+| Cotisation minimale | الحد الأدنى للضريبة | CGI ar art. 144 (p. 275-276) ; la note PLF 2026 ar dit « المساهمة الدنيا » | verifie |
+| Régime du résultat net réel / simplifié | نظام النتيجة الصافية الحقيقية / المبسطة | CGI ar art. 144-I-D | verifie |
+| Avec / sans droit à déduction | مع الحق في الخصم / دون الحق في الخصم | CGI ar art. 91, 99 | verifie |
+| Autoliquidation ; fournisseurs non résidents de services à distance | التصفية الذاتية للضريبة على القيمة المضافة ; موردو الخدمات عن بعد غير المقيمين | CGI ar art. 125 quater, 115 bis | verifie |
+| Listes de l'art. 99 et 247-XXXXI (riz usiné, pâtes, panneaux photovoltaïques, chauffe-eau solaires, gaz et huiles de pétrole, sucre raffiné ou aggloméré, transport urbain et routier, agents et courtiers d'assurances) | الأرز المصنع ; العجائن الغذائية ; الألواح الشمسية ; السخانات الشمسية ; غاز النفط ; زيوت النفط أو الصخور ; السكر المصفى أو المكتل ; النقل الحضري ونقل المسافرين والبضائع عبر الطرق ; عون أو وسيط أو سمسار | CGI ar p. 184-185, 479-481 | verifie |
+| Produits pharmaceutiques ; fournitures scolaires ; eau à usage domestique | المنتجات الصيدلية ; الأدوات المدرسية ; الماء المخصص للاستعمال المنزلي | CGI ar art. 91-92 | verifie |
+| OPCVM ; logement social ; habitation principale ; assurance-vie | هيئات التوظيف الجماعي للقيم المنقولة ; السكن الاجتماعي ; السكنى الرئيسية ; التأمين على الحياة | CGI ar | verifie |
+| Taxe sur les contrats d'assurances ; TSAV ; droits d'enregistrement | الرسم على عقود التأمين ; الضريبة الخصوصية السنوية على السيارات ; واجبات التسجيل | CGI ar (préambule, livre III) | verifie |
+| Dépense fiscale ; rapport sur les dépenses fiscales | النفقات الجبائية ; التقرير حول النفقات الجبائية | intitulé arabe du rapport (finances.gov.ma/ar), rapport arabe non lu | annonce |
+| Régime fiscal de référence ; norme de référence | النظام الجبائي المرجعي ; المعيار المرجعي | forgé (rapport arabe non lu) | a_verifier |
+| Perte initiale en recette ; ex post | الخسارة الأولية في المداخيل ; بعديًّا | forgé | a_verifier |
+| Institutions de microfinance ; associations de microcrédit | مؤسسات التمويل الأصغر ; جمعيات القروض الصغرى | forgé (CGI ar 2025 : « جمعيات السلفات الصغيرة ») ; LF 2026 ar non lue | a_verifier |
+| Produits contenant du sucre (TIC) | المنتجات المحتوية على السكر | forgé ; LF 2023 ar non lue | a_verifier |
+| Abréviations de tableau ض.ق.م, ض.ش, ض.د, ر.د.ا | — | forgées pour la note de lecture | a_verifier |

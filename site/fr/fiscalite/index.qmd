@@ -1,14 +1,124 @@
 # Présentation {#sec-fiscalite-presentation}
 
-Les impôts sur le revenu, sur les sociétés et sur la consommation : leurs barèmes, leur lignée législative et leur rendement.
+Ce volume présente les trois grands impôts de l'État marocain : l'[impôt sur les sociétés](#g-impot-societes), la taxe sur la valeur ajoutée ([TVA](#g-tva)) et l'[impôt sur le revenu](#g-ir). Tous trois relèvent du code général des impôts, que chaque loi de finances réécrit article par article. Le volume dit leurs taux et leurs barèmes, la manière dont les lois de finances de 2023 à 2026 les ont transformés, le coût des exonérations et des [taux réduits](#g-taux-reduit) qui s'en écartent, puis leur rendement selon trois publications qui n'ont pas le même champ.
 
-Ce volume est une ébauche. Il donne le barème de l'impôt sur le revenu et ses retouches depuis 2023, le rendement des impôts de l'État selon deux publications du ministère de l'Économie et des Finances qui n'ont pas le même champ, et les impôts sur le revenu payés par les ménages selon les comptes nationaux.
+Entre 2023 et 2026, l'État conduit trois réformes qui se suivent d'année en année. La loi de finances 2023 engage la convergence des taux de l'impôt sur les sociétés vers trois taux cibles, atteints avec les exercices de 2026 (@sec-fiscalite-is). La loi de finances 2024 ramène la TVA de quatre taux à deux, selon un calendrier qui s'achève le 1^er^ janvier 2026 (@sec-fiscalite-tva). La loi de finances 2025 refond le barème de l'impôt sur le revenu, que la loi de finances 2026 retouche à son tour pour les charges de famille (@sec-fiscalite-ir). Le rapport sur les dépenses fiscales annexé au projet de loi de finances 2026 mesure ce que ces réformes ont retiré du coût des régimes dérogatoires (@sec-fiscalite-depenses). Les trois dernières sections donnent le rendement des impôts : les [recettes fiscales](#g-recettes-fiscales) brutes publiées par la Trésorerie générale du Royaume, les recettes nettes de la situation des charges et ressources du Trésor (@sec-fiscalite-deux-champs), enfin les impôts sur le revenu payés par les ménages selon les comptes nationaux (@sec-fiscalite-menages).
 
-<!-- TODO (documentaliste) : barème de l'IR avant 2025 (LF 2010, BO 5800 bis, non lu) ; IS et TVA (lois de finances 2023-2026, déjà lues : voir docs/notes/backlog.md) ; dépenses fiscales (rapport annexé au PLF 2026, capturé dans sources-mena) ; loi de finances 2027 une fois publiée au BO. -->
+::: {.callout-note}
+## Comment les dates sont lues dans ce volume
+
+Chaque impôt a sa propre date d'effet. Un taux de l'impôt sur les sociétés vaut pour les « exercices ouverts » à compter d'une date : un exercice ouvert le 1^er^ juillet 2025 relève des taux de 2025 jusqu'à sa clôture en 2026. Un taux de TVA vaut pour les opérations réalisées à compter d'une date. Un barème de l'impôt sur le revenu vaut pour les revenus « acquis » à compter d'une date. Une loi de finances est désignée par l'année budgétaire qu'elle régit (la loi de finances 2023 est publiée en décembre 2022).
+:::
+
+<!-- TODO (documentaliste) : barème de l'IR de 2010 à 2024 (LF 2010, loi 48-09, BO 5800 bis) et note discordante du CGI arabe 2025 (LF 2009) ; taux de l'IS, de la TVA et de la cotisation minimale entre 2007 et 2022 (LF 2008 à 2022, citées en note du CGI 2026) ; articles de la LF 2026 (IS microfinance, TVA pâtes alimentaires) à relire au BO 7465 bis ; quotités des TIC (dahir 1-77-340 consolidé) ; série longue des dépenses fiscales (rapports annexés aux PLF depuis 2006) ; loi de finances 2027 une fois publiée au BO. -->
+
+## Le dispositif en 2026 {#sec-fiscalite-2026}
+
+En 2026, les trois impôts arrivent au terme des calendriers ouverts en 2023 et 2024. L'impôt sur les sociétés applique pour la dernière fois les taux transitoires de l'article 247-XXXVII-A, qui rejoignent cette année-là les taux cibles de l'article 19-I. La TVA n'a plus que deux taux, 10 % et 20 %, depuis que les derniers taux transitoires de l'article 247-XXXXI ont rejoint 10 % ou 20 % le 1^er^ janvier 2026. L'impôt sur le revenu suit le barème de 2025, avec une réduction pour charges de famille relevée en 2026.
+
+| Impôt | Article du code général des impôts | Taux en 2026 | Dernière réforme d'ensemble |
+|:------|:-----------------------------------|:-------------|:----------------------------|
+| Impôt sur les sociétés | art. 19-I ; régime transitoire art. 247-XXXVII-A | 20 %, 35 % (bénéfice net d'au moins 100 millions de dirhams), 40 % (établissements de crédit, assurances) | LF 2023, art. 6 |
+| Taxe sur la valeur ajoutée | art. 99 (art. 98 abrogé) ; régime transitoire art. 247-XXXXI | 20 % et 10 % | LF 2024, art. 6 |
+| Impôt sur le revenu | art. 73-I (barème), 74-I (charges de famille) | de 0 % à 37 % | LF 2025, art. 8 ; LF 2026, art. 7 |
+
+: Les trois grands impôts de l'État en 2026 : article, taux et dernière réforme {#tbl-fiscalite-2026}
+
+Sources : impôt sur les sociétés [@bo-7154bis-2022, p. 2153, pp. 2164-2165] ; TVA [@bo-7259bis-2023, pp. 2931-2932, p. 2939] ; impôt sur le revenu [@bo-7362-2024, p. 2982; @bo-7465bis-2025, p. 3831] ; état consolidé [@dgi-cgi-2026, pp. 50-51, 119, 179].
+
+Les [taxes intérieures de consommation](#g-tic) n'ont pas leur texte dans le code général des impôts : elles reposent sur le dahir portant loi n° 1-77-340 du 9 octobre 1977, dont la loi de finances 2023 (article 5) modifie les articles 1, 9 et 10 à compter du 1^er^ janvier 2023, notamment pour créer une taxe sur les produits contenant du sucre [@bo-7154bis-2022, pp. 2148-2149].
+
+## L'impôt sur les sociétés {#sec-fiscalite-is}
+
+L'impôt sur les sociétés frappe le bénéfice net des sociétés. Son taux est fixé à l'article 19 du code général des impôts. La loi de finances n° 50-22 pour 2023, promulguée par le dahir n° 1-22-75 du 13 décembre 2022 et publiée au Bulletin officiel n° 7154 bis du 23 décembre 2022, réécrit cet article et ouvre un régime transitoire de quatre exercices, de 2023 à 2026 [@bo-7154bis-2022, p. 2153, pp. 2164-2165].
+
+### Les taux cibles de la loi de finances 2023 {#sec-fiscalite-is-taux}
+
+Avant la réforme, l'impôt se calcule par un barème selon le bénéfice net : 10 % pour un bénéfice net n'excédant pas 300 000 dirhams, 20 % au-delà et jusqu'à 1 million, 31 % au-delà ; les établissements de crédit, Bank Al-Maghrib, la Caisse de dépôt et de gestion et les entreprises d'assurances et de réassurance sont imposés à 37 % ; les sociétés industrielles dont le bénéfice net reste sous 100 millions de dirhams ont un taux de 26 %, les sociétés des zones d'accélération industrielle et celles qui ont le statut « Casablanca Finance City » un taux spécifique de 15 %. Ces taux sont ceux que le régime transitoire de la loi de finances 2023 désigne comme « en vigueur au 31 décembre 2022 » [@bo-7154bis-2022, pp. 2164-2165].
+
+La loi de finances 2023 remplace ce barème par trois taux, fixés à l'article 19-I « sous réserve des dispositions du paragraphe XXXVII-A de l'article 247 » [@bo-7154bis-2022, p. 2153; @dgi-cgi-2026, pp. 50-51] :
+
+- **20 %**, taux de droit commun ;
+- **35 %** pour les sociétés dont le bénéfice net est égal ou supérieur à 100 millions de dirhams ;
+- **40 %** pour les établissements de crédit et organismes assimilés, Bank Al-Maghrib, la Caisse de dépôt et de gestion et les entreprises d'assurances et de réassurance.
+
+Trois catégories échappent au taux de 35 % quel que soit leur bénéfice : les sociétés de services ayant le statut « Casablanca Finance City », les sociétés installées dans les zones d'accélération industrielle, et les sociétés constituées à compter du 1^er^ janvier 2023 qui s'engagent, par convention avec l'État, à investir au moins 1,5 milliard de dirhams en cinq ans en immobilisations corporelles conservées dix ans, hors établissements et entreprises publics. Une société dont le bénéfice net redescend sous 100 millions de dirhams ne retrouve le taux de 20 % qu'après trois exercices consécutifs sous ce seuil [@bo-7154bis-2022, p. 2153]. La loi de finances n° 55-23 pour 2024 précise que cette règle ne joue pas lorsque le seuil n'est atteint que par des produits non courants [@bo-7259bis-2023, p. 2928]. La loi de finances 2026 soustrait au taux de 40 %, pendant cinq exercices, les institutions de microfinance constituées en sociétés anonymes qui ont reçu l'actif et le passif d'associations de microfinance [@dgi-cgi-2026, p. 51].
+
+La Cour des comptes présente la révision générale des taux de l'impôt sur les sociétés comme la principale mesure fiscale de la loi de finances 2023, conduite selon une approche progressive jusqu'à la fin de 2026 [@cdc-rapport-2025-2026, p. 9190]. Le ministère de l'Économie et des Finances écrit, dans la note de présentation du projet de loi de finances 2026, que la réforme « a permis d'appliquer un taux unique de 20 % à la grande partie des sociétés de petite et moyenne taille et d'améliorer la contribution fiscale des grandes entreprises et du secteur bancaire d'assurance, en portant leurs taux d'imposition respectivement à 35 % et 40 % » [@mef-note-plf2026, p. 127 du PDF].
+
+### Le calendrier de convergence, 2023-2026 {#sec-fiscalite-is-calendrier}
+
+Les taux en vigueur au 31 décembre 2022 « seront progressivement majorés ou minorés, selon le cas, pour chaque exercice, au titre des exercices ouverts durant la période allant du 1^er^ janvier 2023 au 31 décembre 2026 » (article 247-XXXVII-A). Chaque taux avance par pas égaux vers son taux cible. Le même calendrier abaisse la [retenue à la source](#g-retenue-source) sur les dividendes de 15 % à 10 %.
+
+| Catégorie | Au 31 décembre 2022<br>(%) | 2023<br>(%) | 2024<br>(%) | 2025<br>(%) | 2026<br>(%) |
+|:----------|-----:|-----:|-----:|-----:|-----:|
+| Bénéfice net n'excédant pas 300 000 DH | 10 | 12,50 | 15 | 17,50 | 20 |
+| Zones d'accélération industrielle, Casablanca Finance City | 15 | 16,25 | 17,50 | 18,75 | 20 |
+| Sociétés de l'article 6 imposées à 20 %, bénéfice net d'au moins 100 M DH | 20 | 23,75 | 27,50 | 31,25 | 35 |
+| Sociétés industrielles, bénéfice net inférieur à 100 M DH | 26 | 24,50 | 23 | 21,50 | 20 |
+| Taux de 31 %, bénéfice net de plus de 1 M DH et de moins de 100 M DH | 31 | 28,25 | 25,50 | 22,75 | 20 |
+| Taux de 31 %, bénéfice net d'au moins 100 M DH | 31 | 32 | 33 | 34 | 35 |
+| Établissements de crédit, Bank Al-Maghrib, CDG, assurances | 37 | 37,75 | 38,50 | 39,25 | 40 |
+| Retenue à la source sur les dividendes | 15 | 13,75 | 12,50 | 11,25 | 10 |
+
+: Taux transitoires de l'impôt sur les sociétés et de la retenue sur dividendes, article 247-XXXVII-A du code général des impôts, exercices ouverts de 2023 à 2026 (%) {#tbl-fiscalite-is-calendrier}
+
+Source : [@bo-7154bis-2022, pp. 2164-2165], recoupé avec [@dgi-cgi-2026, pp. 475-477]. Note de lecture : une colonne par année d'ouverture de l'exercice ; « DH » : dirhams ; « M DH » : millions de dirhams ; « CDG » : Caisse de dépôt et de gestion. La retenue sur les dividendes relève des articles 19 et 73-II-C-3°.
+
+Trois règles encadrent ce calendrier. Le taux de 20 % reste applicable, pendant toute la période, aux sociétés dont le bénéfice net est compris entre 300 001 et 1 000 000 de dirhams. Les sociétés qui s'engagent à investir au moins 1,5 milliard de dirhams restent à 20 % de 2023 à 2026. Une société dont le bénéfice net a atteint 100 millions de dirhams ne bénéficie d'aucun taux inférieur, même si son bénéfice redescend sous ce seuil au cours de la période [@bo-7154bis-2022, p. 2165]. Les acomptes provisionnels se calculent aux taux de l'exercice (article 247-XXXVII-B) [@bo-7154bis-2022, p. 2165].
+
+Le régime transitoire couvre les exercices ouverts jusqu'au 31 décembre 2026 ; la loi de finances 2023 renvoie elle-même au taux de l'article 19-I « à compter du 1^er^ janvier 2027 » [@bo-7154bis-2022, p. 2170]. Le taux de 10 % de retenue sur les dividendes fait partie de la norme de référence retenue par le rapport sur les dépenses fiscales de 2026, avec les taux de 20 %, 35 % et 40 % [@mef-depenses-fiscales-plf2026, p. 3].
+
+### La cotisation minimale {#sec-fiscalite-is-cotisation}
+
+La [cotisation minimale](#g-cotisation-minimale) (article 144 du code général des impôts) est un minimum d'impôt calculé en proportion du chiffre d'affaires, dû par les sociétés comme par les contribuables à l'impôt sur le revenu imposés sur leur résultat net. La loi de finances 2023 en fixe le taux à 0,25 % ; 0,15 % pour les ventes des entreprises commerciales qui portent sur certains produits ; 4 % pour les professions définies aux articles 89-I-12° et 91-VI-1° [@bo-7154bis-2022, p. 2158]. Ces taux valent pour les exercices ouverts à compter du 1^er^ janvier 2023 [@bo-7154bis-2022, p. 2170]. Selon la Cour des comptes, le taux de droit commun était auparavant de 0,50 % du chiffre d'affaires [@cdc-rapport-2025-2026, p. 9190].
+
+En 2026, le taux de 0,15 % s'applique aux ventes de produits pétroliers, de gaz, de beurre, d'huile, de sucre, de farine, d'eau, d'électricité et de médicaments. La cotisation ne peut être inférieure à 3 000 dirhams pour les sociétés et à 1 500 dirhams pour les contribuables à l'impôt sur le revenu imposés selon le régime du résultat net réel ou simplifié [@dgi-cgi-2026, pp. 268-270].
+
+La note de présentation du projet de loi de finances 2026 range la cotisation minimale parmi les taux réduits « sur une période de quatre ans (2023-2026) » [@mef-note-plf2026, p. 128 du PDF]. La loi de finances 2023 fixe pourtant le taux de 0,25 % dès les exercices ouverts en 2023, et le régime transitoire de l'article 247-XXXVII ne contient aucun calendrier pour la cotisation minimale [@bo-7154bis-2022, pp. 2164-2165, 2170].
+
+## La taxe sur la valeur ajoutée {#sec-fiscalite-tva}
+
+La [TVA](#g-tva) frappe la vente de biens et de services et l'importation ; le vendeur la facture et en déduit la taxe payée sur ses achats. La Cour des comptes résume la réforme engagée par la loi de finances 2024 : les taux ont été ramenés à deux, 10 % et 20 %, au lieu des quatre en vigueur, 7 %, 10 %, 14 % et 20 %, selon une mise en œuvre progressive sur trois ans à compter de 2024 [@cdc-rapport-2025-2026, p. 9190].
+
+### De quatre taux à deux {#sec-fiscalite-tva-taux}
+
+La loi de finances n° 55-23 pour 2024, promulguée par le dahir n° 1-23-91 du 14 décembre 2023 et publiée au Bulletin officiel n° 7259 bis du 25 décembre 2023, réécrit les articles de la TVA dans son article 6, avec effet au 1^er^ janvier 2024 [@bo-7259bis-2023, p. 2928]. Elle abroge l'article 98, qui fixait le taux normal [@bo-7259bis-2023, p. 2939; @dgi-cgi-2026, p. 179], et réécrit l'article 99 sous le titre « Taux normal de la taxe » : « Le taux de la taxe sur la valeur ajoutée est fixé à : A) 20 % ; B) 10 % », ce dernier taux s'appliquant avec [droit à déduction](#g-droit-deduction) à une liste d'opérations et sans droit à déduction aux prestations des agents démarcheurs ou courtiers d'assurances [@bo-7259bis-2023, pp. 2931-2932]. Une opération « avec droit à déduction » permet au vendeur de déduire la taxe qui a grevé ses achats ; « sans droit à déduction », elle ne le permet pas.
+
+En 2026, après la loi de finances 2024 et la loi de finances 2026, le taux de 10 % couvre notamment l'hébergement et la restauration, les billets de musée, de cinéma et de théâtre, les huiles fluides alimentaires autres que l'huile de palme, le sel de cuisine, le riz usiné, les pâtes alimentaires, les panneaux photovoltaïques et chauffe-eau solaires, les aliments du bétail, le gaz de pétrole et les huiles de pétrole, les opérations de banque et de crédit, certains matériels agricoles, l'eau et l'assainissement non exonérés, la voiture économique, le sucre raffiné et le transport urbain et routier [@dgi-cgi-2026, pp. 179-185]. La loi de finances 2024 exonère par ailleurs les produits pharmaceutiques et l'eau à usage domestique distribuée par les organismes publics, avec l'assainissement et la location du compteur, avec droit à déduction, et les fournitures scolaires sans droit à déduction [@bo-7259bis-2023, pp. 2930-2931].
+
+Le ministère de l'Économie et des Finances écrit que la réforme « repose sur une approche progressive s'étalant sur trois ans (2024-2026), et vise à garantir la neutralité de cette taxe pour les entreprises, notamment à travers la convergence vers deux taux (10 % et 20 %) », et que « la généralisation de l'exonération de la TVA pour les produits de base de large consommation a été retenue comme un objectif central » [@mef-note-plf2026, p. 127 du PDF]. Le rapport sur les dépenses fiscales de 2026 retient désormais pour la TVA une norme de référence à trois taux, 0 %, 10 % et 20 %, avec des seuils de 500 000 dirhams pour les fabricants et prestataires et de 2 millions de dirhams pour les commerçants [@mef-depenses-fiscales-plf2026, p. 5].
+
+La même loi de finances 2024 institue l'autoliquidation de la taxe (article 125 *quinquies*) pour les opérations réalisées à compter du 1^er^ juillet 2024, et soumet à la taxe, à compter du 1^er^ janvier 2024, les fournisseurs non résidents de services à distance (article 115 *bis*) [@bo-7259bis-2023, p. 2939].
+
+### Le calendrier 2024-2026 {#sec-fiscalite-tva-calendrier}
+
+Le passage à deux taux se fait « à titre transitoire et par dérogation aux dispositions des articles 99 et 121 », ce dernier article régissant la taxe à l'importation (article 247-XXXXI). Huit catégories d'opérations reçoivent un taux annuel qui rejoint 10 % ou 20 % au plus tard le 1^er^ janvier 2026.
+
+| Opération (art. 247-XXXXI) | À compter du<br>1^er^ janvier 2024 (%) | À compter du<br>1^er^ janvier 2025 (%) | À compter du<br>1^er^ janvier 2026 (%) |
+|:----------|-----:|-----:|-----:|
+| A. Eau livrée aux réseaux de distribution publique, assainissement, location du compteur d'eau | 10 | 10 | 10 |
+| B. Énergie électrique | 16 | 18 | 20 |
+| C. Location du compteur d'électricité | 11 | 15 | 20 |
+| D. Ventes d'électricité de source renouvelable par les producteurs | 12 | 10 | 10 |
+| E. Sucre raffiné ou aggloméré | 8 | 9 | 10 |
+| F. Transport de voyageurs et de marchandises, hors transport urbain et routier | 16 | 18 | 20 |
+| G. Transport urbain, transport routier de voyageurs et de marchandises | 13 | 12 | 10 |
+| H. Services des agents démarcheurs et courtiers d'assurances | 12 | 10 | 10 |
+
+: Taux transitoires de la TVA, article 247-XXXXI du code général des impôts, 2024-2026 (%) {#tbl-fiscalite-tva-calendrier}
+
+Source : [@bo-7259bis-2023, pp. 2938-2939], recoupé avec [@dgi-cgi-2026, pp. 480-481]. Note de lecture : les lignes D et H atteignent leur taux final de 10 % le 1^er^ janvier 2025 ; la ligne A est à 10 % dès le 1^er^ janvier 2024. L'eau à usage domestique distribuée par les organismes publics est exonérée (article 92-I-55°).
+
+L'électricité, le compteur d'électricité et le transport hors transport urbain et routier montent ainsi vers 20 %, quand le sucre, le transport urbain et routier, l'électricité renouvelable et le courtage d'assurances descendent vers 10 %. La loi de finances 2024 précise que le relèvement du taux de l'électricité n'a « pas d'incidence sur les tarifs de vente de l'énergie électrique fixés par voie réglementaire » [@bo-7259bis-2023, p. 2940]. En 2026, l'article 99 ne contient plus que les taux de 20 % et de 10 % ; l'article 247-XXXXI reste dans le code comme disposition de transition [@dgi-cgi-2026, pp. 179-185, 480-481].
 
 ## Le barème de l'impôt sur le revenu {#sec-fiscalite-ir}
 
-L'[impôt sur le revenu](#g-ir) se calcule par un barème progressif, fixé à l'article 73-I du code général des impôts. Les lois de finances réécrivent cet article et les déductions qui l'entourent. Depuis 2023, trois d'entre elles ont allégé l'impôt des salariés et des retraités : la loi de finances 2023 a relevé la déduction des frais professionnels, celle de 2025 a refondu le barème et la réduction pour charges de famille, celle de 2026 a encore relevé cette réduction.
+L'[impôt sur le revenu](#g-ir) se calcule par un [barème progressif](#g-bareme-progressif), fixé à l'article 73-I du code général des impôts. Les lois de finances réécrivent cet article et les déductions qui l'entourent. Depuis 2023, trois d'entre elles ont allégé l'impôt des salariés et des retraités : la loi de finances 2023 a relevé la déduction des [frais professionnels](#g-frais-professionnels), celle de 2025 a refondu le barème et la [réduction pour charges de famille](#g-charges-famille), celle de 2026 a encore relevé cette réduction.
+
+L'article 73-I appartient au code général des impôts institué par la loi de finances n° 43-06 pour 2007, qui réunit depuis lors l'impôt sur le revenu, l'impôt sur les sociétés et la TVA dans un même code. <!-- TODO (bibliographe) : clé et page pour le CGI d'origine (LF 43-06, BO 5487 bis), à poser quand ses chiffres auront été relus sur l'image. --> Avant 2025, le barème en vigueur résulte, selon les notes de l'édition 2026 du code, de l'article 7 de la loi de finances n° 48-09 pour 2010 [@dgi-cgi-2026, p. 119] ; l'édition arabe 2025 du même code rattache cette modification à la loi de finances pour 2009 [@dgi-cgi-2025-ar, p. 120]. <!-- TODO (documentaliste) : trancher 2009 / 2010 sur le BO. --> Les tranches intermédiaires de ce barème, appliqué jusqu'aux revenus de 2024, ne sont pas reproduites ici ; ses bornes sont établies : une première tranche exonérée jusqu'à 30 000 dirhams et un [taux marginal](#g-taux-marginal) de 38 % [@cdc-rapport-2025-2026, p. 9190; @mef-note-plf2026, p. 99 du PDF].
+
+Le ministère de l'Économie et des Finances rattache la refonte de 2025 au dialogue social et la range parmi les engagements du « dialogue social central : accord du 29 avril 2024 », qui prévoit « le relèvement de la première tranche du revenu annuel exonérée, le réaménagement des autres tranches en vue de les élargir et de réduire les taux d'imposition qui leur sont appliqués, la réduction du taux marginal d'imposition de 38 % à 37 % et la révision de la déduction annuelle pour charges de famille, en relevant son montant à 500 dirhams au lieu de 360 dirhams » [@mef-note-plf2026, p. 99 du PDF].
 
 ### Le barème de 2025 {#sec-fiscalite-ir-bareme}
 
@@ -25,7 +135,7 @@ La loi de finances n° 60-24 pour 2025 (article 8) fixe le barème suivant [@bo-
 
 : Barème de l'impôt sur le revenu, article 73-I du code général des impôts, depuis 2025 {#tbl-fiscalite-ir-bareme}
 
-La réforme a porté la tranche exonérée de 30 000 à 40 000 dirhams, élargi les autres tranches et abaissé le taux marginal de 38 % à 37 % [@cdc-rapport-2025-2026, p. 9190]. Le barème antérieur, en vigueur depuis la loi de finances 2010, n'a pas encore été relu au Bulletin officiel ; ses tranches intermédiaires ne sont donc pas reproduites ici.
+La réforme a porté la tranche exonérée de 30 000 à 40 000 dirhams, élargi les autres tranches et abaissé le taux marginal de 38 % à 37 % [@cdc-rapport-2025-2026, p. 9190].
 
 ### La réduction pour charges de famille {#sec-fiscalite-ir-famille}
 
@@ -54,6 +164,67 @@ La loi de finances 2025 exonère les pensions de retraite et rentes viagères ve
 
 Le projet de loi de finances 2027 poursuit la réforme : à l'horizon 2031, une tranche exonérée portée à 60 000 dirhams, trois tranches taxées à 10 %, 20 % et 30 % ; la déduction des frais professionnels passerait à 45 % pour tous les salariés, plafonnée à 35 000 dirhams [@cdc-rapport-2025-2026, p. 9190-9191]. Ce n'est qu'un projet : ce volume en donnera le texte voté une fois la loi publiée au Bulletin officiel.
 :::
+
+## Les dépenses fiscales {#sec-fiscalite-depenses}
+
+Une [dépense fiscale](#g-depense-fiscale) est, selon le ministère de l'Économie et des Finances, « toute disposition fiscale s'écartant du régime fiscal de référence » : une exonération, un taux réduit, un abattement ou une facilité de trésorerie qui allège l'impôt par rapport à la norme [@mef-depenses-fiscales-plf2026, p. 2]. Depuis 2006, un rapport sur ces dépenses est annexé chaque année au projet de loi de finances ; le ministère indique que le Maroc se classe au 28^e^ rang sur 105 pays à l'indice mondial de transparence des dépenses fiscales (GTETI) [@mef-depenses-fiscales-plf2026, p. 1]. Le rapport annexé au projet de loi de finances 2026 couvre les impôts de la Direction générale des impôts (impôt sur les sociétés, impôt sur le revenu, TVA, droits d'enregistrement, taxe spéciale annuelle sur les véhicules, taxe sur les contrats d'assurances) et ceux de l'Administration des douanes et impôts indirects (droits d'importation, TVA à l'importation, taxes intérieures de consommation) [@mef-depenses-fiscales-plf2026, p. 3].
+
+### La méthode {#sec-fiscalite-depenses-methode}
+
+Le coût de chaque mesure est estimé selon la méthode de la « perte initiale en recette », « ex-post », « en présumant que cette adoption n'a aucun effet sur les comportements des contribuables » [@mef-depenses-fiscales-plf2026, p. 6]. Le montant mesure donc l'impôt que l'État aurait perçu si la mesure n'existait pas et si les contribuables s'étaient comportés de la même façon ; le ministère précise que, pour certaines mesures, « l'estimation reste donc approximative » [@mef-depenses-fiscales-plf2026, p. 7]. Ces montants sont des estimations budgétaires ; ils ne s'ajoutent ni ne se retranchent aux recettes de @sec-fiscalite-bmsfp et de @sec-fiscalite-scrt.
+
+La norme de référence suit les réformes. Pour l'impôt sur les sociétés, elle comprend les taux de 20 %, 35 % et 40 % et la retenue de 10 % sur les dividendes [@mef-depenses-fiscales-plf2026, p. 3] ; pour la TVA, les taux de 0 %, 10 % et 20 % [@mef-depenses-fiscales-plf2026, p. 5] ; pour l'impôt sur le revenu, le barème de l'article 73-I, la déduction des frais professionnels plafonnée à 35 000 dirhams, l'abattement de 40 % sur le revenu foncier brut et l'abattement forfaitaire sur les pensions (70 % jusqu'à 168 000 dirhams, 40 % au-delà) [@mef-depenses-fiscales-plf2026, p. 4]. Ce qui relève de la norme n'est pas compté comme dépense fiscale.
+
+### Le coût par impôt, 2024 et 2025 {#sec-fiscalite-depenses-impots}
+
+En 2025, le rapport recense 274 mesures, contre 268 en 2024, et en évalue 236, soit 86 %. Leur coût passe de 31 493 à 32 015 millions de dirhams, en hausse de 522 millions : la TVA y contribue pour 1 322 millions, quand le coût des taxes intérieures de consommation baisse de 850 millions [@mef-depenses-fiscales-plf2026, p. 10]. **La TVA porte à elle seule la moitié du coût** (51,0 % en 2025), loin devant l'impôt sur le revenu (15,3 %) et la taxe sur les contrats d'assurances (13,7 %).
+
+| Impôt | Mesures recensées<br>2024 | Coût 2024<br>(MDH) | Mesures recensées<br>2025 | Mesures évaluées<br>2025 | Coût 2025<br>(MDH) | Part du coût 2025<br>(%) | Variation<br>2024-2025 (%) |
+|:------|----:|-------:|----:|----:|-------:|-----:|------:|
+| Taxe sur la valeur ajoutée | 65 | 15 017 | 67 | 61 | 16 339 | 51,0 | +8,8 |
+| Impôt sur le revenu | 77 | 4 888 | 78 | 57 | 4 896 | 15,3 | +0,2 |
+| Taxe sur les contrats d'assurances | 14 | 4 163 | 14 | 14 | 4 371 | 13,7 | +5,0 |
+| Impôt sur les sociétés | 52 | 2 843 | 55 | 46 | 2 737 | 8,6 | −3,7 |
+| Droits d'importation | 3 | 1 663 | 3 | 3 | 1 613 | 5,0 | −3,1 |
+| Taxes intérieures de consommation | 7 | 1 812 | 6 | 6 | 962 | 3,0 | −46,9 |
+| Droits d'enregistrement | 41 | 848 | 42 | 40 | 824 | 2,6 | −2,8 |
+| Taxe spéciale annuelle sur les véhicules | 9 | 259 | 9 | 9 | 274 | 0,9 | +5,8 |
+| **Total** | **268** | **31 493** | **274** | **236** | **32 015** | | **+1,7** |
+
+: Dépenses fiscales par impôt, 2024 et 2025 : nombre de mesures et coût estimé (millions de dirhams courants) {#tbl-fiscalite-depenses-impots}
+
+Source : rapport sur les dépenses fiscales, tableaux 1 et 2 [@mef-depenses-fiscales-plf2026, pp. 9-10]. Note de lecture : coût estimé selon la méthode de la perte initiale en recette ; « MDH » : millions de dirhams. Les lignes sont rangées par coût 2025 décroissant. La somme des lignes de 2025 donne 32 016 millions, contre 32 015 publiés (arrondis).
+
+<!-- TODO (documentaliste) : série longue des dépenses fiscales par impôt (rapports annexés aux PLF depuis 2006), en dirhams courants et constants, pour situer les années 2024-2025. -->
+
+L'essentiel du coût tient à des mesures anciennes : en 2025, 237 mesures sur 274, antérieures à la loi de finances 2020, représentent 29 083 millions de dirhams, soit 91 % du coût [@mef-depenses-fiscales-plf2026, p. 9]. Les exonérations totales en forment près des trois quarts (200 mesures, 23 395 millions, 73,1 %), devant les réductions de taux ou d'impôt (19 mesures, 5 836 millions, 18,2 %) [@mef-depenses-fiscales-plf2026, p. 11]. Les ménages en sont les premiers bénéficiaires (14 873 millions, 46,5 %), devant les entreprises (14 356 millions, 44,8 %) [@mef-depenses-fiscales-plf2026, p. 13].
+
+### Les principales mesures {#sec-fiscalite-depenses-mesures}
+
+Le rapport classe les mesures de chaque impôt par coût décroissant. Les plus coûteuses touchent la TVA : le taux réduit de 10 % sur les huiles de pétrole, l'exonération des cessions de logements sociaux et celle des prestations d'assurance relevant de la taxe sur les contrats d'assurances.
+
+| Impôt | Mesure | Article du code | Coût 2024<br>(MDH) | Coût 2025<br>(MDH) |
+|:------|:-------|:----------------|------:|------:|
+| TVA | Taux réduit de 10 % avec droit à déduction sur les huiles de pétrole ou de schistes | art. 99 (B-1°), 121 (1°) | 5 873 | 5 257 |
+| TVA | Exonération des cessions de logements sociaux (50 à 80 m², prix d'au plus 250 000 DH hors taxe) | art. 92 (I-28°) | 2 511 | 2 416 |
+| TVA | Exonération des prestations des entreprises d'assurances relevant de la taxe sur les contrats d'assurances | art. 91 (I-D-3°) | 1 886 | 1 964 |
+| TVA | Exonération des biens d'équipement acquis par la Fondation Mohammed VI des sciences et de la santé | art. 92 (I-17-c°), 123 (31°-c) | 388 | 1 905 |
+| IS | Organismes de placement collectif en valeurs mobilières (OPCVM) | art. 6 (I-A-16°) | 1 255 | 1 272 |
+| IS | Promoteurs de 500 logements sociaux | art. 247 (XVI-A) | 368 | 422 |
+| IR | Profit de cession de l'habitation principale | art. 63 (II-B) | 547 | 627 |
+| IR | Contrats d'assurance-vie d'au moins huit ans | art. 57 (10°) | 520 | 552 |
+| IR | Pensions de retraite et rentes viagères des régimes de base | art. 57 (27°) | — | 458 |
+| TIC | Carburants des bateaux de pêche marocains | décret 2-85-890 | 1 120 | 961 |
+
+: Principales dépenses fiscales par impôt, coût estimé 2024 et 2025 (millions de dirhams courants) {#tbl-fiscalite-depenses-mesures}
+
+Source : rapport sur les dépenses fiscales, tableaux 9 (TVA), 10 (IS), 11 (IR) et 13 (TIC) [@mef-depenses-fiscales-plf2026, pp. 18, 25, 31, 46]. Note de lecture : « — » : mesure inexistante en 2024 ; « MDH » : millions de dirhams ; IS : impôt sur les sociétés ; IR : impôt sur le revenu ; TIC : taxes intérieures de consommation.
+
+L'exonération des pensions des régimes de base, instituée par la loi de finances 2025 (@sec-fiscalite-ir-pensions), coûte 458 millions de dirhams en 2025, année où l'impôt sur ces pensions n'est encore que réduit de moitié [@mef-depenses-fiscales-plf2026, p. 31]. L'exonération des combustibles de l'Office national de l'électricité et de l'eau potable, qui coûtait 691 millions de dirhams en 2024, est supprimée en 2025 ; avec la baisse du coût des carburants des bateaux de pêche, de 1 120 à 961 millions, le coût des taxes intérieures de consommation passe de 1 812 à 962 millions de dirhams [@mef-depenses-fiscales-plf2026, p. 46].
+
+### Ce que les réformes ont retiré {#sec-fiscalite-depenses-reformes}
+
+Les réformes de 2023 et 2024 réduisent le nombre des régimes dérogatoires. Selon le ministère, la réforme de l'impôt sur les sociétés introduite par la loi de finances 2023 « a conduit à la suppression de 14 mesures fiscales, réduisant de 59,8 % les dépenses liées à l'IS », et la réforme de la TVA de la loi de finances 2024 a « supprimé 24 mesures supplémentaires », pour « une baisse de 28,3 % des dépenses fiscales correspondantes » [@mef-depenses-fiscales-plf2026, p. 1]. À l'inverse, des mesures nouvelles s'ajoutent : les trois mesures de la loi de finances 2024 coûtent 1 912 millions de dirhams en 2025, et les huit mesures de la loi de finances 2025, 458 millions [@mef-depenses-fiscales-plf2026, p. 9].
 
 ## Deux publications, deux champs {#sec-fiscalite-deux-champs}
 
