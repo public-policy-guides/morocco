@@ -1380,6 +1380,24 @@
     "title-short": "LF 2026 (BO 7465 bis)"
   },
   {
+    "id": "bo-5695bis-2008",
+    "type": "legislation",
+    "title": "Bulletin officiel n° 5695 bis du 31 décembre 2008 : loi de finances n° 40-08 pour l'année budgétaire 2009 (dahir n° 1-08-147 du 30 décembre 2008)",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          12,
+          31
+        ]
+      ]
+    },
+    "number": "5695 bis",
+    "language": "ar",
+    "note": "Édition arabe seule (édition française absente de sgg.gov.ma) ; scan, corpus sources-mena bo-5695-bis-ar-2008.pdf. Sommaire p. 1 (LF p. 4557) ; art. 59-I (frais professionnels) et 73-I (barème) p. 4562 (PDF p. 8) ; art. 74-I (charges de famille) p. 4563 (PDF p. 9) ; entrée en vigueur au 1er janvier 2009 p. 4577 (PDF p. 23). Lu sur l'image le 2026-12-15."
+  },
+  {
     "id": "bo-5800bis-2009",
     "type": "legislation",
     "title": "Bulletin officiel n° 5800 bis du 31 décembre 2009 : loi de finances n° 48-09 pour l'année budgétaire 2010",

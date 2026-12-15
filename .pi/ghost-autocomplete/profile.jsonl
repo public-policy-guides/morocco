@@ -988,3 +988,5 @@
 {"ts":1797337389665,"kind":"slash","value":"/new","weight":1}
 {"ts":1797337393396,"kind":"slash","value":"/toggle-allow-git","weight":1}
 {"ts":1797337437655,"kind":"slash","value":"/commit","weight":1}
+{"ts":1797337459483,"kind":"slash","value":"/toggle-allow-git","weight":1}
+{"ts":1797346444876,"kind":"slash","value":"/commit","weight":1}
