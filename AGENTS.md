@@ -1,7 +1,7 @@
 # Consignes pour les agents — repères socio-fiscaux : Maroc
 
 Dépôt de rédaction du recueil « repères » (Maroc) sur le socle `socle-socio-fiscal`.
-Dépôts voisins : `../../sources-mena`, `../../socle-socio-fiscal`, `../tunisia`.
+Dépôts voisins : `${POLICY_GUIDES_SOURCES}/mena`, `../../socle-socio-fiscal`, `../tunisia`.
 
 ## Invariants
 

@@ -1,7 +1,7 @@
 # Catalogue des séries du Maroc. Validé par socle.serie.charger_catalogue() ; lu par les pages
 # (figtools_riche.charger_catalogue) pour la provenance des tableaux et figures riches.
 # Une série par instantané de data/series/ (écrits par scripts/series_ma.py). Les sources sont
-# celles de site/fr/references.json ; statuts tenus dans ../../sources-mena/sources/registre.yml.
+# celles de site/fr/references.json ; statuts tenus dans ${POLICY_GUIDES_SOURCES}/mena/sources/registre.yml.
 
 - id: ma.hcp_b111_ressources_emplois
   titre: Ressources et emplois de biens et services, prix courants (base 2014)
