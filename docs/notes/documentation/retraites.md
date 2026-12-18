@@ -1,4 +1,4 @@
-<!-- Note documentaire (agent documentaliste, 2026-12-14, session sources-mena 91e). Corpus : ~/projets/sources-mena/corpus/maroc/. Sondage de la session : CMR 2016 (cotisations 23 838, prestations 30 036, 961 985 cotisants, 751 171 bénéficiaires), ACAPS PS 2023 tab. 25 (2031/2051/2037 ; 158/51/482), CIMR 2024 (447 480 cotisants) recontrôlés. Paramètres des lois 71-14, 72-14, 95-15, 96-15 relus sur l’image le 2026-12-14 (92e) : conformes, sauf « 11 % de septembre 2016 » (la loi dit « à compter du 1er jour du mois suivant la publication »). -->
+<!-- Note documentaire (agent documentaliste, 2026-12-14, session sources-mena 91e). Corpus : ${POLICY_GUIDES_SOURCES}/mena/corpus/maroc/. Sondage de la session : CMR 2016 (cotisations 23 838, prestations 30 036, 961 985 cotisants, 751 171 bénéficiaires), ACAPS PS 2023 tab. 25 (2031/2051/2037 ; 158/51/482), CIMR 2024 (447 480 cotisants) recontrôlés. Paramètres des lois 71-14, 72-14, 95-15, 96-15 relus sur l’image le 2026-12-14 (92e) : conformes, sauf « 11 % de septembre 2016 » (la loi dit « à compter du 1er jour du mois suivant la publication »). -->
 
 # Note documentaire : « Les retraites » (Maroc)
 

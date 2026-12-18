@@ -1574,7 +1574,7 @@
       ]
     },
     "URL": "https://web.archive.org/web/20170101034829id_/http://befec.ma/documentation/code_generale_des_impots/cgi-2008.pdf",
-    "note": "édition du 10 mars 2008, hébergée par befec.ma. Copie Internet Archive ; dépôt local ~/projets/depot-sources-maroc/cgi-2008-befec-ia.pdf (SHA-256 18ec9e8cb7066e8e…).",
+    "note": "édition du 10 mars 2008, hébergée par befec.ma. Copie Internet Archive ; dépôt local ${POLICY_GUIDES_SOURCES}/morocco/cgi-2008-befec-ia.pdf (SHA-256 18ec9e8cb7066e8e…).",
     "title-short": "CGI 2008",
     "accessed": {
       "date-parts": [
@@ -1603,7 +1603,7 @@
       ]
     },
     "URL": "https://web.archive.org/web/20170101113017id_/http://befec.ma/documentation/code_generale_des_impots/cgi-2010.pdf",
-    "note": "édition du 1er février 2010, hébergée par befec.ma. Copie Internet Archive ; dépôt local ~/projets/depot-sources-maroc/cgi-2010-befec-ia.pdf (SHA-256 94f11d09cf231733…).",
+    "note": "édition du 1er février 2010, hébergée par befec.ma. Copie Internet Archive ; dépôt local ${POLICY_GUIDES_SOURCES}/morocco/cgi-2010-befec-ia.pdf (SHA-256 94f11d09cf231733…).",
     "title-short": "CGI 2010",
     "accessed": {
       "date-parts": [
@@ -1632,7 +1632,7 @@
       ]
     },
     "URL": "https://web.archive.org/web/20170101140519id_/http://befec.ma/documentation/code_generale_des_impots/cgi-2011.pdf",
-    "note": "édition 2011, hébergée par befec.ma ; pages non imprimées, citées en pages PDF. Copie Internet Archive ; dépôt local ~/projets/depot-sources-maroc/cgi-2011-befec-ia.pdf (SHA-256 1de0501292fda1da…).",
+    "note": "édition 2011, hébergée par befec.ma ; pages non imprimées, citées en pages PDF. Copie Internet Archive ; dépôt local ${POLICY_GUIDES_SOURCES}/morocco/cgi-2011-befec-ia.pdf (SHA-256 1de0501292fda1da…).",
     "title-short": "CGI 2011",
     "accessed": {
       "date-parts": [
@@ -1661,7 +1661,7 @@
       ]
     },
     "URL": "https://web.archive.org/web/20170101022207id_/http://befec.ma/documentation/code_generale_des_impots/cgi-2012.pdf",
-    "note": "édition DGI du 14 juin 2012, hébergée par befec.ma. Copie Internet Archive ; dépôt local ~/projets/depot-sources-maroc/cgi-2012-befec-ia.pdf (SHA-256 255f6c69c15a6c36…).",
+    "note": "édition DGI du 14 juin 2012, hébergée par befec.ma. Copie Internet Archive ; dépôt local ${POLICY_GUIDES_SOURCES}/morocco/cgi-2012-befec-ia.pdf (SHA-256 255f6c69c15a6c36…).",
     "title-short": "CGI 2012",
     "accessed": {
       "date-parts": [
@@ -1690,7 +1690,7 @@
       ]
     },
     "URL": "https://web.archive.org/web/20170101085238id_/http://befec.ma/documentation/code_generale_des_impots/cgi-2014.pdf",
-    "note": "édition 2014, hébergée par befec.ma. Copie Internet Archive ; dépôt local ~/projets/depot-sources-maroc/cgi-2014-befec-ia.pdf (SHA-256 5595a880c69af4ed…).",
+    "note": "édition 2014, hébergée par befec.ma. Copie Internet Archive ; dépôt local ${POLICY_GUIDES_SOURCES}/morocco/cgi-2014-befec-ia.pdf (SHA-256 5595a880c69af4ed…).",
     "title-short": "CGI 2014",
     "accessed": {
       "date-parts": [
@@ -1719,7 +1719,7 @@
       ]
     },
     "URL": "https://web.archive.org/web/20240620005754id_/https://www.finances.gov.ma/Publication/dgi/2016/cgi_2015_fra.pdf",
-    "note": "« neuvième édition 2015 », état avant la loi de finances 2016 ; finances.gov.ma. Copie Internet Archive ; dépôt local ~/projets/depot-sources-maroc/cgi-2016-dgi-ia.pdf (SHA-256 2f4c4938a1125870…).",
+    "note": "« neuvième édition 2015 », état avant la loi de finances 2016 ; finances.gov.ma. Copie Internet Archive ; dépôt local ${POLICY_GUIDES_SOURCES}/morocco/cgi-2016-dgi-ia.pdf (SHA-256 2f4c4938a1125870…).",
     "title-short": "CGI 2015",
     "accessed": {
       "date-parts": [
@@ -1748,7 +1748,7 @@
       ]
     },
     "URL": "https://web.archive.org/web/20220616084645id_/https://www.finances.gov.ma/Publication/dgi/2017/CGI-FR-2017.pdf",
-    "note": "édition 2017 ; finances.gov.ma. Copie Internet Archive ; dépôt local ~/projets/depot-sources-maroc/cgi-2017-dgi-ia.pdf (SHA-256 e9aa5d525a811d76…).",
+    "note": "édition 2017 ; finances.gov.ma. Copie Internet Archive ; dépôt local ${POLICY_GUIDES_SOURCES}/morocco/cgi-2017-dgi-ia.pdf (SHA-256 e9aa5d525a811d76…).",
     "title-short": "CGI 2017",
     "accessed": {
       "date-parts": [
@@ -1777,7 +1777,7 @@
       ]
     },
     "URL": "https://web.archive.org/web/20240427215255id_/https://tax.gov.ma/wps/wcm/connect/4414032c-f810-446a-8da8-c93d8a2ed9e6/CGI_2018_FR.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-4414032c-f810-446a-8da8-c93d8a2ed9e6-oQS-MoY",
-    "note": "édition du 1er janvier 2018 ; tax.gov.ma ; pages imprimées = pages PDF − 1. Copie Internet Archive ; dépôt local ~/projets/depot-sources-maroc/cgi-2018-tax-ia.pdf (SHA-256 ff01f05e70c4843e…).",
+    "note": "édition du 1er janvier 2018 ; tax.gov.ma ; pages imprimées = pages PDF − 1. Copie Internet Archive ; dépôt local ${POLICY_GUIDES_SOURCES}/morocco/cgi-2018-tax-ia.pdf (SHA-256 ff01f05e70c4843e…).",
     "title-short": "CGI 2018",
     "accessed": {
       "date-parts": [
@@ -1806,7 +1806,7 @@
       ]
     },
     "URL": "https://web.archive.org/web/20191101090943id_/https://www.tax.gov.ma/wps/wcm/connect/30b7372b-68d0-462f-b40b-bd5c9f642a26/CGI+2019+FRANCAIS++02-01-2018+VF..pdf?MOD=AJPERES&CACHEID=30b7372b-68d0-462f-b40b-bd5c9f642a26",
-    "note": "édition du 1er janvier 2019 ; tax.gov.ma ; pages imprimées = pages PDF − 1. Copie Internet Archive ; dépôt local ~/projets/depot-sources-maroc/cgi-2019-tax-ia.pdf (SHA-256 b57bd37d0440c090…).",
+    "note": "édition du 1er janvier 2019 ; tax.gov.ma ; pages imprimées = pages PDF − 1. Copie Internet Archive ; dépôt local ${POLICY_GUIDES_SOURCES}/morocco/cgi-2019-tax-ia.pdf (SHA-256 b57bd37d0440c090…).",
     "title-short": "CGI 2019",
     "accessed": {
       "date-parts": [
@@ -1835,7 +1835,7 @@
       ]
     },
     "URL": "https://web.archive.org/web/20210122150711id_/https://www.finances.gov.ma/Publication/dgi/2021/cgi2021-fr.pdf",
-    "note": "édition 2021 ; finances.gov.ma. Copie Internet Archive ; dépôt local ~/projets/depot-sources-maroc/cgi-2021-dgi-ia.pdf (SHA-256 66014d6536070f96…).",
+    "note": "édition 2021 ; finances.gov.ma. Copie Internet Archive ; dépôt local ${POLICY_GUIDES_SOURCES}/morocco/cgi-2021-dgi-ia.pdf (SHA-256 66014d6536070f96…).",
     "title-short": "CGI 2021",
     "accessed": {
       "date-parts": [
@@ -1864,7 +1864,7 @@
       ]
     },
     "URL": "https://web.archive.org/web/20220126113021id_/https://www.finances.gov.ma/Publication/dgi/2022/CGI2022Fr.pdf",
-    "note": "édition 2022 ; finances.gov.ma. Copie Internet Archive ; dépôt local ~/projets/depot-sources-maroc/cgi-2022-dgi-ia.pdf (SHA-256 5182e3f8c5a41483…).",
+    "note": "édition 2022 ; finances.gov.ma. Copie Internet Archive ; dépôt local ${POLICY_GUIDES_SOURCES}/morocco/cgi-2022-dgi-ia.pdf (SHA-256 5182e3f8c5a41483…).",
     "title-short": "CGI 2022",
     "accessed": {
       "date-parts": [

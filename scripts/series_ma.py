@@ -29,7 +29,8 @@ from pathlib import Path
 import pandas as pd
 
 RACINE = Path(__file__).resolve().parent.parent
-CORPUS = Path(os.environ.get("CORPUS_MAROC", RACINE.parent.parent / "sources-mena" / "corpus" / "maroc"))
+SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
+CORPUS = Path(os.environ.get("CORPUS_MAROC", SOURCES / "mena" / "corpus" / "maroc"))
 SORTIE = RACINE / "data" / "series"
 
 
@@ -674,7 +675,7 @@ def controler_acaps_amo_reserves(lignes: list[dict], tolerance: float = 0.15) ->
 # Effectifs des régimes de retraite 2012-2023 : ACAPS PS 2023, tab. 1 à 6, p. 24-25 du PDF. Série
 # contrôlée de sources-mena (scripts/maroc_acaps_effectifs.py, couche texte, quatre écarts du
 # document relus sur l'image, diagnostic-maroc-acaps-effectifs.csv) ; figée ici telle quelle.
-SERIES_MENA = Path(os.environ.get("SERIES_MENA", RACINE.parent.parent / "sources-mena" / "sources" / "series"))
+SERIES_MENA = Path(os.environ.get("SERIES_MENA", SOURCES / "mena" / "sources" / "series"))
 # Écarts imprimés dans le document (relus sur l'image par sources-mena) : (tableau, groupe, année)
 ACAPS_EFFECTIFS_ECARTS_DOCUMENT = {("2", "", 2016), ("6", "", 2017)}
 

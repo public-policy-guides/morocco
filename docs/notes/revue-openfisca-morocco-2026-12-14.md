@@ -54,7 +54,7 @@ fiscalité ne traite que des recettes, sans § barème.
 
 ## Revue de tous les paramètres (4 agents, 2026-12-14/15)
 Détail : docs/notes/revue-openfisca/{ir,irpro,is_tva_enr,travail}.csv ; sources : sources-a-cataloguer.csv (35) ;
-PDF : ~/projets/depot-sources-maroc/. Sondages de la session Maroc : BO 7362 bis (barème 2025), 7465 bis (3 600),
+PDF : ${POLICY_GUIDES_SOURCES}/morocco/. Sondages de la session Maroc : BO 7362 bis (barème 2025), 7465 bis (3 600),
 6944 bis (CPU 10 %), 7154 bis (IS 40 %), 7259 bis (TVA 20/10 %), 7367, 7469, 6272 (SMIG) : concordants.
 
 **Aucun écart de VALEUR sur ~160 paramètres.** Les défauts sont de source et de date :

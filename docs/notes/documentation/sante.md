@@ -1,4 +1,4 @@
-<!-- Note documentaire (agent documentaliste, 2026-12-14, session sources-mena 91e). Corpus : ~/projets/sources-mena/corpus/maroc/. Sondage de la session : DTS 81 673,9 et tab. 4.1 (31 296 233, somme recalculée) recontrôlés. Matière à rédiger, pas une page publiée. -->
+<!-- Note documentaire (agent documentaliste, 2026-12-14, session sources-mena 91e). Corpus : ${POLICY_GUIDES_SOURCES}/mena/corpus/maroc/. Sondage de la session : DTS 81 673,9 et tab. 4.1 (31 296 233, somme recalculée) recontrôlés. Matière à rédiger, pas une page publiée. -->
 
 # Note documentaire : La santé (financement et AMO), Maroc
 

@@ -1,4 +1,4 @@
-<!-- Note documentaire (session sources-mena 91e, 2026-12-14). Corpus : ~/projets/sources-mena/corpus/maroc/. Chiffres lus dans les fichiers ; matière à rédiger, pas une page publiée. -->
+<!-- Note documentaire (session sources-mena 91e, 2026-12-14). Corpus : ${POLICY_GUIDES_SOURCES}/mena/corpus/maroc/. Chiffres lus dans les fichiers ; matière à rédiger, pas une page publiée. -->
 
 # Note documentaire : consommation et niveau de vie (ENNVM 2022)
 

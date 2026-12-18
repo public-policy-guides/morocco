@@ -1,4 +1,4 @@
-<!-- Note documentaire (agent documentaliste, 2026-12-15). Corpus : ~/projets/sources-mena/corpus/maroc/ (lecture seule) et ~/projets/depot-sources-maroc/. Matière à rédiger pour le volume « fiscalité » (site/fr/fiscalite/index.qmd), pas une page publiée. Rien tiré de la loi de finances 2027 ni du PLF 2027. -->
+<!-- Note documentaire (agent documentaliste, 2026-12-15). Corpus : ${POLICY_GUIDES_SOURCES}/mena/corpus/maroc/ (lecture seule) et ${POLICY_GUIDES_SOURCES}/morocco/. Matière à rédiger pour le volume « fiscalité » (site/fr/fiscalite/index.qmd), pas une page publiée. Rien tiré de la loi de finances 2027 ni du PLF 2027. -->
 
 # Note documentaire : « La fiscalité » (impôts sur les sociétés, sur le revenu, sur la consommation), Maroc
 
@@ -28,7 +28,7 @@ Je n'ai modifié aucun fichier sous `site/`. Seul fichier écrit : cette note.
 | `bo-7465bis-2025` | `sgg-bo-7465bis-lf2026-fr.pdf` | LF 2026 (loi 50-25) |
 | *candidate* `dgi-cgi-2026` | `dgi-cgi-2026-fr.pdf` (775 p.) | CGI consolidé 2026, avec notes de bas de page donnant l'article et la LF de chaque modification |
 | *candidate* `dgi-cgi-2025-ar` | `dgi-cgi-2025-ar.pdf` (768 p.) | CGI arabe, édition 2025 (pas d'édition 2026 arabe dans l'archive) |
-| *candidate* `bo-5487bis-2007` | `~/projets/depot-sources-maroc/BO_5487-bis_fr.pdf` (174 p.) | CGI d'origine, LF 43-06, BO du 1er janvier 2007 |
+| *candidate* `bo-5487bis-2007` | `${POLICY_GUIDES_SOURCES}/morocco/BO_5487-bis_fr.pdf` (174 p.) | CGI d'origine, LF 43-06, BO du 1er janvier 2007 |
 | *candidate* `mef-depenses-fiscales-plf2026` | `mef-depenses-fiscales-plf2026-fr.pdf` (176 p.) | Rapport sur les dépenses fiscales, annexe au PLF 2026 |
 | *candidate* `mef-note-plf2026` (clé du registre sources-mena) | `plf2026-note-presentation-fr.pdf` | Note de présentation du PLF 2026 |
 | `cdc-rapport-2025-2026` | `bo-7567-bis-ar-2026-cour-des-comptes-rapport-2025-2026.pdf` | Rapport de la Cour des comptes, BO 7567 bis |

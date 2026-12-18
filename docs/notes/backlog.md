@@ -335,7 +335,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       maroc.json pour ~/projets/jort-comptoir). Porté par sources-mena / socle, pas par cette session. Demande
       envoyée : wt_pg4xj45c51d6 (en file). Session Maroc : tester le catalogue quand il existera.
 - [ ] Sources de la revue openfisca à cataloguer (registre sources-mena) : liste docs/notes/revue-openfisca/sources-a-cataloguer.csv
-      (18 textes au 2026-12-14 ; à compléter avec les lots irpro et is_tva_enr), PDF dans ~/projets/depot-sources-maroc/
+      (18 textes au 2026-12-14 ; à compléter avec les lots irpro et is_tva_enr), PDF dans ${POLICY_GUIDES_SOURCES}/morocco/
       (SHA256SUMS). Transmis : wt_7582orhw29xg. Lacunes : BO 5800 bis, 5695 bis, 5959, 6790 non obtenus.
 - [x] 2026-12-15 : § sec-fiscalite-ir fr + ar (décision « A ») : barème 73-I 2025 (LF 60-24 art. 8, BO 7362 p. 2982,
       effet p. 2994), charges de famille 74-I 360/2 160 → 500/3 000 → 600/3 600 (BO 7362 p. 2982 ; LF 50-25, BO 7465 bis
@@ -361,7 +361,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       [x] 2026-12-15 Taux IS / TVA / cotisation minimale 2007-2022 : § sec-fiscalite-is-histoire + tbl-fiscalite-is-histoire fr + ar,
           phrases TVA (4 taux 2007-2023) et cotisation minimale (0,50/0,75/0,60/0,40 %) ; CGI 2007 décodé (BO 5487 bis p. 19, 49-50, 69).
           Relevé : docs/notes/fiscalite-taux-is-tva-2007-2023.csv (chercheur-sources) ; éditions CGI 2008-2022 (copies IA) dans
-          ~/projets/depot-sources-maroc (capture-notes-is-tva-histo.txt) ; clés dgi-cgi-2008…2022, bo-5487bis-2007, bo-7049bis-2021 (fr = ar).
+          ${POLICY_GUIDES_SOURCES}/morocco (capture-notes-is-tva-histo.txt) ; clés dgi-cgi-2008…2022, bo-5487bis-2007, bo-7049bis-2021 (fr = ar).
           [ ] Restes : LF 2016, 2018, 2020 au BO non obtenues ; LF 2019 (BO 6736 bis, image) art. 19 et 144 non relus (dates d'effet du
               17,50 % et du 0,75 % déduites de l'édition du 1/1/2019) ; art. 144 au BO 7049 bis non relu ; éditions CGI 2009, 2013, 2016, 2020, 2023
               non obtenues ; sens de « taux proportionnels » / « progressifs » (2016-2017 et 2022 / 2018-2021) non expliqué faute de texte
