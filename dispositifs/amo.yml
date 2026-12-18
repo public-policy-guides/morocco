@@ -390,6 +390,38 @@ etapes:
             titre: "المرسوم رقم 2.05.737 الصادر في 11 من جمادى الآخرة 1426 (18 يوليوز 2005) بتحديد نسب تغطية الخدمات الطبية التي يتحملها الصندوق الوطني للضمان الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض، كما غُيّر وتُمّم بالمرسومين رقم 2.09.299 ورقم 2.14.706 (نص مدمج)"
             article: "المادة 2"
 
+  - id: loi-54-23
+    periode: à compter du 1er février 2027 (date déduite)
+    date_effet: "2027-02-01"
+    portee: etape
+    rupture_de: loi-65-00
+    statut: verifie
+    population: agents du secteur public et leurs ayants droit ; enfants à charge poursuivant des études ; étudiants
+    nature: >
+      La loi 54-23 confie à la CNSS la gestion de l'AMO du secteur public, jusque-là assurée
+      par la CNOPS (art. 73 nouveau de la loi 65-00, p. 860). Elle porte à 30 ans la limite
+      d'âge des enfants à charge non mariés qui poursuivent des études supérieures ou une
+      formation professionnelle (art. 5, p. 859). Elle abroge la loi 116-12 relative à l'AMO
+      des étudiants (art. 13, p. 864) et le décret-loi 2-18-781 créant la Caisse marocaine
+      d'assurance maladie (art. 18, p. 865). Elle entre en vigueur douze mois après le 1er du
+      mois suivant sa publication (art. 19, p. 865) : le 1er février 2027, DÉDUIT.
+    # Lu par la session Maroc le 2026-12-15 dans la couche texte du BO ar 7478 (PDF p. 77-83 = BO p. 859-865) ;
+    # registre sources-mena, entrée AMO (lecture sur l'image par chercheur-sources).
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح فبراير 2027 (تاريخ مستنتج)"
+        nature: "يُسند القانون رقم 54.23 إلى الصندوق الوطني للضمان الاجتماعي تدبير التأمين الإجباري الأساسي عن المرض الخاص بالقطاع العام، الذي كان يتولاه الصندوق الوطني لمنظمات الاحتياط الاجتماعي (المادة 73 الجديدة من القانون رقم 65.00، ص. 860). ويمدد حد السن إلى ثلاثين (30) سنة بالنسبة للأولاد غير المتزوجين الذين يتابعون دراستهم في التعليم العالي أو التكوين المهني (المادة 5، ص. 859). وينسخ القانون رقم 116.12 المتعلق بنظام التأمين الإجباري الأساسي عن المرض الخاص بالطلبة (المادة 13، ص. 864) والمرسوم بقانون رقم 2.18.781 بإحداث الصندوق المغربي للتأمين الصحي (المادة 18، ص. 865). ويدخل حيز التنفيذ بعد انقضاء اثني عشر شهرا تحتسب ابتداء من فاتح الشهر الموالي للشهر الذي تم فيه نشره (المادة 19، ص. 865): فاتح فبراير 2027، تاريخ مستنتَج."
+    textes:
+      - titre: Loi n° 54-23 modifiant et complétant la loi n° 65-00 relative à l'assurance maladie obligatoire de base et édictant des dispositions particulières, promulguée par le dahir n° 1-26-01 du 22 janvier 2026
+        article: art. 1 (art. 5 et 73 de la loi 65-00), 13, 18 et 19, p. 859-865
+        jo: BO (en arabe) n° 7478 du 29 janvier 2026
+        lecture: couche texte (session Maroc) ; image (chercheur-sources, registre sources-mena)
+        cle: bo-7478-2026
+        traductions:
+          ar:
+            titre: "القانون رقم 54.23 بتغيير وتتميم القانون رقم 65.00 المتعلق بالتأمين الإجباري الأساسي عن المرض وبسن أحكام خاصة، الصادر بتنفيذه الظهير الشريف رقم 1.26.01 بتاريخ 2 شعبان 1447 (22 يناير 2026)"
+            article: "المادة 1 (المادتان 5 و73 من القانون رقم 65.00) والمواد 13 و18 و19، ص. 859-865"
+
 parametres:
   - id: taux-cnss-salaries
     libelle: Cotisation AMO à la CNSS, salariés du secteur privé (part partagée et majoration patronale)

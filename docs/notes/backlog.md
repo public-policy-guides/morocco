@@ -416,3 +416,10 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [x] DÉPENDANCE (2026-12-15, accord utilisateur) : socle commité et poussé (02bc0fb), uv.lock du Maroc mis à jour ; socle-verifier-tout OK sans `--with-editable`. Rappel : le Maroc installe le socle depuis git (branche main) ; toute nouveauté du socle demande commit + push puis `uv lock --upgrade-package socle-socio-fiscal`. Test local : `uv run --with-editable ../../socle-socio-fiscal …`.
 
 - [ ] (facultatif) CST du PLF 2026 (sources-mena wt_d1iia22i9vmt, corpus/maroc/mef-rapport-cst-plf2026-fr.pdf, p. 41 image) : FAPSCS recettes/dépenses 2022-2024, ASD > 19,2 MMDH et Tadamon > 10,5 MMDH en janv.-sept. 2025 ; à relire avant de verser (§ ASD, § AMO, volume compensation ou caisses).
+
+## Messages sources-mena relus (2026-12-15, `collie walky inbox --all`)
+- [x] wt_qnlos0q3l3ak (1) loi 54.23 (BO ar 7478, p. 859-865) : VERSÉE — étape `loi-54-23` de dispositifs/amo.yml (art. 73, 5, 13, 18, 19 relus dans la couche texte ; effet 1/2/2027 déduit), clé bo-7478-2026 (fr + ar), § santé (Cour des comptes) fr + ar. Non repris (non relu ici) : majorations de retard 3 % puis 0,5 %/mois, prestations préventives (art. 8 bis/ter), anciens résistants (art. 2) — à verser après lecture sur l'image si utile.
+- [ ] wt_qnlos0q3l3ak (2) arrêtés 230.26 (coefficients de réévaluation, profits fonciers, art. 65-II) et 231.26 (taux des comptes courants d'associés 2026 = 2,15 %), BO ar 7486 p. 1355-1356 : hors IR des personnes, facultatif (fiscalité).
+- [ ] wt_qnlos0q3l3ak (3) / wt_eh8qmva475ux : exécution LF 2024 (Cour des comptes, BO 7567 bis p. 9329-9332 : IR 60,1, IS 73,5, TVA ≈ 102,1 MMDH, compensation 24,5 MMDH ; compensation par produit, FAPSCS 31 960,1 MDH ; cdc-relf-2024-ar.pdf) : à relire avant versement (volumes fiscalité, compensation). Dépenses fiscales par mesure PLF 2026 (sources-mena/data/maroc/depenses-fiscales-plf2026-{ir,tva}.csv) : facultatif.
+- [x] wt_3cu27zhwvkpn (LF 2027 votée) : déjà versée (relais 22-23).
+- [ ] wt_5woob2zwnd2j / wt_uwzh6rq3uisj : outil catalogue BO Maroc noté chez sources-mena ; attendre leur signal.
