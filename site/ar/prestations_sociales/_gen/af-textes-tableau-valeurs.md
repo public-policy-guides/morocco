@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 | ابتداء من | عن كل ولد من الأولاد الثلاثة الأوائل | عن كل ولد من الأولاد التالين |

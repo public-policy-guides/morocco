@@ -1,13 +1,16 @@
-# Généré par socle-structurer (socle.structure) — ne pas éditer à la main.
+# Généré par ppg-structure (socle.structure) — ne pas éditer à la main.
 project:
   type: book
   output-dir: _site
 lang: ar
+filters:
+- _socle_localisateurs.lua
 book:
   title: الاستهلاك ومستوى المعيشة
   author: Mahdi Ben Jelloul
   page-footer:
-    center: '[الملخّص الاجتماعي والجبائي في المغرب](../index.html)'
+    center: '[دليل السياسات العمومية — المغرب](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ar)
+      · [كل البلدان](https://public-policy-guides.github.io/)'
   chapters:
   - index.qmd
   appendices:
@@ -15,13 +18,12 @@ book:
 bibliography:
 - references.json
 - ../references.json
-csl: precis-ar.csl
+csl: _socle_guide-ar.csl
 format:
   html:
     theme:
     - cosmo
-    - rtl.scss
-    - legendes.scss
+    - _socle_rtl.scss
     - _socle_theme.scss
     include-after-body:
     - _glossaire.infobulles.html

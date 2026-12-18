@@ -46,10 +46,10 @@ Volumes : `cadre`, `compensation`, `fiscalite`, `cotisations_sociales`, `caisses
 
 ```bash
 uv sync --extra site
-uv run socle-structurer --manifeste structure-fr.yml --racine site
-uv run socle-assembler --manifeste structure-fr.yml --racine site
-uv run socle-structurer --manifeste structure-ar.yml --racine site
-uv run socle-assembler --manifeste structure-ar.yml --racine site
+uv run ppg-structure --manifest structure-fr.yml --root site
+uv run ppg-assemble --manifest structure-fr.yml --root site
+uv run ppg-structure --manifest structure-ar.yml --root site
+uv run ppg-assemble --manifest structure-ar.yml --root site
 ```
 
 Le site assemblé est dans `local_site/`.

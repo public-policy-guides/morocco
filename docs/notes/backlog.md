@@ -1,8 +1,8 @@
 # Backlog — repères socio-fiscaux : Maroc
 
-## Ouverture du dépôt (2026-12-12, socle-amorcer ; rien de commité)
+## Ouverture du dépôt (2026-12-12, ppg-init ; rien de commité)
 
-- [x] Squelette amorcé (`socle-amorcer`, fr + ar, 9 volumes), `socle-agents --configurer .`,
+- [x] Squelette amorcé (`ppg-init`, fr + ar, 9 volumes), `ppg-agents --configure .`,
   rendu fr (9 volumes) et ar (accueil seul, volumes renvoyés à l'édition française).
 - [x] Premières pages, chiffres lus dans le corpus de sources-mena (statut `verifie` du
   registre) par `scripts/series_ma.py` → `data/series/*.csv`, contrôles comptables à 0 écart,
@@ -41,7 +41,7 @@
       tableaux et figures par `data/libelles-ar.yml` (formes HCP vérifiées, `vocabulaire-ar.md`),
       `titre_ar`/`unite_ar`/`perimetre_ar` du catalogue ajoutés à la provenance (ignorés par
       `socle.serie`), police Noto Naskh Arabic versionnée dans `scripts/fonts/` (OFL, copie du précis tunisien, rendu CI) ; `tests/test_langues.py` ; parité
-      `socle-traduire parite` : 0 divergence. `compensation` FAIT (87e session) : vocabulaire du
+      `ppg-translate parity` : 0 divergence. `compensation` FAIT (87e session) : vocabulaire du
       « تقرير حول المقاصة » arabe (PLF 2027, vérifié), `*_ar` des 3 séries, figures en arabe ;
       a_verifier : SCRT arabe (aucune édition arabe trouvée, forme de presse « وضعية تحملات وموارد
       الخزينة »), D.3/D.39, « حساب تخصيص المداخيل الأولية » (`vocabulaire-ar.md`). `caisses` FAIT (87e) : formes ACAPS RA 2023 ar et fiches EEP ar,
@@ -60,7 +60,7 @@
       termes « حساب التوزيع الثانوي للدخل », « باقي العالم », « الاستغلال » a_verifier.
 - [ ] Rendre les pages au navigateur et les relire (tableaux larges de `cadre` et `caisses`).
 - [x] Publication (2026-12-12) : https://benjello.github.io/reperes-socio-fiscaux-maroc/ (fr, ar :
-      HTTP 200). Dépôt public benjello/reperes-socio-fiscaux-maroc, `socle-deployer publier --executer`
+      HTTP 200). Dépôt public benjello/reperes-socio-fiscaux-maroc, `ppg-deploy publish --execute`
       (clé « CI repère maroc (lecture) » sur le socle, secret, Pages), run 48952204330 vert.
 - [x] Volumes vides (retraites, santé, consommation) : laissés en ligne avec leur TODO (décision
       humaine du 2026-12-13), pas de retrait du manifeste.
@@ -204,7 +204,7 @@
       retraites : 2-22-910 (+5 % au 1/1/2020, minimum 100 DH) et 11,89 % (TODO retiré) ;
       prestations § « L'aide sociale directe » (fr et ar) ; cotisations § « Les taux du régime
       général de la CNSS » (fr et ar ; 11,89 % cité sur le recueil CNSS 2024, p. 73). 13 références
-      (site/fr et site/ar). `socle-verifier-tout` OK, parité 0, 57 tests.
+      (site/fr et site/ar). `ppg-verify-all` OK, parité 0, 57 tests.
 - [x] 2026-12-14 — Allocations familiales de la CNSS versées au volume prestations (fr et ar,
       § sec-prestations-sociales-af, tbl-prestations-af) ; dispositifs/allocations-familiales.yml
       (3 étapes, 3 paramètres) ; test test_af_montants ; références bo-5649-2008, bo-6808-2019,
@@ -216,11 +216,11 @@
       versement au mari, garde, pas de double versement) : dahir 1-72-184 art. 40 (loi 17-02), lu
       dans la consolidation ACAPS 2014 (PDF p. 8-9, couche texte) ; § AF fr et ar, étape
       dahir-1-72-184-art-40 d'allocations-familiales.yml, note docs/notes/documentation/
-      allocations-familiales.md, clé acaps-dahir-1-72-184 versée par socle-bibliographie.
+      allocations-familiales.md, clé acaps-dahir-1-72-184 versée par ppg-bibliography.
 - [ ] AF : modifications de l'art. 40 après 2014 non cherchées ; BO de la loi 17-02 et texte arabe
       du dahir non ouverts (vocabulaire arabe du § = traduction de travail, à relire) ; date d'effet
       de la rédaction de 2004 non relevée (d'où aucun paramètre « nombre maximal d'enfants »).
-- [ ] Socle (à signaler à socle-socio-fiscal) : socle-bibliographie réécrit references.json avec
+- [ ] Socle (à signaler à socle-socio-fiscal) : ppg-bibliography réécrit references.json avec
       indent=1 (diff de tout le fichier) ; rétabli ici à indent=2 à la main. Proposer de garder
       l'indentation existante. Le modèle Parametre n'a pas de date d'effet « non relevée ».
 - [x] 2026-12-14, d'après le relevé de sources-mena (2026-12-14) : loi 27-22 (p. 7673-7677,
@@ -236,13 +236,13 @@
       texte réglementaire, absent du décret 2-23-1067 ; écrit fr + ar, étape loi-58-23-art-16 dans
       aide-sociale-directe.yml, test) ; bénéficiaires et dépenses de l'ASD (demandés à sources-mena,
       wt_6asawk38xuj8, 2026-12-14 ; wt_5gs2zex1z5jp et wt_3okgslfyv4mq annulés, restés en boîte) ; blocs engendrés
-      (`socle-engendrer`, plans `docs/notes/*-plan.yml`) non posés : tableaux écrits à la main ;
+      (`ppg-generate`, plans `docs/notes/*-plan.yml`) non posés : tableaux écrits à la main ;
       étape « revenus-forfaitaires » d'amo.yml reprise des lectures sur l'image de sources-mena
       (95e-96e), non refaites ici. Allocations familiales CNSS (2.19.750, 2.23.715) toujours à
       verser (prestations).
 - [x] 2026-12-14 : pages arabes `site/ar/sante/index.qmd` et `site/ar/retraites/index.qmd`
       (traductions des pages fr ; `structure-ar.yml` : `edition: fr` → chapitres ; rendu par
-      socle-assembler, contrôles OK, parité 8 paires 0). Termes : BO arabes 7147 bis, 7204, 7258,
+      ppg-assemble, contrôles OK, parité 8 paires 0). Termes : BO arabes 7147 bis, 7204, 7258,
       7383, 7399 et ACAPS RA 2023 ar (corpus sources-mena) ; 32 libellés des tableaux des comptes
       de la santé ajoutés à `data/libelles-ar.yml` (pas d'édition arabe : a_verifier). Voir
       `docs/notes/vocabulaire-ar.md` § Santé et retraites.
@@ -259,13 +259,13 @@
       4,8 %, 982 DH) ; § sec-consommation-evolution fr + ar) Verser au corpus sources-mena la note arabe ENNVM 2022/2023 (https://www.hcp.ma/file/243293/,
       .docx, SHA-256 2db353f76135ddd3a9bac7b8c25c33db5df9cb09db904452dbca91e4c5658c5c) ; écart
       « النفقات الغذائية » 38,2 % (note) / 33,4 % (SD 01, groupe 1) à expliquer.
-- [ ] Report socle : `socle-structurer` / `socle-assembler` n'amorcent pas `rtl.scss`,
+- [ ] Report socle : `ppg-structure` / `ppg-assemble` n'amorcent pas `rtl.scss`,
       `legendes.scss`, `precis-ar.csl`, `references.json` d'un nouveau volume arabe (copiés à la main
-      depuis `site/ar/prestations_sociales/`, le 2026-12-14) ; `socle-rendre` écrit `guide-ar.csl`
+      depuis `site/ar/prestations_sociales/`, le 2026-12-14) ; `ppg-render` écrit `guide-ar.csl`
       alors que les `_quarto.yml` citent `precis-ar.csl`.
-- [ ] Golden de contenu non capturé (`socle-golden capturer`, sur une sortie `--optimiser`).
+- [ ] Golden de contenu non capturé (`ppg-golden capture`, sur une sortie `--optimiser`).
 - [ ] CI : actions en Node.js 20 dépréciées (checkout@v4, setup-uv@v5, ssh-agent@v0.9.0) : à
-      monter dans le gabarit du workflow du socle (`socle-deployer installer`).
+      monter dans le gabarit du workflow du socle (`ppg-deploy install`).
 - [ ] Bascule temporaire éventuelle du socle en path editable : non faite (socle tiré par git).
 
 ## Figures et tableaux riches (relevé du 2026-12-12)
@@ -275,7 +275,7 @@
       `quarto.figure_series`) pour compensation, cotisations, prestations et caisses ; tableau seul
       pour cadre et fiscalité. Lignes « Source » déplacées dans le composant (`sources_md`,
       `note_lecture`). Rendu local vérifié (socle local en surcouche `uv run --with-editable`),
-      `socle-verifier-tout` : tableaux_riches 0, BILAN OK (2026-12-12, non commité).
+      `ppg-verify-all` : tableaux_riches 0, BILAN OK (2026-12-12, non commité).
 - [ ] **Ne pas commiter avant le socle** : la migration exige `quarto.figure_tabs(None, df)` et
       `quarto.figure_series`, non encore poussés. Ordre : commit et push du socle, puis
       `uv lock --upgrade-package socle-socio-fiscal`, rendu, commit du Maroc.
@@ -401,19 +401,19 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [x] dispositifs/impot-revenu.yml : barèmes 2009, 2010, 2025, 2027-2031 ; charges de famille 2009-2027 ; frais professionnels 2009-2027 ; test test_impot_revenu.
 - [x] Plans des blocs engendrés : docs/notes/{prestations_sociales-af,prestations_sociales-asd,sante-amo,fiscalite-ir}-plan.yml ; registres repliés inclus (site/fr/{prestations_sociales,sante,fiscalite}/_gen/).
 - [x] Socle (agent socle-blocs, NON COMMITÉ) : garde-fou % > 1 ; LIBELLES ar ; mois surchargeables (clé de plan `mois`) ; bloc `tableau_valeurs` (orientation, dates, format_date, libelles, unite, entete, barèmes) ; `traductions: {ar: {champ: …}}` sur dispositif/étape/texte/paramètre. Ajouts de la session : clés `etapes` en année seule ; `Texte.cle` (rendu [@cle] à la place de jo). Socle : 914 passed.
-- [x] Tableaux fr remplacés par des blocs engendrés : tbl-prestations-af, tbl-prestations-asd, tbl-fiscalite-bareme-2010, tbl-fiscalite-ir-bareme, tbl-fiscalite-ir-famille, tbl-fiscalite-ir-2027 ; `cle:` posée sur 39 textes des 4 dispositifs ; ASD : valeurs rattachées à decrets-2023#1. Assembler fr exit 0 ; socle-verifier-tout OK avec `--with-editable` (socle publié le 2026-12-15 : OK sans --with-editable).
+- [x] Tableaux fr remplacés par des blocs engendrés : tbl-prestations-af, tbl-prestations-asd, tbl-fiscalite-bareme-2010, tbl-fiscalite-ir-bareme, tbl-fiscalite-ir-famille, tbl-fiscalite-ir-2027 ; `cle:` posée sur 39 textes des 4 dispositifs ; ASD : valeurs rattachées à decrets-2023#1. Assembler fr exit 0 ; ppg-verify-all OK avec `--with-editable` (socle publié le 2026-12-15 : OK sans --with-editable).
 - [ ] Restent faits main (hétérogènes) : tbl-sante-amo-cotisations (texte), tbl-sante-chamil (barème par indice : paramètre `bareme` à créer dans amo.yml), tbl-prestations-smig (pas de dispositif SMIG), tbl-retraites-*, tbl-fiscalite-is-*, tbl-fiscalite-tva-*.
 - [x] Socle (agent socle-libelles) : socle.libelles (langue par chemin, libellés traduits data/libelles-<lang>.yml, variantes _ar du catalogue) et socle.tableaux (tableau_riche), tests test_libelles.py ; tableaux_ma.py délègue au socle avec REPLI local (try/except ImportError).
-- [ ] Après publication du socle et `socle-majour` : supprimer le bloc REPLI de scripts/tableaux_ma.py ; mettre à jour README et migration-tunisie-vers-socle.md du socle.
-- [x] Édition arabe (2026-12-15) : `traductions: {ar: {titre, article}}` sur les textes datant les valeurs (AF 3 décrets, ASD 2.23.1067, IR 7 lois de finances ; titres repris des lignes « المصدر » faites main) ; plans docs/notes/{prestations_sociales-af,prestations_sociales-asd,fiscalite-ir}-ar-plan.yml (mois BO, `premier_jour: {ar: فاتح}`) ; 6 tableaux de site/ar remplacés par des includes _gen/ (notes de lecture conservées). Registres ar NON repris (nature/période non traduites). Contrôles : 108 passed, socle-verifier-tout OK (--with-editable), assembler ar prestations_sociales,fiscalite exit 0, citations résolues.
-- [x] Registres arabes (AF, ASD, AMO, IR), 2026-12-15 : `traductions: {ar: {periode, nature}}` sur les 32 étapes, `{titre, article}` (et `jo` sans clé) sur tous les textes ; titres officiels lus au BO ar (couche texte ou image) ou dans les recueils CNSS / consolidé Adala (commentaire de source au-dessus de chaque bloc) ; plans ar AF, ASD, IR complétés, `docs/notes/sante-amo-ar-plan.yml` créé ; 4 includes ar. 0 marqueur « traduction manquante » ; socle-verifier-tout OK ; 108 passed ; assembler ar prestations_sociales,sante,fiscalite exit 0. Doublon « art. 16, art. 16 » du texte ASD loi-58-23-art-16 corrigé (fr + ar).
+- [ ] Après publication du socle et `ppg-upgrade` : supprimer le bloc REPLI de scripts/tableaux_ma.py ; mettre à jour README et migration-tunisie-vers-socle.md du socle.
+- [x] Édition arabe (2026-12-15) : `traductions: {ar: {titre, article}}` sur les textes datant les valeurs (AF 3 décrets, ASD 2.23.1067, IR 7 lois de finances ; titres repris des lignes « المصدر » faites main) ; plans docs/notes/{prestations_sociales-af,prestations_sociales-asd,fiscalite-ir}-ar-plan.yml (mois BO, `premier_jour: {ar: فاتح}`) ; 6 tableaux de site/ar remplacés par des includes _gen/ (notes de lecture conservées). Registres ar NON repris (nature/période non traduites). Contrôles : 108 passed, ppg-verify-all OK (--with-editable), assembler ar prestations_sociales,fiscalite exit 0, citations résolues.
+- [x] Registres arabes (AF, ASD, AMO, IR), 2026-12-15 : `traductions: {ar: {periode, nature}}` sur les 32 étapes, `{titre, article}` (et `jo` sans clé) sur tous les textes ; titres officiels lus au BO ar (couche texte ou image) ou dans les recueils CNSS / consolidé Adala (commentaire de source au-dessus de chaque bloc) ; plans ar AF, ASD, IR complétés, `docs/notes/sante-amo-ar-plan.yml` créé ; 4 includes ar. 0 marqueur « traduction manquante » ; ppg-verify-all OK ; 108 passed ; assembler ar prestations_sociales,sante,fiscalite exit 0. Doublon « art. 16, art. 16 » du texte ASD loi-58-23-art-16 corrigé (fr + ar).
 - [x] Décret 2.14.707 : titre arabe complet relu sur l'image du BO ar 6310, p. 8008 (2026-12-15), versé dans amo.yml ; il confirme la date du 2.05.734 (11 جمادى الآخرة 1426 / 18 juillet 2005) mais nomme ce décret « بتحديد نسب الاشتراك » là où le recueil CNSS (titre du 2.05.734, amo.yml l. 73) porte « نسبة » : à trancher sur le BO ar 5344 (absent).
 - [ ] Titres arabes des registres à vérifier sur le BO : décret 2.05.735 (CNOPS, BO 5344 absent du corpus : titre traduit, sans date hégirienne) ; 2.07.233 (BO 5542 absent) : date lue dans la couche texte corrompue du recueil AMO CNSS, « بتغيير المرسوم رقم 2.05.734 » traduit ; loi-cadre 09.21 (BO ar 6975 absent, titre lu dans le recueil CNSS des professionnels). Demandés à sources-mena le 2026-12-15 (wt_xdftpyvfpoi4, avec BO 5801 et 6310 p. 8007).
 - [x] Termes arabes forgés des registres versés dans docs/notes/vocabulaire-ar.md § « Registres arabes des dispositifs » (a_verifier, relecture par un locuteur).
 - [x] Nature ASD : identifiant technique « (étape decret-2-25-1064) » retiré (fr + ar). La mention « [relevé de sources-mena, 2026-12-14] » (amo.yml, étape couverture-cnss) est gardée : elle signale une affirmation non relue par la session ; la remplacer par une clé quand les décrets 2-09-299 (BO 5801) et 2-14-706 (BO 6310) auront été ouverts.
 - [ ] Socle (à proposer, ne pas toucher tant que l'autre session a des modifs en cours) : la portée « étape de la rupture de {cible} » prend la PÉRIODE de la rupture (« étape de la rupture de depuis décembre 2023 », « مرحلة من قطيعة منذ دجنبر 2023 ») ; prendre plutôt un libellé court de la rupture (titre du premier texte ou champ dédié).
 - [ ] Barème IR ar : le socle rend « 10 % فيما يفوق 30 000 » et « معفى » ; l'ancien tableau fait main disait « من 30 001 إلى 50 000 » et « معفاة » : forme à relire par un locuteur.
-- [x] DÉPENDANCE (2026-12-15, accord utilisateur) : socle commité et poussé (02bc0fb), uv.lock du Maroc mis à jour ; socle-verifier-tout OK sans `--with-editable`. Rappel : le Maroc installe le socle depuis git (branche main) ; toute nouveauté du socle demande commit + push puis `uv lock --upgrade-package socle-socio-fiscal`. Test local : `uv run --with-editable ../../socle-socio-fiscal …`.
+- [x] DÉPENDANCE (2026-12-15, accord utilisateur) : socle commité et poussé (02bc0fb), uv.lock du Maroc mis à jour ; ppg-verify-all OK sans `--with-editable`. Rappel : le Maroc installe le socle depuis git (branche main) ; toute nouveauté du socle demande commit + push puis `uv lock --upgrade-package socle-socio-fiscal`. Test local : `uv run --with-editable ../../socle-socio-fiscal …`.
 
 - [ ] (facultatif) CST du PLF 2026 (sources-mena wt_d1iia22i9vmt, corpus/maroc/mef-rapport-cst-plf2026-fr.pdf, p. 41 image) : FAPSCS recettes/dépenses 2022-2024, ASD > 19,2 MMDH et Tadamon > 10,5 MMDH en janv.-sept. 2025 ; à relire avant de verser (§ ASD, § AMO, volume compensation ou caisses).
 

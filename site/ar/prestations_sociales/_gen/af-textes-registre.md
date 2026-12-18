@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 ::: {.chronologie-repliable titre="التعويض العائلي الممنوح من لدن الصندوق الوطني للضمان الاجتماعي: النصوص تاريخًا بتاريخ، 1996-2025"}

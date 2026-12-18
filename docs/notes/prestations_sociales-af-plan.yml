@@ -1,4 +1,4 @@
-# Plan des blocs engendrés (socle-engendrer) du dispositif allocations-familiales, édition française.
+# Plan des blocs engendrés (ppg-generate) du dispositif allocations-familiales, édition française.
 # La prose du chapitre est écrite à la main dans site/fr/prestations_sociales/index.qmd ; ce plan ne sert qu'aux blocs _gen/.
 chapitre: {titre: "Les allocations familiales de la CNSS", ancre: sec-prestations-sociales-af, prefixe: af}
 dispositif: dispositifs/allocations-familiales.yml

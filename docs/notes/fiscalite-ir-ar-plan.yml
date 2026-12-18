@@ -1,4 +1,4 @@
-# Plan des blocs engendrés (socle-engendrer) du dispositif impot-revenu, édition arabe.
+# Plan des blocs engendrés (ppg-generate) du dispositif impot-revenu, édition arabe.
 # Même schéma que fiscalite-ir-plan.yml ; légendes reprises des tableaux arabes faits main ; registre : traductions ar de periode et nature dans le dispositif.
 chapitre: {titre: "جدول حساب الضريبة على الدخل", ancre: sec-fiscalite-ir, prefixe: ir}
 dispositif: dispositifs/impot-revenu.yml

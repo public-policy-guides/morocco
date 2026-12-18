@@ -1,4 +1,4 @@
-# Plan des blocs engendrés (socle-engendrer) du dispositif amo, édition arabe.
+# Plan des blocs engendrés (ppg-generate) du dispositif amo, édition arabe.
 # Même schéma que sante-amo-plan.yml ; registre : traductions ar de periode, nature et des textes dans le dispositif.
 chapitre: {titre: "التأمين الإجباري الأساسي عن المرض", ancre: sec-sante-regimes, prefixe: amo}
 dispositif: dispositifs/amo.yml

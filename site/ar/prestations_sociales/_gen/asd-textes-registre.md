@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 ::: {.chronologie-repliable titre="الدعم الاجتماعي المباشر: النصوص تاريخًا بتاريخ، 2023-2026"}

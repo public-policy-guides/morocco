@@ -1,4 +1,4 @@
-# Plan des blocs engendrés (socle-engendrer) du dispositif aide-sociale-directe, édition française.
+# Plan des blocs engendrés (ppg-generate) du dispositif aide-sociale-directe, édition française.
 # La prose du chapitre est écrite à la main dans site/fr/prestations_sociales/index.qmd ; ce plan ne sert qu'aux blocs _gen/.
 chapitre: {titre: "L'aide sociale directe", ancre: sec-prestations-sociales-asd, prefixe: asd}
 dispositif: dispositifs/aide-sociale-directe.yml

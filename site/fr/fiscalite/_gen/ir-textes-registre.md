@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 ::: {.chronologie-repliable titre="Impôt sur le revenu : textes date par date, 2007-2027"}

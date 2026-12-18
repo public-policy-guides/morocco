@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 ::: {.chronologie-repliable titre="Allocations familiales de la CNSS : textes date par date, 1996-2025"}

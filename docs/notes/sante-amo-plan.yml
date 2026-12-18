@@ -1,4 +1,4 @@
-# Plan des blocs engendrés (socle-engendrer) du dispositif amo, édition française.
+# Plan des blocs engendrés (ppg-generate) du dispositif amo, édition française.
 # La prose du chapitre est écrite à la main dans site/fr/sante/index.qmd ; ce plan ne sert qu'aux blocs _gen/.
 chapitre: {titre: "L'assurance maladie obligatoire", ancre: sec-sante-regimes, prefixe: amo}
 dispositif: dispositifs/amo.yml

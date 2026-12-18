@@ -1,4 +1,4 @@
-# Plan des blocs engendrés (socle-engendrer) du dispositif impot-revenu, édition française.
+# Plan des blocs engendrés (ppg-generate) du dispositif impot-revenu, édition française.
 # La prose du chapitre est écrite à la main dans site/fr/fiscalite/index.qmd ; ce plan ne sert qu'aux blocs _gen/.
 chapitre: {titre: "Le barème de l'impôt sur le revenu", ancre: sec-fiscalite-ir, prefixe: ir}
 dispositif: dispositifs/impot-revenu.yml

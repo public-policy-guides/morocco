@@ -1,4 +1,4 @@
-# Plan des blocs engendrés (socle-engendrer) du dispositif allocations-familiales, édition arabe.
+# Plan des blocs engendrés (ppg-generate) du dispositif allocations-familiales, édition arabe.
 # Même schéma que prestations_sociales-af-plan.yml ; libellés repris du tableau arabe fait main ; registre : traductions ar de periode, nature et des textes dans le dispositif.
 chapitre: {titre: "التعويض العائلي الممنوح من لدن الصندوق الوطني للضمان الاجتماعي", ancre: sec-prestations-sociales-af, prefixe: af}
 dispositif: dispositifs/allocations-familiales.yml

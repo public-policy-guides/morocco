@@ -1,8 +1,10 @@
-# Généré par socle-structurer (socle.structure) — ne pas éditer à la main.
+# Généré par ppg-structure (socle.structure) — ne pas éditer à la main.
 project:
   type: book
   output-dir: _site
 lang: ar
+filters:
+- _socle_localisateurs.lua
 book:
   title: صناديق الضمان الاجتماعي
   author: Mahdi Ben Jelloul
