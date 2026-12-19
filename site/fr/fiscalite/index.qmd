@@ -217,7 +217,7 @@ En 2025, le rapport recense 274 mesures, contre 268 en 2024, et en évalue 236, 
 
 Source : rapport sur les dépenses fiscales, tableaux 1 et 2 [@mef-depenses-fiscales-plf2026, pp. 9-10]. Note de lecture : coût estimé selon la méthode de la perte initiale en recette ; « MDH » : millions de dirhams. Les lignes sont rangées par coût 2025 décroissant. La somme des lignes de 2025 donne 32 016 millions, contre 32 015 publiés (arrondis).
 
-<!-- TODO (documentaliste) : série longue des dépenses fiscales par impôt (rapports annexés aux PLF depuis 2006), en dirhams courants et constants, pour situer les années 2024-2025. -->
+<!-- TODO (documentaliste) : série longue des dépenses fiscales par impôt (rapports annexés aux PLF depuis 2006), en dirhams courants et en part du PIB et des recettes fiscales (agrégat : pas de monnaie constante), pour situer les années 2024-2025. -->
 
 L'essentiel du coût tient à des mesures anciennes : en 2025, 237 mesures sur 274, antérieures à la loi de finances 2020, représentent 29 083 millions de dirhams, soit 91 % du coût [@mef-depenses-fiscales-plf2026, p. 9]. Les exonérations totales en forment près des trois quarts (200 mesures, 23 395 millions, 73,1 %), devant les réductions de taux ou d'impôt (19 mesures, 5 836 millions, 18,2 %) [@mef-depenses-fiscales-plf2026, p. 11]. Les ménages en sont les premiers bénéficiaires (14 873 millions, 46,5 %), devant les entreprises (14 356 millions, 44,8 %) [@mef-depenses-fiscales-plf2026, p. 13].
 
