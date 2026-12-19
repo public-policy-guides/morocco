@@ -1,5 +1,22 @@
 # Backlog — repères socio-fiscaux : Maroc
 
+## Outil de repérage du BO : journal.openmoroccangovernment.site (2026-12-19)
+
+- [ ] Utiliser ce site comme **moteur de repérage** du Bulletin officiel (pas comme source citée) : trouver n° de BO,
+  position et pages d'un texte, puis citer et archiver le PDF officiel (sgg.gov.ma) dans
+  `~/data/policy-guides-sources/morocco`. Vérifié le 19/12 par l'API publique sans clé
+  (`https://api.journal.openmoroccangovernment.site`, JSON:API) : 4 901 numéros fr et 7 843 ar depuis 1912 ;
+  `/entries?filter[textNumber]=…` (sommaire : type, n°, date, titre, pages imprimées ; filtres language, issue, type,
+  title, textNumber, source), `/texts/<lang>/<n°>/<position>` (texte extrait), `/issues`, `/dataset` (instantané
+  ndjson.gz ≈ 230 Mo, sha256, différences ; v20261211T013927Z). Témoin : dahir portant loi 1-72-184 (sécurité sociale)
+  = BO fr 3121 pos. 2, p. 1150-1157 ; ar 3121 pos. 2 (`1.72.184`), p. 2178-2188. Numéro écrit `1-72-184` en fr,
+  `1.72.184` en ar.
+- Limites : projet tiers (dépôt GitHub privé ou absent), **licence du corpus non trouvée** ; entrées « identity-pending »
+  et signalements de qualité ; couche AKN (544 textes récents) générée par LLM (glm-5.3-flash) : à ne pas utiliser ;
+  pas de recherche plein texte (filtre `title` sans résultat sur « sécurité sociale »).
+- [ ] (Plus tard, si l'auteur confirme une licence ouverte) rapprocher le corpus avec `sources/registre.yml` pour repérer
+  les références manquantes.
+
 ## Ouverture du dépôt (2026-12-12, ppg-init ; rien de commité)
 
 - [x] Squelette amorcé (`ppg-init`, fr + ar, 9 volumes), `ppg-agents --configure .`,
@@ -423,3 +440,4 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [ ] wt_qnlos0q3l3ak (3) / wt_eh8qmva475ux : exécution LF 2024 (Cour des comptes, BO 7567 bis p. 9329-9332 : IR 60,1, IS 73,5, TVA ≈ 102,1 MMDH, compensation 24,5 MMDH ; compensation par produit, FAPSCS 31 960,1 MDH ; cdc-relf-2024-ar.pdf) : à relire avant versement (volumes fiscalité, compensation). Dépenses fiscales par mesure PLF 2026 (sources-mena/data/maroc/depenses-fiscales-plf2026-{ir,tva}.csv) : facultatif.
 - [x] wt_3cu27zhwvkpn (LF 2027 votée) : déjà versée (relais 22-23).
 - [ ] wt_5woob2zwnd2j / wt_uwzh6rq3uisj : outil catalogue BO Maroc noté chez sources-mena ; attendre leur signal.
+- [ ] (2026-12-18, IPC pour SMIG/SMAG en monnaie constante, non commité) `ma.ipc` ajouté (catalog.yml, scripts/series_ma.py → data/series/hcp-ipc-2017.csv ; HCP base 2017, 2017-2025, corpus hcp-ipc-2017-grandes-divisions.xlsx). Reste : (1) entrée au registre sources-mena (`sources/registre.yml`, déjà modifié par une autre session : non touché) ; (2) profondeur avant 2017 : IPC base 2006 et ICV base 1989 non raccordés, aucun raccord publié par le HCP trouvé (chercher sur bds.hcp.ma ou l'annuaire statistique un tableau de raccord) ; (3) module `scripts/` du type `dinars_constants` (Tunisie) quand une page SMIG/SMAG en monnaie constante existera.

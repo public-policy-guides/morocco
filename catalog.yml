@@ -636,3 +636,27 @@
   caveats:
     - Instantané data/series/hcp-ennvm-inegalites.csv (scripts/series_ma.py).
     - Σ des classes = 100 à 0,3 point près (arrondis, note 4 du tableur).
+
+- id: ma.ipc
+  titre: Indice des prix à la consommation (IPC, base 2017), moyennes annuelles
+  unite: indice base 100 en 2017
+  perimetre: Maroc, ensemble des ménages ; indice général, alimentation, produits non alimentaires
+  titre_ar: الرقم الاستدلالي للأثمان عند الاستهلاك (أساس 100 سنة 2017)، المعدلات السنوية
+  unite_ar: رقم استدلالي، أساس 100 سنة 2017
+  perimetre_ar: المغرب، مجموع الأسر؛ الرقم العام، المواد الغذائية، المواد غير الغذائية
+  frequence: A
+  base: "2017 (IPC 546 articles ; succède à la base 2006)"
+  sources:
+    - nom: HCP — Indice des prix à la consommation (IPC 2017) par grandes divisions, classeur Excel, feuille « annuel (Base 100 2017) »
+      url: https://www.hcp.ma/Indice-des-prix-a-la-consommation-IPC-2017-par-grandes-divisions-Mensuel_a2513.html
+      consulte_le: 2026-12-18
+    - nom: HCP — classeur lié depuis la page ci-dessus (Google Sheets, export xlsx)
+      url: https://docs.google.com/spreadsheets/d/1k44NVnQvbBaMUFQij_FkOa2bk2bA8omrbG81kxD5FCg/export?format=xlsx
+      consulte_le: 2026-12-18
+    - nom: Contrôle croisé, HCP — Annuaire statistique du Maroc 2024 (IPC 2023 = 117,6 ; 2018 = 101,6)
+      url: https://www.hcp.ma/Publications-Indices-des-prix-a-la-consommation-IPC_r350.html
+      consulte_le: 2026-12-18
+  caveats:
+    - "Instantané data/series/hcp-ipc-2017.csv (scripts/series_ma.py, colonne agregat : ensemble, alimentation, non_alimentaire ; une décimale, telle que publiée). Indice de la monnaie constante : agregat = ensemble."
+    - Série 2017-2025 seulement. Les bases antérieures (IPC base 2006, ICV base 1989) ne sont pas raccordées ; le HCP ne publie pas de série raccordée avec ce classeur (note méthodologique IPC 2017, attachment 2737121), on ne chaîne rien nous-mêmes.
+    - Contrôle - 2017 = 100 pour chaque agrégat, années continues ; 2018 et 2023 identiques à l'Annuaire statistique 2024 (corpus hcp-annuaire-statistique-2024.pdf).

@@ -13,7 +13,9 @@ Sources (corpus de sources-mena, corpus/maroc/, registre sources/registre.yml, s
   recettes ordinaires BRUTES (avant remboursements, dégrèvements et restitutions) ;
 - MEF (DTFE), Situation des charges et ressources du Trésor (SCRT), décembre 2021 à 2024,
   « Détail des recettes ordinaires » : recettes NETTES (des remboursements, dégrèvements et
-  restitutions) et hors TVA des collectivités territoriales. Autre périmètre que le BMSFP (brut,
+  restitutions) et hors TVA des collectivités territoriales.
+- HCP, indice des prix à la consommation base 2017 (xlsx, feuille annuelle) : moyennes annuelles,
+  ensemble, alimentation, non alimentaire. Autre périmètre que le BMSFP (brut,
   hors TVA des collectivités) : ne pas mélanger les deux bases.
 """
 
@@ -1156,6 +1158,48 @@ def controler_ennvm_inegalites(lignes: list[dict]) -> list[str]:
     return ecarts
 
 
+# ── HCP, indice des prix à la consommation (base 2017) ─────────────────────────
+# Classeur lié depuis hcp.ma (article a2513, « IPC 2017 par grandes divisions ») ; feuille annuelle
+# (moyennes annuelles, 2017 = 100), lue telle quelle. Aucun raccord avec les bases 2006 ou 1989 (ICV) :
+# le HCP n'en publie pas avec ce classeur.
+HCP_IPC_XLSX = "hcp-ipc-2017-grandes-divisions.xlsx"
+HCP_IPC_FEUILLE = "annuel (Base 100  2017)"
+HCP_IPC_COLONNES = {"Alimentation": "alimentation", "Produits Non Alimentaires": "non_alimentaire",
+                    "Indice Général": "ensemble"}
+
+
+def lire_hcp_ipc() -> list[dict]:
+    """IPC annuel base 2017 : une ligne par (année, agrégat), valeur lue (une décimale)."""
+    df = pd.read_excel(CORPUS / HCP_IPC_XLSX, sheet_name=HCP_IPC_FEUILLE, header=None)
+    entete = next(i for i in range(len(df)) if str(df.iloc[i, 1]).strip() == "Années")
+    cols = {j: HCP_IPC_COLONNES[str(df.iloc[entete, j]).strip()] for j in range(2, df.shape[1])
+            if str(df.iloc[entete, j]).strip() in HCP_IPC_COLONNES}
+    out = []
+    for i in range(entete + 1, len(df)):
+        a = df.iloc[i, 1]
+        if not re.fullmatch(r"\d{4}", str(a).strip()):
+            continue
+        for j, agregat in cols.items():
+            out.append({"source": HCP_IPC_XLSX, "feuille": HCP_IPC_FEUILLE, "ligne": i + 1,
+                        "agregat": agregat, "annee": int(a), "indice": float(df.iloc[i, j])})
+    return sorted(out, key=lambda l: (l["agregat"], l["annee"]))
+
+
+def controler_hcp_ipc(lignes: list[dict]) -> list[str]:
+    """2017 = 100 pour chaque agrégat ; années continues ; trois agrégats par année."""
+    ecarts, g = [], {}
+    for l in lignes:
+        g.setdefault(l["agregat"], {})[l["annee"]] = l["indice"]
+    for ag, d in g.items():
+        if d.get(2017) != 100:
+            ecarts.append(f"IPC HCP {ag} : 2017 = {d.get(2017)} (100 attendu)")
+        if sorted(d) != list(range(min(d), max(d) + 1)):
+            ecarts.append(f"IPC HCP {ag} : années discontinues {sorted(d)}")
+    if set(g) != set(HCP_IPC_COLONNES.values()):
+        ecarts.append(f"IPC HCP : agrégats {sorted(g)}")
+    return ecarts
+
+
 def ecrire(nom: str, lignes: list[dict]) -> None:
     SORTIE.mkdir(parents=True, exist_ok=True)
     with open(SORTIE / nom, "w", newline="", encoding="utf-8") as f:
@@ -1241,6 +1285,9 @@ def main() -> int:
     ineg = lire_ennvm_inegalites()
     ecrire("hcp-ennvm-inegalites.csv", ineg)
     ecarts += controler_ennvm_inegalites(ineg)
+    ipc = lire_hcp_ipc()
+    ecrire("hcp-ipc-2017.csv", ipc)
+    ecarts += controler_hcp_ipc(ipc)
     for e in ecarts:
         print(f"ÉCART : {e}")
     print(f"contrôles : {len(ecarts)} écart(s)")
