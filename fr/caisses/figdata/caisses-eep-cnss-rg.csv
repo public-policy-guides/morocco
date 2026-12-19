@@ -1,0 +1,10 @@
+# Figure-data — généré le 2026-12-13
+# séries : ma.eep_cnss_rg_cotisations, ma.eep_cnss_rg_prestations, ma.eep_cnss_rg_solde
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : CNSS, régime général : cotisations, prestations et solde technique (millions de dirhams)
+"CNSS, régime général",2015,2016,2017,2018,2019,2020,2021,2022,2023,2024
+Cotisations et contributions,18900,20200,23582,25112,26332,24749,29295,30725,34879,37285
+Pensions et prestations,14100,15600,21392,18064,21640,25114,27947,30967,31545,34140
+Solde technique,4800,4600,2190,7048,4693,-365,1348,-242,3335,3146

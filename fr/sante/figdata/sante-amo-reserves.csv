@@ -1,0 +1,11 @@
+# Figure-data — généré le 2026-12-14
+# séries : ma.acaps_amo_reserves
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Total des réserves des régimes de l'AMO de base (millions de dirhams)
+Régime,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023
+AMO-CNOPS,6747.9,7746.8,8385.3,8826.9,9402.4,9253.9,9365.1,9604.5,10725.8,9330.6,9308.2,7791.3
+AMO-CNSS,13099.0,15718.0,18002.7,20873.5,23732.3,26881.7,30752.0,34880.9,39395.7,40726.0,44208.7,47657.7
+AMO-Étudiants,,,,,20.1,31.0,38.3,89.8,155.2,269.8,395.8,573.5
+AMO-TNS,,,,,,,,,,45.6,492.6,440.9
