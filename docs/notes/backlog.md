@@ -441,3 +441,9 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [x] wt_3cu27zhwvkpn (LF 2027 votée) : déjà versée (relais 22-23).
 - [ ] wt_5woob2zwnd2j / wt_uwzh6rq3uisj : outil catalogue BO Maroc noté chez sources-mena ; attendre leur signal.
 - [ ] (2026-12-18, IPC pour SMIG/SMAG en monnaie constante, non commité) `ma.ipc` ajouté (catalog.yml, scripts/series_ma.py → data/series/hcp-ipc-2017.csv ; HCP base 2017, 2017-2025, corpus hcp-ipc-2017-grandes-divisions.xlsx). Reste : (1) entrée au registre sources-mena (`sources/registre.yml`, déjà modifié par une autre session : non touché) ; (2) profondeur avant 2017 : IPC base 2006 et ICV base 1989 non raccordés, aucun raccord publié par le HCP trouvé (chercher sur bds.hcp.ma ou l'annuaire statistique un tableau de raccord) ; (3) module `scripts/` du type `dinars_constants` (Tunisie) quand une page SMIG/SMAG en monnaie constante existera.
+
+## Reports du socle (20/12/2026, session policy-lab-deploy ; détail : socle-socio-fiscal/docs/notes/backlog.md, D3 et D12)
+
+- [ ] Régénérer et commiter une fois les `site/ar/*/figdata/` : ils portent l'en-tête FRANÇAIS d'avant les libellés arabes du socle ; chaque rendu local le traduit et change la date `generated:` (96 fichiers lors de la nuit du 20/12). Une fois régénérés, ils restent stables (vérifié sur `cadre-emplois-editions`).
+- [ ] Capturer un golden (`uv run ppg-golden capture`, puis commiter `golden/contenu.json`) : sans lui la CI saute le garde-fou de contenu, et `ppg-doctor` passera ce contrôle en `fail` (D12 b).
+- [ ] `.gitignore` : la ligne `/.claude/` a été retirée du gabarit du socle (les variantes `.claude/agents/` engendrées par `ppg-agents` sont suivies dans CI, ML, SN, TN). La retirer ici aussi et commiter `.claude/agents/` (garder `.claude/settings.local.json` ignoré), ou dire pourquoi ce guide fait exception.
