@@ -186,6 +186,8 @@ def test_acaps_amo_reserves(regime, poste, annee, attendu):
     assert d["valeur_mdh"].iloc[0] == pytest.approx(attendu)
 
 
+@pytest.mark.skipif(__import__("shutil").which("pdftotext") is None,
+                    reason="pdftotext (poppler-utils) absent, as in CI")
 def test_acaps_amo_reserves_controles():
     import sys; sys.path.insert(0, str(S.parents[1] / "scripts"))
     import series_ma
