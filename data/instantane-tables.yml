@@ -1,0 +1,12 @@
+_capture:
+  commit: null
+  distribution: openfisca-morocco
+  modifie: null
+  version: 0.18.48
+prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3:
+  '2019-07-01': 300.0
+prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6:
+  '2019-07-01': 36.0
+  '2023-01-01': 100.0
+prestations_sociales.allocations_familiales.cnss.plafond_enfants:
+  '2019-07-01': 6.0

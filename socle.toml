@@ -49,3 +49,5 @@ decimales = 2
 langues = ["fr"]
 generateurs = ["prestations_sociales"]
 sorties = ["site"]
+# T7 : `ppg-tables --capturer` (avec le modèle) écrit data/instantane-tables.yml ; `source = "instantane"`
+# régénère alors sans le modèle (sorties identiques à l'octet, vérifié le 20/12/2026).
