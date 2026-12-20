@@ -25,3 +25,7 @@ terminologie = ["glossaire.yml"]
 [besoins]
 index = "${POLICY_GUIDES_SOURCES}/mena/corpus/index.db"
 pays = "maroc"
+
+[publication]
+optimiser = true
+manifestes = ["structure-ar.yml", "structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
