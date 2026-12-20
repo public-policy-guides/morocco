@@ -1,0 +1,43 @@
+# Tableaux de paramètres du livre « Prestations sociales » (D14, T6 : pilote marocain ; spécification
+# lue par `socle.tables_specs`). Les chiffres viennent du modèle openfisca-morocco (`[tables] source`,
+# défaut `modele`) ; ici seulement les chemins et les libellés. Sans citation, la colonne « Texte »
+# reprend la référence portée par le paramètre si elle est datée ; celles du modèle marocain ne le sont
+# pas (liste `[{title, href}]`) : les textes viennent donc des `citations` (clés de site/fr/references.json).
+# Français seul (mois arabes marocains non vérifiés).
+#
+# Écart constaté (pilote) : le modèle commence au 1er juillet 2019 ; le dispositif
+# `allocations-familiales.yml` et le tableau du livre (`_gen/af-textes-tableau-valeurs.md`) ont aussi
+# le 1er juillet 2008 (200 DH et 36 DH, décret n° 2.08.358). Ce tableau n'est pas inclus dans une page
+# tant que le modèle n'a pas cette date (bascule loi -> modèle sur accord).
+livre: prestations_sociales
+langues: [fr]
+tableaux:
+  af_cnss_evolution.md:
+    type: evolution
+    colonne_periode: Effet
+    colonne_texte: Texte
+    citations: {'2008-07-01': 'bo-5649-2008, art. 1 à 3, p. 2235', '2019-07-01': 'bo-6808-2019, art. 1 et 2, p. 5929', '2023-01-01': 'bo-7453-2025, art. 1, p. 8357'}
+    parametres:
+    - chemin: prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3
+      libelle: Rangs 1 à 3 (par enfant et par mois)
+      format: amount
+    - chemin: prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6
+      libelle: Rangs 4 à 6 (par enfant et par mois)
+      format: amount
+  af_cnss_etat.md:
+    type: etat
+    date: 2026-01-01
+    entetes: [Paramètre, Valeur, Texte]
+    citations: {prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3: 'bo-6808-2019, art. 1, p. 5929',
+      prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6: 'bo-7453-2025, art. 1, p. 8357',
+      prestations_sociales.allocations_familiales.cnss.plafond_enfants: 'acaps-dahir-1-72-184, art. 40, p. 13-14'}
+    parametres:
+    - chemin: prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3
+      libelle: Montant par enfant, rangs 1 à 3
+      format: amount
+    - chemin: prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6
+      libelle: Montant par enfant, rangs 4 à 6
+      format: amount
+    - chemin: prestations_sociales.allocations_familiales.cnss.plafond_enfants
+      libelle: Nombre maximal d'enfants ouvrant droit
+      format: integer

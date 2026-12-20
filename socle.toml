@@ -29,3 +29,23 @@ pays = "maroc"
 [publication]
 optimiser = true
 manifestes = ["structure-ar.yml", "structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
+
+# Modèle OpenFisca du pays (D14, T6 pilote). Dépôt local sur une branche de travail : la génération
+# de référence lit origin/main capturé (`git archive`) et installé, avec `ppg-tables --sans-depot`.
+# `explorateur` non déclaré : l'explorateur marocain est auto-hébergé, sans URL publique à ce jour ;
+# les specs ne déclarent donc pas de `lien` (write_links n'appelle l'URL que pour un lien noté).
+[modele]
+systeme = "openfisca_morocco:CountryTaxBenefitSystem"
+distribution = "openfisca-morocco"
+depot = "../../openfisca-morocco"
+version_minimale = [0, 18, 48]
+
+[format]
+monnaie = { fr = " DH" }
+decimales = 2
+
+# `ppg-tables` : générateurs déclarés en YAML (`tables/<nom>.yml`, `socle.tables_specs`), sans script.
+[tables]
+langues = ["fr"]
+generateurs = ["prestations_sociales"]
+sorties = ["site"]
