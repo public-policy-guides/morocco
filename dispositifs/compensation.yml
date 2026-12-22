@@ -12,6 +12,8 @@
 
 id: compensation
 titre: Caisse de compensation, subventions des produits de base
+traductions:
+  ar: {titre: 'المقاصة ودعم المواد الأساسية'}
 etapes:
   - id: dahir-1941
     periode: depuis 1941

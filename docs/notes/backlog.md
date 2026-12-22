@@ -1,5 +1,19 @@
 # Backlog — repères socio-fiscaux : Maroc
 
+
+## Présentations de volume (r. 34), édition arabe (2026-12-23)
+
+Fait : 9 `index.qmd` ar repris (plan commenté traduit par `ppg-translate`, relu par le terminologue), 34 sujets
+limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (glossaire), `[format]` mois et
+`first_day` (« فاتح ») dans `socle.toml`. Reports :
+- [ ] Titre arabe officiel du dahir portant loi 1.72.184 (BO ar 3121, p. 2178-2188) à verser en
+  `traductions.ar` de `dispositifs/cotisations-cnss.yml` (la carte ar l'affiche en fr) ; l'API du journal n'a
+  pas répondu le 23/12.
+- [ ] Encadrés « Dans les comptes » : fr seulement (`ppg-accounts-boxes` monolingue, report socle G5) ; en ar,
+  les sections « في الحسابات » renvoient à la version française.
+- [ ] Termes non sourcés laissés par la relecture : « الأنظمة الاستثنائية » (régimes dérogatoires, fiscalité),
+  « السكان المسجلين » (population immatriculée, santé) ; corps de fiscalité, santé, consommation et caisses
+  non relus phrase à phrase face au fr.
 ## Outil de repérage du BO : journal.openmoroccangovernment.site (2026-12-19)
 
 - [ ] Utiliser ce site comme **moteur de repérage** du Bulletin officiel (pas comme source citée) : trouver n° de BO,

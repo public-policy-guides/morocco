@@ -11,6 +11,8 @@
 
 id: cotisations-cnss
 titre: Cotisations du régime général de la CNSS (hors AMO)
+traductions:
+  ar: {titre: 'اشتراكات النظام العام للصندوق الوطني للضمان الاجتماعي (باستثناء التأمين الإجباري الأساسي عن المرض)'}
 etapes:
   - id: dahir-1-59-148
     periode: depuis 1960

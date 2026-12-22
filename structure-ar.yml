@@ -38,6 +38,10 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'ضرائب الدولة ومداخيلها الجبائية', volume: fiscalite}
+    - {topic: 'دعم المواد الأساسية والطاقة', volume: compensation}
+    - {topic: 'نفقات الأسر ودخلها كما يقيسها البحث الوطني حول مستوى معيشة الأسر', volume: consommation}
 - titre: III. مداخيل العمل والنشاط
   compte: revenus_primaires
   resume: ''
@@ -48,6 +52,11 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    policies: [compensation]
+    adjacent_topics:
+    - {topic: 'الضريبة على القيمة المضافة والرسوم الداخلية على الاستهلاك المفروضة على المواد الأساسية والطاقة', volume: fiscalite}
+    - {topic: 'بنية نفقات الأسر حسب الخُمس', volume: consommation}
+    - {topic: 'الناتج الداخلي الإجمالي والحسابات الوطنية', volume: cadre}
 - titre: IV. الضرائب والاشتراكات والخدمات الاجتماعية
   compte: distribution_secondaire
   resume: ''
@@ -58,30 +67,58 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    policies: [impot-revenu]
+    adjacent_topics:
+    - {topic: 'الاشتراكات الاجتماعية المقتطعة من الأجور', volume: cotisations_sociales}
+    - {topic: 'أنظمة التقاعد الأساسية، المعفاة معاشاتها من الضريبة على الدخل', volume: retraites}
+    - {topic: 'دعم المواد الأساسية والطاقة', volume: compensation}
+    - {topic: 'نفقات الأسر حسب الخُمس', volume: consommation}
+    - {topic: 'الناتج الداخلي الإجمالي والدخل المتاح الإجمالي للأسر', volume: cadre}
   - slug: cotisations_sociales
     titre: الاشتراكات الاجتماعية
     chapitres:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    policies: [cotisations-cnss]
+    adjacent_topics:
+    - {topic: 'اشتراكات الصناديق وتعويضاتها، سنةً بسنة', volume: caisses}
+    - {topic: 'معاشات الشيخوخة للصندوق الوطني للضمان الاجتماعي', volume: retraites}
+    - {topic: 'التعويضات العائلية للصندوق الوطني للضمان الاجتماعي', volume: prestations_sociales}
+    - {topic: 'أنظمة التأمين الإجباري الأساسي عن المرض واشتراكاتها', volume: sante}
+    - {topic: 'الضريبة على دخل الأجراء', volume: fiscalite}
   - slug: caisses
     titre: صناديق الضمان الاجتماعي
     chapitres:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'نسب الاشتراك في النظام العام للصندوق الوطني للضمان الاجتماعي', volume: cotisations_sociales}
+    - {topic: 'معايير أنظمة التقاعد وإسقاطاتها', volume: retraites}
+    - {topic: 'حسابات أنظمة التأمين الإجباري الأساسي عن المرض', volume: sante}
   - slug: retraites
     titre: التقاعد
     chapitres:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'اشتراكات الأنظمة الأساسية وتعويضاتها، سنةً بسنة', volume: caisses}
+    - {topic: 'اشتراك فرع التعويضات الطويلة الأمد بالصندوق الوطني للضمان الاجتماعي', volume: cotisations_sociales}
+    - {topic: 'إعفاء معاشات الأنظمة الأساسية من الضريبة على الدخل', volume: fiscalite}
   - slug: prestations_sociales
     titre: الخدمات الاجتماعية
     chapitres:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    policies: [aide-sociale-directe, allocations-familiales]
+    adjacent_topics:
+    - {topic: 'اشتراك التعويضات العائلية على عاتق المشغّلين', volume: cotisations_sociales}
+    - {topic: 'التأمين عن المرض «أمو تضامن» و«أمو الشامل»، الممنوح حسب مؤشر السجل الاجتماعي الموحد', volume: sante}
+    - {topic: 'معاشات التقاعد', volume: retraites}
+    - {topic: 'التحويلات ضمن دخل الأسر كما يقيسه البحث الوطني حول مستوى معيشة الأسر', volume: consommation}
 - titre: V. الصحة والتربية
   compte: redistribution_nature
   resume: 'التحويلات الاجتماعية العينية: العلاج والتعليم اللذان توفّرهما الدولة أو تتكفّل بمصاريفهما.'
@@ -92,6 +129,12 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    policies: [amo]
+    adjacent_topics:
+    - {topic: 'الاشتراكات الأخرى في النظام العام للصندوق الوطني للضمان الاجتماعي', volume: cotisations_sociales}
+    - {topic: 'الدعم الاجتماعي المباشر، الممنوح حسب مؤشر السجل الاجتماعي الموحد', volume: prestations_sociales}
+    - {topic: 'حسابات الصندوق الوطني للضمان الاجتماعي والصندوق المغربي للتقاعد', volume: caisses}
+    - {topic: 'الناتج الداخلي الإجمالي', volume: cadre}
 - titre: VI. الاستهلاك والادّخار
   compte: utilisation_revenu
   resume: ما تستهلكه الأسر وما تدّخره.
@@ -102,3 +145,9 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+
+    adjacent_topics:
+    - {topic: 'الدخل المتاح الإجمالي للأسر في الحسابات الوطنية', volume: cadre}
+    - {topic: 'الضرائب التي تؤديها الأسر', volume: fiscalite}
+    - {topic: 'التعويضات الاجتماعية التي تتلقاها الأسر', volume: prestations_sociales}
+    - {topic: 'دعم المواد الأساسية والطاقة', volume: compensation}

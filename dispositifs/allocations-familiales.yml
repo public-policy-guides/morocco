@@ -16,6 +16,8 @@
 
 id: allocations-familiales
 titre: Allocations familiales de la CNSS
+traductions:
+  ar: {titre: 'التعويضات العائلية للصندوق الوطني للضمان الاجتماعي'}
 etapes:
   - id: decret-2-72-541-art-6
     periode: rédaction issue du décret n° 2-96-319 du 9 septembre 1996 (date d'effet non relevée)
