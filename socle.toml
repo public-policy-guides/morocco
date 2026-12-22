@@ -19,6 +19,7 @@ langue = "fr"
 [traduction]
 source = "fr"
 cible = "ar"
+modele = "gemini-2.5-flash"
 terminologie = ["glossaire.yml"]
 
 # Besoins documentaires (lu par `ppg-needs`) : index du corpus du dépôt de sources.
@@ -43,6 +44,9 @@ version_minimale = [0, 18, 48]
 [format]
 monnaie = { fr = " DH" }
 decimales = 2
+# Mois et premier du mois du Bulletin officiel (« فاتح يوليوز », non « 1 يوليو ») : usage du corpus ar.
+mois = { ar = ["يناير", "فبراير", "مارس", "أبريل", "ماي", "يونيو", "يوليوز", "غشت", "شتنبر", "أكتوبر", "نونبر", "دجنبر"] }
+first_day = { ar = "فاتح" }
 
 # `ppg-tables` : générateurs déclarés en YAML (`tables/<nom>.yml`, `socle.tables_specs`), sans script.
 [tables]

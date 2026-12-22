@@ -9,6 +9,8 @@
 
 id: aide-sociale-directe
 titre: Aide sociale directe
+traductions:
+  ar: {titre: 'الدعم الاجتماعي المباشر'}
 etapes:
   - id: loi-58-23
     periode: depuis décembre 2023

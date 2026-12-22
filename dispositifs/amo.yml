@@ -12,6 +12,8 @@
 
 id: amo
 titre: Assurance maladie obligatoire de base
+traductions:
+  ar: {titre: 'التأمين الإجباري الأساسي عن المرض'}
 etapes:
   - id: loi-65-00
     periode: depuis 2002

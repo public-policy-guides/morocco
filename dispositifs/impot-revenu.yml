@@ -10,6 +10,8 @@
 
 id: impot-revenu
 titre: Impôt sur le revenu
+traductions:
+  ar: {titre: 'الضريبة على الدخل'}
 etapes:
   - id: cgi-2007
     periode: depuis janvier 2007
