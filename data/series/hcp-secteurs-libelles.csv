@@ -1,0 +1,83 @@
+code_imprime,code_scn2008,libelle_imprime,occurrences
+B.1,B.1*g,Produit intérieur brut,24
+B.1,B.1g,Valeur ajoutée brute,120
+B.10,B.10,. Variations de la valeur nette dues à l'épargne et aux,6
+B.10.1,B.10.1,Variations de la valeur nette dues à l'épargne,12
+B.10.1,B.10.1,Variations de la valeur nette dues à l'épargne et aux,42
+B.11,B.11,Solde des échanges extérieurs de biens,24
+B.12,B.12,Solde des opérations courantes avec,24
+B.2,B.2g,Excédent brut d'exploitation,72
+B.2/B.3,B.2g/B.3g,Excédent brut d'exploitation & revenu mixte,21
+B.2/B.3,B.2g/B.3g,Excédent brut d'exploitation & revenu mixte brut,48
+B.2/B.3,B.2g/B.3g,Excédent brut d’exploitation & revenu mixte,3
+B.5,B.5g,Solde brut des revenus primaires,144
+B.6,B.6g,Revenu disponible brut,192
+B.7,B.7g,Revenu disponible ajusté,84
+B.8,B.8g,Epargne brute,144
+B.8,B.8g,les fonds de pension Epargne brute,12
+B.8,B.8g,sur les fonds de pension Epargne brute,24
+B.9,B.9,Capacité (+) / Besoin (-) de financement,60
+B.9,B.9,produits Capacité (+) / Besoin (-) de financement,24
+D.1,D.1,Rémunération des salariés,96
+D.11,D.11,Salaires et traitements bruts,96
+D.12,D.12,Cotisations sociales à la charge des employeurs,96
+D.2,D.2,Impôts sur la production et les importations,36
+D.21,D.21,Impôts sur les produits,36
+D.29,D.29,Autres impôts sur la production,96
+D.3,D.3,Subventions (en moins),36
+D.31,D.31,Subventions sur les produits,36
+D.39,D.39,Autres subventions sur la production,24
+D.39,D.39,Autres subventions sur la production (en moins),48
+D.39,D.39,Autres subventions sur les produits (en moins),12
+D.4,D.4,Revenu de la propriété,12
+D.4,D.4,Revenus de la propriété,144
+D.4,D.4,et de services Revenu de la propriété,12
+D.41,D.41,Intérêts,168
+D.42,D.42,Revenus distribués des sociétés,132
+D.43,D.43,Bénéfices réinvestis d'investissements,24
+D.43,D.43,Bénéfices réinvestis d'investissements directs,21
+D.43,D.43,Bénéfices réinvestis d'investissements directs étrangers,3
+D.43,D.43,Bénéfices réinvestis d'investissements directs étranges,24
+D.44,D.44,Directs étrangers Revenus d'investissements attribués,12
+D.44,D.44,Revenu de la propriété attribué aux assurés,35
+D.44,D.44,Revenus de la propriété attribués aux assurés,39
+D.44,D.44,étrangers Revenus de la propriété attribués aux assurés,9
+D.45,D.45,Loyers,96
+D.45,D.45,directs Loyers nets des terres et redevances,12
+D.45,D.45,étrangers Loyers nets des terres et redevances,12
+D.5,D.5,"Impôts courants sur le revenu, le patrimoine, etc...",12
+D.5,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",72
+D.61,D.61,Cotisations sociales,84
+D.62,D.62,Prestations sociales autres que transferts,12
+D.62,D.62,Prestations sociales autres que transferts soc. en nature,72
+D.63,D.63,Transferts sociaux en nature,60
+D.7,D.7,Autres transferts courants,156
+D.7,D.7,sociaux en nature Autres transferts courants,12
+D.8,D.8,Ajustement pour variation des droits des ménages,54
+D.8,D.8,Ajustement pour variation des droits des ménages sur,24
+D.8,D.8,Ajustement pour variation des droits des ménages sur les fonds de pension,6
+D.9,D.9,Transferts en capital à payer,84
+D.9,D.9,Transferts en capital à recevoir,72
+D.9,D.9,l'extérieur Transferts en capital à recevoir,12
+K.2,K.2,Acquisitions - cessions d'actifs incorporels non produits,48
+K.2,K.2,Acquisitions - cessions d'actifs non financiers non,24
+P.1,P.1,Production,72
+P.1,P.11,Production marchande,60
+P.1,P.13,Production non marchande,60
+P.11,P.11,Production marchande,12
+P.12,P.12,Production non marchande,12
+P.2,P.2,Consommation intermédiaire,72
+P.3,P.3,Dépense de consommation finale,48
+P.4,P.4,Consommation finale effective,36
+P.51,P.51g,Formation brute de capital fixe,72
+P.52,P.52,Acquisitions –cessions d’objets de valeur,12
+P.52,P.52,Variation de stocks,12
+P.52,P.52,Variations des stocks,36
+P.53,P.53,Acquisitions moins cessions d’objets de valeur,12
+P.53,P.53,Acquisitions-cessions d’objets de valeur,12
+P.6,P.6,Exportations de biens et de services,12
+P.61,P.61,Exportations de biens,12
+P.62,P.62,Exportations de services,12
+P.7,P.7,Importations de biens et de services,12
+P.71,P.71,Importations de biens,12
+P.72,P.72,Importations de services,12

@@ -660,3 +660,192 @@
     - "Instantané data/series/hcp-ipc-2017.csv (scripts/series_ma.py, colonne agregat : ensemble, alimentation, non_alimentaire ; une décimale, telle que publiée). Indice de la monnaie constante : agregat = ensemble."
     - Série 2017-2025 seulement. Les bases antérieures (IPC base 2006, ICV base 1989) ne sont pas raccordées ; le HCP ne publie pas de série raccordée avec ce classeur (note méthodologique IPC 2017, attachment 2737121), on ne chaîne rien nous-mêmes.
     - Contrôle - 2017 = 100 pour chaque agrégat, années continues ; 2018 et 2023 identiques à l'Annuaire statistique 2024 (corpus hcp-annuaire-statistique-2024.pdf).
+
+- id: ma.hcp_s1_sequence_editions
+  titre: Séquence des comptes non financiers de l’économie totale (S.1), par édition du HCP
+  unite: millions de dirhams
+  perimetre: Maroc, économie totale (S.1)
+  titre_ar: تسلسل الحسابات غير المالية — الاقتصاد الوطني، حسب طبعة المندوبية السامية للتخطيط
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الاقتصاد الوطني (S.1)
+  frequence: A
+  base: "2014 ; éditions 2022 à 2025 (2024 semi-définitif, 2025 provisoire)"
+  sources:
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2022
+      url: https://www.hcp.ma/file/239098/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2023
+      url: https://www.hcp.ma/file/242528/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2024
+      url: https://www.hcp.ma/file/246175/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2025
+      url: https://www.hcp.ma/file/249757/
+      consulte_le: 2026-12-22
+  caveats:
+    - "Instantané data/series/hcp-secteurs-comptes-pdf.csv (filtre secteur = S.1 ; scripts/series_ma_secteurs.py). Séquence : production, exploitation, revenus primaires, distribution secondaire, redistribution en nature, utilisation du revenu disponible (ajusté), capital ; colonne code = code imprimé, code_scn = code SCN 2008 (B.1g, B.5g, D.61, B.6g…). Libellés : data/series/hcp-secteurs-libelles.csv."
+    - "Contrôles data/series/hcp-secteurs-controles.csv : équilibre de chaque compte (solde = Σ ressources − Σ emplois), sous-postes D.4, PIB de S.1, Σ S.11 à S.15 = S.1, à l'arrondi (0,5 MDH par valeur) ; écarts restants classés dans la publication (voir note sources-comptes-nationaux/morocco.md, § Récupération)."
+    - "Une colonne par édition, jamais raccordées. Années à étoiles : * semi-définitif, ** provisoire (statut). Le titre de chaque PDF porte l'année du dernier exercice ; dates de création des fichiers : déc. 2023, 2024, 2025, 2026."
+
+- id: ma.hcp_s11_editions
+  titre: Séquence des comptes non financiers des sociétés non financières (S.11), par édition du HCP
+  unite: millions de dirhams
+  perimetre: Maroc, sociétés non financières (S.11)
+  titre_ar: تسلسل الحسابات غير المالية — الشركات غير المالية، حسب طبعة المندوبية السامية للتخطيط
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الشركات غير المالية (S.11)
+  frequence: A
+  base: "2014 ; éditions 2022 à 2025 (2024 semi-définitif, 2025 provisoire)"
+  sources:
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2022
+      url: https://www.hcp.ma/file/239098/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2023
+      url: https://www.hcp.ma/file/242528/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2024
+      url: https://www.hcp.ma/file/246175/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2025
+      url: https://www.hcp.ma/file/249757/
+      consulte_le: 2026-12-22
+  caveats:
+    - "Instantané data/series/hcp-secteurs-comptes-pdf.csv (filtre secteur = S.11 ; scripts/series_ma_secteurs.py). Séquence : production, exploitation, revenus primaires, distribution secondaire, redistribution en nature, utilisation du revenu disponible (ajusté), capital ; colonne code = code imprimé, code_scn = code SCN 2008 (B.1g, B.5g, D.61, B.6g…). Libellés : data/series/hcp-secteurs-libelles.csv."
+    - "Contrôles data/series/hcp-secteurs-controles.csv : équilibre de chaque compte (solde = Σ ressources − Σ emplois), sous-postes D.4, PIB de S.1, Σ S.11 à S.15 = S.1, à l'arrondi (0,5 MDH par valeur) ; écarts restants classés dans la publication (voir note sources-comptes-nationaux/morocco.md, § Récupération)."
+    - "Une colonne par édition, jamais raccordées. Années à étoiles : * semi-définitif, ** provisoire (statut). Le titre de chaque PDF porte l'année du dernier exercice ; dates de création des fichiers : déc. 2023, 2024, 2025, 2026."
+
+- id: ma.hcp_s12_editions
+  titre: Séquence des comptes non financiers des sociétés financières (S.12), par édition du HCP
+  unite: millions de dirhams
+  perimetre: Maroc, sociétés financières (S.12)
+  titre_ar: تسلسل الحسابات غير المالية — الشركات المالية، حسب طبعة المندوبية السامية للتخطيط
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الشركات المالية (S.12)
+  frequence: A
+  base: "2014 ; éditions 2022 à 2025 (2024 semi-définitif, 2025 provisoire)"
+  sources:
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2022
+      url: https://www.hcp.ma/file/239098/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2023
+      url: https://www.hcp.ma/file/242528/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2024
+      url: https://www.hcp.ma/file/246175/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2025
+      url: https://www.hcp.ma/file/249757/
+      consulte_le: 2026-12-22
+  caveats:
+    - "Instantané data/series/hcp-secteurs-comptes-pdf.csv (filtre secteur = S.12 ; scripts/series_ma_secteurs.py). Séquence : production, exploitation, revenus primaires, distribution secondaire, redistribution en nature, utilisation du revenu disponible (ajusté), capital ; colonne code = code imprimé, code_scn = code SCN 2008 (B.1g, B.5g, D.61, B.6g…). Libellés : data/series/hcp-secteurs-libelles.csv."
+    - "Contrôles data/series/hcp-secteurs-controles.csv : équilibre de chaque compte (solde = Σ ressources − Σ emplois), sous-postes D.4, PIB de S.1, Σ S.11 à S.15 = S.1, à l'arrondi (0,5 MDH par valeur) ; écarts restants classés dans la publication (voir note sources-comptes-nationaux/morocco.md, § Récupération)."
+    - "Une colonne par édition, jamais raccordées. Années à étoiles : * semi-définitif, ** provisoire (statut). Le titre de chaque PDF porte l'année du dernier exercice ; dates de création des fichiers : déc. 2023, 2024, 2025, 2026."
+
+- id: ma.hcp_s13_sequence_editions
+  titre: Séquence des comptes non financiers des administrations publiques (S.13), par édition du HCP
+  unite: millions de dirhams
+  perimetre: Maroc, administrations publiques (S.13)
+  titre_ar: تسلسل الحسابات غير المالية — الإدارات العمومية، حسب طبعة المندوبية السامية للتخطيط
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الإدارات العمومية (S.13)
+  frequence: A
+  base: "2014 ; éditions 2022 à 2025 (2024 semi-définitif, 2025 provisoire)"
+  sources:
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2022
+      url: https://www.hcp.ma/file/239098/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2023
+      url: https://www.hcp.ma/file/242528/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2024
+      url: https://www.hcp.ma/file/246175/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2025
+      url: https://www.hcp.ma/file/249757/
+      consulte_le: 2026-12-22
+  caveats:
+    - "Instantané data/series/hcp-secteurs-comptes-pdf.csv (filtre secteur = S.13 ; scripts/series_ma_secteurs.py). Séquence : production, exploitation, revenus primaires, distribution secondaire, redistribution en nature, utilisation du revenu disponible (ajusté), capital ; colonne code = code imprimé, code_scn = code SCN 2008 (B.1g, B.5g, D.61, B.6g…). Libellés : data/series/hcp-secteurs-libelles.csv."
+    - "Contrôles data/series/hcp-secteurs-controles.csv : équilibre de chaque compte (solde = Σ ressources − Σ emplois), sous-postes D.4, PIB de S.1, Σ S.11 à S.15 = S.1, à l'arrondi (0,5 MDH par valeur) ; écarts restants classés dans la publication (voir note sources-comptes-nationaux/morocco.md, § Récupération)."
+    - "Une colonne par édition, jamais raccordées. Années à étoiles : * semi-définitif, ** provisoire (statut). Le titre de chaque PDF porte l'année du dernier exercice ; dates de création des fichiers : déc. 2023, 2024, 2025, 2026."
+
+- id: ma.hcp_s14_sequence_editions
+  titre: Séquence des comptes non financiers des ménages (S.14), par édition du HCP
+  unite: millions de dirhams
+  perimetre: Maroc, ménages (S.14)
+  titre_ar: تسلسل الحسابات غير المالية — الأسر، حسب طبعة المندوبية السامية للتخطيط
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الأسر (S.14)
+  frequence: A
+  base: "2014 ; éditions 2022 à 2025 (2024 semi-définitif, 2025 provisoire)"
+  sources:
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2022
+      url: https://www.hcp.ma/file/239098/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2023
+      url: https://www.hcp.ma/file/242528/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2024
+      url: https://www.hcp.ma/file/246175/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2025
+      url: https://www.hcp.ma/file/249757/
+      consulte_le: 2026-12-22
+  caveats:
+    - "Instantané data/series/hcp-secteurs-comptes-pdf.csv (filtre secteur = S.14 ; scripts/series_ma_secteurs.py). Séquence : production, exploitation, revenus primaires, distribution secondaire, redistribution en nature, utilisation du revenu disponible (ajusté), capital ; colonne code = code imprimé, code_scn = code SCN 2008 (B.1g, B.5g, D.61, B.6g…). Libellés : data/series/hcp-secteurs-libelles.csv."
+    - "Contrôles data/series/hcp-secteurs-controles.csv : équilibre de chaque compte (solde = Σ ressources − Σ emplois), sous-postes D.4, PIB de S.1, Σ S.11 à S.15 = S.1, à l'arrondi (0,5 MDH par valeur) ; écarts restants classés dans la publication (voir note sources-comptes-nationaux/morocco.md, § Récupération)."
+    - "Une colonne par édition, jamais raccordées. Années à étoiles : * semi-définitif, ** provisoire (statut). Le titre de chaque PDF porte l'année du dernier exercice ; dates de création des fichiers : déc. 2023, 2024, 2025, 2026."
+
+- id: ma.hcp_s15_editions
+  titre: Séquence des comptes non financiers des ISBLSM (S.15), par édition du HCP
+  unite: millions de dirhams
+  perimetre: Maroc, ISBLSM (S.15)
+  titre_ar: تسلسل الحسابات غير المالية — المؤسسات غير الربحية الخادمة للأسر، حسب طبعة المندوبية السامية للتخطيط
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، المؤسسات غير الربحية الخادمة للأسر (S.15)
+  frequence: A
+  base: "2014 ; éditions 2022 à 2025 (2024 semi-définitif, 2025 provisoire)"
+  sources:
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2022
+      url: https://www.hcp.ma/file/239098/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2023
+      url: https://www.hcp.ma/file/242528/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2024
+      url: https://www.hcp.ma/file/246175/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2025
+      url: https://www.hcp.ma/file/249757/
+      consulte_le: 2026-12-22
+  caveats:
+    - "Instantané data/series/hcp-secteurs-comptes-pdf.csv (filtre secteur = S.15 ; scripts/series_ma_secteurs.py). Séquence : production, exploitation, revenus primaires, distribution secondaire, redistribution en nature, utilisation du revenu disponible (ajusté), capital ; colonne code = code imprimé, code_scn = code SCN 2008 (B.1g, B.5g, D.61, B.6g…). Libellés : data/series/hcp-secteurs-libelles.csv."
+    - "Contrôles data/series/hcp-secteurs-controles.csv : équilibre de chaque compte (solde = Σ ressources − Σ emplois), sous-postes D.4, PIB de S.1, Σ S.11 à S.15 = S.1, à l'arrondi (0,5 MDH par valeur) ; écarts restants classés dans la publication (voir note sources-comptes-nationaux/morocco.md, § Récupération)."
+    - "Une colonne par édition, jamais raccordées. Années à étoiles : * semi-définitif, ** provisoire (statut). Le titre de chaque PDF porte l'année du dernier exercice ; dates de création des fichiers : déc. 2023, 2024, 2025, 2026."
+
+- id: ma.hcp_s2_editions
+  titre: Séquence des comptes non financiers du reste du monde (S.2), par édition du HCP
+  unite: millions de dirhams
+  perimetre: Maroc, reste du monde (S.2)
+  titre_ar: تسلسل الحسابات غير المالية — باقي العالم، حسب طبعة المندوبية السامية للتخطيط
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، باقي العالم (S.2)
+  frequence: A
+  base: "2014 ; éditions 2022 à 2025 (2024 semi-définitif, 2025 provisoire)"
+  sources:
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2022
+      url: https://www.hcp.ma/file/239098/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2023
+      url: https://www.hcp.ma/file/242528/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2024
+      url: https://www.hcp.ma/file/246175/
+      consulte_le: 2026-12-22
+    - nom: HCP — Comptes nationaux des secteurs institutionnels 2025
+      url: https://www.hcp.ma/file/249757/
+      consulte_le: 2026-12-22
+  caveats:
+    - "Instantané data/series/hcp-secteurs-comptes-pdf.csv (filtre secteur = S.2 ; scripts/series_ma_secteurs.py). Séquence : production, exploitation, revenus primaires, distribution secondaire, redistribution en nature, utilisation du revenu disponible (ajusté), capital ; colonne code = code imprimé, code_scn = code SCN 2008 (B.1g, B.5g, D.61, B.6g…). Libellés : data/series/hcp-secteurs-libelles.csv."
+    - "Contrôles data/series/hcp-secteurs-controles.csv : équilibre de chaque compte (solde = Σ ressources − Σ emplois), sous-postes D.4, PIB de S.1, Σ S.11 à S.15 = S.1, à l'arrondi (0,5 MDH par valeur) ; écarts restants classés dans la publication (voir note sources-comptes-nationaux/morocco.md, § Récupération)."
+    - "Une colonne par édition, jamais raccordées. Années à étoiles : * semi-définitif, ** provisoire (statut). Le titre de chaque PDF porte l'année du dernier exercice ; dates de création des fichiers : déc. 2023, 2024, 2025, 2026."
