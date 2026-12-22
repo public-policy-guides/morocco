@@ -1,0 +1,159 @@
+# Dispositif « cotisations du régime général de la CNSS, hors AMO » (Maroc, salariés du secteur privé).
+# Chapitre : site/fr/cotisations_sociales/index.qmd (§ sec-cotisations-sociales-taux-cnss). Opération des comptes : D.61.
+# Sources : registre sources-mena, entrée « CNSS et CMR » (statut verifie, 2026-12-12 à 2026-12-15) ;
+# corpus sources-mena/corpus/maroc. Le TODO « BO 4988 non ouvert » du chapitre est PÉRIMÉ : BO fr et ar
+# 4988 capturés le 2026-12-15 (bo-4988-fr-2002.pdf, bo-4988-ar-2002.pdf), lus sur l'image par sources-mena
+# (art. 1-6 recontrôlés). Autres valeurs relues sur l'image par sources-mena : BO 5542 p. 2306-2307,
+# BO 5649 p. 2235-2236, BO 6290 p. 6810-6812, BO 6317 p. 8410. Lu par moi (couche texte, 2026-12-15) :
+# recueil CNSS du 19/11/2024, PDF p. 73 (note du décret 2-01-2723 : numéros de BO) ; dahir 1-72-184
+# consolidé ACAPS (2014) : notes de bas de page, art. 1, 19 et 20.
+# Le taux de l'AMO relève de amo.yml. Parts employeur / salarié : voir les calculs dans « nature ».
+
+id: cotisations-cnss
+titre: Cotisations du régime général de la CNSS (hors AMO)
+etapes:
+  - id: dahir-1-59-148
+    periode: depuis 1960
+    date_effet: "1959-12-31"        # date de l'acte ; date d'effet non relevée
+    portee: rupture
+    statut: a_reconstituer
+    population: salariés de l'industrie, du commerce et des professions libérales
+    nature: >
+      Un dahir du 31 décembre 1959 institue le régime de sécurité sociale que le dahir portant loi
+      1-72-184 reprend ensuite. Le contenu n'a pas été lu ; il est connu par le renvoi de l'art. 1 du
+      dahir de 1972.
+    textes:
+      - titre: Dahir n° 1-59-148 du 30 joumada II 1379 (31 décembre 1959) instituant le régime de sécurité sociale
+        article: non lu
+        jo: BO non trouvé, à reconstituer via les JO (janvier 1960)
+        lecture: cité à l'art. 1 du consolidé ACAPS du dahir de 1972 (couche texte, lue le 2026-12-15) ; texte non ouvert
+        cle: acaps-dahir-1-72-184
+
+  - id: dahir-loi-1-72-184
+    periode: depuis 1972
+    date_effet: "1972-07-27"        # date de l'acte ; date d'effet non relevée
+    portee: rupture
+    statut: verifie
+    population: salariés assujettis au régime de sécurité sociale (industrie, commerce, professions libérales)
+    nature: >
+      Le dahir portant loi 1-72-184 fixe le régime. La Caisse nationale de sécurité sociale (CNSS) sert
+      les allocations familiales, les prestations à court terme (indemnités journalières de maladie,
+      de maternité ; allocation de décès) et à long terme (pensions d'invalidité, de vieillesse, de
+      survivants) (art. 1). Les cotisations sont assises sur l'ensemble des rémunérations, avantages
+      en nature et pourboires compris (art. 19, al. 1). Un décret peut fixer un plafond pour les
+      prestations à court et à long terme (art. 19, al. 2). Le taux est fixé par décret ; la cotisation
+      se répartit pour deux tiers à la charge de l'employeur et un tiers à la charge du salarié, sauf
+      les allocations familiales, à la charge exclusive de l'employeur (art. 20). Rédaction lue dans
+      la consolidation de 2014 ; elle est à recouper avec le consolidé d'Adala au 3 mars 2025.
+    textes:
+      - titre: Dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale
+        article: art. 1, 19 et 20 (rédaction consolidée 2014)
+        jo: BO n° 3121 du 13 rajab 1392 (23 août 1972), p. 1150 (note 1 du consolidé ACAPS)
+        lecture: couche texte du consolidé ACAPS (corpus acaps-dahir-1-72-184-securite-sociale-fr.pdf) relue le 2026-12-15 ; BO 3121 non ouvert
+        cle: acaps-dahir-1-72-184
+
+  - id: decret-2-01-2723
+    periode: depuis avril 2002
+    date_effet: "2002-04-01"        # art. 6 : 1er du mois suivant la publication ; date calculée
+    portee: rupture
+    statut: verifie
+    population: salariés du secteur privé assurés à la CNSS
+    nature: >
+      Le décret 2-01-2723 fixe les cotisations dues à la CNSS : allocations familiales 7,50 % de la
+      rémunération brute mensuelle totale, à la charge de l'employeur (art. 1) ; prestations à court
+      terme 1 %, dont 0,67 % pour l'employeur et 0,33 % pour le salarié (art. 2) ; prestations à long
+      terme 11,89 %, dont 7,93 % et 3,96 % (art. 3). Le salaire pris en compte pour les art. 2 et 3 est
+      plafonné à 6 000 DH par mois ; les allocations familiales restent hors plafond (art. 4). Il abroge
+      le décret 2-91-718 du 2 février 1993 (art. 5). Les décrets suivants réécrivent les art. 1 et 2
+      sans toucher à l'art. 3 : 11,89 % est en vigueur au recueil consolidé de la CNSS (2024).
+    textes:
+      - titre: Décret n° 2-01-2723 du 12 mars 2002 (27 hija 1422) fixant le montant des cotisations dues à la CNSS
+        article: art. 1 à 6, p. 159-160 (fr), p. 670-671 (ar)
+        jo: BO (édition de traduction officielle fr, et édition ar) n° 4988 du 6 moharrem 1423 (21 mars 2002)
+        lecture: image (BO fr, PDF p. 11-12 ; BO ar, PDF p. 12-13), sources-mena, 2026-12-15 ; art. 2 à 4 relus sur le recueil CNSS (texte consolidé), PDF p. 73
+        cle: bo-4988-2002
+
+  - id: decret-2-05-741
+    periode: depuis 2005
+    date_effet: "2005-08-18"        # publication retenue ; clause d'effet du décret non lue
+    portee: ajustement
+    statut: a_reconstituer
+    nature: >
+      Le décret 2-05-741 réécrit l'art. 1 : les allocations familiales passent à 6,50 % de la
+      rémunération brute mensuelle, à la charge de l'employeur (valeur relevée dans le registre
+      sources-mena d'après le recueil CNSS ; non relue sur l'image du BO 5344).
+    textes:
+      - titre: Décret n° 2-05-741 du 11 joumada II 1426 (18 juillet 2005) modifiant le décret 2-01-2723
+        article: art. 1
+        jo: BO n° 5344 du 12 rajab 1426 (18 août 2005) (numéro et date lus dans la note du recueil CNSS, p. 73)
+        lecture: note du recueil CNSS lue ; image du BO 5344 non relue pour ce décret
+        cle: bo-5344-2005
+
+  - id: decret-2-07-234
+    periode: depuis août 2007
+    date_effet: "2007-08-01"        # 1er du mois suivant la publication (juillet 2007) ; date calculée
+    portee: ajustement
+    statut: verifie
+    nature: >
+      Le décret 2-07-234 réécrit l'art. 1 du décret 2-01-2723 : les allocations familiales passent à
+      6 % des salaires bruts mensuels, à la charge de l'employeur.
+    textes:
+      - titre: Décret n° 2-07-234 du 28 juin 2007 modifiant le décret 2-01-2723
+        article: art. 1, p. 2306-2307
+        jo: BO (édition générale, ar) n° 5542 du 26 joumada II 1428 (12 juillet 2007)
+        lecture: image (sources-mena, 2026-12-15) ; date et BO relus dans la note du recueil CNSS
+        cle: bo-5542-2007
+
+  - id: decret-2-08-359
+    periode: depuis janvier 2009
+    date_effet: "2009-01-01"
+    portee: ajustement
+    statut: verifie
+    nature: >
+      Le décret 2-08-359 porte la cotisation des allocations familiales à 6,40 % de la rémunération
+      brute mensuelle totale, à la charge de l'employeur, à compter du 1er janvier 2009 (art. 1 et 2).
+      C'est le taux en vigueur.
+    textes:
+      - titre: Décret n° 2-08-359 du 9 juillet 2008 modifiant l'art. 1 du décret 2-01-2723
+        article: art. 1 et 2, p. 2235-2236
+        jo: BO (édition générale, ar) n° 5649 du 21 juillet 2008
+        lecture: image, PDF p. 7-8 (sources-mena, 2026-12-12) ; couche texte illisible
+        cle: bo-5649-2008
+
+  - id: loi-03-14
+    periode: depuis décembre 2014
+    date_effet: "2014-12-01"
+    portee: rupture
+    statut: verifie
+    population: salariés assurés à la CNSS ayant perdu involontairement leur emploi
+    nature: >
+      La loi 03-14 crée l'indemnité pour perte d'emploi (IPE) dans le dahir de 1972 (nouveaux
+      art. 46 à 46 quater, chapitre IV bis). Entrée en vigueur : le premier jour du troisième mois
+      suivant la publication (art. 4), soit le 1er décembre 2014 ; les périodes cotisées avant cette
+      date comptent (art. 3). Cette étape crée la branche ; le taux de cotisation est fixé à l'étape suivante.
+    textes:
+      - titre: Dahir n° 1-14-143 du 22 août 2014 portant promulgation de la loi n° 03-14 complétant le dahir portant loi 1-72-184 (indemnité pour perte d'emploi)
+        article: art. 1, 3 et 4, p. 6810-6812
+        jo: BO (édition générale, ar) n° 6290 du 11 septembre 2014
+        lecture: image (sources-mena, 2026-12-14)
+        cle: bo-6290-2014
+
+  - id: decret-2-14-14
+    periode: depuis décembre 2014
+    date_effet: "2014-12-01"        # alignée sur la loi d'après le registre ; clause d'effet propre non relue
+    portee: etape
+    rupture_de: loi-03-14
+    statut: verifie
+    nature: >
+      Le décret 2-14-14 réécrit l'art. 2 du décret 2-01-2723 : la cotisation des prestations à court
+      terme passe à 1,57 % de la rémunération brute mensuelle plafonnée à 6 000 DH. Elle se répartit en
+      0,57 % pour l'IPE (0,38 % employeur, 0,19 % salarié ; ne s'applique pas à l'assuré volontaire) et
+      1 % pour les autres prestations à court terme (0,67 % et 0,33 %). Il fait donc passer le taux de
+      1 % (2002) à 1,57 %. Par calcul, hors AMO : employeur 6,40 + 0,38 + 0,67 + 7,93 = 15,38 % ;
+      salarié 0,19 + 0,33 + 3,96 = 4,48 %.
+    textes:
+      - titre: Décret n° 2-14-14 du 17 safar 1436 (10 décembre 2014) modifiant le décret 2-01-2723
+        article: art. 1, p. 8410
+        jo: BO (édition générale, ar) n° 6317 du 22 safar 1436 (15 décembre 2014)
+        lecture: image, PDF p. 4 (sources-mena, 2026-12-14) ; art. 2 consolidé relu au recueil CNSS (PDF p. 73)
+        cle: bo-6317-2014
