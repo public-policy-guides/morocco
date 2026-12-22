@@ -38,7 +38,7 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
-- titre: II. Les revenus du travail et de l'activité
+- titre: III. Les revenus du travail et de l'activité
   compte: revenus_primaires
   resume: Les salaires et les rémunérations publiques, le revenu des entreprises individuelles, les subventions
     sur les produits et les revenus de la propriété.
@@ -51,7 +51,7 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
-- titre: III. Impôts, cotisations et prestations
+- titre: IV. Impôts, cotisations et prestations
   compte: distribution_secondaire
   resume: 'Ce que l''État, les collectivités et les caisses prélèvent sur les revenus et servent aux ménages
     en espèces : impôts, cotisations, retraites et prestations sociales.'
@@ -92,7 +92,7 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
-- titre: IV. Santé et éducation
+- titre: V. Santé et éducation
   compte: redistribution_nature
   resume: 'Les transferts sociaux en nature : les soins et l''enseignement que l''État fournit ou rembourse.'
   volumes:
@@ -103,7 +103,7 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
-- titre: V. Consommer et épargner
+- titre: VI. Consommer et épargner
   compte: utilisation_revenu
   resume: Ce que les ménages consomment et épargnent.
   volumes:

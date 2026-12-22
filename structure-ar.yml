@@ -38,7 +38,7 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
-- titre: II. مداخيل العمل والنشاط
+- titre: III. مداخيل العمل والنشاط
   compte: revenus_primaires
   resume: ''
   volumes:
@@ -48,7 +48,7 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
-- titre: III. الضرائب والاشتراكات والخدمات الاجتماعية
+- titre: IV. الضرائب والاشتراكات والخدمات الاجتماعية
   compte: distribution_secondaire
   resume: ''
   volumes:
@@ -82,7 +82,7 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
-- titre: IV. الصحة والتربية
+- titre: V. الصحة والتربية
   compte: redistribution_nature
   resume: 'التحويلات الاجتماعية العينية: العلاج والتعليم اللذان توفّرهما الدولة أو تتكفّل بمصاريفهما.'
   volumes:
@@ -92,7 +92,7 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
-- titre: V. الاستهلاك والادّخار
+- titre: VI. الاستهلاك والادّخار
   compte: utilisation_revenu
   resume: ما تستهلكه الأسر وما تدّخره.
   volumes:
