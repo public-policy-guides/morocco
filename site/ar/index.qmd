@@ -59,3 +59,9 @@ format:
 - [الاستهلاك ومستوى المعيشة](./consommation/)
 
 :::
+
+::: {.pages-generales}
+
+- [المساهمة](contribute.html)
+
+:::

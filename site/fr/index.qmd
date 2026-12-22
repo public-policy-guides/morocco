@@ -81,3 +81,11 @@ Ce que les ménages consomment et épargnent.
   Les enquêtes sur la consommation et les niveaux de vie des ménages, la pauvreté et les inégalités.
 
 :::
+
+## Autres pages
+
+::: {.pages-generales}
+
+- [Contribuer](contribute.html)
+
+:::
