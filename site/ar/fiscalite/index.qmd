@@ -341,7 +341,7 @@ tm.riche(t, "ma.hcp_s14_editions", slug="fiscalite-menages-d5",
 
 ## في الحسابات {#sec-fiscalite-comptes}
 
-هذا الإطار متاح في [النسخة الفرنسية](../../fr/fiscalite/index.html#sec-fiscalite-comptes) فقط.
+{{< include ../encadres-comptes/impot-revenu.md >}}
 
 ## من الضريبة على الدخل إلى رقم الحسابات {#sec-fiscalite-passage-comptes}
 
