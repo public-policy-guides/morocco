@@ -26,9 +26,8 @@ etapes:
       le sucre) et le prix de vente fixé par les pouvoirs publics.
     textes:
       - titre: Dahir du 25 février 1941 (28 moharrem 1360) instituant une Caisse de compensation
-        article: non lu (texte non ouvert)
         jo: BO non trouvé, à reconstituer via les JO du protectorat (mars 1941)
-        lecture: titre et date lus sur cdc.gov.ma/dahirs ; PDF (1,07 Mo) non ouvert ; description de la mission lue sur cdc.gov.ma/historique
+        lecture: titre et date lus sur cdc.gov.ma/dahirs ; PDF (1,07 Mo) non ouvert ; description de la mission lue sur cdc.gov.ma/historique ; articles non lus (texte non ouvert)
         cle: cdc-dahirs
 
   - id: dahir-loi-1977
@@ -41,12 +40,11 @@ etapes:
       mission et ses objectifs sont décrits par le dahir de 1941 et redéfinis par celui de 1977 :
       stabiliser les prix du sucre, des huiles, des produits pétroliers et du gaz butane. La farine
       nationale de blé tendre est compensée par l'ONICL (Office national interprofessionnel des
-      céréales et des légumineuses). Les articles n'ont pas été lus.
+      céréales et des légumineuses).
     textes:
       - titre: Dahir portant loi n° 1-74-403 du 5 chaoual 1397 (19 septembre 1977) réorganisant la Caisse de compensation
-        article: non lu
         jo: BO n° 3388 du 26 chaoual 1397 (10 octobre 1977), numéro relevé sur une copie du texte hébergée par un site non officiel
-        lecture: titre lu sur cdc.gov.ma/dahirs ; PDF (1,56 Mo) non ouvert ; BO 3388 non ouvert
+        lecture: titre lu sur cdc.gov.ma/dahirs ; PDF (1,56 Mo) non ouvert ; BO 3388 non ouvert ; articles non lus
         cle: cdc-dahirs
 
   - id: loi-104-12
@@ -89,9 +87,8 @@ etapes:
       PLF 2016), non ouverts.
     textes:
       - titre: Arrêté du chef du gouvernement n° 3-69-13 du 19 août 2013 relatif à l'indexation partielle de certains combustibles liquides
-        article: non lu
         jo: "BO n° 6184 (la page adala porte « 28 chaoual 1434 (19 août 2013) » : 28 chaoual 1434 tombe vers le 5 septembre 2013, incohérence à lever)"
-        lecture: titre sur cdc.gov.ma/bulletins-officiels ; extrait de la page adala 184136 (non ouverte, échec) ; PDF de la Caisse non ouvert
+        lecture: titre sur cdc.gov.ma/bulletins-officiels ; extrait de la page adala 184136 (non ouverte, échec) ; PDF de la Caisse non ouvert ; articles non lus
         cle: cdc-bulletins-officiels
 
   - id: decompensation-2014
@@ -107,14 +104,12 @@ etapes:
       d'après la date du BO 6222 sur le site de la Caisse ; non confirmée.
     textes:
       - titre: Arrêté du chef du gouvernement n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides
-        article: non lu
         jo: BO n° 6222 (« du 16 janvier 2014 » d'après le titre du fichier de la Caisse)
-        lecture: titre cité par l'arrêté 3-471-14 (table des matières du BO 6322) ; fichier de la Caisse non ouvert
+        lecture: titre cité par l'arrêté 3-471-14 (table des matières du BO 6322) ; fichier de la Caisse non ouvert ; articles non lus
         cle: cdc-bulletins-officiels
       - titre: "Arrêté conjoint n° 31-14 (gasoil : niveaux de subvention 2014)"
-        article: non lu
         jo: BO non trouvé, à reconstituer
-        lecture: numéro et niveaux relevés dans un extrait de recherche des rapports PLF 2014 / 2015 ; texte jamais vu
+        lecture: numéro et niveaux relevés dans un extrait de recherche des rapports PLF 2014 / 2015 ; texte jamais vu ; articles non lus
         cle: mef-compensation-plf2016
 
   - id: fin-subvention-2015
@@ -133,17 +128,14 @@ etapes:
       que le gaz butane, le sucre et la farine nationale de blé tendre (PLF 2026-2027).
     textes:
       - titre: Arrêté du chef du gouvernement n° 3-471-14 du 6 rabii I 1436 (29 décembre 2014) abrogeant l'arrêté n° 3-01-14
-        article: non lu
         jo: BO n° 6322 du 9 rabii I 1436 (1er janvier 2015)
-        lecture: titre lu dans la table des matières du BO 6322 (legisium.com, source non officielle) ; BO non ouvert
+        lecture: titre lu dans la table des matières du BO 6322 (legisium.com, source non officielle) ; BO non ouvert ; articles non lus
         cle: bo-6322-2015
       - titre: Arrêté n° 4554-14 du 6 rabii I 1436 (29 décembre 2014) relatif à la fixation des prix de reprise en raffinerie et de vente des combustibles liquides
-        article: non lu
         jo: BO n° 6322 du 1er janvier 2015
-        lecture: idem (accord d'homologation du 26 décembre 2014 cité par mag.gov.ma, extrait de recherche)
+        lecture: idem (accord d'homologation du 26 décembre 2014 cité par mag.gov.ma, extrait de recherche) ; articles non lus
         cle: bo-6322-2015
       - titre: Arrêté n° 3086-14 du 6 rabii I 1436 (29 décembre 2014) fixant la liste des biens, produits et services dont les prix sont réglementés
-        article: non lu (la liste précise est à lire ; farine nationale de blé tendre et sucre y figurent d'après des extraits de presse, butane non confirmé)
         jo: BO n° 6322 du 1er janvier 2015, p. 216
-        lecture: titre et page lus dans la table des matières et dans la note 3 de l'édition annotée de la loi 104-12 ; BO non ouvert
+        lecture: titre et page lus dans la table des matières et dans la note 3 de l'édition annotée de la loi 104-12 ; BO non ouvert ; articles non lus (la liste précise est à lire ; farine nationale de blé tendre et sucre y figurent d'après des extraits de presse, butane non confirmé)
         cle: bo-6322-2015

@@ -20,13 +20,11 @@ etapes:
     population: salariés de l'industrie, du commerce et des professions libérales
     nature: >
       Un dahir du 31 décembre 1959 institue le régime de sécurité sociale que le dahir portant loi
-      1-72-184 reprend ensuite. Le contenu n'a pas été lu ; il est connu par le renvoi de l'art. 1 du
-      dahir de 1972.
+      1-72-184 reprend ensuite ; il est connu par le renvoi de l'art. 1 du dahir de 1972.
     textes:
       - titre: Dahir n° 1-59-148 du 30 joumada II 1379 (31 décembre 1959) instituant le régime de sécurité sociale
-        article: non lu
         jo: BO non trouvé, à reconstituer via les JO (janvier 1960)
-        lecture: cité à l'art. 1 du consolidé ACAPS du dahir de 1972 (couche texte, lue le 2026-12-15) ; texte non ouvert
+        lecture: cité à l'art. 1 du consolidé ACAPS du dahir de 1972 (couche texte, lue le 2026-12-15) ; texte non ouvert ; articles non lus
         cle: acaps-dahir-1-72-184
 
   - id: dahir-loi-1-72-184
