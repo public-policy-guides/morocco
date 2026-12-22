@@ -6,6 +6,20 @@ Ce volume est une ébauche. Il donne la [charge de compensation](#g-charge-compe
 
 <!-- TODO (documentaliste) : Caisse de compensation (textes), décompensation des produits pétroliers (avant 2015), restitutions à l'importation du blé tendre et soutien au transport routier. -->
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-compensation-plan}
+
+- @sec-compensation-scrt — La charge de compensation que la situation des charges et ressources du Trésor inscrit parmi les dépenses ordinaires, en charges dues : 13 532 millions de dirhams en 2020, 42 115 millions en 2022, 25 470 millions en 2024.
+- @sec-compensation-produits — La charge par produit — gaz butane, sucre, blé tendre et farine nationale — d'après le rapport sur la compensation annexé au projet de loi de finances. Ces produits ne couvrent pas toute la ligne budgétaire : 24,7 milliards de dirhams sur 30,1 milliards en 2023.
+- @sec-compensation-d31 — Les subventions sur les produits versées par les administrations publiques dans les comptes nationaux du HCP, de 2014 à 2020 : 31 487 millions de dirhams en 2014, 13 072 millions en 2015.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## La charge de compensation dans le budget de l'État, 2019-2024 {#sec-compensation-scrt}
 
 La [situation des charges et ressources du Trésor](#g-scrt) (SCRT) inscrit la compensation parmi les dépenses ordinaires, en charges dues et non en paiements. Cette charge passe de 13 532 millions de dirhams en 2020 à 42 115 millions en 2022, puis revient à 25 470 millions en 2024 [@mef-scrt-2020-12; @mef-scrt-2022-12; @mef-scrt-2024-12]. L'édition suivante révise le chiffre d'une année : 2022 passe à 41 791 millions dans la SCRT de décembre 2023 [@mef-scrt-2023-12].

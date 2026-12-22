@@ -6,6 +6,20 @@ Ce volume est une ébauche. Il donne les taux de cotisation du régime général
 
 <!-- TODO (documentaliste) : image du BO 4988 (décret 2-01-2723) non ouverte, taux lus sur le recueil consolidé de la CNSS ; taux CMR (28 %) et RCAR sur les textes du BO ; formation professionnelle : BO du décret 2-86-820 non ouvert ; produit par régime (ACAPS, volume « caisses »). -->
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-cotisations-sociales-plan}
+
+- @sec-cotisations-sociales-taux-cnss — Les taux de cotisation du régime général de la CNSS par branche, fixés par le décret du 12 mars 2002 modifié, et celui de l'assurance maladie obligatoire : jusqu'au plafond de 6 000 dirhams par mois, l'employeur paie 19,49 % et le salarié 6,74 %, auxquels s'ajoute la taxe de formation professionnelle.
+- @sec-cotisations-sociales-d61 — Les cotisations sociales reçues par les administrations publiques dans les comptes nationaux du HCP, par édition ; la révision de 2022, de 82 449 à 89 830 millions de dirhams, se retrouve dans les cotisations à la charge des employeurs.
+- @sec-cotisations-sociales-menages — Les cotisations versées par les ménages, plus élevées que celles que reçoivent les administrations publiques, une partie allant aux sociétés financières et non financières et au reste du monde.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## Les taux du régime général de la CNSS {#sec-cotisations-sociales-taux-cnss}
 
 Le décret n° 2-01-2723 du 12 mars 2002, modifié, fixe les cotisations dues à la Caisse nationale de sécurité sociale (CNSS) pour les salariés du secteur privé [@cnss-recueil-ss-2024, p. 73]. L'[assurance maladie obligatoire](#g-amo) (AMO), gérée par la même caisse, relève d'un autre décret [@bo-6310-2014, p. 8008].

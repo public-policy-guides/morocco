@@ -6,6 +6,22 @@ Ce volume est une ébauche. Il présente la dernière enquête du Haut-Commissar
 
 <!-- TODO : accroissements par groupe (tableaux EV 4-5, non repris) ; pauvreté (rapport, non lu) ; microdonnées non diffusées (seules ENNVM 2007 et ENCDM 2014 sont en accès ouvert). -->
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-consommation-plan}
+
+- @sec-consommation-depense — La dépense annuelle moyenne par personne en 2022 selon l'enquête nationale sur le niveau de vie des ménages, 20 658 dirhams, par milieu, et sa structure par grand groupe de biens et de services.
+- @sec-consommation-quintiles — La structure de la dépense par quintile : la part de l'alimentation baisse de 46,0 % dans le premier quintile à 26,7 % dans le dernier ; les tableaux publiés ne donnent pas les impôts payés par quintile.
+- @sec-consommation-evolution — L'évolution de la dépense depuis 2014 dans la nomenclature analytique antérieure à la COICOP 2022 : croissance réelle de 3,1 % par an de 2014 à 2019, recul de 3,1 % par an de 2019 à 2022.
+- @sec-consommation-inegalites — Les inégalités de dépense : l'indice de Gini remonte à 40,5 % en 2022, et la part du quintile le plus aisé varie peu depuis 2001.
+- @sec-consommation-revenus — Les revenus des ménages, nouveauté de l'édition 2022 de l'enquête : 89 170 dirhams par ménage et par an, et leur composition par source.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## La dépense par personne {#sec-consommation-depense}
 
 En 2022, la [dépense annuelle moyenne par personne](#g-damp) (DAMP) atteint 20 658 dirhams : 24 898 dirhams en milieu urbain et 13 010 dirhams en milieu rural [@hcp-ennvm-2022-tabulations, tableau SD 01]. Elle va de 6 943 dirhams pour le cinquième de la population le moins aisé à 49 634 dirhams pour le cinquième le plus aisé [@hcp-ennvm-2022-tabulations, tableau SD 12]. La masse des dépenses du quintile le plus aisé est 7,1 fois celle du quintile le moins aisé, contre 6,2 fois en 2019 et 7 fois en 2014 [@hcp-ennvm-2022-rapport, p. 20 du PDF].

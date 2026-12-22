@@ -38,6 +38,10 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "Les impôts de l'État et leurs recettes", volume: fiscalite}
+    - {topic: Les subventions sur les produits de base et l'énergie, volume: compensation}
+    - {topic: "La dépense et le revenu des ménages mesurés par l'enquête sur le niveau de vie", volume: consommation}
 - titre: III. Les revenus du travail et de l'activité
   compte: revenus_primaires
   resume: Les salaires et les rémunérations publiques, le revenu des entreprises individuelles, les subventions
@@ -51,6 +55,11 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    policies: [compensation]
+    adjacent_topics:
+    - {topic: "La TVA et les taxes intérieures de consommation sur les produits de base et l'énergie", volume: fiscalite}
+    - {topic: "La structure de la dépense des ménages par quintile", volume: consommation}
+    - {topic: Le produit intérieur brut et les comptes nationaux, volume: cadre}
 - titre: IV. Impôts, cotisations et prestations
   compte: distribution_secondaire
   resume: 'Ce que l''État, les collectivités et les caisses prélèvent sur les revenus et servent aux ménages
@@ -64,6 +73,13 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    policies: [impot-revenu]
+    adjacent_topics:
+    - {topic: Les cotisations sociales prélevées sur les salaires, volume: cotisations_sociales}
+    - {topic: "Les régimes de retraite de base, dont les pensions sont exonérées d'impôt sur le revenu", volume: retraites}
+    - {topic: Les subventions sur les produits de base et l'énergie, volume: compensation}
+    - {topic: "La dépense des ménages par quintile", volume: consommation}
+    - {topic: Le produit intérieur brut et le revenu disponible des ménages, volume: cadre}
   - slug: cotisations_sociales
     titre: Les cotisations sociales
     resume: Les taux, les assiettes et le produit des cotisations des régimes de sécurité sociale.
@@ -71,6 +87,13 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    policies: [cotisations-cnss]
+    adjacent_topics:
+    - {topic: "Les cotisations et les prestations des caisses, année par année", volume: caisses}
+    - {topic: Les pensions de vieillesse de la CNSS, volume: retraites}
+    - {topic: "Les allocations familiales de la CNSS", volume: prestations_sociales}
+    - {topic: "Les régimes de l'assurance maladie obligatoire et leurs cotisations", volume: sante}
+    - {topic: "L'impôt sur le revenu des salariés", volume: fiscalite}
   - slug: caisses
     titre: Les caisses de sécurité sociale
     resume: 'Les caisses et leurs régimes : ressources, prestations et équilibre financier.'
@@ -78,6 +101,10 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Les taux de cotisation du régime général de la CNSS, volume: cotisations_sociales}
+    - {topic: "Les paramètres des régimes de retraite et leurs projections", volume: retraites}
+    - {topic: "Les comptes des régimes de l'assurance maladie obligatoire", volume: sante}
   - slug: retraites
     titre: Les retraites
     resume: 'Les régimes de retraite : conditions d''ouverture, calcul de la pension, réformes et projections.'
@@ -85,6 +112,10 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "Les cotisations et les prestations des régimes de base, année par année", volume: caisses}
+    - {topic: La cotisation de la branche long terme de la CNSS, volume: cotisations_sociales}
+    - {topic: "L'exonération d'impôt sur le revenu des pensions des régimes de base", volume: fiscalite}
   - slug: prestations_sociales
     titre: Les prestations sociales
     resume: 'Les prestations en espèces : allocations familiales, aides sociales et transferts monétaires.'
@@ -92,6 +123,12 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    policies: [aide-sociale-directe, allocations-familiales]
+    adjacent_topics:
+    - {topic: La cotisation de prestations familiales à la charge des employeurs, volume: cotisations_sociales}
+    - {topic: "L'assurance maladie Tadamon et Chamil, attribuée selon l'indice du registre social unifié", volume: sante}
+    - {topic: Les pensions de retraite, volume: retraites}
+    - {topic: "Les transferts dans le revenu des ménages mesuré par l'enquête sur le niveau de vie", volume: consommation}
 - titre: V. Santé et éducation
   compte: redistribution_nature
   resume: 'Les transferts sociaux en nature : les soins et l''enseignement que l''État fournit ou rembourse.'
@@ -103,6 +140,12 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    policies: [amo]
+    adjacent_topics:
+    - {topic: Les autres cotisations du régime général de la CNSS, volume: cotisations_sociales}
+    - {topic: "L'aide sociale directe, attribuée selon l'indice du registre social unifié", volume: prestations_sociales}
+    - {topic: Les comptes de la CNSS et de la CMR, volume: caisses}
+    - {topic: Le produit intérieur brut, volume: cadre}
 - titre: VI. Consommer et épargner
   compte: utilisation_revenu
   resume: Ce que les ménages consomment et épargnent.
@@ -114,3 +157,8 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Le revenu disponible brut des ménages dans les comptes nationaux, volume: cadre}
+    - {topic: Les impôts payés par les ménages, volume: fiscalite}
+    - {topic: Les prestations sociales reçues par les ménages, volume: prestations_sociales}
+    - {topic: Les subventions sur les produits de base et l'énergie, volume: compensation}

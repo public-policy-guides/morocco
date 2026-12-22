@@ -6,6 +6,21 @@ Ce volume est une ébauche. Il présente l'architecture des régimes, les param�
 
 <!-- TODO : paramètres du RCAR, de la CIMR et des régimes internes ; hypothèse d'un âge de 60 ans hors de l'art. 13 de la loi 02-24 (art. 53 du dahir de 1972 non lu en entier) ; hypothèses des horizons de l'ACAPS. -->
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-retraites-plan}
+
+- @sec-retraites-architecture — Les sept régimes de base et les trois régimes complémentaires, leurs effectifs de 2012 à 2023 et leur rapport démographique : en 2023, 4,8 millions de cotisants, 1,4 million de pensionnés et 49,1 % de la population active occupée couverte.
+- @sec-retraites-cmr — Le régime des pensions civiles après les quatre lois des 19 et 20 août 2016, qui réforment aussi la limite d'âge des fonctionnaires, les pensions militaires et le RCAR : annuité, départ anticipé et pension minimale.
+- @sec-retraites-cnss — La pension de vieillesse de la CNSS après la loi n° 02-24 de 2025, qui abaisse de 3 240 à 1 320 jours la durée d'assurance ouvrant droit à pension, avec effet rétroactif au 1^er^ janvier 2023, et le minimum de pension fixé par le décret du 24 avril 2025.
+- @sec-retraites-projections — Les réserves et les projections des régimes : les engagements non couverts chiffrés par la Cour des comptes en 2013, les horizons publiés par l'autorité de contrôle en 2023 et le déficit technique du régime des pensions civiles de 2023 à 2025.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## L'architecture des régimes {#sec-retraites-architecture}
 
 L'autorité de contrôle des assurances et de la prévoyance sociale (ACAPS) compte sept régimes de base [@acaps-ps-2023, p. 4 du PDF] :

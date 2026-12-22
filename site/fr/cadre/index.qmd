@@ -6,6 +6,21 @@ Ce volume est une ébauche. Il ne donne pour l'instant que le [produit intérieu
 
 <!-- TODO (documentaliste) : population (recensements du HCP), bases antérieures des comptes (1998, 2007) et rétropolation, prix, finances publiques. -->
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-cadre-plan}
+
+- @sec-cadre-pib — Le produit intérieur brut aux prix courants en base 2014, d'après le tableau des ressources et des emplois de biens et services du Haut-Commissariat au Plan, qui s'arrête à 2021. En 2014, première année de la base, le PIB vaut 1 001 454 millions de dirhams.
+- @sec-cadre-pib-editions — Le PIB de 2020 à 2025 tel que le donne chaque édition des rapports du HCP sur les secteurs institutionnels. Les éditions se révisent : le PIB de 2023 passe de 1 463 358 millions de dirhams dans l'édition 2023 à 1 485 635 millions dans l'édition 2025.
+- @sec-cadre-emplois-editions — Les emplois du PIB par édition — consommation finale, formation brute de capital fixe, variation des stocks, exportations et importations —, dont la somme redonne, chaque année et dans chaque édition, le PIB imprimé.
+- @sec-cadre-menages — Le revenu disponible brut des ménages, solde de leur compte de distribution secondaire du revenu, par édition du HCP ; il atteint 1 130 192 millions de dirhams en 2025, en première estimation.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## Le produit intérieur brut, base 2014 {#sec-cadre-pib}
 
 Le Haut-Commissariat au Plan (HCP) publie les comptes nationaux annuels en base 2014. Le tableur des ressources et emplois de biens et services s'arrête à 2021 [@hcp-b111]. Les années suivantes ne paraissent qu'en PDF (voir @sec-cadre-pib-editions). En 2014, première année de la base, le PIB est de 1 001 454 millions de dirhams aux prix courants.

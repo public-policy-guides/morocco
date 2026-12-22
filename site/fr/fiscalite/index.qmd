@@ -4,11 +4,33 @@ Ce volume présente les trois grands impôts de l'État marocain : l'[impôt sur
 
 Entre 2023 et 2026, l'État conduit trois réformes qui se suivent d'année en année. La loi de finances 2023 engage la convergence des taux de l'impôt sur les sociétés vers trois taux cibles, atteints avec les exercices de 2026 (@sec-fiscalite-is). La loi de finances 2024 ramène la TVA de quatre taux à deux, selon un calendrier qui s'achève le 1^er^ janvier 2026 (@sec-fiscalite-tva). La loi de finances 2025 refond le barème de l'impôt sur le revenu, que la loi de finances 2026 retouche à son tour pour les charges de famille (@sec-fiscalite-ir). Le rapport sur les dépenses fiscales annexé au projet de loi de finances 2026 mesure ce que ces réformes ont retiré du coût des régimes dérogatoires (@sec-fiscalite-depenses). Les trois dernières sections donnent le rendement des impôts : les [recettes fiscales](#g-recettes-fiscales) brutes publiées par la Trésorerie générale du Royaume, les recettes nettes de la situation des charges et ressources du Trésor (@sec-fiscalite-deux-champs), enfin les impôts sur le revenu payés par les ménages selon les comptes nationaux (@sec-fiscalite-menages).
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-fiscalite-plan}
+
+- @sec-fiscalite-2026 — L'état des trois impôts en 2026 : l'article du code général des impôts qui fixe chacun, ses taux et sa dernière réforme d'ensemble. Les taxes intérieures de consommation, hors du code, reposent sur le dahir portant loi du 9 octobre 1977.
+- @sec-fiscalite-is — L'impôt sur les sociétés, de ses taux de 2007 aux trois taux cibles de 20 %, 35 % et 40 % fixés par la loi de finances 2023, avec le calendrier de convergence des exercices ouverts de 2023 à 2026 et la cotisation minimale.
+- @sec-fiscalite-tva — La taxe sur la valeur ajoutée, que la loi de finances 2024 ramène de quatre taux (7 %, 10 %, 14 % et 20 %) à deux (10 % et 20 %) selon un calendrier qui s'achève le 1^er^ janvier 2026 ; la loi de finances 2027 en retouche les listes sans changer les taux.
+- @sec-fiscalite-ir — Le barème de l'impôt sur le revenu refondu par la loi de finances 2025 — tranche exonérée portée de 30 000 à 40 000 dirhams, taux marginal ramené de 38 % à 37 % —, la réduction pour charges de famille, les frais professionnels des salariés, l'exonération des pensions des régimes de base et le barème de la loi de finances 2027.
+- @sec-fiscalite-depenses — Les dépenses fiscales mesurées par le rapport annexé au projet de loi de finances 2026, selon la méthode de la perte initiale en recette : 274 mesures recensées et 32 015 millions de dirhams en 2025, dont la moitié pour la TVA, et ce que les réformes de 2023 et 2024 ont retiré.
+- @sec-fiscalite-deux-champs — Pourquoi les recettes brutes du bulletin de la Trésorerie générale du Royaume et les recettes nettes de la situation des charges et ressources du Trésor ne s'enchaînent pas : en 2024, la TVA à l'intérieur vaut 43 669 millions de dirhams dans l'une et 29 877 millions dans l'autre.
+- @sec-fiscalite-bmsfp — Les recettes fiscales brutes de l'État en 2024 et en 2025, avec la prévision de la loi de finances 2025, d'après le bulletin de décembre 2025 de la Trésorerie générale du Royaume.
+- @sec-fiscalite-scrt — Les recettes fiscales nettes de 2020 à 2024, chaque année prise dans la dernière édition de décembre de la situation des charges et ressources du Trésor qui la publie ; les éditions se révisent.
+- @sec-fiscalite-menages — Les impôts courants sur le revenu et le patrimoine payés par les ménages, au compte de distribution secondaire de leur revenu, par édition des comptes nationaux du HCP.
+- @sec-fiscalite-comptes — L'opération des comptes nationaux dont relève l'impôt sur le revenu, avec les secteurs qui la versent et la reçoivent en 2023.
+- @sec-fiscalite-passage-comptes — Le passage du chiffre budgétaire au chiffre des comptes en 2023 : 50 656 millions de dirhams d'impôt sur le revenu dans les recettes nettes de l'État, 45 249 millions d'impôts courants versés par les ménages dans les comptes du HCP.
+
+{{< include _gen/overview-families.md >}}
+
 ::: {.callout-note}
 ## Comment les dates sont lues dans ce volume
 
 Chaque impôt a sa propre date d'effet. Un taux de l'impôt sur les sociétés vaut pour les « exercices ouverts » à compter d'une date : un exercice ouvert le 1^er^ juillet 2025 relève des taux de 2025 jusqu'à sa clôture en 2026. Un taux de TVA vaut pour les opérations réalisées à compter d'une date. Un barème de l'impôt sur le revenu vaut pour les revenus « acquis » à compter d'une date. Une loi de finances est désignée par l'année budgétaire qu'elle régit (la loi de finances 2023 est publiée en décembre 2022).
 :::
+
+{{< include _gen/overview-adjacent.md >}}
 
 <!-- TODO (documentaliste) : lois de finances 2016, 2018, 2019 et 2020 à relire au BO (taux de l'IS et cotisation minimale, lus ici dans les éditions du CGI) ; articles de la LF 2026 (IS microfinance, TVA pâtes alimentaires) à relire au BO 7465 bis ; quotités des TIC (dahir 1-77-340 consolidé) ; série longue des dépenses fiscales (rapports annexés aux PLF depuis 2006). -->
 

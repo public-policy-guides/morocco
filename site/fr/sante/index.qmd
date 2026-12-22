@@ -6,6 +6,24 @@ Ce volume est une ébauche. Il présente les régimes de l'assurance maladie obl
 
 <!-- TODO : comptes de la santé après 2022 (non publiés au 13 décembre 2026) ; rapports annuels globaux de l'AMO (ANAM) ; articles de la loi 65-00 (assiette, art. 46-48) et de la loi 60-22 lus par OCR ou couche texte seulement ; revenus forfaitaires du BO 7043 bis (médecins, pharmaciens, commerçants) en couche texte ; effectifs AMO par régime (ACAPS 2023, tableaux 26 à 29) et réserves (tableaux 41 à 44) non repris. Dispositif : dispositifs/amo.yml. -->
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-sante-plan}
+
+- @sec-sante-regimes — Les régimes de l'assurance maladie obligatoire institués depuis la loi n° 65-00 de 2002 et leurs cotisations : salariés du privé, secteur public, travailleurs non salariés, Tadamon et Chamil, ces deux derniers partagés selon l'indice du registre social unifié.
+- @sec-sante-depense — La dépense totale de santé de 2022 et ses financeurs d'après les comptes de la santé : 81,7 milliards de dirhams, soit 6,1 % du produit intérieur brut ; les ménages en paient directement 38,0 %.
+- @sec-sante-amo — La population couverte par l'assurance maladie fin 2022, 85,35 % de la population, et les dépenses des organismes d'assurance maladie.
+- @sec-sante-acaps — L'assurance maladie obligatoire de base vue par l'autorité de contrôle : effectifs couverts, comptes et réserves des régimes de 2012 à 2023, hors Tadamon et Chamil.
+- @sec-sante-cdc — La couverture en 2024 et 2025 selon la Cour des comptes : 78,25 % de la population immatriculée et 68,35 % effectivement couverte en 2025, et la situation financière du régime des agents publics.
+- @sec-sante-comptes — L'opération des comptes nationaux dont relèvent les cotisations de l'assurance maladie obligatoire, avec les secteurs qui la versent et la reçoivent en 2023.
+- @sec-sante-passage-comptes — Le passage des cotisations des régimes suivis par l'autorité de contrôle, 20 711,5 millions de dirhams en 2023, aux 100 068 millions de cotisations sociales que les comptes du HCP inscrivent en ressources des administrations publiques.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## Les régimes de l'AMO et leurs cotisations {#sec-sante-regimes}
 
 La loi n° 65-00 portant code de la couverture médicale de base, promulguée le 3 octobre 2002, institue l'AMO. Elle la confie à la Caisse nationale de sécurité sociale (CNSS) pour les salariés du secteur privé et à la Caisse nationale des organismes de prévoyance sociale (CNOPS) pour le secteur public ; les taux de cotisation sont fixés par décret [@bo-5058-2002; @bo-5344-2005]. Les premiers décrets de taux paraissent en 2005. L'AMO s'étend ensuite aux [travailleurs non salariés](#g-amo-tns) (loi n° 98-15 de 2017) [@bo-6586-2017], puis, après la loi-cadre n° 09-21 de 2021 sur la protection sociale [@bo-7132-2022], aux personnes qui ne peuvent pas cotiser, à la place du régime d'assistance médicale (RAMED), en décembre 2022, et aux personnes sans activité capables de cotiser, en décembre 2023. La loi n° 37.25 (dahir n° 1.25.53 du 4 août 2025) remplace le premier alinéa de l'article 6 de la loi n° 65-00 : lorsque les deux conjoints sont assurés chacun de leur côté, les enfants sont déclarés auprès de l'organisme assureur du père ou de celui de la mère, après accord des conjoints [@bo-7433-2025, p. 6756].

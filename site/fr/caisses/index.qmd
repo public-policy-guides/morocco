@@ -6,6 +6,19 @@ Ce volume est une ébauche. Il donne les cotisations et les prestations des rég
 
 <!-- TODO (documentaliste) : rapports annuels de la CNSS et de la CMR (sites injoignables le 12 décembre 2026) ; régimes complémentaires (CIMR, RCAR) et assurance maladie obligatoire, tableaux 17 et 30 à 36 du rapport ACAPS. -->
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-caisses-plan}
+
+- @sec-caisses-regimes-base — Les cotisations et les prestations des régimes de retraite de base de 2012 à 2023, publiées par l'Autorité de contrôle des assurances et de la prévoyance sociale ; pour la CNSS, la ligne couvre les trois branches du régime général.
+- @sec-caisses-eep — Les cotisations, les prestations et le solde technique de la CMR et de la CNSS de 2015 à 2024, d'après les fiches du rapport sur les établissements et entreprises publics annexé au projet de loi de finances. Le solde technique de la CMR, négatif chaque année, passe de −3 660 millions de dirhams en 2015 à −9 130 millions en 2024.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## Les régimes de base, 2012-2023 {#sec-caisses-regimes-base}
 
 L'Autorité de contrôle des assurances et de la prévoyance sociale (ACAPS) publie en annexe de son rapport sur la prévoyance sociale les cotisations et les prestations des régimes de base, de 2012 à 2023 [@acaps-ps-2023] : la Caisse nationale de sécurité sociale (CNSS), le régime des pensions civiles de la Caisse marocaine des retraites (CMR-RPC), le régime général du Régime collectif d'allocation de retraite (RCAR-RG) et les régimes internes.
