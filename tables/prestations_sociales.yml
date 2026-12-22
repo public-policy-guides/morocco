@@ -5,10 +5,10 @@
 # pas (liste `[{title, href}]`) : les textes viennent donc des `citations` (clés de site/fr/references.json).
 # Français seul (mois arabes marocains non vérifiés).
 #
-# Écart constaté (pilote) : le modèle commence au 1er juillet 2019 ; le dispositif
-# `allocations-familiales.yml` et le tableau du livre (`_gen/af-textes-tableau-valeurs.md`) ont aussi
-# le 1er juillet 2008 (200 DH et 36 DH, décret n° 2.08.358). Ce tableau n'est pas inclus dans une page
-# tant que le modèle n'a pas cette date (bascule loi -> modèle sur accord).
+# Écart du pilote résorbu : le modèle a le 1er juillet 2008 depuis la 0.19.2 (PR #167) ; ses valeurs
+# 2008, 2019 et 2023 égalent celles du dispositif `allocations-familiales.yml` (tableau du livre
+# `_gen/af-textes-tableau-valeurs.md`). Ce tableau n'est pas encore inclus dans une page (bascule
+# loi -> modèle sur accord).
 livre: prestations_sociales
 langues: [fr]
 tableaux:

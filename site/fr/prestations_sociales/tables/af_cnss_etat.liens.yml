@@ -1,0 +1,9 @@
+- libelle: Montant par enfant, rangs 1 à 3
+  parametre: prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3
+  url: https://parameters.ma.tax-benefit.org/parameters/prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3/table/
+- libelle: Montant par enfant, rangs 4 à 6
+  parametre: prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6
+  url: https://parameters.ma.tax-benefit.org/parameters/prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6/table/
+- libelle: Nombre maximal d'enfants ouvrant droit
+  parametre: prestations_sociales.allocations_familiales.cnss.plafond_enfants
+  url: https://parameters.ma.tax-benefit.org/parameters/prestations_sociales.allocations_familiales.cnss.plafond_enfants/table/

@@ -414,6 +414,19 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
           [ ] tic : énumération des produits (tabacs, boissons) à sonder dans le dahir 1-77-340 ; statut reste provisoire.
           [ ] Reste : régime fiscal de référence (pas d'entrée).
 
+### Mise à jour sur openfisca-morocco 0.19.2 (2026-12-23, PR #164, #167, #168 fusionnées)
+- [x] Tableaux régénérés sur main (9b13185, 0.19.2) : af_cnss_evolution gagne le 1/7/2008 (200 / 36 DH) ; valeurs 2008, 2019, 2023 = dispositif allocations-familiales.yml. Instantané capturé ; version_minimale 0.19.2.
+- [x] Explorateur de paramètres public déclaré (`[modele] explorateur` = parameters.ma.tax-benefit.org, `/ar` ; HTTP 200 vérifié) : fichiers `*.liens.yml` écrits.
+- [x] Job programmé : `[modele] installation` = git+…@main (PyPI s'arrête à 0.18.19) ; workflow régénéré. Aucune modification du socle nécessaire.
+- [x] 2026-12-23 (décision B) : tableau des AF du livre fr remplacé par le tableau engendré (`vues.table("af_cnss_evolution", …, links=True)`, onglet « Base législative » vers l'explorateur ; label tbl-prestations-af conservé). Édition ar : garde `_gen/af-textes-tableau-valeurs.md` (tables en fr seulement ; arabe possible après #172, label_ar).
+- [ ] L'explorateur en ligne n'affiche encore que le 1/7/2019 pour montant_enfants_1_a_3 (déploiement antérieur à #167) : à signaler à Emmanuel si cela persiste.
+- [ ] Non repris dans le guide (loi déjà documentée) : condition de 60 % du SMIG (#168), exclusions de l'art. 7 de la loi 58-23 (#164) : à rattacher aux tableaux si l'on étend les specs (ASD).
+- [x] 2026-12-23 (option A) : PR #171 (références datées) rebasée sur 0.19.2 et poussée (57840f8) ; conflit cnss.yaml résolu : références datées 2008-07-01 / 2019-07-01 / 2023-01-01, décrets 2-19-750 et 2-23-715 cités au BO (6808 p. 5929, 7453 p. 8357, PDF sgg.gov.ma, HTTP 200) ; make test 840 passed ; CI verte, MERGEABLE ; commentaire issuecomment-7960239202.
+- [x] 2026-12-23 : titres courts poussés dans #171 (9e3e32d : « Décret n° 2-19-750 du 29 août 2019, art. 1 et 2 (BO n° 6808, p. 5929) », etc.), make test 840 passed.
+- [ ] DÉCIDÉ (option 1) — après fusion de #171 : retirer les `citations` de af_cnss_evolution dans tables/prestations_sociales.yml, `ppg-tables --sans-depot` (installation @main) puis `--capturer`, vérifier la colonne « Texte ».
+- [ ] 2026-12-23, option B notée pour plus tard : le relais 39 est commité seul (option A) ; quand #171 sera fusionnée, le retrait des `citations` et la régénération (ligne précédente) feront un commit séparé — ou, si l'on préfère un seul commit, l'y fusionner avant tout push.
+- [ ] PR ouvertes chez openfisca-morocco : #170 (unités de l'explorateur), #171 (références datées : permettrait la colonne « Texte » sans `citations`), #172 (label_ar : tableaux en arabe).
+
 ### Nouveautés d'openfisca-morocco du 14-15/12/2026 à récupérer (revue 2026-12-15, 17 commits après c341164)
 Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [ ] Indemnité pour perte d'emploi (TODO de prestations_sociales l. 7) : loi 03-14, art. 46 bis à 46 sexies du dahir 1-72-184 (BO 6292, p. 4086) ; décret 2-14-540 (folio non vérifié chez eux). 70 % du salaire moyen déclaré sur 36 mois, plafonné au SMIG ; 6 mois ; 780 jours sur 3 ans dont 260 sur les 12 derniers mois ; demande sous 60 jours. Source à lire : recueil CNSS (cnss-recueil-ss-2024) puis BO 6292.

@@ -33,13 +33,17 @@ manifestes = ["structure-ar.yml", "structure-fr.yml"]   # assembly order (comman
 
 # Modèle OpenFisca du pays (D14, T6 pilote). Dépôt local sur une branche de travail : la génération
 # de référence lit origin/main capturé (`git archive`) et installé, avec `ppg-tables --sans-depot`.
-# `explorateur` non déclaré : l'explorateur marocain est auto-hébergé, sans URL publique à ce jour ;
-# les specs ne déclarent donc pas de `lien` (write_links n'appelle l'URL que pour un lien noté).
+# Explorateur de paramètres public (parameters.ma.tax-benefit.org, vérifié HTTP 200 le 2026-12-23,
+# fr et /ar) : les tableaux engendrés écrivent leurs liens (`<tableau>.liens.yml`).
 [modele]
 systeme = "openfisca_morocco:CountryTaxBenefitSystem"
 distribution = "openfisca-morocco"
 depot = "../../openfisca-morocco"
-version_minimale = [0, 18, 48]
+version_minimale = [0, 19, 2]   # barème des AF depuis le 1/7/2008 (PR #167)
+explorateur = "https://parameters.ma.tax-benefit.org{prefixe_langue}/parameters/{chemin}/table/"
+prefixes_langue = { ar = "/ar" }
+# Modèle publié pour le job programmé (`ppg-tables --check`) : PyPI s'arrête à 0.18.19, on suit main.
+installation = "openfisca-morocco @ git+https://github.com/MasterSwords1/openfisca-morocco@main"
 
 [format]
 monnaie = { fr = " DH" }

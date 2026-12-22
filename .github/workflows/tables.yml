@@ -79,11 +79,11 @@ jobs:
       - name: Synchroniser l'environnement
         run: uv sync --extra site --extra dev
 
-      - name: ppg-tables --check (openfisca-morocco)
+      - name: ppg-tables --check (openfisca-morocco @ git+https://github.com/MasterSwords1/openfisca-morocco@main)
         id: check
         run: |
           set -o pipefail
-          uv run --with "openfisca-morocco" ppg-tables --check --sans-depot 2>&1 | tee tables-check.log
+          uv run --with "openfisca-morocco @ git+https://github.com/MasterSwords1/openfisca-morocco@main" ppg-tables --check --sans-depot 2>&1 | tee tables-check.log
 
       - name: Ouvrir ou compléter le ticket de dérive
         if: failure() && steps.check.outcome == 'failure'

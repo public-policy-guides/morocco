@@ -199,6 +199,7 @@ prestations_sociales.aide_sociale_directe.prime_naissance_premier_enfant: valeur
 prestations_sociales.aide_sociale_directe.seuil_score_rsu: valeur
 prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3: valeur
 prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6: valeur
+prestations_sociales.allocations_familiales.cnss.part_smig_minimale: valeur
 prestations_sociales.allocations_familiales.cnss.plafond_enfants: valeur
 prestations_sociales.cotisations.amo.base.employeur: valeur
 prestations_sociales.cotisations.amo.base.salarie: valeur
