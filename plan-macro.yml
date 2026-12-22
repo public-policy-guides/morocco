@@ -1,0 +1,92 @@
+# Plan « comptabilité nationale » du Maroc — seconde perspective (macro) des dispositifs.
+# Validé par socle.plan (Plan/Rattachement) ; format repris de ../senegal/plan-macro.yml.
+# Chaque rattachement relie un dispositif (même id que dispositifs/<id>.yml) à l'opération des
+# comptes nationaux dont il relève (code SCN 2008) et aux secteurs qui la versent et la reçoivent.
+# Chiffres des comptes : HCP, « Comptes nationaux des secteurs institutionnels » (base 2014),
+# data/series/hcp-secteurs-comptes-pdf.csv (catalogue : ma.hcp_s1_sequence_editions et suivantes).
+# Les encadrés « Dans les comptes » en sont tirés par scripts/encadres_comptes.py.
+#
+# Pas de PIB ni de série de rendement dans data/seriescache/ (le Maroc n'a pas de cache socle.cache :
+# note sources-comptes-nationaux/morocco.md, reports (1) et (5)) : series_pib, serie_rendement vides.
+#
+# Écartés (pas de dispositifs/<id>.yml, donc pas de `ref`) : la compensation (subventions sur les
+# produits, D.31, versées par les administrations publiques) et les cotisations du régime général
+# de la CNSS hors AMO (D.61). Leurs chapitres gardent leur prose (compensation, cotisations_sociales).
+#
+# Secteur des caisses (CNSS, CNOPS) : les comptes du HCP inscrivent les cotisations sociales en
+# ressources des administrations publiques (S.13, D.61 : 100 068 M DH en 2023, éd. 2025, p. 21)
+# et les prestations sociales en emplois (D.62 : 95 837 M DH, même page) ; le classement de chaque
+# caisse dans S.13 n'est pas écrit dans les éditions lues (recherche « CNSS », « CNOPS », « sécurité
+# sociale » dans hcp-cn-secteurs-2025-fr.pdf et hcp-cn-secteurs-2025-rapport-fr.pdf : aucun résultat).
+# TODO (documentaliste) : composition de S.13 dans le rapport de base 2014 du HCP (RappBase14.pdf).
+
+titre: Plan comptes nationaux — Maroc
+pays: MA
+unite: millions de dirhams
+secteurs:
+  snf: sociétés non financières
+  sf: sociétés financières
+  apu: administrations publiques
+  menages: ménages
+  isblsm: institutions sans but lucratif au service des ménages
+  rdm: reste du monde
+
+rattachements:
+  - ref: impot-revenu
+    categorie: recette_fiscale
+    libelle: Impôt sur le revenu
+    # Le SCN 2008 range l'impôt sur le revenu en D.51 ; le HCP ne publie que le total D.5.
+    operation: D.5
+    libelle_operation: Impôts courants sur le revenu, le patrimoine, etc.
+    cote: ressources
+    secteur_verse: [menages]
+    secteur_recoit: [apu]
+    compte: distribution_secondaire
+    ligne_tofe: Impôts directs        # SCRT (MEF), poste « IR » des impôts directs
+    serie_rendement:                  # a_reconstituer : pas de cache (data/series/mef-scrt-recettes-nettes.csv)
+    volume: fiscalite
+    ancre: sec-fiscalite-comptes
+
+  - ref: amo
+    categorie: cotisation
+    libelle: Assurance maladie obligatoire de base (cotisations)
+    # Le dispositif décrit les taux de cotisation (décrets de 2005, 2007, 2016, 2019) : il relève
+    # des cotisations sociales. Les remboursements de soins (transferts sociaux en nature, D.63)
+    # ne sont pas décrits par dispositifs/amo.yml : non rattachés.
+    operation: D.61
+    libelle_operation: Cotisations sociales
+    cote: ressources
+    secteur_verse: [menages]
+    secteur_recoit: [apu]
+    compte: distribution_secondaire
+    ligne_tofe:                       # hors budget de l'État (caisses)
+    serie_rendement:
+    volume: sante
+    ancre: sec-sante-comptes
+
+  - ref: allocations-familiales
+    categorie: prestation
+    libelle: Allocations familiales de la CNSS
+    operation: D.62
+    libelle_operation: Prestations sociales autres que transferts sociaux en nature
+    cote: emplois
+    secteur_verse: [apu]
+    secteur_recoit: [menages]
+    compte: distribution_secondaire
+    serie_rendement:
+    volume: prestations_sociales
+    ancre: sec-prestations-sociales-comptes-af
+
+  - ref: aide-sociale-directe
+    categorie: prestation
+    libelle: Aide sociale directe
+    # Allocations monétaires mensuelles (loi 58-23) : prestations en espèces d'assistance sociale.
+    operation: D.62
+    libelle_operation: Prestations sociales autres que transferts sociaux en nature
+    cote: emplois
+    secteur_verse: [apu]
+    secteur_recoit: [menages]
+    compte: distribution_secondaire
+    serie_rendement:
+    volume: prestations_sociales
+    ancre: sec-prestations-sociales-comptes-asd

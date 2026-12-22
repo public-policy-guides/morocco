@@ -97,3 +97,19 @@ tm.riche(t, "ma.hcp_s14_editions", slug="prestations-menages-d62",
 ```
 
 En 2024, les prestations reçues par les ménages valent 151 884 millions de dirhams dans les comptes des secteurs 2024 et 160 843 millions dans ceux de 2025 [@hcp-secteurs-2024; @hcp-secteurs-2025].
+
+## Dans les comptes {#sec-prestations-sociales-comptes}
+
+### L'aide sociale directe {#sec-prestations-sociales-comptes-asd}
+
+{{< include ../encadres-comptes/aide-sociale-directe.md >}}
+
+### Les allocations familiales de la CNSS {#sec-prestations-sociales-comptes-af}
+
+{{< include ../encadres-comptes/allocations-familiales.md >}}
+
+## Des prestations au chiffre des comptes {#sec-prestations-sociales-passage-comptes}
+
+Les deux dispositifs se fondent, dans les comptes du HCP, dans un même total, sans ligne propre. En 2023, les ménages reçoivent 125 157 millions de dirhams de prestations sociales en espèces : 95 837 millions des administrations publiques, 21 539 millions des sociétés financières, 2 769 millions des sociétés non financières et 5 012 millions du reste du monde [@hcp-secteurs-2025, p. 17, 19, 21, 24 et 28 du PDF]. L'aide sociale directe n'est versée qu'à partir de décembre 2023 (@sec-prestations-sociales-asd) : elle n'entre dans ce total que pour un mois.
+
+Le guide ne chiffre pas encore les montants annuels de chaque dispositif. Les aides dues au titre de l'aide sociale directe de janvier à fin septembre 2025, près de 19,2 milliards de dirhams [@mef-note-plf2026, p. 94 du PDF], se compareront au total de 2025 quand le HCP l'aura publié sans étoile. <!-- TODO (documentaliste) : montants annuels des allocations familiales de la CNSS (rapports annuels de la CNSS) et de l'aide sociale directe pour 2024 ; part des pensions dans D.62 des administrations publiques (non publiée dans les éditions lues). -->

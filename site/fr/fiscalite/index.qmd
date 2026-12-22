@@ -316,3 +316,15 @@ tm.riche(t, "ma.hcp_s14_editions", slug="fiscalite-menages-d5",
          sources_md=tm.SOURCES_S14,
          note_lecture="Une colonne (une courbe) par publication du HCP, base 2014. \\* données semi-définitives ; \\*\\* données provisoires [@hcp-secteurs-2025].")
 ```
+
+## Dans les comptes {#sec-fiscalite-comptes}
+
+{{< include ../encadres-comptes/impot-revenu.md >}}
+
+## De l'impôt sur le revenu au chiffre des comptes {#sec-fiscalite-passage-comptes}
+
+Le chiffre des comptes ne se lit pas comme celui du budget. En 2023, la SCRT compte 50 656 millions de dirhams d'impôt sur le revenu dans les recettes nettes de l'État, et 116 504 millions pour l'ensemble des impôts directs, dont 61 952 millions d'impôt sur les sociétés [@mef-scrt-2024-12, p. 6 du PDF]. Les comptes du HCP inscrivent la même année 127 724 millions de dirhams d'impôts courants sur le revenu et le patrimoine en ressources des administrations publiques [@hcp-secteurs-2025, p. 21 du PDF] : ils ne séparent pas l'impôt sur le revenu des autres impôts de cette opération, et englobent les impôts payés par les sociétés, 69 066 millions pour les sociétés non financières et 13 369 millions pour les sociétés financières [@hcp-secteurs-2025, p. 17 et 19 du PDF].
+
+L'écart entre les impôts directs de l'État et le total des comptes atteint 11 220 millions de dirhams (calcul du guide). <!-- TODO (documentaliste) : expliquer l'écart de 11 220 M DH (2023) entre les impôts directs de l'État (SCRT) et D.5 reçu par les administrations publiques (HCP) : impôts des collectivités territoriales, base caisse ou droits constatés, recettes brutes ou nettes ; source à trouver (rapport de base 2014 du HCP, RappBase14.pdf). -->
+
+Les ménages versent 45 249 millions de dirhams d'impôts courants [@hcp-secteurs-2025, p. 24 du PDF], moins que l'impôt sur le revenu de la SCRT. <!-- TODO (documentaliste) : pourquoi D.5 des ménages (45 249 M DH, 2023) est inférieur à l'IR de la SCRT (50 656 M DH) : part de l'IR imputée à d'autres secteurs, retenue à la source, base caisse ; aucune source lue. -->

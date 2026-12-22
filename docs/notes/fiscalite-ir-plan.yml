@@ -14,4 +14,9 @@ sections:
       - {id: bareme-2025, type: tableau_valeurs, ids: [bareme], orientation: parametres_en_lignes, dates: ["2025"], format_date: annee, label: tbl-fiscalite-ir-bareme, legende: "Barème de l'impôt sur le revenu, article 73-I du code général des impôts, depuis 2025", unite: dirhams, entete: "Tranche"}
       - {id: famille, type: tableau_valeurs, ids: [charges-famille, charges-famille-plafond], label: tbl-fiscalite-ir-famille, legende: "Réduction d'impôt pour charges de famille, article 74-I du code général des impôts", unite: dirhams, entete: "Revenus acquis à compter du", libelles: {charges-famille: "Par personne à charge", charges-famille-plafond: "Plafond"}}
       - {type: registre, titre: "Impôt sur le revenu : textes date par date, 2007-2027"}
+  - id: comptes
+    type: comptes
+    titre: Dans les comptes
+    blocs:
+      - {type: inclusion, chemin: ../encadres-comptes/impot-revenu.md}   # scripts/encadres_comptes.py
 base_legislative: false

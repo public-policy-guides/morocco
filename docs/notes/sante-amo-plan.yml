@@ -10,4 +10,9 @@ sections:
     titre: "L'assurance maladie obligatoire"
     blocs:
       - {type: registre, titre: "Assurance maladie obligatoire : textes date par date, 2002-2024"}
+  - id: comptes
+    type: comptes
+    titre: Dans les comptes
+    blocs:
+      - {type: inclusion, chemin: ../encadres-comptes/amo.md}   # scripts/encadres_comptes.py
 base_legislative: false
