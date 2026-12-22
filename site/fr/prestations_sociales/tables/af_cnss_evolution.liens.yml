@@ -1,0 +1,6 @@
+- libelle: Rangs 1 à 3 (par enfant et par mois)
+  parametre: prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3
+  url: https://parameters.ma.tax-benefit.org/parameters/prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3/table/
+- libelle: Rangs 4 à 6 (par enfant et par mois)
+  parametre: prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6
+  url: https://parameters.ma.tax-benefit.org/parameters/prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6/table/

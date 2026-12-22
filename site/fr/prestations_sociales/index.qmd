@@ -53,9 +53,17 @@ Les conditions d'ouverture du droit relèvent du dahir portant loi n° 1-72-184 
 
 L'âge limite de l'enfant relève du décret n° 2-72-541 du 30 décembre 1972 (art. 6, dans sa rédaction issue du décret n° 2-96-319 du 9 septembre 1996). L'enfant doit résider sur le territoire marocain ; les allocations sont dues jusqu'à 12 ans pour l'enfant effectivement à la charge du salarié, jusqu'à 18 ans pour celui qui suit un apprentissage, jusqu'à 21 ans pour celui qui poursuit ses études au Maroc ou à l'étranger, et sans limite d'âge pour l'enfant handicapé au sens de la loi n° 07-92, s'il a acquis cette qualité avant l'âge limite. Elles sont aussi dues pour la fille ou la sœur de l'assuré ou de son épouse, âgée de moins de 21 ans, qui vit sous son toit et s'occupe du ménage et d'au moins deux enfants de moins de 12 ans à sa charge, lorsque leur mère travaille ou est atteinte d'une incapacité de travail d'au moins 70 % [@cnss-recueil-ss-2024, décret 2-72-541, art. 6, p. 79]. Le décret est lu dans le recueil consolidé de la CNSS, non au Bulletin officiel.
 
-{{< include _gen/af-textes-tableau-valeurs.md >}}
+```{python}
+#| output: asis
+# Tableau engendré par `ppg-tables` (tables/prestations_sociales.yml), liens vers l'explorateur de paramètres ;
+# mêmes valeurs que le dispositif (_gen/af-textes-tableau-valeurs.md, gardé pour l'édition arabe).
+from socle import vues
+print(vues.table("af_cnss_evolution",
+                 "Montant mensuel des allocations familiales de la CNSS (dirhams par enfant et par mois)",
+                 "tbl-prestations-af", links=True, attrs=".striped"))
+```
 
-Avec la limite de six enfants, ce second montant vaut du quatrième au sixième enfant. Le montant des enfants suivants est donc resté de 36 DH de 2008 à 2022, et sa hausse a été fixée près de trois ans après sa date d'effet.
+Le décret fixe ce second montant pour chacun des « enfants suivants » ; avec la limite de six enfants, il vaut du quatrième au sixième enfant. Le montant des enfants suivants est donc resté de 36 DH de 2008 à 2022, et sa hausse a été fixée près de trois ans après sa date d'effet.
 
 {{< include _gen/af-textes-registre.md >}}
 
