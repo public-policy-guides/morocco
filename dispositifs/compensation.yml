@@ -28,7 +28,8 @@ etapes:
       le sucre) et le prix de vente fixé par les pouvoirs publics.
     textes:
       - titre: Dahir du 25 février 1941 (28 moharrem 1360) instituant une Caisse de compensation
-        jo: BO non trouvé, à reconstituer via les JO du protectorat (mars 1941)
+        jo: Bulletin officiel non identifié ici
+        # RECHERCHE (23/12/2026) : à chercher dans les BO du protectorat (mars 1941).
         lecture: titre et date lus sur cdc.gov.ma/dahirs ; PDF (1,07 Mo) non ouvert ; description de la mission lue sur cdc.gov.ma/historique ; articles non lus (texte non ouvert)
         cle: cdc-dahirs
 
@@ -110,7 +111,7 @@ etapes:
         lecture: titre cité par l'arrêté 3-471-14 (table des matières du BO 6322) ; fichier de la Caisse non ouvert ; articles non lus
         cle: cdc-bulletins-officiels
       - titre: "Arrêté conjoint n° 31-14 (gasoil : niveaux de subvention 2014)"
-        jo: BO non trouvé, à reconstituer
+        jo: Bulletin officiel non identifié ici
         lecture: numéro et niveaux relevés dans un extrait de recherche des rapports PLF 2014 / 2015 ; texte jamais vu ; articles non lus
         cle: mef-compensation-plf2016
 
