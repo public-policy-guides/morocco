@@ -121,3 +121,32 @@ accounts_boxes:
     aide-sociale-directe: ["#sec-prestations-sociales-d62",
                            "les prestations versées par les administrations publiques, par édition"]
   guide_amounts: scripts/encadres_montants.py
+  # Édition arabe : termes repris des chapitres arabes (cotisations_sociales, prestations_sociales,
+  # fiscalite) ; « isblsm » : terme du SCN 2008 en arabe, absent des pages (secteur non affiché par
+  # les encadrés du Maroc, mais exigé par ppg-accounts-boxes).
+  translations:
+    ar:
+      output: site/ar/encadres-comptes
+      edition_label: "{edition} من حسابات القطاعات المؤسساتية للمندوبية السامية للتخطيط"
+      unit_flows: بملايين الدراهم
+      unit: مليون درهم
+      source: "المصدر: المندوبية السامية للتخطيط، حسابات القطاعات المؤسساتية {edition}، {pages} من ملف PDF [@hcp-secteurs-{edition}]."
+      sector_names:
+        snf: الشركات غير المالية
+        sf: الشركات المالية
+        apu: الإدارات العمومية
+        menages: الأسر
+        isblsm: المؤسسات غير الهادفة للربح في خدمة الأسر
+        rdm: بقية العالم
+      operations:
+        D.5: الضرائب الجارية على الدخل والممتلكات
+        D.61: المساهمات الاجتماعية
+        D.62: التعويضات الاجتماعية بخلاف التحويلات الاجتماعية العينية
+      links:
+        impot-revenu: ["#sec-fiscalite-menages", "الضرائب التي تؤدّيها الأسر، حسب الطبعة"]
+        amo: ["../cotisations_sociales/index.html#sec-cotisations-sociales-d61",
+              "المساهمات التي تتلقّاها الإدارات العمومية، حسب الطبعة"]
+        allocations-familiales: ["#sec-prestations-sociales-d62",
+                                 "التعويضات التي تؤدّيها الإدارات العمومية، حسب الطبعة"]
+        aide-sociale-directe: ["#sec-prestations-sociales-d62",
+                               "التعويضات التي تؤدّيها الإدارات العمومية، حسب الطبعة"]

@@ -119,11 +119,11 @@ tm.riche(t, "ma.hcp_s14_editions", slug="prestations-menages-d62",
 
 ### الدعم الاجتماعي المباشر {#sec-prestations-sociales-comptes-asd}
 
-هذا الإطار متاح في [النسخة الفرنسية](../../fr/prestations_sociales/index.html#sec-prestations-sociales-comptes-asd) فقط.
+{{< include ../encadres-comptes/aide-sociale-directe.md >}}
 
 ### التعويضات العائلية للصندوق الوطني للضمان الاجتماعي {#sec-prestations-sociales-comptes-af}
 
-هذا الإطار متاح في [النسخة الفرنسية](../../fr/prestations_sociales/index.html#sec-prestations-sociales-comptes-af) فقط.
+{{< include ../encadres-comptes/allocations-familiales.md >}}
 
 ## من التعويضات إلى أرقام الحسابات {#sec-prestations-sociales-passage-comptes}
 

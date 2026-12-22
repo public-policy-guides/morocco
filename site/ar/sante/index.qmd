@@ -230,7 +230,7 @@ tm.riche(t, "ma.acaps_amo_reserves", slug="sante-amo-reserves-techniques", decim
 
 ## في الحسابات {#sec-sante-comptes}
 
-هذا الإطار متاح في [النسخة الفرنسية](../../fr/sante/index.html#sec-sante-comptes) فقط.
+{{< include ../encadres-comptes/amo.md >}}
 
 ## من اشتراكات التأمين الإجباري الأساسي عن المرض إلى أرقام الحسابات {#sec-sante-passage-comptes}
 
