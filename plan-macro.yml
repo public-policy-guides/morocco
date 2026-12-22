@@ -4,7 +4,7 @@
 # comptes nationaux dont il relève (code SCN 2008) et aux secteurs qui la versent et la reçoivent.
 # Chiffres des comptes : HCP, « Comptes nationaux des secteurs institutionnels » (base 2014),
 # data/series/hcp-secteurs-comptes-pdf.csv (catalogue : ma.hcp_s1_sequence_editions et suivantes).
-# Les encadrés « Dans les comptes » en sont tirés par scripts/encadres_comptes.py.
+# Les encadrés « Dans les comptes » en sont tirés par `ppg-accounts-boxes` (clé accounts_boxes, en fin de fichier).
 #
 # Pas de PIB ni de série de rendement dans data/seriescache/ (le Maroc n'a pas de cache socle.cache :
 # note sources-comptes-nationaux/morocco.md, reports (1) et (5)) : series_pib, serie_rendement vides.
@@ -90,3 +90,34 @@ rattachements:
     serie_rendement:
     volume: prestations_sociales
     ancre: sec-prestations-sociales-comptes-asd
+
+# Encadrés « Dans les comptes » : `ppg-accounts-boxes` (socle.accounts_boxes) écrit
+# site/fr/encadres-comptes/<ref>.md ; `ppg-accounts-boxes --check` échoue si un encadré n'est pas à jour.
+# Édition : la dernière ; année : la plus récente de cette édition sans étoile (ni « * »
+# semi-définitif ni « ** » provisoire). Les éditions ne sont jamais raccordées. Les comptes du HCP
+# sont imprimés en millions entiers (decimals: 0). Montant du guide : scripts/encadres_montants.py.
+accounts_boxes:
+  output: site/fr/encadres-comptes
+  language: fr
+  data:
+    kind: long_csv
+    path: data/series/hcp-secteurs-comptes-pdf.csv
+    columns: {sector: secteur, side: cote, code: code_scn, year: annee, value: valeur_mdh,
+              status: statut, edition: edition, page: page_pdf}
+  sectors: {S.11: snf, S.12: sf, S.13: apu, S.14: menages, S.15: isblsm, S.2: rdm}
+  edition:
+    pattern: '(\d{4})$'
+    label: "{edition} des comptes des secteurs institutionnels du HCP"
+  unit_flows: en millions de dirhams
+  unit: millions de dirhams
+  decimals: 0
+  source: "Source : HCP, comptes des secteurs institutionnels {edition}, {pages} du PDF [@hcp-secteurs-{edition}]."
+  links:
+    impot-revenu: ["#sec-fiscalite-menages", "les impôts payés par les ménages, par édition"]
+    amo: ["../cotisations_sociales/index.html#sec-cotisations-sociales-d61",
+          "les cotisations reçues par les administrations publiques, par édition"]
+    allocations-familiales: ["#sec-prestations-sociales-d62",
+                             "les prestations versées par les administrations publiques, par édition"]
+    aide-sociale-directe: ["#sec-prestations-sociales-d62",
+                           "les prestations versées par les administrations publiques, par édition"]
+  guide_amounts: scripts/encadres_montants.py
