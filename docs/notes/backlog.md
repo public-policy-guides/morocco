@@ -30,6 +30,23 @@ limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (
   pas de recherche plein texte (filtre `title` sans résultat sur « sécurité sociale »).
 - [ ] (Plus tard, si l'auteur confirme une licence ouverte) rapprocher le corpus avec `sources/registre.yml` pour repérer
   les références manquantes.
+- Auteur identifié (22/12) : Abderrahmane Riyad (MasterSwords1), mainteneur d'openfisca-morocco.
+
+## Pistes de sources données par Abderrahmane Riyad (mail du 23/12/2026) — À TESTER
+
+- [ ] **Legimaroc** (`https://sgg.gov.ma/legimaroc/`), source officielle du SGG pour **repérer** les numéros et pages
+  du BO. Pratique d'openfisca-morocco (ajoutée à leur politique de sources) : on cite le **PDF direct du BO**, l'OCR
+  de Legimaroc ne sert que d'aide au repérage. À tester : recherche d'un texte témoin (dahir 1-72-184, BO 3121),
+  couverture (années, fr/ar), liens vers les PDF officiels, possibilité d'interroger sans navigateur ; comparer avec
+  journal.openmoroccangovernment.site (section précédente).
+- [ ] **openfisca-morocco ≥ 0.20.0 sur PyPI** (0.20.1 publiée) : `metadata.reference` des paramètres devient un
+  dictionnaire **indexé par dates** (au lieu d'une liste) : les références BO par période de chaque paramètre. À tester :
+  les lire pour alimenter/contrôler `sources/registre.yml` et les citations datées du guide (et adapter tout code qui
+  lisait une liste, p. ex. `/parameter/{id}`).
+- [ ] **Libellés arabes des paramètres** : PR brouillon #172 d'openfisca-morocco, en attente de `label_ar` dans
+  `@tax-benefit/openfisca-json-model` ; utile au vocabulaire arabe (`vocabulaire-ar.md`) une fois relue.
+- Il accepte nos tableaux CSV (`revue-openfisca/`) pour recouper l'historique des paramètres ; Mahdi a les droits
+  d'écriture sur openfisca-morocco (collaborateur).
 
 ## Ouverture du dépôt (2026-12-12, ppg-init ; rien de commité)
 
