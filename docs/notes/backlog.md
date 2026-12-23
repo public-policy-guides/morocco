@@ -330,6 +330,14 @@ limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (
       `socle.format.nombre` (backlog du socle).
 - [ ] Même constat pour le dépôt Égypte (0 figure riche).
 
+### Figures « Ce que pèse … » des volumes (relais 52, 2026-12-24)
+
+- [x] FAIT (PR #33-#37, fr + ar, verify-all OK) sur le motif des finances locales (dernière édition par année, PIB composite `tableaux_ma.pib_composite`) : fiscalité (recettes brutes BMSFP 2019-2025 et nettes SCRT 2020-2024, IS/IR/TVA/TIC nets, % PIB) ; compensation (charge SCRT 2019-2024, % PIB et % recettes fiscales nettes SCRT) ; cotisations sociales (D.61 reçues par S.13, 2014-2025) ; prestations sociales (D.62 versées par S.13, 2014-2025) ; caisses (cotisations et prestations ACAPS, total des régimes de base, 2014-2023) ; santé (cotisations et prestations de l'AMO de base, somme des quatre régimes ACAPS, recoupée au solde technique total imprimé, 2014-2023).
+- [ ] Restent trois TODO « Ce que pèse » (ligne 11 de index.qmd) — DÉCISION éditoriale, sans urgence :
+  - **retraites** : options (a) prestations ACAPS CMR-RPC + RCAR-RG + régimes internes en % du PIB (partiel : la ligne CNSS du tableau 11 couvre trois branches, la part retraite n'est pas relevée) ; (b) attendre une série des pensions CNSS seules (rapport annuel CNSS, site injoignable le 12/12) ; (c) renvoyer à la figure des caisses. Recommandé : (c) dans l'immédiat, (b) si la série CNSS est trouvée.
+  - **cadre** : volume du cadre macroéconomique ; options (a) prélèvements des administrations publiques (D.2 + D.5 + D.61 reçus par S.13) en % du PIB, comptes du HCP ; (b) retirer la TODO (sans objet). Recommandé : (a), série disponible (s13 + b441), mais la somme mêle des opérations : à confirmer.
+  - **consommation** : volume des enquêtes ENNVM (dépense des ménages), pas d'un impôt ; recommandé : retirer la TODO (sans objet) ; alternative : TVA + TIC nettes en % de la consommation finale des ménages (P.3 S.14), concept hétérogène.
+
 ## Chiffres vérifiés à verser (sources-mena, 2026-12-12)
 
 - [ ] Prestations : montants CNSS en vigueur — AF 300 DH × 3 enfants (décret 2.19.750, BO ar 6808,
