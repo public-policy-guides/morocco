@@ -288,3 +288,18 @@ Autres éléments lus au passage (BO 5584 p. 1263, PDF 9) : art. 6-A 32° (inves
 - Texte arabe de 05-10 (BO 5819, 8 mars 2010) non consulté.
 - Taux et valeurs de la TP (art. 9-I) hors périmètre de cette passe.
 - Aucun fichier de backlog ni de reprise écrit (consigne) ; à verser par le rôle suivant.
+
+## 11. Troisième passe : textes coordonnés (2026-12-24, relais 49)
+
+Trois textes coordonnés, sans valeur officielle (seul le BO fait foi), copies dans `.scratch-sources/` (SHA256SUMS) :
+- **Adala, fr, « Version consolidée à la date du 03 juillet 2025 »** (intègre 05-10, 07-20, 14-25 ; 158 p. ; pages imprimées = PDF − 1) — clé `adala-47-06-2025`.
+- **SGG, ar, « صيغة موطدة بتاريخ 28 أغسطس 2025 »** (152 p.) — clé `sgg-47-06-2025` (non citée à ce jour ; art. 9-II PDF p. 11, art. 54 PDF p. 31-32, art. 73 PDF p. 38 concordent avec Adala).
+- **TGR, fr, après 07-20 seulement** (fichier du 30/09/2021, 220 p., non paginé) — clé `tgr-47-06-2021` ; peu fiable (recopie des pointillés de l'art. 54) ; utilisé seulement pour l'art. 45 de 2021 à 2025.
+
+Lacune 2 (§ 9) tranchée, valeurs relues dans le texte Adala (pages imprimées) :
+- (a) art. 2 à 4 : toujours 17 taxes (11 + 3 + 3), p. 3-4 ;
+- (b) art. 9-II : droit minimum dans les communes dont le ressort inclut un périmètre urbain 300/600/1 200 DH, sinon 200/300/400 DH (C3/C2/C1), p. 14 ;
+- (c) art. 54 : collectifs et immeubles professionnels 10-20 DH/m², individuels 20-30 DH/m², bidonvilles et maisons menaçant ruine 5-10 DH/m², minimum 1 000 DH par permis, réfection 200-500 DH, démolition 500-1 000 DH, p. 38-39 ;
+- (d) art. 73-b : 10-25 / 5-10 / 3-7 / 2-5 DH (5, 4, 3, 2 et 1 étoiles), inchangés depuis 2007, p. 45 ;
+- art. 45 de 2021 à juin 2025 : 4-20 et 2-12 DH/m², franchise 200 DH (TGR, PDF p. 34) ; Adala note 20 (p. 34) : modifié par 07-20, puis abrogé et remplacé par 14-25.
+Restent : la numérotation de l'art. 6-I-A entre 2010 et 2021 (Adala p. 8 : 25° sans note) ; une seconde source pour l'art. 45 de 2021 à 2025 (texte coordonné de la DGCT, « Fiscalité des CTs VF 19 12 2024.pdf », téléchargement interrompu à deux reprises).
