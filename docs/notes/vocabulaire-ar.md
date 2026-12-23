@@ -355,3 +355,13 @@ Source des termes : texte consolidé arabe Adala au 3 mars 2025 (corpus sources-
 | Exclusions (art. 8) : chirurgie esthétique, cures thermales, acupuncture, mésothérapie, thalassothérapie, homéopathie, médecine douce | الجراحة التجميلية، العلاج بالحامات، الوخز بالإبر، الميزوثيرابيا، العلاج بمياه البحر، الطب التجانسي، الطب الهادئ | loi 65.00, art. 8, p. 3451 | verifie |
 | Hôpitaux publics, établissements publics de santé, services sanitaires de l'État | المستشفيات العمومية والمؤسسات العمومية للصحة والمصالح الصحية التابعة للدولة | décret 2.05.737, art. 2 | verifie |
 
+## Reste à charge selon l'ANAM (2026-12-24)
+
+| Français | Arabe | Source | Statut |
+|:--|:--|:--|:--|
+| ANAM | الوكالة الوطنية للتأمين الصحي | loi 65.00 consolidée (Adala 2026), art. 7 s. | verifie |
+| Conventions nationales | الاتفاقيات الوطنية | loi 65.00 consolidée (Adala 2026) | verifie |
+| Maladie de longue durée | مرض طويل الأمد ; الأمراض الطويلة الأمد | loi 65.00 consolidée (Adala 2026) | verifie (pluriel forgé) |
+| Part des dépenses restant à la charge des assurés | حصة النفقات الباقية على عاتق المؤمَّنين | forgé d'après « الجزء الباقي على عاتقه » (art. 9) | a_verifier |
+| Prestations facturées | الخدمات المفوترة | forgé | a_verifier |
+| Désuète (TNR) | متجاوزة | forgé (rapport ANAM en français seulement) | a_verifier |

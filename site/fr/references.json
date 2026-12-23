@@ -2491,5 +2491,30 @@
       ]
     },
     "title-short": "BO 5266 (2004)"
+  },
+  {
+    "id": "anam-rag-2021",
+    "type": "report",
+    "title": "Rapport annuel global de l'assurance maladie obligatoire 2021",
+    "publisher": "Agence nationale de l'assurance maladie (ANAM)",
+    "URL": "https://web.archive.org/web/20240519005552id_/https://anam.ma/anam/wp-content/uploads/2023/04/RAPPORT-ANNUELGLOBAL-2021.pdf",
+    "note": "98 p., édité en 2023 ; copie de l'Internet Archive du 19 mai 2024 (anam.ma hors ligne). p. 13 : chiffres clés 2021 ; p. 60 : taux de couverture et part des dépenses restant à la charge des assurés.",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "title-short": "ANAM, rapport global AMO 2021"
   }
 ]
