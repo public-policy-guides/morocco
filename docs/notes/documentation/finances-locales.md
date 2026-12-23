@@ -303,3 +303,9 @@ Lacune 2 (§ 9) tranchée, valeurs relues dans le texte Adala (pages imprimées)
 - (d) art. 73-b : 10-25 / 5-10 / 3-7 / 2-5 DH (5, 4, 3, 2 et 1 étoiles), inchangés depuis 2007, p. 45 ;
 - art. 45 de 2021 à juin 2025 : 4-20 et 2-12 DH/m², franchise 200 DH (TGR, PDF p. 34) ; Adala note 20 (p. 34) : modifié par 07-20, puis abrogé et remplacé par 14-25.
 Restent : la numérotation de l'art. 6-I-A entre 2010 et 2021 (Adala p. 8 : 25° sans note) ; une seconde source pour l'art. 45 de 2021 à 2025 (texte coordonné de la DGCT, « Fiscalité des CTs VF 19 12 2024.pdf », téléchargement interrompu à deux reprises).
+
+## 12. Numérotation de l'art. 6-I-A et sort des exonérations de 2010 (2026-12-24, relais 50)
+
+- **Lu** : la loi 07-20 (BO 7014 fr) réécrit le 25° de l'art. 6-I-A (personnes physiques à l'IR hors RNR/RNS/auto-entrepreneur, p. 1190) et le 17° de l'art. 41 (« à la Société d'aménagement Zenata », p. 1192).
+- **Lu** : les textes coordonnés (Adala fr au 3/7/2025, p. imprimées 8 et 31 = PDF 9 et 32 ; TGR fr 2021, PDF p. 7 ; SGG ar : « لشركة التهيئة لزناتة ») ne contiennent plus aucun alinéa visant les promoteurs de logement social (recherche « logements sociaux », « 247 », « 92-I » : seuls SONADAC, art. 6-I-A-23° et 41-15°, et l'art. 52-1° de la taxe sur les opérations de construction).
+- **Conclusion** : les exonérations de la loi 05-10 (TP 6-I-A-25°, TNB 41-17°) sont retirées des listes par la loi 07-20 (2021). **Non établi** : le motif (fin du régime CGI 247-XVI ? non lu) ; la numérotation entre 2010 et 2020 reste 25° et 17° selon la loi 05-10.
