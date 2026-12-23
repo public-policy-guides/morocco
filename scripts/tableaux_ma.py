@@ -558,6 +558,21 @@ def poids_caisses() -> pd.DataFrame:
     return t
 
 
+def poids_amo() -> pd.DataFrame:
+    """Ce que pèse l'AMO de base (ACAPS, tab. 30-37) : cotisations et prestations (clés
+    `cotisations`, `prestations`), somme des quatre régimes (CNSS, CNOPS, étudiants, non-salariés),
+    en % du PIB composite, années communes (2014-2023). La somme recoupe le solde technique total
+    imprimé (tab. 38) à moins d'un million de dirhams près."""
+    d = lire("acaps-amo-regimes.csv")
+    d = d[(d.regime != "Total") & d.poste.isin(["cotisations", "prestations"])]
+    d = d.pivot_table(index="poste", columns="annee", values="valeur_mdh", aggfunc="sum")
+    pib = pib_composite()
+    ans = [a for a in d.columns if a in pib.index]
+    t = d[ans].div(pib.reindex(ans)) * 100
+    t.columns = [str(a) for a in t.columns]
+    return t.loc[["cotisations", "prestations"]]
+
+
 def poids_finances_locales() -> pd.DataFrame:
     """Ce que pèsent les finances locales : ressources des collectivités (BMSFL) en % du PIB et des
     recettes fiscales de l'État (BMSFP, hors TVA des collectivités). Une ligne par mesure (clés
