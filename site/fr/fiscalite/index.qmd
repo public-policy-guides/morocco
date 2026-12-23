@@ -6,7 +6,27 @@ Entre 2023 et 2026, l'État conduit trois réformes qui se suivent d'année en a
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+p = tm.poids_fiscalite().rename(index={
+    "brutes": "Recettes fiscales brutes (TGR)",
+    "nettes": "Recettes fiscales nettes (SCRT)",
+    "is": "  dont impôt sur les sociétés",
+    "ir": "  dont impôt sur le revenu",
+    "tva": "  dont taxe sur la valeur ajoutée",
+    "tic": "  dont taxes intérieures de consommation"})
+p = p.reset_index(names="En % du PIB")
+fig = tm.figure(p, ylabel="% du PIB")
+fig.axes[0].set_ylim(0, 25)  # place de la légende au-dessus des courbes
+tm.riche(p, ("ma.tgr_bmsfp_recettes_brutes", "ma.mef_scrt_recettes_nettes", "ma.hcp_s1_editions",
+             "ma.hcp_b111_ressources_emplois"), slug="fiscalite-poids", decimales=1,
+         fig=fig,
+         caption="Ce que pèsent les impôts de l'État, 2019-2025 (en % du PIB)",
+         sources_md="Recettes brutes : TGR, bulletin mensuel de statistiques des finances publiques, éditions de décembre 2020 à 2025 [@tgr-bmsfp-2020-12; @tgr-bmsfp-2021-12; @tgr-bmsfp-2022-12; @tgr-bmsfp-2023-12; @tgr-bmsfp-2024-12; @tgr-bmsfp-2025-12]. Recettes nettes : SCRT de décembre 2021 à décembre 2024 (@tbl-fiscalite-scrt). PIB : HCP, comptes nationaux 2014-2021 pour 2019 [@hcp-b111], comptes des secteurs institutionnels pour 2020 à 2025 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         note_lecture="Parts calculées ici. Les deux totaux excluent la TVA des collectivités territoriales ; les recettes brutes ne déduisent pas les remboursements, dégrèvements et restitutions (@sec-fiscalite-deux-champs). Le détail par impôt est celui des recettes nettes. Chaque montant est pris dans la dernière édition qui publie l'année ; le PIB de 2024 est semi-définitif, celui de 2025 provisoire, celui de 2019 vient d'une autre publication du HCP, de même base 2014.")
+```
 
 ## Le plan du volume {#sec-fiscalite-plan}
 

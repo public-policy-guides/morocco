@@ -6,7 +6,27 @@
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+p = tm.poids_fiscalite().rename(index={
+    "brutes": "المداخيل الجبائية الإجمالية (TGR)",
+    "nettes": "المداخيل الجبائية الصافية (SCRT)",
+    "is": "  منها الضريبة على الشركات",
+    "ir": "  منها الضريبة على الدخل",
+    "tva": "  منها الضريبة على القيمة المضافة",
+    "tic": "  منها الرسوم الداخلية على الاستهلاك"})
+p = p.reset_index(names="بالنسبة المئوية من الناتج الداخلي الإجمالي")
+fig = tm.figure(p, ylabel="% من الناتج الداخلي الإجمالي")
+fig.axes[0].set_ylim(0, 25)  # place de la légende au-dessus des courbes
+tm.riche(p, ("ma.tgr_bmsfp_recettes_brutes", "ma.mef_scrt_recettes_nettes", "ma.hcp_s1_editions",
+             "ma.hcp_b111_ressources_emplois"), slug="fiscalite-poids", decimales=1,
+         fig=fig,
+         caption="وزن ضرائب الدولة، 2019-2025 (بالنسبة المئوية من الناتج الداخلي الإجمالي)",
+         sources_md="المداخيل الإجمالية: TGR، النشرة الشهرية لإحصائيات المالية العمومية، طبعات دجنبر من 2020 إلى 2025 [@tgr-bmsfp-2020-12; @tgr-bmsfp-2021-12; @tgr-bmsfp-2022-12; @tgr-bmsfp-2023-12; @tgr-bmsfp-2024-12; @tgr-bmsfp-2025-12]. المداخيل الصافية: SCRT من دجنبر 2021 إلى دجنبر 2024 (@tbl-fiscalite-scrt). الناتج الداخلي الإجمالي: المندوبية السامية للتخطيط، الحسابات الوطنية 2014-2021 بالنسبة لسنة 2019 [@hcp-b111]، وحسابات القطاعات المؤسساتية من 2020 إلى 2025 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         note_lecture="نسب محسوبة هنا. يستثني المجموعان الضريبة على القيمة المضافة للجماعات الترابية؛ ولا تخصم المداخيل الإجمالية المبالغ المردودة والإعفاءات والمسترجعات (@sec-fiscalite-deux-champs). والتفصيل حسب الضريبة هو تفصيل المداخيل الصافية. يؤخذ كل مبلغ من آخر طبعة تنشر السنة؛ والناتج الداخلي الإجمالي لسنة 2024 شبه نهائي، ولسنة 2025 مؤقت، ويأتي الناتج الداخلي الإجمالي لسنة 2019 من منشور آخر للمندوبية السامية للتخطيط، بالأساس نفسه (2014).")
+```
 
 ## خطة المجلد {#sec-fiscalite-plan}
 

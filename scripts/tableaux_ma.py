@@ -479,6 +479,44 @@ FL_PROPRES = ["taxe_services_communaux", "taxe_professionnelle", "taxe_habitatio
               "autres_impots_indirects"]
 
 
+def _derniere_edition(nom: str) -> pd.DataFrame:
+    """Réalisations annuelles (colonnes « AAAA », hors « LF ») d'une série BMSFP ou SCRT, chaque
+    année prise dans la dernière édition qui la publie. Postes en lignes, années (int) en colonnes."""
+    b = lire(nom)
+    b = b[b.colonne.astype(str).str.fullmatch(r"\d{4}")].copy()
+    b["annee"], b["ed"] = b.colonne.astype(int), b.edition.str[-4:].astype(int)
+    b = b.sort_values("ed").drop_duplicates(["poste", "annee"], keep="last")
+    return b.pivot_table(index="poste", columns="annee", values="valeur_mdh")
+
+
+def pib_composite() -> pd.Series:
+    """PIB courant par année : dernière édition des comptes des secteurs du HCP (S1, 2020-2025),
+    complété avant 2020 par le B111 (comptes 2014-2021), de même base 2014."""
+    p = lire("hcp-s1-production-exploitation-pdf.csv")
+    p = p[(p.code == "B.1") & p.compte.str.contains("production")].copy()
+    p["ed"] = p.edition.str[-4:].astype(int)
+    pib = p.sort_values("ed").groupby("annee").valeur_mdh.last()
+    b111 = lire("hcp-b111-ressources-emplois.csv")
+    b111 = b111[b111.code == "B.1"].set_index("annee").valeur_mdh
+    return pd.concat([b111[b111.index < pib.index.min()], pib])
+
+
+def poids_fiscalite() -> pd.DataFrame:
+    """Ce que pèsent les impôts de l'État, en % du PIB : recettes fiscales brutes (BMSFP, clé
+    `brutes`, 2019-2025) et nettes (SCRT, clé `nettes`, 2020-2024), puis les recettes nettes de
+    l'impôt sur les sociétés, de l'impôt sur le revenu, de la TVA et des taxes intérieures de
+    consommation (clés `is`, `ir`, `tva`, `tic`). Chaque année dans la dernière édition qui la publie."""
+    brut = _derniere_edition("tgr-bmsfp-recettes-brutes.csv").loc["recettes_fiscales"]
+    net = _derniere_edition("mef-scrt-recettes-nettes.csv")
+    pib = pib_composite()
+    ans = sorted(set(brut.index) | set(net.columns))
+    lignes = {"brutes": brut, "nettes": net.loc["recettes_fiscales"]}
+    lignes |= {k: net.loc[k] for k in ("is", "ir", "tva", "tic")}
+    t = pd.DataFrame({k: v.reindex(ans) / pib.reindex(ans) * 100 for k, v in lignes.items()}).T
+    t.columns = [str(a) for a in t.columns]
+    return t
+
+
 def poids_finances_locales() -> pd.DataFrame:
     """Ce que pèsent les finances locales : ressources des collectivités (BMSFL) en % du PIB et des
     recettes fiscales de l'État (BMSFP, hors TVA des collectivités). Une ligne par mesure (clés
@@ -488,17 +526,8 @@ def poids_finances_locales() -> pd.DataFrame:
     d = lire("tgr-bmsfl-ressources.csv").pivot_table(index="variable", columns="annee",
                                                       values="valeur_mdh")
     total, propres = d.loc["total_recettes"], d.loc[FL_PROPRES].sum()
-    b = lire("tgr-bmsfp-recettes-brutes.csv")
-    b = b[(b.poste == "recettes_fiscales") & b.colonne.astype(str).str.fullmatch(r"\d{4}")].copy()
-    b["annee"], b["ed"] = b.colonne.astype(int), b.edition.str[-4:].astype(int)
-    etat = b.sort_values("ed").groupby("annee").valeur_mdh.last()
-    p = lire("hcp-s1-production-exploitation-pdf.csv")
-    p = p[(p.code == "B.1") & p.compte.str.contains("production")].copy()
-    p["ed"] = p.edition.str[-4:].astype(int)
-    pib = p.sort_values("ed").groupby("annee").valeur_mdh.last()
-    b111 = lire("hcp-b111-ressources-emplois.csv")
-    b111 = b111[b111.code == "B.1"].set_index("annee").valeur_mdh
-    pib = pd.concat([b111[b111.index < pib.index.min()], pib])
+    etat = _derniere_edition("tgr-bmsfp-recettes-brutes.csv").loc["recettes_fiscales"]
+    pib = pib_composite()
     ans = list(total.index)
     t = pd.DataFrame({"total_pib": total / pib.reindex(ans) * 100,
                       "propres_pib": propres / pib.reindex(ans) * 100,
