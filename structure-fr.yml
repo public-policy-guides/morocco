@@ -81,6 +81,17 @@ parties:
     - {topic: Les subventions sur les produits de base et l'énergie, volume: compensation}
     - {topic: "La dépense des ménages par quintile", volume: consommation}
     - {topic: Le produit intérieur brut et le revenu disponible des ménages, volume: cadre}
+  - slug: finances_locales
+    titre: Les finances locales
+    resume: 'Les impôts et taxes des collectivités territoriales : leurs taux, leur lignée législative
+      depuis la loi 47-06 de 2007, et leur rendement.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "Les impôts de l'État et leurs recettes", volume: fiscalite}
+    - {topic: Le produit intérieur brut et les comptes des administrations publiques, volume: cadre}
   - slug: cotisations_sociales
     titre: Les cotisations sociales
     resume: Les taux, les assiettes et le produit des cotisations des régimes de sécurité sociale.
