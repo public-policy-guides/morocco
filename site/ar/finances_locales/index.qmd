@@ -8,7 +8,28 @@
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèsent les finances locales » (recettes des collectivités en part de la dépense de l'État et du PIB), quand une série de dénominateurs au même stade sera versée -->
+## وزن المالية المحلية {#sec-finances-locales-poids}
+
+تمثّل موارد الجماعات الترابية، منسوبةً إلى الاقتصاد، ما يزيد قليلًا على 3 % من الناتج الداخلي الإجمالي في كل سنة من 2019 إلى 2024، أي ما بين 3,1 % و3,4 %. وتدرّ رسومها الذاتية، مع الضرائب غير المباشرة الأخرى التي لا تفصّلها النشرة، ما بين 0,8 % و1,0 % من الناتج الداخلي الإجمالي، أي ما يعادل 4,5 % إلى 5,3 % من المداخيل الجبائية للدولة (@fig-finances-locales-poids).
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+p = tm.poids_finances_locales().rename(index={
+    "total_pib": "مجموع مداخيل الجماعات، بالنسبة المئوية من الناتج الداخلي الإجمالي",
+    "propres_pib": "الرسوم الذاتية والضرائب غير المباشرة الأخرى، بالنسبة المئوية من الناتج الداخلي الإجمالي",
+    "propres_etat": "الرسوم الذاتية والضرائب غير المباشرة الأخرى، بالنسبة المئوية من المداخيل الجبائية للدولة"})
+p = p.reset_index(names="المقياس")
+fig = tm.figure(p, ylabel="%")
+fig.axes[0].set_ylim(0, 8)  # place de la légende au-dessus des courbes
+tm.riche(p, ("ma.tgr_bmsfl_ressources", "ma.tgr_bmsfp_recettes_brutes", "ma.hcp_s1_editions",
+             "ma.hcp_b111_ressources_emplois"), slug="finances-locales-poids", decimales=1,
+         fig=fig,
+         caption="وزن المالية المحلية، 2019-2024 (بالنسبة المئوية)",
+         sources_md="الجماعات: النشرة الشهرية لإحصائيات المالية المحلية (@tbl-finances-locales-rendement). الدولة: النشرة الشهرية لإحصائيات المالية العمومية، المداخيل الجبائية الإجمالية، خارج الضريبة على القيمة المضافة للجماعات الترابية، طبعات دجنبر من 2020 إلى 2025، ص. 4 [@tgr-bmsfp-2020-12; @tgr-bmsfp-2021-12; @tgr-bmsfp-2022-12; @tgr-bmsfp-2023-12; @tgr-bmsfp-2024-12; @tgr-bmsfp-2025-12]. الناتج الداخلي الإجمالي: المندوبية السامية للتخطيط، الحسابات الوطنية 2014-2021 بالنسبة لسنة 2019 [@hcp-b111]، وحسابات القطاعات المؤسساتية من 2020 إلى 2024 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         note_lecture="نسب محسوبة هنا. يؤخذ كل مبلغ من آخر طبعة تنشر السنة: طبعة دجنبر N+1 بالنسبة لمداخيل الدولة لسنة N، وآخر طبعة لحسابات القطاعات بالنسبة للناتج الداخلي الإجمالي (2024 شبه نهائية). ويأتي الناتج الداخلي الإجمالي لسنة 2019 من منشور آخر للمندوبية السامية للتخطيط، بالأساس نفسه (2014). ولمّا كانت مداخيل الدولة تستثني حصة الجماعات من الضريبة على القيمة المضافة، فإن البسط والمقام لا يتداخلان في هذه النقطة؛ أمّا مجموع مداخيل الجماعات فيشمل حصص ضرائب الدولة المحوّلة إليها.")
+```
 
 ## خطة المجلد {#sec-finances-locales-plan}
 
@@ -306,4 +327,4 @@ tm.riche(s.reset_index(names="الحصة من مجموع المداخيل (%)"),
 
 وتُبلغ نشرة أكتوبر 2026 المداخيل الجبائية للجماعات الترابية، بما فيها الحصص المحوّلة من الدولة، 41 814 مليون درهم في متم أكتوبر 2026، مقابل 36 635 مليونًا في متم أكتوبر 2025، أي بزيادة قدرها 14,1 %؛ وتمثّل 86,4 % من مداخيلها الإجمالية خلال هذه الأشهر العشرة [@tgr-bmsfl-2026-10، ص. 2]. ولا يُقارَن هذا المجموع التراكمي لعشرة أشهر بالمجاميع السنوية لشهر دجنبر في @tbl-finances-locales-rendement.
 
-<!-- TODO (documentaliste) : série plus longue (bulletins antérieurs à 2020 et de décembre 2025, introuvable au 24/12/2026) ; contenu de la ligne « autres impôts indirects » ; dénominateurs (dépenses de l'État, PIB) au même stade pour situer ces recettes. -->
+<!-- TODO (documentaliste) : série plus longue (bulletins antérieurs à 2020 et de décembre 2025, introuvable au 24/12/2026) ; contenu de la ligne « autres impôts indirects » ; dépenses des collectivités et de l’État (dénominateur « dépenses », non relevé). -->

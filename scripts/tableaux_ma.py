@@ -471,3 +471,37 @@ def ennvm(tableau: str, mesure: str, milieu: str = "Ensemble") -> pd.DataFrame:
     t.index = [_groupe_court(g) for g in t.index]
     t.columns.name = None
     return t.reset_index(names="Groupe de dépense")
+
+
+FL_PROPRES = ["taxe_services_communaux", "taxe_professionnelle", "taxe_habitation",
+              "terrains_urbains_non_batis", "operations_construction", "operations_lotissement",
+              "debits_boissons", "extraction_carrieres", "taxe_sejour", "services_portuaires",
+              "autres_impots_indirects"]
+
+
+def poids_finances_locales() -> pd.DataFrame:
+    """Ce que pèsent les finances locales : ressources des collectivités (BMSFL) en % du PIB et des
+    recettes fiscales de l'État (BMSFP, hors TVA des collectivités). Une ligne par mesure (clés
+    `total_pib`, `propres_pib`, `propres_etat`), années 2019-2024 en colonnes. Chaque année est prise
+    dans la dernière édition qui la publie : BMSFL (comme le tableau du rendement), BMSFP de décembre
+    (colonne N-1 de l'édition N+1, sinon N), comptes des secteurs du HCP ; PIB 2019 : B111 (2014-2021)."""
+    d = lire("tgr-bmsfl-ressources.csv").pivot_table(index="variable", columns="annee",
+                                                      values="valeur_mdh")
+    total, propres = d.loc["total_recettes"], d.loc[FL_PROPRES].sum()
+    b = lire("tgr-bmsfp-recettes-brutes.csv")
+    b = b[(b.poste == "recettes_fiscales") & b.colonne.astype(str).str.fullmatch(r"\d{4}")].copy()
+    b["annee"], b["ed"] = b.colonne.astype(int), b.edition.str[-4:].astype(int)
+    etat = b.sort_values("ed").groupby("annee").valeur_mdh.last()
+    p = lire("hcp-s1-production-exploitation-pdf.csv")
+    p = p[(p.code == "B.1") & p.compte.str.contains("production")].copy()
+    p["ed"] = p.edition.str[-4:].astype(int)
+    pib = p.sort_values("ed").groupby("annee").valeur_mdh.last()
+    b111 = lire("hcp-b111-ressources-emplois.csv")
+    b111 = b111[b111.code == "B.1"].set_index("annee").valeur_mdh
+    pib = pd.concat([b111[b111.index < pib.index.min()], pib])
+    ans = list(total.index)
+    t = pd.DataFrame({"total_pib": total / pib.reindex(ans) * 100,
+                      "propres_pib": propres / pib.reindex(ans) * 100,
+                      "propres_etat": propres / etat.reindex(ans) * 100}).T
+    t.columns = [str(a) for a in t.columns]
+    return t

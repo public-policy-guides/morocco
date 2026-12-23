@@ -292,6 +292,7 @@ LIB = {"recettes_fiscales": "Recettes fiscales", "impots_directs": "Impôts dire
        "tic_tabacs": "    tabacs manufacturés", "tic_energie": "    produits énergétiques",
        "enregistrement": "Droits d'enregistrement et de timbre"}
 d = tm.lire("tgr-bmsfp-recettes-brutes.csv")
+d = d[d.edition == "décembre 2025"]
 t = d[d.poste.isin(LIB)].pivot_table(index="poste", columns="colonne", values="valeur_mdh", sort=False)
 t = t.loc[list(LIB), ["2024", "LF 2025", "2025"]].rename(index=LIB).reset_index(names="Impôt")
 tm.riche(t, "ma.tgr_bmsfp_recettes_brutes", slug="fiscalite-bmsfp",

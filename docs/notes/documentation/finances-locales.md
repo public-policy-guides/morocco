@@ -331,3 +331,5 @@ Double compte : le BMSFP est « hors TVA des collectivités » ; la part de TVA 
 PDF : .scratch-sources/ (bsfp-20{20..24}-12.pdf, hcp-cn-*.pdf ; SHA256SUMS), non versés au corpus (~/data, accord requis).
 
 BMSFL déc. 2025 : indécidable (liste TGR sans mars 2025-mars 2026 ; alias cf1736ad réutilisé chaque mois). Art. 45 seconde source (DGCT) : site et Internet Archive injoignables le 24/12.
+
+**Suite (relais 51, 24/12)** : décisions de l'utilisateur appliquées (dernière édition disponible par année ; PIB composite). BMSFP déc. 2020-2022 versés au corpus mena/corpus/maroc (capture.txt), 2023-2024 y étaient déjà (empreintes identiques) ; scripts/series_ma.py lit les totaux des éditions 2020-2025 (data/series/tgr-bmsfp-recettes-brutes.csv, colonne edition). PIB : séries du dépôt (hcp-s1-production-exploitation-pdf.csv, dernière édition « secteurs » ; 2019 de hcp-b111), les PDF HCP du sous-agent sont redondants. Figure fr+ar « Ce que pèsent les finances locales » (@fig-finances-locales-poids, tableaux_ma.poids_finances_locales) : total CT 3,1-3,4 % du PIB ; taxes propres + autres impôts indirects 0,8-1,0 % du PIB, 4,5-5,3 % des recettes fiscales de l'État.
