@@ -8,7 +8,28 @@ Ces taxes ne sont qu'une partie des ressources des collectivités. Entre 2019 et
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèsent les finances locales » (recettes des collectivités en part de la dépense de l'État et du PIB), quand une série de dénominateurs au même stade sera versée -->
+## Ce que pèsent les finances locales {#sec-finances-locales-poids}
+
+Rapportées à l'économie, les ressources des collectivités territoriales représentent un peu plus de 3 % du PIB chaque année de 2019 à 2024, entre 3,1 % et 3,4 %. Leurs taxes propres, avec les autres impôts indirects que le bulletin ne détaille pas, rapportent entre 0,8 % et 1,0 % du PIB, soit l'équivalent de 4,5 % à 5,3 % des recettes fiscales de l'État (@fig-finances-locales-poids).
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+p = tm.poids_finances_locales().rename(index={
+    "total_pib": "Total des recettes des collectivités, en % du PIB",
+    "propres_pib": "Taxes propres et autres impôts indirects, en % du PIB",
+    "propres_etat": "Taxes propres et autres impôts indirects, en % des recettes fiscales de l'État"})
+p = p.reset_index(names="Mesure")
+fig = tm.figure(p, ylabel="%")
+fig.axes[0].set_ylim(0, 8)  # place de la légende au-dessus des courbes
+tm.riche(p, ("ma.tgr_bmsfl_ressources", "ma.tgr_bmsfp_recettes_brutes", "ma.hcp_s1_editions",
+             "ma.hcp_b111_ressources_emplois"), slug="finances-locales-poids", decimales=1,
+         fig=fig,
+         caption="Ce que pèsent les finances locales, 2019-2024 (en %)",
+         sources_md="Collectivités : bulletin mensuel de statistiques des finances locales (@tbl-finances-locales-rendement). État : bulletin mensuel de statistiques des finances publiques, recettes fiscales brutes, hors TVA des collectivités territoriales, éditions de décembre 2020 à 2025, p. 4 [@tgr-bmsfp-2020-12; @tgr-bmsfp-2021-12; @tgr-bmsfp-2022-12; @tgr-bmsfp-2023-12; @tgr-bmsfp-2024-12; @tgr-bmsfp-2025-12]. PIB : HCP, comptes nationaux 2014-2021 pour 2019 [@hcp-b111], comptes des secteurs institutionnels pour 2020 à 2024 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         note_lecture="Parts calculées ici. Chaque montant est pris dans la dernière édition qui publie l'année : l'édition de décembre N+1 pour les recettes de l'État de l'année N, la dernière édition des comptes des secteurs pour le PIB (2024 semi-définitif). Le PIB de 2019 vient d'une autre publication du HCP, de même base 2014. Les recettes de l'État excluant la part de TVA des collectivités, le numérateur et le dénominateur ne se recoupent pas sur ce point ; le total des recettes des collectivités comprend en revanche les parts d'impôts d'État qui leur sont transférées.")
+```
 
 ## Le plan du volume {#sec-finances-locales-plan}
 
@@ -300,4 +321,4 @@ tm.riche(s.reset_index(names="Part du total des recettes (%)"), "ma.tgr_bmsfl_re
 
 Le bulletin d'octobre 2026 porte les recettes fiscales des collectivités territoriales, parts transférées par l'État comprises, à 41 814 millions de dirhams à fin octobre 2026, contre 36 635 millions à fin octobre 2025, soit une hausse de 14,1 % ; elles représentent 86,4 % de leurs recettes globales sur ces dix mois [@tgr-bmsfl-2026-10, p. 2]. Ce cumul de dix mois ne se compare pas aux totaux annuels de décembre du @tbl-finances-locales-rendement.
 
-<!-- TODO (documentaliste) : série plus longue (bulletins antérieurs à 2020 et de décembre 2025, introuvable au 24/12/2026) ; contenu de la ligne « autres impôts indirects » ; dénominateurs (dépenses de l'État, PIB) au même stade pour situer ces recettes. -->
+<!-- TODO (documentaliste) : série plus longue (bulletins antérieurs à 2020 et de décembre 2025, introuvable au 24/12/2026) ; contenu de la ligne « autres impôts indirects » ; dépenses des collectivités et de l’État (dénominateur « dépenses », non relevé). -->

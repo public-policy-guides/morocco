@@ -128,6 +128,8 @@ BMSFP_POSTES = {
     "TAXE SUR LA VALEUR AJOUTEE": "tva", "à l’intérieur": "tva_interieur",
     "à l’importation": "tva_importation", "DROITS D’ENREGISTREMENT ET TIMBRE": "enregistrement",
 }
+BMSFP_TOTAUX = {"RECETTES FISCALES": "recettes_fiscales",
+                "TOTAL DES RECETTES ORDINAIRES": "recettes_ordinaires"}
 # « Autres » apparaît deux fois (impôts directs, puis TIC) : le premier est pris ; « autres TIC »
 # s'obtient comme reste dans le contrôle, il n'est pas publié ici.
 
@@ -1238,6 +1240,15 @@ def main() -> int:
                          ["2024", "LF 2025", "2025"])
     for l in bmsfp:
         l["edition"] = "décembre 2025"
+    # Totaux des éditions de décembre 2020 à 2025 (p. 4) : dénominateurs « recettes de l'État »
+    # (finances locales). Le détail par impôt n'est relevé que pour décembre 2025 (contrôlé ci-dessous).
+    bmsfp_totaux = []
+    for an in range(2020, 2026):
+        lus = lire_tableau(f"tgr-bmsfp-{an}-12-fr.pdf", "RECETTES ORDINAIRES", BMSFP_TOTAUX,
+                           [str(an - 1), f"LF {an}", str(an)], n_lignes=80)
+        for l in lus:
+            l["edition"] = f"décembre {an}"
+        bmsfp_totaux += [l for l in lus if an < 2025 or l["poste"] == "recettes_ordinaires"]
     scrt = []
     for an in (2021, 2022, 2023, 2024):
         lus = lire_tableau(f"mef-scrt-{an}-12-fr.pdf", "DETAIL DES RECETTES ORDINAIRES",
@@ -1263,7 +1274,7 @@ def main() -> int:
     ecarts = ecarts_s14 + controler_acaps(acaps) + controler(bmsfp, CONTROLES["bmsfp"]) + controler(scrt, CONTROLES["scrt"])
     ecrire("tgr-bmsfp-recettes-brutes.csv",
            [{k: l[k] for k in ("source", "edition", "page_pdf", "poste", "colonne", "valeur_mdh")}
-            for l in bmsfp])
+            for l in bmsfp + bmsfp_totaux])
     ecrire("mef-scrt-recettes-nettes.csv",
            [{k: l[k] for k in ("source", "edition", "page_pdf", "poste", "colonne", "valeur_mdh")}
             for l in scrt])

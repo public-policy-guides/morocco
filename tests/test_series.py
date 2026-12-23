@@ -50,6 +50,11 @@ def val(nom, **filtres):
     # TGR, BMSFP décembre 2025, p. 3 : recettes fiscales brutes 2025, IS 2025
     ("tgr-bmsfp-recettes-brutes.csv", dict(poste="recettes_fiscales", colonne="2025"), 358918),
     ("tgr-bmsfp-recettes-brutes.csv", dict(poste="is", colonne="2025"), 94791),
+    # TGR, BMSFP déc. 2020 et déc. 2023, p. 4 : totaux (dénominateurs des finances locales)
+    ("tgr-bmsfp-recettes-brutes.csv",
+     dict(poste="recettes_fiscales", colonne="2019", edition="décembre 2020"), 218419),
+    ("tgr-bmsfp-recettes-brutes.csv",
+     dict(poste="recettes_ordinaires", colonne="2022", edition="décembre 2023"), 306404),
     # SCRT : IR 2021 (édition 2021) ; recettes fiscales 2024 (édition 2024)
     ("mef-scrt-recettes-nettes.csv", dict(poste="ir", colonne="2021", edition="décembre 2021"), 44163),
     ("mef-scrt-recettes-nettes.csv",

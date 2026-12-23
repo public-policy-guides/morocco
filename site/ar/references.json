@@ -2630,5 +2630,95 @@
     },
     "note": "Texte coordonné après la loi n° 07-20 (fichier du 30 septembre 2021, 220 p., pages non numérotées : pages PDF citées) ; sans valeur officielle ; reproduit par endroits les pointillés du Bulletin officiel.",
     "title-short": "Loi 47-06 (TGR, coordonnée 2021)"
+  },
+  {
+    "id": "tgr-bmsfp-2020-12",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances publiques, décembre 2020",
+    "URL": "https://www.tgr.gov.ma/wps/wcm/connect/e46b7485-6815-4402-98c3-2d142739bc87/BSFP+D%C3%A9cembre+2020.pdf?MOD=AJPERES&ContentCache=NONE",
+    "note": "Recettes fiscales et total des recettes ordinaires, p. 4 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, finances publiques, décembre 2020"
+  },
+  {
+    "id": "tgr-bmsfp-2021-12",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances publiques, décembre 2021",
+    "URL": "https://www.tgr.gov.ma/wps/wcm/connect/4a0ad267-8c65-430a-998f-9b2f9fe38b94/BSFP+D%C3%A9cembre+2021.pdf?MOD=AJPERES&ContentCache=NONE",
+    "note": "Recettes fiscales et total des recettes ordinaires, p. 4 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, finances publiques, décembre 2021"
+  },
+  {
+    "id": "tgr-bmsfp-2022-12",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances publiques, décembre 2022",
+    "URL": "https://www.tgr.gov.ma/wps/wcm/connect/78bedc12-a3bd-419c-9299-13500ea1df20/BSFP+D%C3%A9cembre+2022.pdf?MOD=AJPERES&ContentCache=NONE",
+    "note": "Recettes fiscales et total des recettes ordinaires, p. 4 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, finances publiques, décembre 2022"
+  },
+  {
+    "id": "tgr-bmsfp-2023-12",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances publiques, décembre 2023",
+    "URL": "https://www.tgr.gov.ma/wps/wcm/connect/a6813a39-e9d0-49ef-8bd1-533dd9beea73/BSFP+D%C3%A9cembre+2023.pdf?MOD=AJPERES&ContentCache=NONE",
+    "note": "Recettes fiscales et total des recettes ordinaires, p. 4 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, finances publiques, décembre 2023"
+  },
+  {
+    "id": "tgr-bmsfp-2024-12",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances publiques, décembre 2024",
+    "URL": "https://www.tgr.gov.ma/wps/wcm/connect/f5a5fc78-6b78-40f5-bd50-c3e132a82f8b/BSFP+D%C3%A9cembre+2024.pdf?MOD=AJPERES&ContentCache=NONE",
+    "note": "Recettes fiscales et total des recettes ordinaires, p. 4 du PDF.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, finances publiques, décembre 2024"
   }
 ]

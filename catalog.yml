@@ -180,8 +180,24 @@
     - nom: TGR — Bulletin mensuel de statistiques des finances publiques, décembre 2025, p. 3
       url: https://web.archive.org/web/20260128192622id_/https://www.tgr.gov.ma/wps/wcm/connect/978338e3-06bc-479f-b482-a6c6e42ae3d3/Bulletin+mensuel+de+statistiques+des+finances+publiques-+D%C3%A9cembre+2025.pdf?MOD=AJPERES&ContentCache=NONE
       consulte_le: 2026-12-12
+    - nom: TGR — Bulletin mensuel de statistiques des finances publiques, décembre 2020, p. 4 (totaux)
+      url: https://www.tgr.gov.ma/wps/wcm/connect/e46b7485-6815-4402-98c3-2d142739bc87/BSFP+D%C3%A9cembre+2020.pdf?MOD=AJPERES&ContentCache=NONE
+      consulte_le: 2026-12-24
+    - nom: TGR — Bulletin mensuel de statistiques des finances publiques, décembre 2021, p. 4 (totaux)
+      url: https://www.tgr.gov.ma/wps/wcm/connect/4a0ad267-8c65-430a-998f-9b2f9fe38b94/BSFP+D%C3%A9cembre+2021.pdf?MOD=AJPERES&ContentCache=NONE
+      consulte_le: 2026-12-24
+    - nom: TGR — Bulletin mensuel de statistiques des finances publiques, décembre 2022, p. 4 (totaux)
+      url: https://www.tgr.gov.ma/wps/wcm/connect/78bedc12-a3bd-419c-9299-13500ea1df20/BSFP+D%C3%A9cembre+2022.pdf?MOD=AJPERES&ContentCache=NONE
+      consulte_le: 2026-12-24
+    - nom: TGR — Bulletin mensuel de statistiques des finances publiques, décembre 2023, p. 4 (totaux)
+      url: https://www.tgr.gov.ma/wps/wcm/connect/a6813a39-e9d0-49ef-8bd1-533dd9beea73/BSFP+D%C3%A9cembre+2023.pdf?MOD=AJPERES&ContentCache=NONE
+      consulte_le: 2026-12-13
+    - nom: TGR — Bulletin mensuel de statistiques des finances publiques, décembre 2024, p. 4 (totaux)
+      url: https://www.tgr.gov.ma/wps/wcm/connect/f5a5fc78-6b78-40f5-bd50-c3e132a82f8b/BSFP+D%C3%A9cembre+2024.pdf?MOD=AJPERES&ContentCache=NONE
+      consulte_le: 2026-12-13
   caveats:
     - Instantané data/series/tgr-bmsfp-recettes-brutes.csv. Recettes brutes, ne pas mélanger avec la SCRT (nettes).
+    - Détail par impôt pour l'édition de décembre 2025 seulement ; éditions de décembre 2020 à 2024, totaux (recettes fiscales, total des recettes ordinaires). Une année figure dans deux éditions (colonnes N et N-1) et se révise, filtrer sur la colonne edition.
 
 - id: ma.mef_scrt_recettes_nettes
   titre: Recettes ordinaires nettes de l'État, réalisations de décembre
