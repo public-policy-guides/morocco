@@ -8,7 +8,20 @@ Ce volume est une ébauche. Il donne les cotisations et les prestations des rég
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+p = tm.poids_caisses().rename(index={'cotisations': 'Cotisations des régimes de base', 'prestations': 'Prestations des régimes de base'})
+p = p.reset_index(names="En % du PIB")
+fig = tm.figure(p, ylabel="% du PIB")
+fig.axes[0].set_ylim(0, 8)
+tm.riche(p, ("ma.acaps_regimes_base", "ma.hcp_s1_editions", "ma.hcp_b111_ressources_emplois"),
+         slug="caisses-poids", decimales=1, fig=fig,
+         caption="Ce que pèsent les régimes de base, 2014-2023 (en % du PIB)",
+         sources_md="Régimes de base : ACAPS, rapport sur la prévoyance sociale 2023, ligne « Total » des tableaux 10 et 11 (@fig-caisses-cotisations, @fig-caisses-prestations). PIB : HCP, comptes nationaux 2014-2021 pour 2014 à 2019 [@hcp-b111], comptes des secteurs institutionnels pour 2020 à 2023 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         note_lecture="Parts calculées ici. Le total couvre la CNSS, la CMR (régime des pensions civiles), le RCAR (régime général) et les régimes internes ; pour la CNSS, la ligne couvre les trois branches. Le PIB de chaque année est pris dans la dernière publication du HCP qui la donne, base 2014.")
+```
 
 ## Le plan du volume {#sec-caisses-plan}
 

@@ -545,6 +545,19 @@ def poids_s13(codes: dict[str, tuple[str, str]]) -> pd.DataFrame:
     return t
 
 
+def poids_caisses() -> pd.DataFrame:
+    """Ce que pèsent les régimes de base (ACAPS, ligne « Total ») : cotisations (clé `cotisations`)
+    et prestations (clé `prestations`) en % du PIB composite, années communes (2014-2023)."""
+    d = lire("acaps-regimes-base.csv")
+    d = d[d.regime == "TOTAL"].pivot_table(index="tableau", columns="annee", values="valeur_mdh")
+    pib = pib_composite()
+    ans = [a for a in d.columns if a in pib.index]
+    t = d[ans].div(pib.reindex(ans)) * 100
+    t = t.loc[["cotisations", "prestations"]]
+    t.columns = [str(a) for a in t.columns]
+    return t
+
+
 def poids_finances_locales() -> pd.DataFrame:
     """Ce que pèsent les finances locales : ressources des collectivités (BMSFL) en % du PIB et des
     recettes fiscales de l'État (BMSFP, hors TVA des collectivités). Une ligne par mesure (clés
