@@ -1,14 +1,14 @@
 # Tableaux de paramètres du livre « Prestations sociales » (D14, T6 : pilote marocain ; spécification
 # lue par `socle.tables_specs`). Les chiffres viennent du modèle openfisca-morocco (`[tables] source`,
 # défaut `modele`) ; ici seulement les chemins et les libellés. Sans citation, la colonne « Texte »
-# reprend la référence portée par le paramètre si elle est datée ; celles du modèle marocain ne le sont
-# pas (liste `[{title, href}]`) : les textes viennent donc des `citations` (clés de site/fr/references.json).
+# reprend la référence datée portée par le paramètre (références datées depuis la PR #171, 0.23.0) :
+# l'évolution des AF n'a donc plus de `citations` ; l'état les garde (clés de site/fr/references.json).
 # Français seul (mois arabes marocains non vérifiés).
 #
 # Écart du pilote résorbu : le modèle a le 1er juillet 2008 depuis la 0.19.2 (PR #167) ; ses valeurs
 # 2008, 2019 et 2023 égalent celles du dispositif `allocations-familiales.yml` (tableau du livre
-# `_gen/af-textes-tableau-valeurs.md`). Ce tableau n'est pas encore inclus dans une page (bascule
-# loi -> modèle sur accord).
+# `_gen/af-textes-tableau-valeurs.md`). Inclus dans le livre fr (tbl-prestations-af, décision B du
+# 23/12/2026) ; l'édition ar garde le tableau du dispositif.
 livre: prestations_sociales
 langues: [fr]
 tableaux:
@@ -16,7 +16,6 @@ tableaux:
     type: evolution
     colonne_periode: Effet
     colonne_texte: Texte
-    citations: {'2008-07-01': 'bo-5649-2008, art. 1 à 3, p. 2235', '2019-07-01': 'bo-6808-2019, art. 1 et 2, p. 5929', '2023-01-01': 'bo-7453-2025, art. 1, p. 8357'}
     parametres:
     - chemin: prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3
       libelle: Rangs 1 à 3 (par enfant et par mois)

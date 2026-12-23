@@ -6,8 +6,32 @@ prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6:
   '2023-01-01': 100.0
 prestations_sociales.allocations_familiales.cnss.plafond_enfants:
   '2008-07-01': 6.0
+_metadonnees:
+  prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3:
+    reference:
+      '2008-07-01':
+      - $ref: r77dab2bb20
+      '2019-07-01':
+      - title: Décret n° 2-19-750 du 29 août 2019, art. 1 et 2 (BO n° 6808, p. 5929)
+        href: https://www.sgg.gov.ma/BO/bo_ar/2019/BO_6808_Ar.pdf
+  prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6:
+    reference:
+      '2008-07-01':
+      - $ref: r77dab2bb20
+      '2023-01-01':
+      - title: Décret n° 2-23-715 du 29 octobre 2025, art. 1 (BO n° 7453, p. 8357)
+        href: https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7453_Ar.pdf
+  prestations_sociales.allocations_familiales.cnss.plafond_enfants:
+    reference:
+      '2008-07-01':
+      - title: 'Loi n° 17-02 (dahir n° 1-04-127 du 4 novembre 2004, BO n° 5266 du 18 novembre 2004, pp. 2057–2058) — vérification visuelle : la loi n° 17-02 n''a modifié que la clause d''interdiction de double versement de l''article 40 ; le plafond de six enfants est antérieur dans le dahir portant loi n° 1-72-184 (BO n° 3121 du 23 août 1972), appliqué au 2008-07-01, début de la série modélisée'
+        href: https://www.sgg.gov.ma/BO/bo_fr/2004/bo_5266_fr.pdf#page=7
 _capture:
   distribution: openfisca-morocco
-  version: 0.19.2
+  version: 0.23.0
   commit: null
   modifie: null
+_references:
+  r77dab2bb20:
+    title: Décret n° 2-08-358 du 9 juillet 2008, art. 1 à 3 (BO n° 5649, p. 2235)
+    href: https://www.sgg.gov.ma/BO/bo_ar/2008/BO_5649_ar.pdf
