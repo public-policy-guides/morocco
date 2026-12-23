@@ -310,9 +310,8 @@ limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (
       `legendes.scss`, `precis-ar.csl`, `references.json` d'un nouveau volume arabe (copiés à la main
       depuis `site/ar/prestations_sociales/`, le 2026-12-14) ; `ppg-render` écrit `guide-ar.csl`
       alors que les `_quarto.yml` citent `precis-ar.csl`.
-- [ ] Golden de contenu non capturé (`ppg-golden capture`, sur une sortie `--optimiser`).
-- [ ] CI : actions en Node.js 20 dépréciées (checkout@v4, setup-uv@v5, ssh-agent@v0.9.0) : à
-      monter dans le gabarit du workflow du socle (`ppg-deploy install`).
+- [x] 2026-12-24 (relais 53, PR #39) Golden de contenu capturé (golden/contenu.json, 45 pages) ; vérifié identique en CI (déploiement de main).
+- [x] CI : actions montées (checkout@v7, setup-uv@v10.4.2, ssh-agent@v0.10.0), constaté le 2026-12-24.
 - [ ] Bascule temporaire éventuelle du socle en path editable : non faite (socle tiré par git).
 
 ## Figures et tableaux riches (relevé du 2026-12-12)
@@ -326,9 +325,10 @@ limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (
 - [ ] **Ne pas commiter avant le socle** : la migration exige `quarto.figure_tabs(None, df)` et
       `quarto.figure_series`, non encore poussés. Ordre : commit et push du socle, puis
       `uv lock --upgrade-package socle-socio-fiscal`, rendu, commit du Maroc.
-- [ ] Graduations des axes sans séparateur de milliers (« 35000 ») : attendre
-      `socle.format.nombre` (backlog du socle).
+- [x] 2026-12-24 (PR #40) Graduations de l'axe des valeurs avec séparateur de milliers : `tableaux_ma.graduation` (socle.format.number, espace insécable).
 - [ ] Même constat pour le dépôt Égypte (0 figure riche).
+
+- [ ] Page ar fiscalité (constat 2026-12-24) : la retraduction du 22/12 (22a30a9) a remis des sigles latins dans le texte arabe (TGR, SCRT, « LF 2025 » en en-tête et note de lecture, là où l'ancienne page disait الخزينة العامة للمملكة, وضعية تحملات وموارد الخزينة, « ق.م 2025 ») ; libellé « Impôt » → الضريبة rétabli par data/libelles-ar.yml. À relire par un locuteur (choix sigle / nom développé).
 
 ### Figures « Ce que pèse … » des volumes (relais 52, 2026-12-24)
 
@@ -486,7 +486,7 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [ ] Retour à openfisca (à décider) : leur retraites/cnss.yaml ignore la loi 02-24 (1 320 j, pension proportionnelle) et le décret 2-25-265 (minimums 600-1 000 DH, BO 7399), que nous avons lus.
 - [ ] RCAR régime général (TODO de retraites l. 7) : décret 2-77-551 (BO 3389 bis : 2 %/an, 3 ans min., 55/60 ans, -0,5 %/mois d'anticipation, pécule 4,75 %) ; décret 2-20-935 (BO 7036, art. 2 et 35 : salaire moyen 9 000 DH, revalorisation aux 2/3 du salaire moyen, 2021). PDF absents du corpus → demander à sources-mena.
 - [ ] Indépendants : décret 2.18.623 (AMO 6,37 %, BO 6745 p. 151, PDF ar au corpus), 2.18.625 (retraite 10 %, loi 99-15, p. 153), 2.21.928 (retraite = 1,57 × AMO, modifié par 2.22.208). Volumes santé / cotisations.
-- [ ] Abattement sur pensions, art. 60-I du CGI : 70 % / 40 %, seuil 168 000 DH (LF 2016, BO 6423 bis ; avant : LF 2010, BO 5800 bis au corpus). Pour § sec-fiscalite-ir-pensions (histoire avant l'exonération de 2025).
+- [x] 2026-12-24 (PR #41) Abattement sur pensions, art. 60-I : versé fr + ar dans § sec-fiscalite-ir-pensions d'après les éditions du CGI (40 % 2008-2012 ; 55 %/40 % à 168 000 DH, édition 2014, renvoi aux LF 2013 et 2014 ; 60 % LF 2020 ; 70 % LF 2023). L'ancienne mention « LF 2016, BO 6423 bis » était erronée. Reste : lire les LF elles-mêmes au BO (LF 2013 art. 9, LF 2014 art. 4, LF 2020 art. 6, LF 2023 art. 6) pour citer la loi plutôt que le code.
 - [ ] Hors périmètre actuel (décider) : taxes locales (habitation, services communaux, professionnelle, TNB), droits de timbre et taxe sur les contrats d'assurance, enregistrement des donations et successions, heures supplémentaires et congés payés.
 
 ## Passage au socle des tableaux et blocs (2026-12-15, décision : « utiliser le socle au maximum ou l'améliorer »)
@@ -500,7 +500,7 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [x] Tableaux fr remplacés par des blocs engendrés : tbl-prestations-af, tbl-prestations-asd, tbl-fiscalite-bareme-2010, tbl-fiscalite-ir-bareme, tbl-fiscalite-ir-famille, tbl-fiscalite-ir-2027 ; `cle:` posée sur 39 textes des 4 dispositifs ; ASD : valeurs rattachées à decrets-2023#1. Assembler fr exit 0 ; ppg-verify-all OK avec `--with-editable` (socle publié le 2026-12-15 : OK sans --with-editable).
 - [ ] Restent faits main (hétérogènes) : tbl-sante-amo-cotisations (texte), tbl-sante-chamil (barème par indice : paramètre `bareme` à créer dans amo.yml), tbl-prestations-smig (pas de dispositif SMIG), tbl-retraites-*, tbl-fiscalite-is-*, tbl-fiscalite-tva-*.
 - [x] Socle (agent socle-libelles) : socle.libelles (langue par chemin, libellés traduits data/libelles-<lang>.yml, variantes _ar du catalogue) et socle.tableaux (tableau_riche), tests test_libelles.py ; tableaux_ma.py délègue au socle avec REPLI local (try/except ImportError).
-- [ ] Après publication du socle et `ppg-upgrade` : supprimer le bloc REPLI de scripts/tableaux_ma.py ; mettre à jour README et migration-tunisie-vers-socle.md du socle.
+- [x] 2026-12-24 (PR #39) FAIT : bloc REPLI supprimé. (Ancien : après publication du socle et `ppg-upgrade` : supprimer le bloc REPLI de scripts/tableaux_ma.py ; mettre à jour README et migration-tunisie-vers-socle.md du socle.
 - [x] Édition arabe (2026-12-15) : `traductions: {ar: {titre, article}}` sur les textes datant les valeurs (AF 3 décrets, ASD 2.23.1067, IR 7 lois de finances ; titres repris des lignes « المصدر » faites main) ; plans docs/notes/{prestations_sociales-af,prestations_sociales-asd,fiscalite-ir}-ar-plan.yml (mois BO, `premier_jour: {ar: فاتح}`) ; 6 tableaux de site/ar remplacés par des includes _gen/ (notes de lecture conservées). Registres ar NON repris (nature/période non traduites). Contrôles : 108 passed, ppg-verify-all OK (--with-editable), assembler ar prestations_sociales,fiscalite exit 0, citations résolues.
 - [x] Registres arabes (AF, ASD, AMO, IR), 2026-12-15 : `traductions: {ar: {periode, nature}}` sur les 32 étapes, `{titre, article}` (et `jo` sans clé) sur tous les textes ; titres officiels lus au BO ar (couche texte ou image) ou dans les recueils CNSS / consolidé Adala (commentaire de source au-dessus de chaque bloc) ; plans ar AF, ASD, IR complétés, `docs/notes/sante-amo-ar-plan.yml` créé ; 4 includes ar. 0 marqueur « traduction manquante » ; ppg-verify-all OK ; 108 passed ; assembler ar prestations_sociales,sante,fiscalite exit 0. Doublon « art. 16, art. 16 » du texte ASD loi-58-23-art-16 corrigé (fr + ar).
 - [x] Décret 2.14.707 : titre arabe complet relu sur l'image du BO ar 6310, p. 8008 (2026-12-15), versé dans amo.yml ; il confirme la date du 2.05.734 (11 جمادى الآخرة 1426 / 18 juillet 2005) mais nomme ce décret « بتحديد نسب الاشتراك » là où le recueil CNSS (titre du 2.05.734, amo.yml l. 73) porte « نسبة » : à trancher sur le BO ar 5344 (absent).
@@ -523,6 +523,6 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 
 ## Reports du socle (20/12/2026, session policy-lab-deploy ; détail : socle-socio-fiscal/docs/notes/backlog.md, D3 et D12)
 
-- [ ] Régénérer et commiter une fois les `site/ar/*/figdata/` : ils portent l'en-tête FRANÇAIS d'avant les libellés arabes du socle ; chaque rendu local le traduit et change la date `generated:` (96 fichiers lors de la nuit du 20/12). Une fois régénérés, ils restent stables (vérifié sur `cadre-emplois-editions`).
-- [ ] Capturer un golden (`uv run ppg-golden capture`, puis commiter `golden/contenu.json`) : sans lui la CI saute le garde-fou de contenu, et `ppg-doctor` passera ce contrôle en `fail` (D12 b).
-- [ ] `.gitignore` : la ligne `/.claude/` a été retirée du gabarit du socle (les variantes `.claude/agents/` engendrées par `ppg-agents` sont suivies dans CI, ML, SN, TN). La retirer ici aussi et commiter `.claude/agents/` (garder `.claude/settings.local.json` ignoré), ou dire pourquoi ce guide fait exception.
+- [x] 2026-12-24 (PR #39) FAIT : figdata ar régénérées et commitées. (Ancien : régénérer et commiter une fois les `site/ar/*/figdata/` : ils portent l'en-tête FRANÇAIS d'avant les libellés arabes du socle ; chaque rendu local le traduit et change la date `generated:` (96 fichiers lors de la nuit du 20/12). Une fois régénérés, ils restent stables (vérifié sur `cadre-emplois-editions`).
+- [x] 2026-12-24 (PR #39) FAIT. (Ancien : capturer un golden (`uv run ppg-golden capture`, puis commiter `golden/contenu.json`) : sans lui la CI saute le garde-fou de contenu, et `ppg-doctor` passera ce contrôle en `fail` (D12 b).
+- [x] 2026-12-24 (PR #39) FAIT : `/.claude/` retiré du .gitignore ; aucun `.claude/agents/` engendré ici (`ppg-agents --check` : 0 écart), reprise.md et settings.local.json restent ignorés. (Ancien : la ligne `/.claude/` a été retirée du gabarit du socle (les variantes `.claude/agents/` engendrées par `ppg-agents` sont suivies dans CI, ML, SN, TN). La retirer ici aussi et commiter `.claude/agents/` (garder `.claude/settings.local.json` ignoré), ou dire pourquoi ce guide fait exception.
