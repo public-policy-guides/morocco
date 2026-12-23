@@ -143,6 +143,28 @@
     - Les quatre éditions impriment « P.52 » devant les acquisitions moins cessions d'objets de valeur ; le code est rétabli en P.53 d'après le libellé.
     - Une ligne par édition et par année, éditions jamais raccordées.
 
+- id: ma.tgr_bmsfl_ressources
+  titre: Ressources des collectivités territoriales, fin décembre
+  unite: millions de dirhams
+  perimetre: Maroc, collectivités territoriales (communes, préfectures et provinces, régions)
+  titre_ar: موارد الجماعات الترابية، نهاية دجنبر
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الجماعات الترابية (الجماعات، العمالات والأقاليم، الجهات)
+  frequence: A
+  sources:
+    - nom: TGR — Bulletin mensuel de statistiques des finances locales, décembre 2020, p. 4
+      url: https://web.archive.org/web/20230509114251id_/https://www.tgr.gov.ma/wps/wcm/connect/c582444f-1b11-4548-a66e-da6360389407/BMSFL+D%C3%A9cembre+2020.pdf?MOD=AJPERES&CACHEID=c582444f-1b11-4548-a66e-da6360389407
+      consulte_le: 2026-12-24
+    - nom: TGR — Bulletin mensuel de statistiques des finances locales, décembre 2021, p. 4
+      url: https://web.archive.org/web/20220306195927id_/https://www.tgr.gov.ma/wps/wcm/connect/cf1736ad-a609-470c-85c6-fa57e786a574/BMSFL+D%C3%A9cembre+2021.pdf?MOD=AJPERES&ContentCache=NONE
+      consulte_le: 2026-12-24
+    - nom: TGR — Bulletin mensuel de statistiques des finances locales, décembre 2023, p. 4
+      url: https://web.archive.org/web/20241113151454id_/https://www.tgr.gov.ma/wps/wcm/connect/36fd073d-3a12-4812-9fe8-cf130dfd66b5/BMSFL+D%C3%A9cembre+2023.pdf?MOD=AJPERES&CACHEID=36fd073d-3a12-4812-9fe8-cf130dfd66b5
+      consulte_le: 2026-12-24
+  caveats:
+    - Instantané data/series/tgr-bmsfl-ressources.csv. Chaque année est lue dans la dernière édition de décembre qui la publie (2019 décembre 2020 ; 2020-2021 décembre 2021 ; 2022-2023 décembre 2023) ; les éditions se révisent.
+    - Recettes budgétaires des collectivités ; les recettes fiscales comprennent les parts d'impôts d'État transférées (TVA, IS et IR des régions, taxe sur les contrats d'assurance).
+
 - id: ma.tgr_bmsfp_recettes_brutes
   titre: Recettes ordinaires brutes de l'État, fin décembre
   unite: millions de dirhams
