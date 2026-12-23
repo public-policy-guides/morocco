@@ -179,7 +179,7 @@ décrets 2-22-797 et 2-22-910), 7204 (loi 60-22), 7258 (décret 2-23-690), 7383 
 | Réserve de sécurité | احتياطي الأمان | non lu (proposition) | a_verifier |
 | Excédents cumulés ; excédents non affectés | الفوائض المتراكمة ; الفوائض غير المخصصة | non lu (proposition) | a_verifier |
 | Placements affectés ; titres de taux | التوظيفات المخصصة ; سندات ذات فائدة | non lu (proposition) | a_verifier |
-| Tarif national de référence | التعريفة الوطنية المرجعية | non lu | a_verifier |
+| Tarif national de référence | التعريفة المرجعية الوطنية (ordre du BO) | BO ar 5344 p. 2315-2316 (décrets 2.05.736, 2.05.737, image, 2026-12-24) ; loi 65.00 art. 12, BO ar 5058 p. 3451 | verifie |
 | Limite d'âge ; retenue ; salaire de référence ; pension minimale ; pension proportionnelle | حد السن ; الاقتطاع ; الأجرة المرجعية ; الحد الأدنى للمعاش ; المعاش النسبي | BO 6496 arabe non ouvert | a_verifier |
 | CIMR ; RCAR, régime complémentaire | الصندوق المهني المغربي للتقاعد ; النظام الجماعي لمنح رواتب التقاعد – النظام التكميلي | RA ACAPS 2023 ar, p. PDF 57, tableau 16, « الأنظمة التكميلية » (image, 2026-12-14) | verifie |
 | Cour des comptes | المجلس الأعلى للحسابات | non lu | a_verifier |
@@ -340,3 +340,18 @@ Source des termes : texte consolidé arabe Adala au 3 mars 2025 (corpus sources-
 | Marins pêcheurs à la part | البحارة الصيادون بالمحاصة | art. 20, BO p. 6811 | verifie |
 | Carte de conducteur professionnel | بطاقة السائق المهني | art. 20, BO p. 6811 | verifie |
 | Non-salariés (Cour des comptes) | العمال غير الأجراء | CdC 2025-2026, BO 7567 bis p. 9172 | verifie |
+
+## Remboursement de l'AMO (2026-12-24, BO ar 5344 p. 2315-2316 et BO ar 5058 p. 3451, images)
+
+| Français | Arabe | Source | Statut |
+|:--|:--|:--|:--|
+| CNOPS | الصندوق الوطني لمنظمات الاحتياط الاجتماعي | BO ar 5344, titre du décret 2.05.736, p. 2315 | verifie |
+| Taux de couverture | نسب التغطية | idem | verifie |
+| Maladie grave ou invalidante nécessitant des soins de longue durée ou particulièrement coûteux | الأمراض الخطيرة أو الأمراض التي ترتب عنها عجز يتطلب علاجا طويل الأمد أو تلك التي تكون تكاليف علاجها باهظة الثمن | décret 2.05.737, art. 1-3, p. 2316 | verifie |
+| Prix public (Maroc) | الثمن العمومي بالمغرب | décret 2.05.736, art. 1-3°, p. 2315 | verifie |
+| Exonération totale ou partielle de la part restant à charge | يعفى المؤمن كليا أو جزئيا من الجزء الباقي على عاتقه | loi 65.00, art. 9 ; décret 2.05.736, art. 2 | verifie |
+| Assurance complémentaire | تأمين تكميلي | loi 65.00, art. 9, p. 3451 | verifie |
+| Forfait (remboursement forfaitaire) | تعويض جزافي ; مبالغ جزافية | loi 65.00, art. 10 ; décret 2.05.736 | verifie |
+| Exclusions (art. 8) : chirurgie esthétique, cures thermales, acupuncture, mésothérapie, thalassothérapie, homéopathie, médecine douce | الجراحة التجميلية، العلاج بالحامات، الوخز بالإبر، الميزوثيرابيا، العلاج بمياه البحر، الطب التجانسي، الطب الهادئ | loi 65.00, art. 8, p. 3451 | verifie |
+| Hôpitaux publics, établissements publics de santé, services sanitaires de l'État | المستشفيات العمومية والمؤسسات العمومية للصحة والمصالح الصحية التابعة للدولة | décret 2.05.737, art. 2 | verifie |
+
