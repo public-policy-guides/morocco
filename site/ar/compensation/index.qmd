@@ -8,7 +8,23 @@
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+p = tm.poids_compensation().rename(index={
+    "pib": "تحملات المقاصة، بالنسبة المئوية من الناتج الداخلي الإجمالي",
+    "fiscales": "تحملات المقاصة، بالنسبة المئوية من المداخيل الجبائية الصافية للدولة"})
+p = p.reset_index(names="المقياس")
+fig = tm.figure(p, ylabel="%")
+fig.axes[0].set_ylim(0, 20)  # place de la légende au-dessus des courbes
+tm.riche(p, ("ma.mef_scrt_compensation", "ma.mef_scrt_recettes_nettes", "ma.hcp_s1_editions",
+             "ma.hcp_b111_ressources_emplois"), slug="compensation-poids", decimales=1,
+         fig=fig,
+         caption="وزن المقاصة، 2019-2024 (بالنسبة المئوية)",
+         sources_md="تحملات المقاصة: SCRT من دجنبر 2020 إلى 2024 (@tbl-compensation-scrt). المداخيل الجبائية الصافية: SCRT من دجنبر 2021 إلى 2024، خارج الضريبة على القيمة المضافة للجماعات الترابية [@mef-scrt-2021-12; @mef-scrt-2022-12; @mef-scrt-2023-12; @mef-scrt-2024-12]. الناتج الداخلي الإجمالي: المندوبية السامية للتخطيط، الحسابات الوطنية 2014-2021 بالنسبة لسنة 2019 [@hcp-b111]، وحسابات القطاعات المؤسساتية من 2020 إلى 2024 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         note_lecture="نسب محسوبة هنا. يؤخذ كل مبلغ من آخر طبعة تنشر السنة؛ ولم تُرصد المداخيل الجبائية الصافية لسنة 2019. والناتج الداخلي الإجمالي لسنة 2024 شبه نهائي؛ ويأتي الناتج الداخلي الإجمالي لسنة 2019 من منشور آخر للمندوبية السامية للتخطيط، بالأساس نفسه (2014).")
+```
 
 ## خطة المجلد {#sec-compensation-plan}
 
