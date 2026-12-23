@@ -13,8 +13,10 @@ from __future__ import annotations
 from pathlib import Path
 
 import pandas as pd
+from matplotlib.ticker import FuncFormatter
 from socle import figtools_riche as fr
 from socle import quarto
+from socle.format import number
 
 RACINE = Path(__file__).resolve().parent.parent
 SERIES = RACINE / "data" / "series"
@@ -58,9 +60,19 @@ def figure(df: pd.DataFrame, *, ylabel: str, lignes: list[str] | None = None,
     cols = lignes or list(t.columns)
     if POLICE_AR.exists():
         fr.apply_lang_font()
-    return quarto.figure_series(list(t.index),
-                                {fr.fig_text(traduire(c.strip())): list(t[c]) for c in cols},
-                                xlabel=fr.fig_text(traduire("Année")), ylabel=fr.fig_text(ylabel))
+    fig = quarto.figure_series(list(t.index),
+                               {fr.fig_text(traduire(c.strip())): list(t[c]) for c in cols},
+                               xlabel=fr.fig_text(traduire("Année")), ylabel=fr.fig_text(ylabel))
+    fig.axes[0].yaxis.set_major_formatter(FuncFormatter(lambda v, _p: graduation(v)))
+    return fig
+
+
+def graduation(v: float) -> str:
+    """Graduation de l'axe des valeurs : séparateur de milliers (espace insécable, présent dans
+    les polices des figures, à la place de l'espace fine du socle), virgule décimale."""
+    if float(v).is_integer():
+        return number(v, decimals=0, thousands="\u00a0")
+    return f"{v:g}".replace(".", ",")
 
 
 def hcp(nom: str, codes: list[tuple[str, str, str]] | None = None, compte: str | None = None,
