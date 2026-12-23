@@ -2,7 +2,7 @@
 
 التعويضات الاجتماعية النقدية: الأسرة، والبطالة، والمساعدة الاجتماعية.
 
-هذا الجزء مسودّة. يقدّم نظام [الدعم الاجتماعي المباشر](#g-aide-sociale-directe) المُحدَث سنة 2023 و[التعويضات العائلية](#g-allocations-familiales) الممنوحة من لدن الصندوق الوطني للضمان الاجتماعي، ثم مجموع التعويضات التي تؤدّيها الإدارات العمومية وتتلقّاها الأسر، كما تُظهره الحسابات الوطنية.
+هذا الجزء مسودّة. يقدّم نظام [الدعم الاجتماعي المباشر](#g-aide-sociale-directe) المُحدَث سنة 2023 و[التعويضات العائلية](#g-allocations-familiales) والتعويضات القصيرة الأمد (المرض والولادة والوفاة) الممنوحة من لدن الصندوق الوطني للضمان الاجتماعي، ثم مجموع التعويضات التي تؤدّيها الإدارات العمومية وتتلقّاها الأسر، كما تُظهره الحسابات الوطنية.
 
 <!-- TODO (documentaliste) : indemnité pour perte d'emploi ; dépenses annuelles de l'aide sociale directe (2024 et 2025 : annonces seulement, note de présentation du PLF 2026 non ouverte) ; édition française du BO 7253 non lue. Dispositif : dispositifs/aide-sociale-directe.yml. -->
 

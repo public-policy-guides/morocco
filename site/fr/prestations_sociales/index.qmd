@@ -2,7 +2,7 @@
 
 Les prestations sociales en espèces : famille, chômage, aide sociale.
 
-Ce volume est une ébauche. Il présente l'[aide sociale directe](#g-aide-sociale-directe) créée en 2023 et les [allocations familiales](#g-allocations-familiales) de la CNSS, puis le total des prestations versées par les administrations publiques et reçues par les ménages, vu par les comptes nationaux.
+Ce volume est une ébauche. Il présente l'[aide sociale directe](#g-aide-sociale-directe) créée en 2023 , les [allocations familiales](#g-allocations-familiales) et les prestations de court terme (maladie, maternité, décès) de la CNSS, puis le total des prestations versées par les administrations publiques et reçues par les ménages, vu par les comptes nationaux.
 
 <!-- TODO (documentaliste) : indemnité pour perte d'emploi ; dépenses annuelles de l'aide sociale directe (2024 et 2025 : annonces seulement, note de présentation du PLF 2026 non ouverte) ; édition française du BO 7253 non lue. Dispositif : dispositifs/aide-sociale-directe.yml. -->
 
