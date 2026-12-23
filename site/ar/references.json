@@ -2206,5 +2206,81 @@
     },
     "note": "BO du 25 août 2025, p. 6756 (PDF p. 4). Copie : corpus sources-mena, bo-7433-ar-2025.pdf.",
     "title-short": "BO 7433 (2025)"
+  },
+  {
+    "id": "bo-3121-1972",
+    "type": "legislation",
+    "title": "Dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "3121",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1972/bo_3121_fr.pdf",
+    "note": "BO du 23 août 1972, p. 1153-1154 (titre V, art. 32 à 46) ; PDF image, lu sur l'image.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "title-short": "BO 3121 (1972)"
+  },
+  {
+    "id": "bo-4088-1991",
+    "type": "legislation",
+    "title": "Décret n° 2-91-52 du 5 chaabane 1411 (20 février 1991) modifiant le décret n° 2-72-541 du 30 décembre 1972 relatif aux prestations servies par la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "4088",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1991/bo_4088_fr.pdf",
+    "note": "BO du 6 mars 1991, p. 106 (PDF p. 8) : minimum de l'allocation au décès ; PDF image, lu sur l'image.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "title-short": "BO 4088 (1991)"
+  },
+  {
+    "id": "bo-4183bis-1992",
+    "type": "legislation",
+    "title": "Dahir n° 1-91-130 du 13 joumada I 1413 (9 novembre 1992) portant promulgation de la loi n° 2-91 modifiant le dahir portant loi n° 1-72-184 du 27 juillet 1972 relatif au régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "4183 bis",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1992/bo_4183-bis_fr.pdf",
+    "note": "BO du 30 décembre 1992, p. 678 (PDF p. 88) : art. 32 à 38 ; PDF image, lu sur l'image.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "title-short": "BO 4183 bis (1992)"
+  },
+  {
+    "id": "bo-5266-2004",
+    "type": "legislation",
+    "title": "Dahir n° 1-04-127 du 21 ramadan 1425 (4 novembre 2004) portant promulgation de la loi n° 17-02 modifiant et complétant le dahir portant loi n° 1-72-184 relatif au régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "5266",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2004/bo_5266_fr.pdf",
+    "note": "BO du 18 novembre 2004, p. 2056 (PDF p. 6) : art. 33 à 39 ; PDF image, lu sur l'image.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "title-short": "BO 5266 (2004)"
   }
 ]
