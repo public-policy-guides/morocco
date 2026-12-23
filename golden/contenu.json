@@ -170,7 +170,7 @@
    "empreinte_cellules": "41fe64f97cfd83ca16a365d940b92cfeae172fac",
    "empreinte_titres": "e55617bfc046a4004fce2fb120a29df3447eb655",
    "figures": 3,
-   "mots_prose": 1719,
+   "mots_prose": 1731,
    "n_cellules": 171,
    "titres": [
     "المحتويات",
@@ -255,11 +255,11 @@
    ]
   },
   "ar/fiscalite/_glossaire.html": {
-   "empreinte": "d2cebb6399812f028e779f65290d4ccf88130661",
+   "empreinte": "b9e4394b2e60119f625963f9a070b35ebc07156b",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "643372b3c4b7094d4e3577efd56c9eeda2f20a6b",
+   "empreinte_titres": "815fa7da8c99b8a7fed5e1140387a757351df234",
    "figures": 0,
-   "mots_prose": 1321,
+   "mots_prose": 1565,
    "n_cellules": 0,
    "titres": [
     "المحتويات",
@@ -270,6 +270,7 @@
     "الحق في الخصم",
     "خصم المصاريف المرتبطة بالوظيفة أو العمل",
     "الخصم عن الأعباء العائلية",
+    "الرسم على عقود التأمين",
     "الرسوم الداخلية على الاستهلاك (TIC)",
     "السعر المخفض",
     "السعر الهامشي",
@@ -278,7 +279,9 @@
     "الضريبة على القيمة المضافة (TVA)",
     "المداخيل الجبائية",
     "النفقة الجبائية",
-    "واجبات التسجيل"
+    "واجبات التسجيل",
+    "واجبات التمبر",
+    "الواجبات النسبية والواجب الثابت"
    ]
   },
   "ar/fiscalite/index.html": {
@@ -286,7 +289,7 @@
    "empreinte_cellules": "b34c8c986c375e7834e251d4d734934406d75e20",
    "empreinte_titres": "1f5421ba42d8a56cfcf816e92d89ef0661b7b972",
    "figures": 2,
-   "mots_prose": 9313,
+   "mots_prose": 9315,
    "n_cellules": 650,
    "titres": [
     "المحتويات",
@@ -366,7 +369,7 @@
    "empreinte_cellules": "a8f77f42282bc0209c7ea2ca788908142c8117fe",
    "empreinte_titres": "3148d97a8a8c5c56afa6621da1f207ccaa2e09eb",
    "figures": 3,
-   "mots_prose": 5284,
+   "mots_prose": 5296,
    "n_cellules": 307,
    "titres": [
     "المحتويات",
@@ -413,7 +416,7 @@
    "empreinte_cellules": "35dbca01850183c351cb5b28d4308582ea12baf3",
    "empreinte_titres": "966530b349c5eb497ca2f83387d6f9c804a4a7ea",
    "figures": 1,
-   "mots_prose": 2898,
+   "mots_prose": 2939,
    "n_cellules": 499,
    "titres": [
     "المحتويات",
@@ -642,7 +645,7 @@
    "empreinte_cellules": "98077e46c899fed0be763fe7cbac8d8cf66e6707",
    "empreinte_titres": "cc84a74d1f24be4707abe168f35cc93fc3c61468",
    "figures": 3,
-   "mots_prose": 1837,
+   "mots_prose": 1851,
    "n_cellules": 171,
    "titres": [
     "Table des matières",
@@ -727,11 +730,11 @@
    ]
   },
   "fr/fiscalite/_glossaire.html": {
-   "empreinte": "a9336391ee05d458b12eab915753685ccddd34d9",
+   "empreinte": "19a21751116eb04f1bc3ec476f9aa59eb5edf8bc",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "e8f1af4139bbf31e17f1e043b3613365dbf03faa",
+   "empreinte_titres": "2394a2e9a9566e8de8d4e4623c5a316bd7e13231",
    "figures": 0,
-   "mots_prose": 1509,
+   "mots_prose": 1795,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -741,7 +744,9 @@
     "Déduction forfaitaire des frais professionnels",
     "Dépense fiscale",
     "Droit à déduction",
+    "Droit proportionnel et droit fixe",
     "Droits d'enregistrement",
+    "Droits de timbre",
     "Impôt sur le revenu (IR)",
     "Impôt sur les sociétés (IS)",
     "Recettes fiscales brutes et nettes",
@@ -750,6 +755,7 @@
     "Taux marginal d'imposition",
     "Taux réduit",
     "Taxe sur la valeur ajoutée (TVA)",
+    "Taxe sur les contrats d'assurances",
     "Taxes intérieures de consommation (TIC)"
    ]
   },
@@ -839,7 +845,7 @@
    "empreinte_cellules": "2a243d36247412c26052f42d4cf149b2a60bc819",
    "empreinte_titres": "f211e1c2b395009729dc951c306e9f2d3261d38f",
    "figures": 3,
-   "mots_prose": 5862,
+   "mots_prose": 5876,
    "n_cellules": 311,
    "titres": [
     "Table des matières",
@@ -886,7 +892,7 @@
    "empreinte_cellules": "037e859cb5d3e319ce2efe60c08d1a518d647b78",
    "empreinte_titres": "a1ab5c6b78353c3844b4546f6e3a0b83e0f419fa",
    "figures": 1,
-   "mots_prose": 3199,
+   "mots_prose": 3247,
    "n_cellules": 499,
    "titres": [
     "Table des matières",

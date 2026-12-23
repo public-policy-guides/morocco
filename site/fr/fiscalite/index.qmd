@@ -242,7 +242,7 @@ La même loi relève la réduction pour charges de famille à 700 dirhams par pe
 
 ## Les autres impôts de l'État {#sec-fiscalite-autres}
 
-À côté des trois grands impôts, le code général des impôts réunit les [droits d'enregistrement](#g-droits-enregistrement) (livre I, titre IV), les droits de timbre et la taxe sur les contrats d'assurances (livre III) [@dgi-cgi-2026, pp. 226, 488, 517]. La loi de finances 2026 en prévoit le rendement : 24 321 millions de dirhams pour les droits d'enregistrement et de timbre ensemble [@bo-7465bis-2025, p. 3849], 1 685 millions pour la taxe sur les contrats d'assurances [@bo-7465bis-2025, p. 3856]. Ce sont des prévisions de recettes, non des recettes encaissées.
+À côté des trois grands impôts, le code général des impôts réunit les [droits d'enregistrement](#g-droits-enregistrement) (livre I, titre IV), les [droits de timbre](#g-droits-timbre) et la [taxe sur les contrats d'assurances](#g-taxe-contrats-assurances) (livre III) [@dgi-cgi-2026, pp. 226, 488, 517]. La loi de finances 2026 en prévoit le rendement : 24 321 millions de dirhams pour les droits d'enregistrement et de timbre ensemble [@bo-7465bis-2025, p. 3849], 1 685 millions pour la taxe sur les contrats d'assurances [@bo-7465bis-2025, p. 3856]. Ce sont des prévisions de recettes, non des recettes encaissées.
 
 ### Les donations et les successions {#sec-fiscalite-autres-enregistrement}
 
@@ -250,7 +250,7 @@ Le code ne prévoit pas de droit sur la transmission par décès. Les droits d'e
 
 Les donations en ligne directe, entre époux et entre frères et sœurs sont taxées à 1,5 % (article 133-I-C-4°) ; la loi de finances 2018 a étendu ce taux aux donations entre la personne qui assure la kafala et l'enfant pris en charge [@dgi-cgi-2026, p. 249]. Le taux de 1,5 % figure déjà dans l'édition 2008 du code [@dgi-cgi-2008, p. 129] ; les taux de l'article 133 ont été fixés par la loi de finances n° 38-07 pour 2008, pour les actes établis à compter du 1^er^ janvier 2008 [@dgi-cgi-2026, p. 247]. Hors de ce cercle familial, la donation suit le taux de la vente du même bien : 3 % pour les biens meubles, 5 % pour les terrains nus, 6 % pour les fonds de commerce, les textes visant à chaque fois l'acquisition « à titre gratuit ou onéreux » [@dgi-cgi-2026, pp. 247, 248, 252-253].
 
-La donation est taxée sur la valeur des biens que les parties déclarent, « sans déduction des charges » (article 131-4°) [@dgi-cgi-2026, p. 244]. Les droits proportionnels ne peuvent être inférieurs à 100 dirhams (article 133-II) [@dgi-cgi-2026, p. 254].
+La donation est taxée sur la valeur des biens que les parties déclarent, « sans déduction des charges » (article 131-4°) [@dgi-cgi-2026, p. 244]. Les [droits proportionnels](#g-droit-fixe-proportionnel) ne peuvent être inférieurs à 100 dirhams (article 133-II) [@dgi-cgi-2026, p. 254].
 
 | Acte | Droit en 2026 | Article du code |
 |:-----|:--------------|:----------------|

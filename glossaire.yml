@@ -1431,3 +1431,73 @@ entries:
       بالمالية، وهو المؤهل لاستخلاص رسوم الجماعات الترابية غير الرسم المهني ورسم السكن ورسم الخدمات
       الجماعية.
     synonymes: [المحاسب العمومي المكلف بالتحصيل]
+
+- id: droits-timbre
+  acronyme: null
+  statut: valide
+  source_definition: {ref: dgi-cgi-2026, locator: "art. 249 et 252, pp. 488, 492-494"}
+  source_traduction: {ref: dgi-cgi-2025-ar, locator: "art. 249, p. 485 (« واجبات التمبر »)"}
+  voir_aussi:
+  - droits-enregistrement
+  - droit-fixe-proportionnel
+  fr:
+    terme: Droits de timbre
+    definition: >-
+      Droits perçus sur les actes et conventions soumis à l'enregistrement et sur les écrits que
+      l'article 252 du code général des impôts énumère. Ils forment le livre III, titre premier, du
+      code et combinent des droits proportionnels et des droits fixes.
+    synonymes: [Droit de timbre]
+  ar:
+    terme: واجبات التمبر
+    definition: >-
+      واجبات تُستوفى على العقود والاتفاقات الخاضعة لإجراء التسجيل وعلى المحررات التي تعددها المادة
+      252 من المدونة العامة للضرائب. وهي تشكل القسم الأول من الكتاب الثالث من المدونة، وتجمع بين
+      واجبات نسبية وواجبات ثابتة.
+    synonymes: []
+
+- id: taxe-contrats-assurances
+  acronyme: null
+  statut: valide
+  source_definition: {ref: dgi-cgi-2026, locator: "art. 280, 283 et 284, pp. 517, 520-521"}
+  source_traduction: {ref: dgi-cgi-2025-ar, locator: "art. 280, p. 515 (« الرسم على عقود التأمين »)"}
+  references:
+  - dgi-cgi-2019
+  voir_aussi:
+  - droits-timbre
+  fr:
+    terme: Taxe sur les contrats d'assurances
+    definition: >-
+      Taxe spéciale que supportent les contrats d'assurances passés par les entreprises d'assurances
+      et de réassurance. Elle est établie sur le montant des primes, surprimes ou cotisations, au taux
+      de 7 %, 10 % ou 14 % selon la nature de l'opération.
+    synonymes: []
+  ar:
+    terme: الرسم على عقود التأمين
+    definition: >-
+      رسم خاص تخضع له عقود التأمين المبرمة لدى مقاولات التأمين وإعادة التأمين. ويفرض على مبلغ
+      الأقساط والأقساط الإضافية والاشتراكات بسعر 7 % أو 10 % أو 14 % حسب نوع العملية.
+    synonymes: []
+
+- id: droit-fixe-proportionnel
+  acronyme: null
+  statut: valide
+  source_definition: {ref: dgi-cgi-2026, locator: "art. 133 et 135, pp. 247, 255"}
+  source_traduction: {ref: dgi-cgi-2025-ar, locator: "art. 133 et 135, pp. 255, 261 (« الواجبات النسبية », « الواجب الثابت »)"}
+  voir_aussi:
+  - droits-enregistrement
+  - droits-timbre
+  fr:
+    terme: Droit proportionnel et droit fixe
+    definition: >-
+      Les deux modes de tarification des droits d'enregistrement : le droit proportionnel applique à la
+      valeur de l'acte un taux fixé par l'article 133, le droit fixe est un montant forfaitaire en
+      dirhams, fixé par l'article 135, quelle que soit cette valeur. Le droit de timbre combine les
+      deux modes.
+    synonymes: [Droits proportionnels, Droits fixes]
+  ar:
+    terme: الواجبات النسبية والواجب الثابت
+    definition: >-
+      طريقتان لاحتساب واجبات التسجيل : يطبق الواجب النسبي على قيمة العقد سعرًا تحدده المادة 133،
+      أما الواجب الثابت فمبلغ جزافي بالدرهم تحدده المادة 135 أيًّا كانت هذه القيمة. ويجمع التمبر
+      بين الطريقتين.
+    synonymes: [الواجبات النسبية, الواجبات الثابتة]
