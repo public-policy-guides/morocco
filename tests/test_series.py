@@ -27,6 +27,11 @@ def val(nom, **filtres):
     # HCP, provisoires 2024, p. 46 : D.61 2022 révisé
     ("hcp-s13-distribution-secondaire-pdf.csv",
      dict(code="D.61", annee=2022, edition="Comptes nationaux provisoires 2024"), 89830),
+    # HCP, S.13, D.2 reçus : secteurs 2025 p. 20 (2025, provisoire) ; secteurs 2022 p. 19 (2020)
+    ("hcp-s13-affectation-primaire-pdf.csv",
+     dict(code="D.2", annee=2025, edition="Comptes des secteurs institutionnels 2025"), 234568),
+    ("hcp-s13-affectation-primaire-pdf.csv",
+     dict(code="D.2", annee=2020, edition="Comptes des secteurs institutionnels 2022"), 140425),
     # HCP, ménages (S.14) : B451 D.61 2019 ; secteurs 2023 p. 24 D.61 2022 ; secteurs 2025 p. 24 B.6 2025
     ("hcp-s14-distribution-secondaire.csv",
      dict(code="D.61", annee=2019, edition="Base 2014, tableur B451"), 94010),

@@ -8,7 +8,7 @@ Ce volume est une ébauche. Il présente l'architecture des régimes, les param�
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+Le poids des régimes de retraite de base, cotisations et prestations en part du PIB de 2014 à 2023, est mesuré dans le volume des caisses ([présentation du volume](../caisses/index.html#sec-caisses-presentation)) : la ligne de la CNSS y couvre ses trois branches, faute d'une série des seules pensions.
 
 ## Le plan du volume {#sec-retraites-plan}
 

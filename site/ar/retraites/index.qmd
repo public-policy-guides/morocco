@@ -8,7 +8,7 @@
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+يُقاس وزن أنظمة التقاعد الأساسية، اشتراكاتٍ وتعويضاتٍ بالنسبة المئوية من الناتج الداخلي الإجمالي من 2014 إلى 2023، في مجلد صناديق الضمان الاجتماعي ([تقديم المجلد](../caisses/index.html#sec-caisses-presentation)): ويشمل سطر الصندوق الوطني للضمان الاجتماعي فيه فروعه الثلاثة، في غياب سلسلة خاصة بالمعاشات وحدها.
 
 ## خطة المجلد {#sec-retraites-plan}
 

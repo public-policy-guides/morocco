@@ -130,6 +130,8 @@ de la TGR ni édition arabe de la SCRT ouverts (tgr.gov.ma injoignable).
 | Remboursements, dégrèvements et restitutions | الاسترجاعات والإعفاءات والإرجاعات الضريبية | paraphrase, non lue | a_verifier |
 | Majorations de retard | الزيادات عن التأخير | lu dans la loi 02-24 (CNSS), pas en fiscalité | a_verifier |
 | Impôts courants sur le revenu et le patrimoine (D.5) | الضرائب الجارية على الدخل والممتلكات | forme du SCN 2008 ; le HCP dit « الضرائب على الدخل » | a_verifier |
+| Impôts sur la production et les importations (D.2) | الضرائب على الإنتاج والواردات | forme du SCN 2008 (relais 53, figure du cadre) | a_verifier |
+| Prélèvements (des administrations publiques) | الاقتطاعات | forme forgée (relais 53) | a_verifier |
 
 ## Cotisations et prestations (pages arabes, relevé du 2026-12-13)
 
