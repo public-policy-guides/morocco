@@ -517,6 +517,19 @@ def poids_fiscalite() -> pd.DataFrame:
     return t
 
 
+def poids_compensation() -> pd.DataFrame:
+    """Ce que pèse la compensation : charge de la SCRT en % du PIB (clé `pib`, 2019-2024) et des
+    recettes fiscales nettes de la SCRT (clé `fiscales`, 2020-2024). Chaque année dans la dernière
+    édition qui la publie ; PIB composite (`pib_composite`)."""
+    c = _derniere_edition("mef-scrt-compensation.csv").loc["compensation"]
+    net = _derniere_edition("mef-scrt-recettes-nettes.csv").loc["recettes_fiscales"]
+    ans = list(c.index)
+    t = pd.DataFrame({"pib": c / pib_composite().reindex(ans) * 100,
+                      "fiscales": c / net.reindex(ans) * 100}).T
+    t.columns = [str(a) for a in t.columns]
+    return t
+
+
 def poids_finances_locales() -> pd.DataFrame:
     """Ce que pèsent les finances locales : ressources des collectivités (BMSFL) en % du PIB et des
     recettes fiscales de l'État (BMSFP, hors TVA des collectivités). Une ligne par mesure (clés

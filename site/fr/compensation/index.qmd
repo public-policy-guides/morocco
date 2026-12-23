@@ -8,7 +8,23 @@ Ce volume est une ébauche. Il donne la [charge de compensation](#g-charge-compe
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+p = tm.poids_compensation().rename(index={
+    "pib": "Charge de compensation, en % du PIB",
+    "fiscales": "Charge de compensation, en % des recettes fiscales nettes de l'État"})
+p = p.reset_index(names="Mesure")
+fig = tm.figure(p, ylabel="%")
+fig.axes[0].set_ylim(0, 20)  # place de la légende au-dessus des courbes
+tm.riche(p, ("ma.mef_scrt_compensation", "ma.mef_scrt_recettes_nettes", "ma.hcp_s1_editions",
+             "ma.hcp_b111_ressources_emplois"), slug="compensation-poids", decimales=1,
+         fig=fig,
+         caption="Ce que pèse la compensation, 2019-2024 (en %)",
+         sources_md="Charge de compensation : SCRT de décembre 2020 à 2024 (@tbl-compensation-scrt). Recettes fiscales nettes : SCRT de décembre 2021 à 2024, hors TVA des collectivités territoriales [@mef-scrt-2021-12; @mef-scrt-2022-12; @mef-scrt-2023-12; @mef-scrt-2024-12]. PIB : HCP, comptes nationaux 2014-2021 pour 2019 [@hcp-b111], comptes des secteurs institutionnels pour 2020 à 2024 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         note_lecture="Parts calculées ici. Chaque montant est pris dans la dernière édition qui publie l'année ; les recettes fiscales nettes de 2019 ne sont pas relevées. Le PIB de 2024 est semi-définitif ; celui de 2019 vient d'une autre publication du HCP, de même base 2014.")
+```
 
 ## Le plan du volume {#sec-compensation-plan}
 
