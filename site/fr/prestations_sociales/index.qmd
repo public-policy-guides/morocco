@@ -8,7 +8,20 @@ Ce volume est une ébauche. Il présente l'[aide sociale directe](#g-aide-social
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+p = tm.poids_s13({"x": ("D.62", "emplois")}).rename(index={"x": "Prestations sociales versées par les administrations publiques"})
+p = p.reset_index(names="En % du PIB")
+fig = tm.figure(p, ylabel="% du PIB")
+fig.axes[0].set_ylim(0, 10)
+tm.riche(p, ("ma.hcp_s13_editions", "ma.hcp_s1_editions", "ma.hcp_b111_ressources_emplois"),
+         slug="prestations-poids", decimales=1, fig=fig,
+         caption="Ce que pèsent les prestations sociales, 2014-2025 (en % du PIB)",
+         sources_md="Numérateur : HCP, compte de distribution secondaire du revenu des administrations publiques (@fig-prestations-d62). PIB : HCP, comptes nationaux 2014-2021 pour 2014 à 2019 [@hcp-b111], comptes des secteurs institutionnels pour 2020 à 2025 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         note_lecture="Parts calculées ici, base 2014. Chaque montant est pris dans la dernière publication du HCP qui donne l'année ; les publications se révisent (@fig-prestations-d62). 2024 : données semi-définitives ; 2025 : données provisoires.")
+```
 
 ## Le plan du volume {#sec-prestations-sociales-plan}
 

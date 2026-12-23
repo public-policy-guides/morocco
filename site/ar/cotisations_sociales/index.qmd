@@ -8,7 +8,20 @@
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+p = tm.poids_s13({"x": ("D.61", "ressources")}).rename(index={"x": "المساهمات الاجتماعية التي تتلقّاها الإدارات العمومية"})
+p = p.reset_index(names="بالنسبة المئوية من الناتج الداخلي الإجمالي")
+fig = tm.figure(p, ylabel="% من الناتج الداخلي الإجمالي")
+fig.axes[0].set_ylim(0, 10)
+tm.riche(p, ("ma.hcp_s13_editions", "ma.hcp_s1_editions", "ma.hcp_b111_ressources_emplois"),
+         slug="cotisations-poids", decimales=1, fig=fig,
+         caption="وزن المساهمات الاجتماعية، 2014-2025 (بالنسبة المئوية من الناتج الداخلي الإجمالي)",
+         sources_md="البسط: المندوبية السامية للتخطيط، حساب التوزيع الثانوي للدخل للإدارات العمومية (@fig-cotisations-d61). الناتج الداخلي الإجمالي: المندوبية السامية للتخطيط، الحسابات الوطنية 2014-2021 بالنسبة للسنوات من 2014 إلى 2019 [@hcp-b111]، وحسابات القطاعات المؤسساتية من 2020 إلى 2025 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         note_lecture="نسب محسوبة هنا، سنة الأساس 2014. يؤخذ كل مبلغ من آخر منشور للمندوبية السامية للتخطيط يعطي السنة؛ وتُراجَع المنشورات (@fig-cotisations-d61). 2024: معطيات شبه نهائية؛ 2025: معطيات مؤقتة.")
+```
 
 ## خطة المجلد {#sec-cotisations-sociales-plan}
 
