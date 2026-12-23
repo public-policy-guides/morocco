@@ -530,6 +530,21 @@ def poids_compensation() -> pd.DataFrame:
     return t
 
 
+def poids_s13(codes: dict[str, tuple[str, str]]) -> pd.DataFrame:
+    """Opérations des administrations publiques (S.13) en % du PIB : `codes` associe une clé de
+    ligne à (code, côté). Chaque année est prise dans la dernière édition qui la publie (ordre
+    d'`EDITIONS_S13`) ; PIB composite (`pib_composite`). Années (str) en colonnes."""
+    pib, lignes = pib_composite(), {}
+    for cle, (code, cote) in codes.items():
+        t = s13_editions(code, cote).set_index("Année")
+        t.index = [int(str(a).rstrip("*")) for a in t.index]
+        v = t.ffill(axis=1).iloc[:, -1]          # colonnes rangées de la plus ancienne à la plus récente
+        lignes[cle] = v / pib.reindex(v.index) * 100
+    t = pd.DataFrame(lignes).T
+    t.columns = [str(a) for a in t.columns]
+    return t
+
+
 def poids_finances_locales() -> pd.DataFrame:
     """Ce que pèsent les finances locales : ressources des collectivités (BMSFL) en % du PIB et des
     recettes fiscales de l'État (BMSFP, hors TVA des collectivités). Une ligne par mesure (clés
