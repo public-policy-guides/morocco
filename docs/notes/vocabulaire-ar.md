@@ -307,3 +307,20 @@ Termes employés dans les traductions `nature`/`periode` des dispositifs (AF, AS
 | BO (édition en arabe) | النشرة العربية للجريدة الرسمية | forgé (déjà employé dans les pages ar) | a_verifier |
 | RCAR (régime général) | النظام الجماعي لمنح رواتب التقاعد | d'après la forme RCAR-RC du RA ACAPS 2023 ar p. 57 | a_verifier |
 | Rédaction issue de… (date d'effet non relevée) | صيغة ناتجة عن… (تاريخ السريان غير مرصود) | forgé | a_verifier |
+
+## Prestations de court terme de la CNSS (2026-12-24, dahir 1-72-184 consolidé Adala 2025, ar)
+
+Source des termes : texte consolidé arabe Adala au 3 mars 2025 (corpus sources-mena, couche texte), art. 1, 32 à 46 ; recueil CNSS 2024 (décret 2-72-541, art. 12, PDF p. 80).
+
+| Français | Arabe | Source | Statut |
+|:--|:--|:--|:--|
+| Prestations de court terme | التعويضات القصيرة الأمد | Adala, art. 1, p. 5 | verifie |
+| Indemnités journalières de maladie ou d'accident | التعويضات اليومية عن الأمراض أو الحوادث | Adala, intitulé du chapitre I, p. 24 | verifie |
+| Indemnités journalières de maternité | التعويضات اليومية عن الولادة | Adala, intitulé du chapitre II, p. 26 | verifie |
+| Allocation au décès | الإعانة الممنوحة عن الوفاة | Adala, intitulé du chapitre IV, p. 28 ; recueil CNSS p. 80 | verifie |
+| Salaire journalier moyen | الأجر اليومي المتوسط (art. 35, 38) ; معدل الأجرة اليومية (art. 44, 46) | Adala, p. 26-29 | verifie (deux formes dans le texte) |
+| Condition de stage | شرط التمرين | Adala, art. 32, p. 25 | verifie |
+| Frais funéraires | صوائر الجنازة | Adala, art. 46, p. 29 | verifie |
+| Indemnité pour perte d'emploi | التعويض عن فقدان الشغل | Adala, art. 43, p. 28 | verifie |
+| Pension d'invalidité / de vieillesse | راتب عن الزمانة / الشيخوخة | Adala, art. 43, p. 28 | verifie |
+| Paramètre (en-tête de tableau) | المقدار | forgé | a_verifier |
