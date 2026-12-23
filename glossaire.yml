@@ -992,6 +992,26 @@ entries:
       (المادتان 156 و158 من المدونة العامة للضرائب).
     synonymes: [حجز الضريبة في المنبع]
 
+- id: droits-enregistrement
+  statut: provisoire
+  source_definition: {ref: dgi-cgi-2026, locator: "art. 127 et 133, pp. 227, 247-254"}
+  source_traduction: {ref: dgi-cgi-2025-ar, locator: "p. 234 (« واجبات التسجيل »)"}
+  references:
+  - dgi-cgi-2008
+  fr:
+    terme: Droits d'enregistrement
+    definition: >-
+      Impôts perçus lors de l'enregistrement de certains actes et conventions, notamment les
+      mutations entre vifs à titre gratuit ou onéreux (ventes, donations, échanges), les partages et
+      les inventaires après décès. Ils relèvent du livre I, titre IV, du code général des impôts et
+      se calculent par des taux proportionnels (article 133) ou des droits fixes (article 135).
+  ar:
+    terme: واجبات التسجيل
+    definition: >-
+      ضرائب تستوفى عند تسجيل بعض العقود والاتفاقات، ولا سيما التفويتات بين الأحياء بعوض أو بغير
+      عوض (البيع والهبة والمعاوضة) والقسمة وإحصاء التركات. وتندرج في الكتاب الأول، القسم الرابع،
+      من المدونة العامة للضرائب، وتحتسب بأسعار نسبية (المادة 133) أو بواجبات ثابتة (المادة 135).
+
 - id: tic
   acronyme: TIC
   statut: provisoire
