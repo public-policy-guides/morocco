@@ -1,0 +1,89 @@
+# Généré par ppg-structure (socle.structure) — ne pas éditer à la main.
+project:
+  type: book
+  output-dir: _site
+lang: ar
+filters:
+- _socle_localisateurs.lua
+book:
+  title: المالية المحلية
+  author: Mahdi Ben Jelloul
+  page-footer:
+    center: '[دليل السياسات العمومية — المغرب](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ar)
+      · [كل البلدان](https://tax-benefit.org/) · [Français](../../fr/finances_locales/index.html){lang="fr"
+      hreflang="fr"}'
+  chapters:
+  - index.qmd
+  appendices:
+  - _glossaire.qmd
+bibliography:
+- references.json
+- ../references.json
+csl: _socle_guide-ar.csl
+format:
+  html:
+    theme:
+    - cosmo
+    - _socle_rtl.scss
+    - _socle_theme.scss
+    include-after-body:
+    - _glossaire.infobulles.html
+    - _socle_infobulles.html
+    include-before-body:
+    - _socle_fil.html
+    fig-cap-location: top
+    tbl-cap-location: top
+    number-depth: 4
+    toc: true
+    toc-depth: 4
+crossref:
+  fig-title: شكل
+  tbl-title: جدول
+  fig-prefix: شكل
+  tbl-prefix: جدول
+  title-delim:  —
+language:
+  section-title-appendices: ملاحق
+  section-title-footnotes: الهوامش
+  section-title-references: المراجع
+  section-title-abstract: ملخّص
+  section-title-citation: الاستشهاد
+  section-title-reuse: إعادة الاستخدام
+  section-title-copyright: حقوق النشر
+  toc-title-document: المحتويات
+  toc-title-website: في هذه الصفحة
+  title-block-author-single: المؤلف
+  title-block-author-plural: المؤلفون
+  title-block-published: تاريخ النشر
+  title-block-modified: تاريخ التعديل
+  callout-note-title: ملاحظة
+  callout-tip-title: نصيحة
+  callout-warning-title: تنبيه
+  callout-important-title: مهم
+  callout-caution-title: انتباه
+  back-to-top: العودة إلى الأعلى
+  copy-button-tooltip: نسخ إلى الحافظة
+  copy-button-tooltip-success: تم النسخ
+  search-label: بحث
+  search-no-results-text: لا نتائج
+  search-matching-documents-text: وثائق مطابقة
+  search-copy-link-title: نسخ رابط البحث
+  search-hide-matches-text: إخفاء النتائج الإضافية
+  search-more-match-text: نتيجة أخرى في هذه الوثيقة
+  search-more-matches-text: نتائج أخرى في هذه الوثيقة
+  search-clear-button-title: مسح
+  search-detached-cancel-button-title: إلغاء
+  search-submit-button-title: بحث
+  toggle-section: إظهار القسم الفرعي أو إخفاؤه
+  toggle-sidebar: إظهار الشريط الجانبي أو إخفاؤه
+  toggle-navigation: إظهار التصفح أو إخفاؤه
+  toggle-dark-mode: تبديل الوضع الداكن
+  toggle-reader-mode: تبديل وضع القراءة
+  crossref-ch-prefix: الفصل
+  crossref-apx-prefix: الملحق
+  crossref-sec-prefix: الفقرة
+  crossref-eq-prefix: المعادلة
+execute:
+  echo: false
+  warning: false
+  freeze: auto

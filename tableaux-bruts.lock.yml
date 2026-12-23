@@ -1,5 +1,7 @@
 # Tableaux bruts admis (cliquet de `ppg-check-tables`, socle.editorial) : {fichier: {classe: n}}.
 # Ne peut que décroître : réécrire par `ppg-check-tables --record` après avoir converti des tableaux.
+site/ar/finances_locales/index.qmd:
+  serie: 1
 site/ar/fiscalite/_gen/ir-famille.md:
   serie: 1
 site/ar/fiscalite/index.qmd:
@@ -9,6 +11,9 @@ site/ar/prestations_sociales/_gen/af-textes-tableau-valeurs.md:
 site/ar/prestations_sociales/_gen/asd-textes-tableau-valeurs.md:
   serie: 1
 site/ar/prestations_sociales/index.qmd:
+  serie: 1
+site/fr/finances_locales/index.qmd:
+  bareme: 1
   serie: 1
 site/fr/fiscalite/_gen/ir-famille.md:
   parametre_date: 1

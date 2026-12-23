@@ -34,6 +34,8 @@ format:
 
 - [الجباية](./fiscalite/)
 
+- [المالية المحلية](./finances_locales/)
+
 - [الاشتراكات الاجتماعية](./cotisations_sociales/)
 
 - [صناديق الضمان الاجتماعي](./caisses/)

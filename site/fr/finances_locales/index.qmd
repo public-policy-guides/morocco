@@ -1,0 +1,309 @@
+# Présentation {#sec-finances-locales-presentation}
+
+Ce volume présente la fiscalité propre des collectivités territoriales marocaines : les communes, les préfectures et provinces, les régions. Elle repose sur un texte unique, la loi n° 47-06 relative à la fiscalité des collectivités locales, promulguée par le dahir n° 1-07-195 du [30 novembre 2007]{.insecable} et entrée en vigueur le [1^er^ janvier 2008]{.insecable} [@bo-5584-2007, p. 1261, p. 1288]. Cette loi pose elle-même son monopole : « Toute disposition relative à la fiscalité des collectivités locales doit être prévue par la présente loi » (article 176-IV) [@bo-5584-2007, p. 1288]. Elle crée dix-sept taxes, onze au profit des communes, trois au profit des préfectures et provinces, trois au profit des régions, et elle répartit entre l'État et les collectivités la charge de les établir et de les recouvrer.
+
+Trois de ces taxes, la taxe professionnelle, la taxe d'habitation et la taxe de services communaux, sont établies pour les communes par l'administration fiscale de l'État, sur une même base, la valeur locative des locaux et des équipements. Les quatorze autres sont gérées par les services fiscaux des collectivités elles-mêmes, qui en fixent les tarifs à l'intérieur de fourchettes fixées par la loi. Trois lois ont depuis modifié la loi n° 47-06 : la loi n° 05-10 de 2010, qui exonère les promoteurs de logements sociaux [@bo-5822-2010, p. 239] ; la loi n° 07-20, promulguée le [31 décembre 2020]{.insecable}, qui la rebaptise « fiscalité des collectivités territoriales », relève les franchises et réduit les frais de gestion prélevés par l'État [@bo-7014-2021, pp. 1189-1199] ; la loi n° 14-25 de 2025, qui réorganise le recouvrement et refond le tarif de la taxe sur les terrains urbains non bâtis [@bo-7418-2025, pp. 2233-2234].
+
+Ces taxes ne sont qu'une partie des ressources des collectivités. Entre 2019 et 2023, selon le bulletin mensuel de statistiques des finances locales de la Trésorerie générale du Royaume, les taxes propres rapportent entre un quart et trois dixièmes environ des recettes des collectivités, tandis que les parts d'impôts d'État qui leur sont transférées, au premier rang desquelles une part de la [TVA](#g-tva), en apportent environ la moitié (@sec-finances-locales-rendement).
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèsent les finances locales » (recettes des collectivités en part de la dépense de l'État et du PIB), quand une série de dénominateurs au même stade sera versée -->
+
+## Le plan du volume {#sec-finances-locales-plan}
+
+- @sec-finances-locales-loi-47-06 — Les impôts que la loi n° 47-06 abroge (impôt des patentes de 1961, taxe urbaine de 1989, loi n° 30-89 sur la fiscalité des collectivités locales) et l'architecture des dix-sept taxes de 2007, réparties entre communes, préfectures et provinces, régions.
+- @sec-finances-locales-tp — La taxe professionnelle, assise sur la valeur locative des locaux et équipements professionnels, ses trois classes à 10 %, 20 % et 30 %, son exonération de cinq ans pour les activités nouvelles et le partage de son produit entre communes, chambres professionnelles et État.
+- @sec-finances-locales-th — La taxe d'habitation, due par les propriétaires occupants, avec l'abattement de 75 % sur l'habitation principale et un barème de 0 % à 30 %.
+- @sec-finances-locales-tsc — La taxe de services communaux, assise sur la même valeur locative que les deux précédentes, aux taux de 10,50 % et 6,50 % selon la zone.
+- @sec-finances-locales-taxes-gerees — Les quatorze taxes gérées par les collectivités, de la taxe sur les terrains urbains non bâtis à la taxe sur les services portuaires, avec leurs fourchettes de tarifs de 2007.
+- @sec-finances-locales-reformes — Les trois lois qui modifient la loi n° 47-06 : la loi n° 05-10 de 2010 (logement social), la loi n° 07-20 de 2020 (franchises, répartition, champ territorial) et la loi n° 14-25 de 2025 (terrains non bâtis, recouvrement).
+- @sec-finances-locales-recouvrement — Qui émet, qui encaisse et qui recouvre chaque taxe, de 2008 à 2025 : la direction des impôts, la Trésorerie générale du Royaume, les régisseurs des collectivités, puis les percepteurs communaux.
+- @sec-finances-locales-rendement — Les recettes des collectivités territoriales de 2019 à 2023 selon le bulletin de la Trésorerie générale du Royaume : taxes propres, parts d'impôts d'État transférées, recettes non fiscales.
+
+{{< include _gen/overview-families.md >}}
+
+::: {.callout-note}
+## Comment les dates et les montants sont lus dans ce volume
+
+Une loi est datée par le dahir qui la promulgue ; son entrée en vigueur est donnée à part quand elle diffère. Les lois de 2020 et de 2025 paraissent d'abord dans l'édition générale du Bulletin officiel, en arabe, puis dans l'édition de traduction officielle en français : la loi n° 07-20 est publiée en arabe le [31 décembre 2020]{.insecable} et en français le [19 août 2021]{.insecable} [@bo-6948-2020; @bo-7014-2021] ; la loi n° 14-25 le [12 juin 2025]{.insecable} et le [3 juillet 2025]{.insecable} [@bo-7412-2025; @bo-7418-2025]. Les pages citées sont celles de l'édition française. Les montants sont en dirhams courants ; les recettes sont en millions de dirhams (MDH).
+:::
+
+{{< include _gen/overview-adjacent.md >}}
+
+<!-- TODO (documentaliste) : texte coordonné de la loi n° 47-06 (SGG ou Adala) pour les passages que les lois modificatives impriment en pointillés : droit minimum de la taxe professionnelle (art. 9-II), barème de la taxe sur les opérations de construction pour les immeubles collectifs et les logements individuels (art. 54), tarifs des hôtels par étoiles de la taxe de séjour (art. 73-b), articles 2 à 4 après la loi n° 07-20, numérotation de l'art. 6-I-A. -->
+
+## Les antécédents et la loi n° 47-06 de 2007 {#sec-finances-locales-loi-47-06}
+
+La loi n° 47-06 remplace un ensemble de textes épars par un code unique de la fiscalité locale. Son article 176 abroge, à compter de son entrée en vigueur, quatre textes : le dahir n° 1-61-442 du [30 décembre 1961]{.insecable} instituant l'impôt des patentes ; la loi n° 37-89 relative à la taxe urbaine, promulguée par le dahir n° 1-89-228 du [30 décembre 1989]{.insecable} ; la loi n° 22-97, qui instituait au profit des chambres de commerce, d'industrie et de services, d'artisanat et des pêches maritimes un décime additionnel à l'impôt des patentes (dahir n° 1-97-170 du [2 août 1997]{.insecable}) ; enfin la loi n° 30-89 relative à la fiscalité des collectivités locales et de leurs groupements [@bo-5584-2007, p. 1288]. Le prédécesseur direct de la taxe professionnelle est donc un texte de l'indépendance, l'impôt des patentes de 1961 ; la loi de 2007 abroge sans dresser de table de correspondance entre les anciens impôts et les nouvelles taxes.
+
+<!-- TODO (documentaliste) : régime du protectorat (patente, taxe urbaine d'origine), contenu de la loi n° 30-89 (dont la taxe d'édilité) et exposé des motifs de la loi n° 47-06 (travaux parlementaires) : non présents dans les sources lues. -->
+
+La loi entre en vigueur le [1^er^ janvier 2008]{.insecable} (article 177). Les textes abrogés restent applicables à l'assiette, au contentieux, au contrôle et au recouvrement des périodes antérieures (article 178-I) [@bo-5584-2007, p. 1288]. Le décime additionnel des chambres professionnelles disparaît comme impôt distinct : la loi n° 47-06 ne connaît pas de taxe additionnelle, et la part des chambres devient une fraction du produit de la taxe professionnelle (article 11) [@bo-5584-2007, p. 1265, p. 1288].
+
+### Dix-sept taxes pour trois niveaux de collectivités {#sec-finances-locales-architecture}
+
+Les articles 2 à 4 de la loi attribuent chaque taxe à un niveau de [collectivité](#g-collectivites-territoriales). Les communes urbaines et rurales en reçoivent onze ; les préfectures et provinces, trois ; les régions, trois [@bo-5584-2007, p. 1261]. Dans les communes rurales, la taxe d'habitation, la taxe de services communaux et la taxe sur les opérations de lotissement ne sont dues que dans les [centres délimités](#g-centre-delimite), les zones périphériques des communes urbaines et les stations estivales, hivernales et thermales ; la taxe sur les terrains urbains non bâtis ne l'est que dans les centres délimités dotés d'un document d'urbanisme (article 2, alinéa 2) [@bo-5584-2007, p. 1261].
+
+| Bénéficiaire | Taxes (2007) | Nombre |
+|:-------------|:-------------|-------:|
+| Communes urbaines et rurales | taxe professionnelle ; taxe d'habitation ; taxe de services communaux ; taxe sur les terrains urbains non bâtis ; taxe sur les opérations de construction ; taxe sur les opérations de lotissement ; taxe sur les débits de boissons ; taxe de séjour ; taxe sur les eaux minérales et de table ; taxe sur le transport public de voyageurs ; taxe sur l'extraction des produits de carrières | 11 |
+| Préfectures et provinces | taxe sur les permis de conduire ; taxe sur les véhicules soumis à la visite technique ; taxe sur la vente des produits forestiers | 3 |
+| Régions | taxe sur les permis de chasse ; taxe sur les exploitations minières ; taxe sur les services portuaires | 3 |
+
+: Les dix-sept taxes de la loi n° 47-06 et leurs bénéficiaires, 2007 {#tbl-finances-locales-taxes-2007}
+
+Sources : loi n° 47-06, articles 2 à 4 [@bo-5584-2007, p. 1261]. Note de lecture : le total de dix-sept est la somme des trois listes. La loi n° 07-20 rebaptise la taxe de séjour « taxe de séjour aux établissements touristiques et autres formes d'hébergement touristique » [@bo-7014-2021, p. 1189] ; la loi n° 14-25 ne touche pas aux articles 2 à 4 [@bo-7418-2025, pp. 2233-2234].
+
+<!-- TODO (documentaliste) : la loi n° 07-20 réécrit les articles 2 et 3 en les imprimant avec des pointillés ; le maintien de dix-sept taxes après 2021 reste à établir sur le texte coordonné. -->
+
+Le produit de plusieurs taxes ne revient pas en entier à la collectivité bénéficiaire. En 2007, la taxe professionnelle est partagée entre les communes (80 %), les chambres professionnelles (10 %) et le budget général de l'État (10 %) ; la taxe d'habitation entre les communes (90 %) et le budget général (10 %) ; la taxe de services communaux entre les communes (95 %) et les régions (5 %) ; la taxe sur l'extraction des produits de carrières entre la commune (90 %) et la région (10 %) [@bo-5584-2007, p. 1265, pp. 1268-1269, pp. 1275-1276]. La part du budget général rémunère l'État « au titre des [frais de gestion](#g-frais-de-gestion) », c'est-à-dire de l'établissement de la taxe par ses services. La loi n° 07-20 ramène ces frais à 2 % (@sec-finances-locales-reformes).
+
+| Taxe | Communes | Chambres professionnelles | Régions | Budget général de l'État |
+|:-----|---------:|--------------------------:|--------:|-------------------------:|
+| Taxe professionnelle, 2008-2020 | 80 % | 10 % | — | 10 % |
+| Taxe professionnelle, depuis 2021 | 87 % | 11 % | — | 2 % |
+| Taxe d'habitation, 2008-2020 | 90 % | — | — | 10 % |
+| Taxe d'habitation, depuis 2021 | 98 % | — | — | 2 % |
+| Taxe de services communaux | 95 % | — | 5 % | — |
+| Extraction des produits de carrières | 90 % | — | 10 % | — |
+| Exploitations minières, depuis 2021 | 50 % | — | 50 % | — |
+
+: Répartition du produit des taxes partagées, 2008-2025 (en % du produit) {#tbl-finances-locales-repartition}
+
+Sources : loi n° 47-06, articles 11, 29, 37 et 94 [@bo-5584-2007, p. 1265, p. 1268, p. 1269, p. 1276] ; loi n° 07-20, articles 11, 29 et 120 bis [@bo-7014-2021, pp. 1190-1191, p. 1198]. Note de lecture : la taxe sur les exploitations minières revient en entier aux régions jusqu'en 2020 ; depuis 2021, la moitié va à la commune du lieu d'imposition. La loi n° 07-20 ne modifie pas les articles 37 et 94.
+
+## La taxe professionnelle {#sec-finances-locales-tp}
+
+La [taxe professionnelle](#g-taxe-professionnelle) frappe toute personne physique ou morale, marocaine ou étrangère, qui exerce une activité professionnelle au Maroc, ainsi que les fonds sans personnalité morale (article 5) [@bo-5584-2007, p. 1261]. Elle succède à l'impôt des patentes de 1961 et en reprend la logique : un impôt sur les moyens d'exploitation, et non sur le bénéfice, qui relève de l'[impôt sur les sociétés](#g-impot-societes) ou de l'[impôt sur le revenu](#g-ir).
+
+### La base : la valeur locative {#sec-finances-locales-tp-base}
+
+La taxe est établie sur la « valeur locative annuelle brute, normale et actuelle des magasins, boutiques, usines » et autres locaux et installations professionnels (article 7-I). La [valeur locative](#g-valeur-locative) est le loyer annuel que procurerait le bien s'il était loué dans des conditions normales. Elle ne peut être inférieure à 3 % du prix de revient des terrains, constructions, agencements, matériel et outillages [@bo-5584-2007, p. 1263]. Pour les hôtels, la loi fixe directement un coefficient appliqué au prix de revient, décroissant avec la taille de l'établissement : 2 % au-dessous de 3 millions de dirhams, 1,5 % de 3 à 6 millions, 1,25 % de 6 à 12 millions, 1 % à partir de 12 millions (article 7-II) [@bo-5584-2007, p. 1264].
+
+### Les taux, le droit minimum et la franchise {#sec-finances-locales-tp-taux}
+
+Chaque activité est rangée dans l'une des trois classes d'une nomenclature annexée à la loi, la « Nomenclature des activités soumises à la taxe professionnelle », tableau alphabétique publié à la suite du texte [@bo-5584-2007, p. 1289]. On y trouve par exemple l'accordeur de piano en classe 3, le marchand d'accessoires de téléphone en classe 2, l'exploitant de clinique d'accouchements en classe 1 [@bo-5584-2007, p. 1289]. À chaque classe correspond un taux proportionnel appliqué à la valeur locative : 10 % pour la classe 3, 20 % pour la classe 2, 30 % pour la classe 1 (article 9-I) [@bo-5584-2007, p. 1264]. La loi n° 07-20 ne modifie pas ces taux.
+
+Pour les redevables sans local fixe, tels que les marchands ambulants et les représentants visés à l'article 10-I-2°-b, la loi fixe un [droit minimum](#g-droit-minimum), c'est-à-dire un montant de taxe au-dessous duquel la cotisation ne peut descendre. En 2007, il vaut 300, 600 et 1 200 dirhams dans les communes urbaines pour les classes 3, 2 et 1, et 100, 200 et 400 dirhams dans les communes rurales (article 9-II) [@bo-5584-2007, p. 1264]. La loi n° 07-20 remplace la distinction entre communes urbaines et rurales par celle des communes dont le ressort inclut ou non un périmètre urbain [@bo-7014-2021, p. 1190].
+
+<!-- TODO (documentaliste) : montants du droit minimum après la loi n° 07-20 (art. 9-II) : seules quelques valeurs sont imprimées au BO 7014, p. 1190, le reste en pointillés ; à établir sur le texte coordonné. -->
+
+La [franchise](#g-franchise) est le seuil au-dessous duquel la taxe n'est pas émise. Elle est de 100 dirhams en 2007 (article 10-II) [@bo-5584-2007, p. 1265] et de 200 dirhams depuis la loi n° 07-20 [@bo-7014-2021, p. 1190]. La taxe est établie par [voie de rôle](#g-voie-de-role), c'est-à-dire sur une liste nominative des redevables dressée par l'administration (article 10-I-1°), et les redevables sont recensés chaque année par la commission chargée aussi de la taxe d'habitation (article 17) [@bo-5584-2007, pp. 1264-1265].
+
+### Exonérations et réductions {#sec-finances-locales-tp-exonerations}
+
+Toute activité professionnelle nouvellement créée est exonérée « pendant une période de cinq (5) ans à compter de l'année du début de ladite activité » ; l'exonération s'étend aux terrains, constructions et matériels neufs acquis en cours d'exploitation. Elle exclut notamment les entreprises sans siège au Maroc attributaires de marchés, les établissements de crédit, Bank Al-Maghrib, la Caisse de dépôt et de gestion, les entreprises d'assurances et les agences immobilières (article 6-II-1°). Les entreprises des zones franches d'exportation sont exonérées pendant leurs quinze premières années d'exploitation (article 6-II-2°) [@bo-5584-2007, p. 1263] ; la loi n° 07-20 transpose cette exonération aux « zones d'accélération industrielle » [@bo-7014-2021, p. 1190]. Pour les investissements, la valeur locative est exonérée au-delà de 100 millions de dirhams pour les biens acquis depuis le [1^er^ juillet 1998]{.insecable} par les entreprises de production de biens, et au-delà de 50 millions de dirhams depuis le [1^er^ janvier 2001]{.insecable} pour les entreprises de biens et de services (article 6-I-A-32°). Les redevables de l'ancienne province de Tanger bénéficient d'une réduction permanente de 50 % (article 6-I-B) [@bo-5584-2007, p. 1263].
+
+Les exonérations permanentes s'allongent avec les réformes. La loi n° 05-10 y ajoute en 2010 les promoteurs immobiliers pour leurs activités de logement social [@bo-5822-2010, p. 239]. La loi n° 07-20 porte la liste de l'article 6-I-A à trente-huit cas, dont le Fonds Afrique 50, la société « Jardin zoologique national » et plusieurs fondations, et y insère les personnes physiques soumises à l'impôt sur le revenu au titre de revenus professionnels autres que ceux déterminés selon le résultat net réel, le résultat net simplifié ou le régime de l'auto-entrepreneur [@bo-7014-2021, pp. 1189-1190].
+
+<!-- TODO (documentaliste) : portée exacte de l'exonération des personnes physiques (art. 6-I-A-25° de la loi n° 07-20) et numérotation de l'art. 6-I-A entre 2010 et 2021, à établir sur le texte coordonné. -->
+
+## La taxe d'habitation {#sec-finances-locales-th}
+
+La [taxe d'habitation](#g-taxe-habitation) succède à la taxe urbaine de 1989. Elle frappe les immeubles bâtis occupés par leurs propriétaires, comme habitation principale ou secondaire, ou mis gratuitement à la disposition de leur conjoint, de leurs ascendants ou de leurs descendants, sol et dépendances compris ; les terrains attenants sont compris dans la limite de cinq fois la superficie couverte (article 19) [@bo-5584-2007, p. 1266]. Un logement loué n'entre pas dans son champ : il relève de la taxe de services communaux (@sec-finances-locales-tsc).
+
+### Valeur locative, abattement et barème {#sec-finances-locales-th-bareme}
+
+La valeur locative d'une habitation est fixée par comparaison, par la [commission de recensement](#g-commission-recensement), « d'après la moyenne des loyers pratiqués pour les habitations similaires situées dans le même quartier ». Elle est « révisée tous les cinq (5) ans par une augmentation de 2 % » (article 23) [@bo-5584-2007, p. 1267]. La révision est forfaitaire : elle ne suit pas l'évolution observée des loyers.
+
+L'habitation principale bénéficie d'un [abattement](#g-abattement) de 75 % sur sa valeur locative, c'est-à-dire que seul le quart de cette valeur est soumis au barème. L'abattement vaut pour le propriétaire ou l'usufruitier, pour le logement occupé par le conjoint, les ascendants ou descendants au premier degré, pour les associés de sociétés immobilières, les co-indivisaires, et pour le logement que les Marocains résidant à l'étranger conservent et font occuper à titre gratuit ; il n'est pas cumulable (article 24) [@bo-5584-2007, p. 1267].
+
+La valeur locative après abattement est soumise à un barème progressif par tranches.
+
+| Tranche de valeur locative annuelle<br>(dirhams) | Taux |
+|:--------------------------------------------------|-----:|
+| de 0 à 5 000 | exonérée |
+| de 5 001 à 20 000 | 10 % |
+| de 20 001 à 40 000 | 20 % |
+| 40 001 et au-delà | 30 % |
+
+: Barème de la taxe d'habitation, article 27 de la loi n° 47-06, depuis 2008 {#tbl-finances-locales-th-bareme}
+
+Sources : [@bo-5584-2007, p. 1267]. Note de lecture : la loi n° 07-20 ne modifie pas l'article 27 [@bo-7014-2021, pp. 1189-1199] ; la loi n° 14-25 non plus [@bo-7418-2025, pp. 2233-2234].
+
+La franchise de la taxe d'habitation passe de 100 dirhams (article 28) [@bo-5584-2007, p. 1268] à 200 dirhams en 2021 [@bo-7014-2021, p. 1191]. Sont exonérés à titre permanent les demeures royales, les immeubles de l'État, des collectivités, des hôpitaux publics et des œuvres de bienfaisance, les habous (la loi n° 07-20 précise : « les Habous publics »), les immeubles diplomatiques, les lieux de culte, d'enseignement gratuit et les monuments classés (article 22) [@bo-5584-2007, pp. 1266-1267; @bo-7014-2021, p. 1191]. Les constructions nouvelles servant d'habitation principale sont exonérées pendant cinq ans après leur achèvement (article 22-II), et la taxe est réduite de moitié dans l'ancienne province de Tanger (article 22-I-B) [@bo-5584-2007, p. 1267].
+
+### Le recensement {#sec-finances-locales-th-recensement}
+
+« Il est procédé annuellement à un recensement des immeubles relevant de la taxe d'habitation même lorsqu'ils sont expressément exonérés de ladite taxe » (article 32). Le recensement est conduit par une commission dont les membres sont nommés pour six ans par décision du gouverneur de la préfecture ou de la province ; elle réunit en 2007 un inspecteur des impôts et un représentant des services fiscaux communaux, qui préviennent les contribuables trente jours à l'avance et établissent des grilles de valeurs locatives [@bo-5584-2007, p. 1268]. Depuis 2021, l'inspecteur des impôts y est remplacé par « un représentant de l'administration » [@bo-7014-2021, p. 1191]. Les propriétaires déclarent l'achèvement d'une construction ou un changement de propriété avant le 31 janvier (article 30), et la vacance d'un logement en janvier (article 31) [@bo-5584-2007, p. 1268].
+
+## La taxe de services communaux {#sec-finances-locales-tsc}
+
+La [taxe de services communaux](#g-taxe-services-communaux), qui finance les services rendus par la commune, frappe les immeubles bâtis et constructions ainsi que le matériel, l'outillage et les moyens de production relevant de la taxe professionnelle (article 33) [@bo-5584-2007, p. 1268]. Sa base est la valeur locative qui sert à la taxe d'habitation et à la taxe professionnelle, y compris pour les biens exonérés de ces deux taxes ; pour les immeubles hors du champ de la taxe d'habitation, notamment les logements loués, elle est le montant global des loyers ou, à défaut, la valeur locative (article 35) [@bo-5584-2007, p. 1269]. Un même local supporte donc à la fois la taxe d'habitation ou la taxe professionnelle et la taxe de services communaux, calculées sur une seule valeur.
+
+La taxe a deux taux selon la zone. En 2007, elle est de 10,50 % dans le [périmètre](#g-perimetre-urbain) des communes urbaines, les centres délimités et les stations, et de 6,50 % dans les zones périphériques des communes urbaines (article 36) [@bo-5584-2007, p. 1269]. La loi n° 07-20 garde ces taux et redessine les zones : 10,50 % dans les périmètres urbains fixés selon la loi n° 131-12, les centres délimités et les stations ; 6,50 % dans les « zones non citées ci-dessus et couvertes par un plan d'aménagement » [@bo-7014-2021, p. 1192]. Le produit revient à 95 % aux communes et à 5 % aux régions (article 37) [@bo-5584-2007, p. 1269]. La liquidation, les obligations des contribuables, le recensement et les réclamations suivent les règles de la taxe d'habitation et de la taxe professionnelle (article 38).
+
+## Les taxes gérées par les collectivités {#sec-finances-locales-taxes-gerees}
+
+Les quatorze autres taxes sont établies et perçues par les services fiscaux des collectivités. La plupart sont déclaratives : le redevable déclare l'assiette et paie spontanément à la caisse du [régisseur des recettes](#g-regisseur-recettes) de la collectivité (@sec-finances-locales-recouvrement). Pour la plupart, la loi fixe une fourchette ; le taux applicable est fixé par arrêté de l'[ordonnateur](#g-ordonnateur) de la collectivité, après approbation de son conseil, et à défaut par le ministre de l'Intérieur pour les régions, les préfectures, les provinces et les communes urbaines, ou par le gouverneur pour les communes rurales (article 168) [@bo-5584-2007, p. 1287]. Depuis 2021, en cas de refus du conseil, l'article 168 renvoie aux procédures de substitution des lois organiques n° 111-14, 112-14 et 113-14 relatives aux régions, aux préfectures et provinces et aux communes [@bo-7014-2021, p. 1196].
+
+<!-- TODO (documentaliste) : arrêtés fiscaux locaux fixant les taux effectivement votés dans les fourchettes de l'art. 168 : non présents dans les sources lues. -->
+
+### La taxe sur les terrains urbains non bâtis {#sec-finances-locales-tnb}
+
+La [taxe sur les terrains urbains non bâtis](#g-taxe-terrains-non-batis) frappe les terrains situés dans le [périmètre urbain](#g-perimetre-urbain) et laissés sans construction. En 2007, elle se paie au mètre carré : de 4 à 20 dirhams dans la « zone immeuble », de 2 à 12 dirhams dans les zones de villas, de logement individuel et les autres zones, avec une franchise de 100 dirhams (article 45) [@bo-5584-2007, p. 1270]. Les terrains en cours de lotissement ou d'aménagement sont exonérés temporairement, trois ans jusqu'à 30 hectares, cinq ans de 30 à 100 hectares, sept ans au-delà (article 42) [@bo-5584-2007, p. 1270]. La déclaration et le paiement interviennent avant le [1^er^ mars]{.insecable} à la caisse du régisseur communal (articles 46-47) [@bo-5584-2007, p. 1271]. Cette taxe est celle que les réformes de 2010, 2021 et 2025 transforment le plus (@sec-finances-locales-reformes).
+
+### Les autres taxes communales {#sec-finances-locales-autres-communales}
+
+Les autres taxes communales frappent l'urbanisation, quelques activités et quelques consommations. La taxe sur les opérations de construction se paie au mètre carré couvert : de 10 à 20 dirhams pour les immeubles collectifs et les locaux industriels ou commerciaux, de 20 à 30 dirhams pour les logements individuels, de 100 à 500 dirhams pour les opérations de restauration (article 54) [@bo-5584-2007, p. 1272]. La loi n° 07-20 étend son champ aux permis de réfection, de régularisation et de démolition [@bo-7014-2021, pp. 1192-1197].
+
+<!-- TODO (documentaliste) : barème de l'art. 54 après la loi n° 07-20 (immeubles collectifs et logements individuels imprimés en pointillés au BO 7014, p. 1193 ; montants des nouveaux permis à contrôler sur l'image) ; ne pas chiffrer avant le texte coordonné. -->
+
+La taxe de séjour se paie par personne et par nuitée. En 2007, elle va de 15 à 30 dirhams dans les maisons d'hôtes, les centres de congrès et les hôtels de luxe, de 10 à 25 dirhams dans les hôtels cinq étoiles et les clubs privés, de 5 à 10 dirhams dans les hôtels quatre étoiles et les villages de vacances, de 3 à 7 dirhams dans les hôtels trois étoiles et les résidences touristiques, de 2 à 5 dirhams dans les hôtels d'une et deux étoiles, les motels, gîtes et relais (article 73) ; les enfants de moins de douze ans sont exonérés (article 71) [@bo-5584-2007, p. 1274]. La loi n° 07-20 étend la taxe aux formes d'hébergement régies par la loi n° 80-14 de 2015 et ajoute des catégories : clubs hôteliers et riads ou maisons loués aux touristes de 10 à 25 dirhams, autres formes d'hébergement de 2 à 5 dirhams [@bo-7014-2021, p. 1194, p. 1197].
+
+<!-- TODO (documentaliste) : alinéa b de l'art. 73 (hôtels par étoiles) imprimé en pointillés au BO 7014, p. 1194 : maintien du tarif de 2007 à établir sur le texte coordonné. -->
+
+| Taxe | Assiette | Tarif ou taux de 2007 |
+|:-----|:---------|:----------------------|
+| Opérations de lotissement | coût total des travaux d'équipement, hors taxe | de 3 % à 5 % ; acompte de 75 % à l'autorisation |
+| Débits de boissons | recettes hors taxe | de 2 % à 10 % |
+| Eaux minérales et de table | litre vendu | 0,10 DH par litre |
+| Transport public de voyageurs | véhicule, par trimestre | de 80-200 DH (taxis de 2^e^ catégorie) à 800-2 000 DH (cars de série A) |
+| Extraction des produits de carrières | mètre cube extrait | de 20 à 30 DH (roches ornementales, ghassoul) ; de 15 à 20 DH (marbre) ; de 3 à 6 DH (sable, roches de construction ou industrielles) |
+
+: Autres taxes communales, assiette et tarifs de 2007 {#tbl-finances-locales-autres-communales}
+
+Sources : loi n° 47-06, articles 61, 63, 66, 80, 86 et 93 [@bo-5584-2007, pp. 1272-1276]. Note de lecture : la loi n° 07-20 réécrit la liste des produits de carrières (ghassoul de 20 à 30 DH ; marbre et granite de revêtement de 15 à 20 DH ; sable, argile, calcaire de 3 à 6 DH par mètre cube extrait) [@bo-7014-2021, p. 1194].
+
+### Les taxes des préfectures, des provinces et des régions {#sec-finances-locales-provinces-regions}
+
+Les préfectures et provinces perçoivent une taxe de 150 dirhams sur les permis de conduire (article 99), une taxe annuelle sur les véhicules soumis à la visite technique, de 30 dirhams au-dessous de 8 chevaux fiscaux à 100 dirhams à partir de 15 chevaux (article 106), et 10 % du montant hors taxe des ventes de produits forestiers (article 111) [@bo-5584-2007, pp. 1276-1277]. Les régions perçoivent 600 dirhams par an sur les permis de chasse (article 115), de 1 à 3 dirhams par tonne extraite sur les exploitations minières (article 119) et de 2 % à 5 % du chiffre d'affaires hors taxe sur les services portuaires, hors transport international et transit (articles 121 et 123) [@bo-5584-2007, pp. 1277-1278]. La loi n° 07-20 supprime les vignettes spéciales du permis de conduire et du permis de chasse (articles 101 à 103 et 117) sans supprimer les taxes, et rebaptise la visite technique « contrôle technique » [@bo-7014-2021, p. 1198].
+
+## Les réformes de 2010, 2020 et 2025 {#sec-finances-locales-reformes}
+
+Trois lois modificatives de la loi n° 47-06 sont identifiées entre 2008 et 2025. Aucune d'elles ne change les taux des trois grandes taxes gérées par l'État ; elles touchent les exonérations, les franchises, le partage du produit et la gestion.
+
+### Vue d'ensemble {#sec-finances-locales-reformes-vue}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|:--------------|:-------------------------------------|:--------------|:--------------|
+| [30 novembre 2007]{.insecable}, loi n° 47-06 | « Toute disposition relative à la fiscalité des collectivités locales doit être prévue par la présente loi » | patente, taxe urbaine, loi n° 30-89 → un code unique de dix-sept taxes | taxe professionnelle, taxe d'habitation, taxe de services communaux |
+| [11 février 2010]{.insecable}, loi n° 05-10 | exonérer les promoteurs pour « la réalisation de logements sociaux » | exonérations permanentes de la taxe professionnelle et de la taxe sur les terrains non bâtis complétées | exonération du logement social |
+| [31 décembre 2020]{.insecable}, loi n° 07-20 | « collectivités locales » → « [collectivités territoriales](#g-collectivites-territoriales) » | franchise 100 → 200 DH ; frais de gestion 10 % → 2 % | périmètre urbain de la loi n° 131-12 ; partage des redevances minières |
+| [6 juin 2025]{.insecable}, loi n° 14-25 | désigner le « comptable public chargé du recouvrement » | terrains non bâtis : 4-20 DH/m² → 15-30 DH/m² en zone équipée ; Trésorerie → direction générale des impôts | percepteur communal |
+
+: Les ruptures de la fiscalité locale, 2007-2025 {#tbl-finances-locales-ruptures}
+
+Sources : [@bo-5584-2007, p. 1288; @bo-5822-2010, p. 239; @bo-7014-2021, pp. 1189-1199; @bo-7418-2025, pp. 2233-2234].
+
+**Une loi-cadre stable.** Depuis 2008, dans les textes identifiés, les bases et les taux de la taxe professionnelle, de la taxe d'habitation et de la taxe de services communaux restent ceux de 2007.
+
+**Des réformes de gestion.** La loi n° 07-20 et la loi n° 14-25 portent d'abord sur l'émission et le recouvrement des taxes, et sur la part que l'État prélève pour les gérer.
+
+**Les terrains non bâtis, seule taxe dont le tarif est refondu.** La loi n° 14-25 remplace le zonage d'urbanisme de 2007 par un zonage selon le niveau d'équipement.
+
+### La loi n° 05-10 de 2010 : le logement social {#sec-finances-locales-loi-05-10}
+
+La loi n° 05-10, promulguée par le dahir n° 1-10-22 du [11 février 2010]{.insecable} et publiée au Bulletin officiel du [18 mars 2010]{.insecable}, tient en un article unique d'une demi-page. À compter du [1^er^ janvier 2010]{.insecable}, elle complète deux articles de la loi n° 47-06. À l'article 6-I-A, elle exonère de la taxe professionnelle « les promoteurs immobiliers pour l'ensemble de leurs activités afférentes à la réalisation de logements sociaux tels que définis à l'article 92-I-28° du Code général des impôts ». À l'article 41, elle exonère de la taxe sur les terrains urbains non bâtis les mêmes promoteurs pour les mêmes activités. Les deux exonérations sont accordées « dans les conditions prévues à l'article 247-XVI » du code général des impôts [@bo-5822-2010, p. 239]. La fiscalité locale s'aligne ainsi sur la définition du logement social retenue par la fiscalité de l'État ; la loi ne change aucun taux ni aucun tarif.
+
+**Entre 2010 et 2020**, aucune autre loi modifiant la loi n° 47-06 n'est identifiée ici ; le régime de 2007, complété des exonérations du logement social, reste celui des collectivités pendant une décennie.
+
+### La loi n° 07-20 de 2020 : des collectivités « territoriales » {#sec-finances-locales-loi-07-20}
+
+La loi n° 07-20, promulguée par le dahir n° 1-20-91 du [31 décembre 2020]{.insecable}, entre en vigueur le [1^er^ janvier 2021]{.insecable} (article 6) [@bo-7014-2021, p. 1199]. Elle s'inscrit dans le cadre posé en 2015 par les lois organiques n° 111-14, 112-14 et 113-14 relatives aux régions, aux préfectures et provinces et aux communes, qu'elle cite, et par la loi n° 131-12 sur la délimitation des ressorts territoriaux des collectivités [@bo-7014-2021, pp. 1191-1196]. Son premier effet est de vocabulaire : la « fiscalité des collectivités locales » devient la « fiscalité des collectivités territoriales » [@bo-7014-2021, p. 1198].
+
+Le champ territorial de la taxe d'habitation, de la taxe de services communaux et de la taxe sur les terrains non bâtis est redéfini à partir des « périmètres urbains fixés conformément aux dispositions de la loi n° 131-12 », des centres délimités, des stations et des zones couvertes par un plan d'aménagement (articles 21, 33, 36 et 39) [@bo-7014-2021, pp. 1190-1192]. La franchise passe de 100 à 200 dirhams pour la taxe professionnelle, la taxe d'habitation et la taxe sur les terrains non bâtis ; les créances et reliquats de 200 dirhams au plus sont annulés, de même que les majorations et pénalités antérieures au [1^er^ janvier 2020]{.insecable} si le principal est payé avant le [30 juin 2021]{.insecable} [@bo-7014-2021, pp. 1190-1191, p. 1193, p. 1199].
+
+La loi revoit le partage du produit : les frais de gestion de l'État tombent de 10 % à 2 % pour la taxe professionnelle et la taxe d'habitation, au profit des communes (87 % puis 98 %) et, pour la taxe professionnelle, des chambres (11 %) ; la taxe sur les exploitations minières est partagée à parts égales entre régions et communes (article 120 bis), et le produit des sanctions fiscales revient au budget de la collectivité (article 169 bis) [@bo-7014-2021, pp. 1190-1191, p. 1198] (@tbl-finances-locales-repartition).
+
+Elle touche enfin plusieurs taxes de collectivités. Pour les terrains non bâtis, l'exonération temporaire des terrains en lotissement est portée à 3, 5, 7, 10 ou 15 ans selon la superficie (jusqu'à 20 hectares, de 20 à 100, de 100 à 250, de 250 à 400, au-delà de 400) ; une exonération temporaire s'ouvre aux terrains affectés à une exploitation professionnelle ou agricole, dans la limite de cinq fois la superficie exploitée, aux terrains difficilement raccordables et aux terrains couverts par un permis de construire, pendant trois ans (article 42) [@bo-7014-2021, pp. 1196-1197]. La taxe de séjour et la taxe sur les opérations de construction voient leur champ élargi (@sec-finances-locales-autres-communales).
+
+**Entre 2021 et 2025**, l'émission de la taxe d'habitation et de la taxe de services communaux, que la loi n° 07-20 confie en principe à la Trésorerie générale du Royaume, reste en pratique à l'administration fiscale au titre des dispositions transitoires (@sec-finances-locales-recouvrement).
+
+### La loi n° 14-25 de 2025 : terrains non bâtis et percepteurs communaux {#sec-finances-locales-loi-14-25}
+
+La loi n° 14-25, promulguée par le dahir n° 1-25-50 du [6 juin 2025]{.insecable} et entrée en vigueur à sa publication au Bulletin officiel, ne compte que quatre articles et ne modifie pas la liste des taxes [@bo-7418-2025, pp. 2233-2234].
+
+Elle remplace l'article 45 relatif à la taxe sur les terrains urbains non bâtis. Le tarif ne dépend plus de la destination d'urbanisme du terrain (zone immeuble ou zone villa) mais du niveau d'équipement de la zone : de 15 à 30 dirhams par mètre carré dans les zones dotées de la totalité ou de la majorité des services (santé, enseignement, voirie, électricité, eau, assainissement, éclairage, transport urbain, collecte des déchets) ; de 5 à 15 dirhams dans les zones d'équipement intermédiaire, pourvues au moins de la voirie, de l'électricité et de l'eau ; de 0,5 à 2 dirhams dans les zones faiblement équipées. Les zones sont délimitées par décision du président du conseil communal, exécutoire après visa du gouverneur. La franchise reste de 200 dirhams [@bo-7418-2025, p. 2233].
+
+| Période | Zone | Tarif<br>(dirhams par m²) | Franchise<br>(dirhams) |
+|:--------|:-----|:-------------------------|----------:|
+| 2008-2020 | zone immeuble | de 4 à 20 | 100 |
+| 2008-2020 | zones de villas, de logement individuel et autres | de 2 à 12 | 100 |
+| depuis juin 2025 | zones équipées | de 15 à 30 | 200 |
+| depuis juin 2025 | zones d'équipement intermédiaire | de 5 à 15 | 200 |
+| depuis juin 2025 | zones faiblement équipées | de 0,5 à 2 | 200 |
+
+: Tarif de la taxe sur les terrains urbains non bâtis, article 45, 2008-2025 {#tbl-finances-locales-tnb}
+
+Sources : [@bo-5584-2007, p. 1270; @bo-7014-2021, p. 1193; @bo-7418-2025, p. 2233]. Note de lecture : la franchise est portée à 200 dirhams en 2021 par la loi n° 07-20 ; le tarif applicable dans chaque commune est fixé dans la fourchette par arrêté de l'ordonnateur après approbation du conseil (article 168).
+
+<!-- TODO (documentaliste) : tarifs de l'art. 45 entre 2021 et juin 2025 (maintien des fourchettes de 2007 sous la loi n° 07-20) à établir sur le texte coordonné. -->
+
+Les autres articles de la loi n° 14-25 réorganisent le recouvrement : ils rendent à la direction générale des impôts l'émission de la taxe d'habitation et de la taxe de services communaux et créent le percepteur communal (@sec-finances-locales-recouvrement).
+
+## Le recouvrement et la gestion {#sec-finances-locales-recouvrement}
+
+La loi n° 47-06 distingue trois opérations : l'établissement de la taxe (assiette et émission), l'encaissement, le recouvrement forcé. En 2007, l'« administration » au sens de la loi est la direction des impôts pour la taxe professionnelle, la taxe d'habitation et la taxe de services communaux, et les services fiscaux des collectivités pour les autres taxes (article 167) [@bo-5584-2007, p. 1287]. Les [ordres de recettes](#g-ordre-de-recettes), titres qui rendent la créance exécutoire, sont émis par le ministre chargé des finances pour les trois premières taxes et par l'ordonnateur de la collectivité pour les autres (article 128). Les taxes déclaratives et les droits au comptant sont perçus spontanément par le [régisseur des recettes](#g-regisseur-recettes) de la collectivité (articles 126-127) : régisseur communal pour les terrains non bâtis, la construction, le lotissement, les débits de boissons, le séjour, les eaux minérales, le transport et les carrières ; régisseur de la préfecture ou de la province pour leurs taxes ; régisseur de la région pour les siennes ; l'administration des eaux et forêts pour les produits forestiers [@bo-5584-2007, p. 1278]. Le recouvrement relève du comptable public selon la loi n° 15-97 formant code de recouvrement des créances publiques ; la taxe émise par voie de rôle est exigible le deuxième mois suivant sa mise en recouvrement (articles 129 et 132) [@bo-5584-2007, p. 1278]. Les adoul, les notaires et les acquéreurs d'un immeuble ou d'un fonds de commerce sont solidaires du paiement des taxes dues (articles 170-173) [@bo-5584-2007, p. 1287].
+
+La loi n° 07-20 confie en 2021 l'émission de la taxe d'habitation et de la taxe de services communaux à la Trésorerie générale du Royaume, laisse la taxe professionnelle à l'administration fiscale et fait percevoir les taxes sur les permis de conduire et de chasse par les percepteurs de la Trésorerie (articles 100, 116 et 167) [@bo-7014-2021, pp. 1197-1198]. Elle place le service d'assiette communal « sous l'autorité du président du conseil communal » (article 49) [@bo-7014-2021, p. 1192] et ouvre la déclaration et le paiement électroniques (articles 168 bis et 168 ter) [@bo-7014-2021, p. 1198]. À titre transitoire, la taxe professionnelle reste recouvrée par la Trésorerie, et la taxe d'habitation et la taxe de services communaux restent émises par l'administration fiscale, hors des listes de communes fixées par arrêté (article 6 de la loi) [@bo-7014-2021, p. 1199].
+
+<!-- TODO (documentaliste) : arrêtés du ministre des Finances fixant les listes transitoires (loi n° 07-20, art. 6) et arrêté conjoint Intérieur-Finances désignant les percepteurs communaux (loi n° 14-25) : non présents dans les sources lues. -->
+
+La loi n° 14-25 de 2025 tranche dans l'autre sens. La direction générale des impôts redevient l'administration de la taxe professionnelle, de la taxe d'habitation et de la taxe de services communaux (article 167). Un article 167 bis désigne le « comptable public chargé du recouvrement » : les receveurs de l'administration fiscale pour ces trois taxes, des [percepteurs communaux](#g-percepteur-communal) pour toutes les autres. Ces percepteurs, désignés par arrêté conjoint des ministres de l'Intérieur et des Finances, sont « seuls habilités » à recouvrer les taxes dues aux collectivités, y compris par la voie forcée prévue par la loi n° 15-97. Les taxes sur les permis de conduire et de chasse sont désormais perçues par « le comptable public chargé du recouvrement » (articles 100 et 116) [@bo-7418-2025, pp. 2233-2234]. Les dossiers de taxe d'habitation et de taxe de services communaux passent de la Trésorerie générale du Royaume à la direction générale des impôts et aux percepteurs communaux dans un délai de deux mois au plus, et le directeur général des impôts se substitue au trésorier général dans les instances en cours (article 4) [@bo-7418-2025, pp. 2233-2234].
+
+## Le rendement de 2019 à 2023 {#sec-finances-locales-rendement}
+
+Le bulletin mensuel de statistiques des finances locales de la Trésorerie générale du Royaume publie à sa page 4 les ressources des collectivités territoriales, par taxe et par nature de ressource [@tgr-bmsfl-2020-12, p. 4; @tgr-bmsfl-2021-12, p. 4; @tgr-bmsfl-2023-12, p. 4]. Ces montants sont budgétaires : ils retracent les recettes des collectivités, et non une mesure des comptes nationaux. Le bulletin y range sous les recettes fiscales à la fois les taxes propres de la loi n° 47-06 et les parts d'impôts d'État transférées aux collectivités : une part de l'[impôt sur les sociétés](#g-impot-societes) et de l'[impôt sur le revenu](#g-ir) pour les régions, une part de la [TVA](#g-tva) et une part de la taxe sur les contrats d'assurance pour l'ensemble des collectivités.
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import pandas as pd
+import tableaux_ma as tm
+PROPRES = {"taxe_services_communaux": "Taxe de services communaux",
+           "taxe_professionnelle": "Taxe professionnelle", "taxe_habitation": "Taxe d'habitation",
+           "terrains_urbains_non_batis": "Terrains urbains non bâtis",
+           "operations_construction": "Opérations de construction",
+           "operations_lotissement": "Opérations de lotissement", "debits_boissons": "Débits de boissons",
+           "extraction_carrieres": "Extraction des produits de carrières", "taxe_sejour": "Taxe de séjour",
+           "services_portuaires": "Services portuaires"}
+TRANSFERTS = {"part_regions_is": "Part des régions dans l'impôt sur les sociétés",
+              "part_regions_ir": "Part des régions dans l'impôt sur le revenu",
+              "part_ct_tva": "Part des collectivités dans la TVA",
+              "part_ct_contrats_assurance": "Part des collectivités dans la taxe sur les contrats d'assurance"}
+d = tm.lire("tgr-bmsfl-ressources.csv").pivot_table(index="variable", columns="annee", values="valeur_mdh")
+d.columns = [str(c) for c in d.columns]
+propres, transferts = d.loc[list(PROPRES)].sum(), d.loc[list(TRANSFERTS)].sum()
+t = pd.concat([d.loc[list(PROPRES)].rename(index=PROPRES),
+               pd.DataFrame({"Taxes propres nommées (total)": propres}).T,
+               d.loc[["autres_impots_indirects"]].rename(index={"autres_impots_indirects": "Autres impôts indirects"}),
+               d.loc[list(TRANSFERTS)].rename(index=TRANSFERTS),
+               pd.DataFrame({"Parts d'impôts d'État transférées (total)": transferts}).T,
+               d.loc[["recettes_fiscales", "recettes_non_fiscales", "total_recettes"]].rename(index={
+                   "recettes_fiscales": "Recettes fiscales", "recettes_non_fiscales": "Recettes non fiscales",
+                   "total_recettes": "Total des recettes"})])
+tm.riche(t.reset_index(names="Ressource"), "ma.tgr_bmsfl_ressources", slug="finances-locales-rendement",
+         caption="Ressources des collectivités territoriales selon le bulletin de la Trésorerie générale du Royaume, 2019-2023 (millions de dirhams courants)",
+         sources_md="Bulletin mensuel de statistiques des finances locales, colonne de décembre : édition de décembre 2020 pour 2019 [@tgr-bmsfl-2020-12, p. 4], de décembre 2021 pour 2020 et 2021 [@tgr-bmsfl-2021-12, p. 4], de décembre 2023 pour 2022 et 2023 [@tgr-bmsfl-2023-12, p. 4].",
+         note_lecture="Les lignes « taxes propres nommées (total) » et « parts d'impôts d'État transférées (total) » sont des sommes calculées ici sur les lignes du bulletin ; les recettes fiscales du bulletin égalent la somme des taxes propres nommées, des autres impôts indirects et des parts transférées. Chaque année est prise dans l'édition la plus récente qui la publie parmi les trois lues ; une même année peut différer d'une édition à l'autre. Les taxes non détaillées par le bulletin (eaux minérales, transport public de voyageurs, taxes des préfectures et provinces, permis de chasse, exploitations minières) sont comprises dans les autres lignes ou non isolées.")
+```
+
+```{python}
+#| output: asis
+tot = d.loc["total_recettes"]
+trois = d.loc[["taxe_services_communaux", "taxe_professionnelle", "taxe_habitation"]].sum()
+s = pd.DataFrame({
+    "Taxes propres nommées": propres / tot * 100,
+    "Taxes propres nommées et autres impôts indirects": (propres + d.loc["autres_impots_indirects"]) / tot * 100,
+    "  dont taxe professionnelle, taxe d'habitation et taxe de services communaux": trois / tot * 100,
+    "Parts d'impôts d'État transférées": transferts / tot * 100,
+    "  dont part de la TVA": d.loc["part_ct_tva"] / tot * 100,
+    "Recettes non fiscales": d.loc["recettes_non_fiscales"] / tot * 100}).T
+tm.riche(s.reset_index(names="Part du total des recettes (%)"), "ma.tgr_bmsfl_ressources",
+         slug="finances-locales-structure", decimales=1,
+         caption="Structure des ressources des collectivités territoriales, 2019-2023 (en % du total des recettes)",
+         sources_md="Calculs sur le tableau précédent [@tgr-bmsfl-2020-12, p. 4; @tgr-bmsfl-2021-12, p. 4; @tgr-bmsfl-2023-12, p. 4].",
+         note_lecture="Numérateur et dénominateur sont pris dans la même édition du bulletin pour chaque année.")
+```
+
+**Les transferts de l'État pèsent davantage que les taxes propres.** Entre 2019 et 2023, les parts d'impôts d'État transférées représentent de 48,7 % à 55,1 % des recettes des collectivités, et la part de la TVA à elle seule de 37,4 % à 44,5 % ; les taxes propres nommées et les autres impôts indirects en représentent de 24,5 % à 28,7 % (@tbl-finances-locales-structure). La part de la TVA reste comprise entre 16 002 et 18 368 millions de dirhams sur la période, alors que les taxes propres nommées passent de 9 764 à 12 329 millions (@tbl-finances-locales-rendement).
+
+**Trois taxes sur la valeur locative font les deux tiers des taxes propres.** La taxe de services communaux, la taxe professionnelle et la taxe d'habitation rapportent ensemble 6 519 millions de dirhams en 2019 et 8 162 millions en 2023, soit de 15,2 % à 18,5 % des recettes des collectivités selon l'année. La taxe de services communaux, qui frappe aussi les logements loués et les locaux professionnels, rapporte près de dix fois la taxe d'habitation (4 143 contre 419 millions en 2023). Vient ensuite la taxe sur les terrains urbains non bâtis, de 1 332 à 1 972 millions de dirhams (@tbl-finances-locales-rendement).
+
+**L'année 2020 marque un creux.** Le total des recettes tombe de 42 750 millions de dirhams en 2019 à 36 889 millions en 2020 ; la taxe de séjour passe de 246 à 109 millions, puis à 82 millions en 2021, avant de revenir à 259 millions en 2023 (@tbl-finances-locales-rendement). En 2021, première année d'application de la loi n° 07-20, la taxe professionnelle passe de 2 370 à 3 227 millions de dirhams et la taxe d'habitation de 266 à 392 millions ; ces deux taxes sont aussi celles dont la part communale passe de 80 % à 87 % et de 90 % à 98 % (@sec-finances-locales-loi-07-20). Le bulletin ne permet pas de distinguer l'effet de ce partage de celui de l'activité.
+
+Le bulletin d'octobre 2026 porte les recettes fiscales des collectivités territoriales, parts transférées par l'État comprises, à 41 814 millions de dirhams à fin octobre 2026, contre 36 635 millions à fin octobre 2025, soit une hausse de 14,1 % ; elles représentent 86,4 % de leurs recettes globales sur ces dix mois [@tgr-bmsfl-2026-10, p. 2]. Ce cumul de dix mois ne se compare pas aux totaux annuels de décembre du @tbl-finances-locales-rendement.
+
+<!-- TODO (documentaliste) : série plus longue (bulletins antérieurs à 2020 et de 2024-2025) ; contenu de la ligne « autres impôts indirects » ; dénominateurs (dépenses de l'État, PIB) au même stade pour situer ces recettes. -->

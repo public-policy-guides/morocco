@@ -75,6 +75,15 @@ parties:
     - {topic: 'دعم المواد الأساسية والطاقة', volume: compensation}
     - {topic: 'نفقات الأسر حسب الخُمس', volume: consommation}
     - {topic: 'الناتج الداخلي الإجمالي والدخل المتاح الإجمالي للأسر', volume: cadre}
+  - slug: finances_locales
+    titre: المالية المحلية
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'ضرائب الدولة ومداخيلها', volume: fiscalite}
+    - {topic: 'الناتج الداخلي الإجمالي وحسابات الإدارات العمومية', volume: cadre}
   - slug: cotisations_sociales
     titre: الاشتراكات الاجتماعية
     chapitres:

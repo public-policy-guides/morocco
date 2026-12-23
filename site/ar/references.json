@@ -2345,5 +2345,191 @@
       ]
     },
     "title-short": "ANAM, rapport global AMO 2021"
+  },
+  {
+    "id": "bo-5584-2007",
+    "type": "legislation",
+    "title": "Dahir n° 1-07-195 du 30 novembre 2007 portant promulgation de la loi n° 47-06 relative à la fiscalité des collectivités locales",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "5584",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2007/bo_5584_fr.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "note": "BO du 6 décembre 2007, p. 1261-1288 ; couche texte à police décalée, chiffres lus sur l'image.",
+    "title-short": "BO 5584 (2007)"
+  },
+  {
+    "id": "bo-5822-2010",
+    "type": "legislation",
+    "title": "Dahir n° 1-10-22 du 11 février 2010 portant promulgation de la loi n° 05-10 modifiant et complétant la loi n° 47-06 relative à la fiscalité des collectivités locales",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "5822",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2010/BO_5822_fr.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "note": "BO du 18 mars 2010, à partir de la p. 239 ; PDF scanné, lu sur l'image.",
+    "title-short": "BO 5822 (2010)"
+  },
+  {
+    "id": "bo-6948-2020",
+    "type": "legislation",
+    "title": "Dahir n° 1-20-91 du 31 décembre 2020 portant promulgation de la loi n° 07-20 modifiant et complétant la loi n° 47-06 relative à la fiscalité des collectivités locales",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "6948",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/2020/BO_6948_ar.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "note": "BO du 31 décembre 2020, p. 8632 et suivantes.",
+    "title-short": "BO 6948 (2020)"
+  },
+  {
+    "id": "bo-7014-2021",
+    "type": "legislation",
+    "title": "Dahir n° 1-20-91 du 31 décembre 2020 portant promulgation de la loi n° 07-20 modifiant et complétant la loi n° 47-06 relative à la fiscalité des collectivités locales",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "7014",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2021/BO_7014_fr.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "note": "BO du 19 août 2021, p. 1189-1199 (texte arabe au BO n° 6948).",
+    "title-short": "BO 7014 (2021)"
+  },
+  {
+    "id": "bo-7412-2025",
+    "type": "legislation",
+    "title": "Dahir n° 1-25-50 du 6 juin 2025 portant promulgation de la loi n° 14-25 modifiant et complétant la loi n° 47-06 relative à la fiscalité des collectivités territoriales",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7412",
+    "URL": "https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7412_Ar.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "note": "BO du 12 juin 2025, p. 4346 et suivantes.",
+    "title-short": "BO 7412 (2025)"
+  },
+  {
+    "id": "bo-7418-2025",
+    "type": "legislation",
+    "title": "Dahir n° 1-25-50 du 6 juin 2025 portant promulgation de la loi n° 14-25 modifiant et complétant la loi n° 47-06 relative à la fiscalité des collectivités territoriales",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "7418",
+    "URL": "https://www.sgg.gov.ma/BO/FR/2873/2025/BO_7418_fr.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "note": "BO du 3 juillet 2025, p. 2233-2234 (texte arabe au BO n° 7412).",
+    "title-short": "BO 7418 (2025)"
+  },
+  {
+    "id": "tgr-bmsfl-2020-12",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances locales, décembre 2020",
+    "URL": "https://web.archive.org/web/20230509114251id_/https://www.tgr.gov.ma/wps/wcm/connect/c582444f-1b11-4548-a66e-da6360389407/BMSFL+D%C3%A9cembre+2020.pdf?MOD=AJPERES&CACHEID=c582444f-1b11-4548-a66e-da6360389407",
+    "note": "Copie de l'Internet Archive. Ressources des collectivités territoriales, p. 4 (2019 et 2020).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, finances locales, décembre 2020"
+  },
+  {
+    "id": "tgr-bmsfl-2021-12",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances locales, décembre 2021",
+    "URL": "https://web.archive.org/web/20220306195927id_/https://www.tgr.gov.ma/wps/wcm/connect/cf1736ad-a609-470c-85c6-fa57e786a574/BMSFL+D%C3%A9cembre+2021.pdf?MOD=AJPERES&ContentCache=NONE",
+    "note": "Copie de l'Internet Archive. Ressources des collectivités territoriales, p. 4 (2020 et 2021).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, finances locales, décembre 2021"
+  },
+  {
+    "id": "tgr-bmsfl-2023-12",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances locales, décembre 2023",
+    "URL": "https://web.archive.org/web/20241113151454id_/https://www.tgr.gov.ma/wps/wcm/connect/36fd073d-3a12-4812-9fe8-cf130dfd66b5/BMSFL+D%C3%A9cembre+2023.pdf?MOD=AJPERES&CACHEID=36fd073d-3a12-4812-9fe8-cf130dfd66b5",
+    "note": "Copie de l'Internet Archive. Ressources des collectivités territoriales, p. 4 (2022 et 2023).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, finances locales, décembre 2023"
+  },
+  {
+    "id": "tgr-bmsfl-2026-10",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances locales, octobre 2026",
+    "URL": "https://www.tgr.gov.ma/wps/wcm/connect/cf1736ad-a609-470c-85c6-fa57e786a574/BMSFL+D%C3%A9cembre+2025.pdf?MOD=AJPERES&ContentCache=NONE",
+    "note": "Adresse réutilisée par la TGR pour le dernier bulletin : le fichier servi le 24 décembre 2026 est celui d'octobre 2026 (fin octobre 2025 et 2026), p. 4.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, finances locales, octobre 2026"
   }
 ]

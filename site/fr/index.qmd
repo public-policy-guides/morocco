@@ -44,6 +44,10 @@ Ce que l'État, les collectivités et les caisses prélèvent sur les revenus et
 
   Les impôts sur le revenu, sur les sociétés et sur la consommation : leurs barèmes, leur lignée législative et leur rendement.
 
+- [Les finances locales](./finances_locales/)
+
+  Les impôts et taxes des collectivités territoriales : leurs taux, leur lignée législative depuis la loi 47-06 de 2007, et leur rendement.
+
 - [Les cotisations sociales](./cotisations_sociales/)
 
   Les taux, les assiettes et le produit des cotisations des régimes de sécurité sociale.
