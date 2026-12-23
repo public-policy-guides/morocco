@@ -8,7 +8,20 @@ Ce volume est une ébauche. Il présente les régimes de l'assurance maladie obl
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+p = tm.poids_amo().rename(index={'cotisations': "Cotisations de l'AMO de base", 'prestations': "Prestations et frais de l'AMO de base"})
+p = p.reset_index(names="En % du PIB")
+fig = tm.figure(p, ylabel="% du PIB")
+fig.axes[0].set_ylim(0, 2)
+tm.riche(p, ("ma.acaps_amo_regimes", "ma.hcp_s1_editions", "ma.hcp_b111_ressources_emplois"),
+         slug="sante-poids", decimales=2, fig=fig,
+         caption="Ce que pèse l'assurance maladie obligatoire de base, 2014-2023 (en % du PIB)",
+         sources_md="AMO : ACAPS, rapport sur la prévoyance sociale 2023, tableaux 30 à 37 (@fig-sante-amo-cotisations, @tbl-sante-amo-prestations). PIB : HCP, comptes nationaux 2014-2021 pour 2014 à 2019 [@hcp-b111], comptes des secteurs institutionnels pour 2020 à 2023 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         note_lecture="Parts calculées ici. Les montants additionnent les régimes de la CNSS, de la CNOPS, des étudiants (depuis 2016) et des travailleurs non salariés (depuis 2021) ; leur solde recoupe le solde technique total imprimé par l'ACAPS. Le PIB de chaque année est pris dans la dernière publication du HCP qui la donne, base 2014.")
+```
 
 ## Le plan du volume {#sec-sante-plan}
 
