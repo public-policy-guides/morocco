@@ -20,63 +20,13 @@ RACINE = Path(__file__).resolve().parent.parent
 SERIES = RACINE / "data" / "series"
 POLICE_AR = RACINE / "scripts" / "fonts" / "NotoNaskhArabic-Regular.ttf"  # licence OFL, comme le précis tunisien
 
-try:  # socle publié avec `socle.libelles` / `socle.tableaux`
-    from socle import libelles
-    from socle.libelles import langue_depuis_cwd as langue
-    from socle.libelles import traduire
-    from socle.libelles import traduire_df as _traduire_df
-    from socle.tableaux import tableau_riche
+from socle import libelles
+from socle.libelles import langue_depuis_cwd as langue
+from socle.libelles import traduire
+from socle.libelles import traduire_df as _traduire_df  # noqa: F401  (réexporté pour les tests)
+from socle.tableaux import tableau_riche
 
-    libelles.set_libelles(RACINE / "data")  # data/libelles-<langue>.yml
-except ImportError:  # REPLI : socle installé plus ancien — à supprimer une fois le socle publié
-    from IPython.display import Markdown
-
-    _CATALOGUE: list[str] = []
-
-    def langue() -> str:
-        parts = Path.cwd().parts
-        for i in range(len(parts) - 2, -1, -1):
-            if parts[i] == "site" and parts[i + 1] in ("fr", "ar"):
-                return parts[i + 1]
-        return "fr"
-
-    def traduire(s):
-        if langue() != "ar" or not isinstance(s, str):
-            return s
-        import yaml
-        table = yaml.safe_load((RACINE / "data" / "libelles-ar.yml").read_text(encoding="utf-8")) or {}
-        base = s.rstrip("*")
-        return table.get(base, base) + s[len(base):]
-
-    def _traduire_df(df):
-        if langue() != "ar":
-            return df
-        df = df.rename(columns={c: traduire(c) for c in df.columns})
-        obj = df.select_dtypes(exclude="number").columns
-        return df.assign(**{c: df[c].map(traduire) for c in obj})
-
-    def _variantes_langue() -> None:
-        import yaml
-        for s in yaml.safe_load((RACINE / "catalog.yml").read_text(encoding="utf-8")):
-            extra = {k: v for k, v in s.items() if k.endswith("_ar")}
-            for sid in dict.fromkeys((s["id"], s["id"].replace(".", "-").replace("_", "-"))):
-                if extra:
-                    fr.register_provenance(sid, **{**fr.meta(sid), **extra})
-
-    def tableau_riche(df, series, *, slug, caption, decimales=0, fig=None, sources_md="",
-                      note_lecture="", catalogue=None):
-        if catalogue is not None and not _CATALOGUE:
-            _CATALOGUE.extend(fr.charger_catalogue(catalogue))
-            _variantes_langue()
-        nums = df.select_dtypes("number").columns
-        df = df.assign(**{c: df[c].round(decimales) for c in nums})
-        if decimales == 0:
-            df = df.assign(**{c: df[c].astype("Int64") for c in nums})
-        df = _traduire_df(df)
-        return Markdown(quarto.figure_tabs(
-            fig, df, slug=slug, caption=caption,
-            series_ids=(series,) if isinstance(series, str) else tuple(series),
-            generated="{{< meta date >}}", sources_md=sources_md, note_lecture=note_lecture))
+libelles.set_libelles(RACINE / "data")  # data/libelles-<langue>.yml
 
 
 fr.set_lang_resolver(langue)
