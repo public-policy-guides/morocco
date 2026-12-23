@@ -365,3 +365,28 @@ Source des termes : texte consolidé arabe Adala au 3 mars 2025 (corpus sources-
 | Part des dépenses restant à la charge des assurés | حصة النفقات الباقية على عاتق المؤمَّنين | forgé d'après « الجزء الباقي على عاتقه » (art. 9) | a_verifier |
 | Prestations facturées | الخدمات المفوترة | forgé | a_verifier |
 | Désuète (TNR) | متجاوزة | forgé (rapport ANAM en français seulement) | a_verifier |
+
+## Finances locales (relevé du 2026-12-26, BO ar 6948 et 7412)
+
+Formes lues dans la couche texte (`pdftotext`) des éditions arabes du BO n° 6948 (loi 07.20, 31 décembre 2020) et n° 7412 (loi 14.25, 12 juin 2025). La couche texte est défectueuse (ligature « لا », ordre de lettres : « املنهي » pour « المهني », caractère parasite dans « الأرا?ضي ») : les formes sont restituées et **à confirmer sur l'image**. Pages = pages du PDF extrait (la pagination du BO n'est pas relevée). L'édition arabe du BO 5583 (loi 47.06) reste inexploitable. Appliqué dans `glossaire.yml` (entrées sans bloc `ar` quand le terme n'est pas attesté).
+
+| Français | Arabe | Source | Statut |
+|:--|:--|:--|:--|
+| Collectivités territoriales | الجماعات الترابية | BO 6948 p. 2, 4 ; BO 7412 p. 1 | verifie |
+| Taxe professionnelle | الرسم المهني | BO 6948 p. 2, 4 ; BO 7412 p. 27 (couche texte : « المنهي ») | a_verifier (restitué) |
+| Taxe d'habitation | رسم السكن | BO 6948 p. 14 ; BO 7412 p. 27 | verifie |
+| Taxe de services communaux | رسم الخدمات الجماعية | BO 6948 p. 5, 14 ; BO 7412 p. 27 | verifie |
+| Taxe sur les terrains urbains non bâtis | الرسم على الأراضي الحضرية غير المبنية | BO 6948 p. 6, 8, 12 (glyphe « ضي » altéré) | a_verifier (restitué) |
+| Franchise (art. 10-II) | الإبراء من الرسم | BO 6948 p. 4 (intitulé de l'art. 10-II) ; « اإلبراء » dans la couche texte | a_verifier (restitué) |
+| Droit minimum | الحد الأدنى للرسم | BO 6948 p. 4 (intitulé de l'art. 9-II) | a_verifier (restitué) |
+| Ordonnateur | الآمر بالصرف (للجماعة الترابية) | BO 6948 p. 10 | a_verifier (restitué) |
+| Comptable public chargé du recouvrement | المحاسب العمومي المكلف بالتحصيل | BO 6948 p. 7-10 ; BO 7412 p. 27 (art. 167 bis) | verifie |
+| Percepteur communal | القابض الجماعي (pl. القباض الجماعيون) | BO 7412 p. 27 | verifie |
+| Centres délimités | المراكز المحددة | BO 6948 p. 4-6 | a_verifier (restitué) |
+| Périmètre urbain (loi 131-12) | المدارات الحضرية | BO 6948 p. 4-6 | a_verifier (restitué) |
+| Frais de gestion (art. 11) | تكاليف التسيير (« برسم تكاليف التسيير ») | BO 6948 p. 4 | verifie |
+| Zone d'accélération industrielle | مناطق التسريع الصناعي | BO 6948 p. 4 (pas d'entrée de glossaire) | a_verifier (restitué) |
+| Recensement (art. 32, 49) | عمليات الإحصاء | BO 6948 p. 5, 7 (intitulés) ; la « commission » (لجنة) n'est pas attestée seule | a_verifier |
+| Caisse du régisseur des recettes | صندوق « شسيع » مداخيل الجماعة | BO 6948 p. 7-10 : le mot rendu « شسيع » est une altération de la couche texte, illisible | non attesté |
+| Ordre de recettes | « الأوامر » (art. 128, début de phrase seul : « تصدر الأوامر … ») | BO 6948 p. 10 ; qualificatif élidé | non attesté |
+| Voie de rôle ; valeur locative ; abattement ; révision quinquennale ; taxe déclarative | — | non relevés dans les extraits (articles tronqués) ; édition arabe de la loi 47.06 (BO 5583) à océriser | non attesté |
