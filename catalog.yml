@@ -161,8 +161,11 @@
     - nom: TGR — Bulletin mensuel de statistiques des finances locales, décembre 2023, p. 4
       url: https://web.archive.org/web/20241113151454id_/https://www.tgr.gov.ma/wps/wcm/connect/36fd073d-3a12-4812-9fe8-cf130dfd66b5/BMSFL+D%C3%A9cembre+2023.pdf?MOD=AJPERES&CACHEID=36fd073d-3a12-4812-9fe8-cf130dfd66b5
       consulte_le: 2026-12-24
+    - nom: TGR — Bulletin mensuel de statistiques des finances locales, décembre 2024, p. 4
+      url: https://www.tgr.gov.ma/wps/wcm/connect/db322e9a-0ede-4560-ba11-8000a0b19e6b/BMSFL+D%C3%A9cembre+2024.pdf?MOD=AJPERES&CACHEID=db322e9a-0ede-4560-ba11-8000a0b19e6b
+      consulte_le: 2026-12-24
   caveats:
-    - Instantané data/series/tgr-bmsfl-ressources.csv. Chaque année est lue dans la dernière édition de décembre qui la publie (2019 décembre 2020 ; 2020-2021 décembre 2021 ; 2022-2023 décembre 2023) ; les éditions se révisent.
+    - Instantané data/series/tgr-bmsfl-ressources.csv. Chaque année est lue dans la dernière édition de décembre qui la publie (2019 décembre 2020 ; 2020-2021 décembre 2021 ; 2022 décembre 2023 ; 2023-2024 décembre 2024) ; les éditions se révisent (2023 révisé de 45 768 à 46 232 MDH au total).
     - Recettes budgétaires des collectivités ; les recettes fiscales comprennent les parts d'impôts d'État transférées (TVA, IS et IR des régions, taxe sur les contrats d'assurance).
 
 - id: ma.tgr_bmsfp_recettes_brutes
