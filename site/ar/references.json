@@ -2515,6 +2515,24 @@
     "title-short": "TGR, finances locales, décembre 2023"
   },
   {
+    "id": "tgr-bmsfl-2024-12",
+    "type": "report",
+    "title": "Bulletin mensuel de statistiques des finances locales, décembre 2024",
+    "URL": "https://www.tgr.gov.ma/wps/wcm/connect/db322e9a-0ede-4560-ba11-8000a0b19e6b/BMSFL+D%C3%A9cembre+2024.pdf?MOD=AJPERES&CACHEID=db322e9a-0ede-4560-ba11-8000a0b19e6b",
+    "note": "Ressources des collectivités territoriales, p. 4 (2023 et 2024).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "title-short": "TGR, finances locales, décembre 2024"
+  },
+  {
     "id": "tgr-bmsfl-2026-10",
     "type": "report",
     "title": "Bulletin mensuel de statistiques des finances locales, octobre 2026",
