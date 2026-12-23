@@ -309,3 +309,25 @@ Restent : la numérotation de l'art. 6-I-A entre 2010 et 2021 (Adala p. 8 : 25°
 - **Lu** : la loi 07-20 (BO 7014 fr) réécrit le 25° de l'art. 6-I-A (personnes physiques à l'IR hors RNR/RNS/auto-entrepreneur, p. 1190) et le 17° de l'art. 41 (« à la Société d'aménagement Zenata », p. 1192).
 - **Lu** : les textes coordonnés (Adala fr au 3/7/2025, p. imprimées 8 et 31 = PDF 9 et 32 ; TGR fr 2021, PDF p. 7 ; SGG ar : « لشركة التهيئة لزناتة ») ne contiennent plus aucun alinéa visant les promoteurs de logement social (recherche « logements sociaux », « 247 », « 92-I » : seuls SONADAC, art. 6-I-A-23° et 41-15°, et l'art. 52-1° de la taxe sur les opérations de construction).
 - **Conclusion** : les exonérations de la loi 05-10 (TP 6-I-A-25°, TNB 41-17°) sont retirées des listes par la loi 07-20 (2021). **Non établi** : le motif (fin du régime CGI 247-XVI ? non lu) ; la numérotation entre 2010 et 2020 reste 25° et 17° selon la loi 05-10.
+
+## 13. Dénominateurs pour « Ce que pèsent les finances locales » (2026-12-24, relais 50)
+
+**BMSFP TGR, décembre N, p. 4 (PDF ; native, contrôlé : taux d'exécution imprimés recalculés)**, budget général hors TVA des collectivités, recettes brutes, MDH. Colonnes : N-1 | LF N | N.
+
+| Édition | Recettes fiscales | Total des recettes ordinaires |
+|---|---|---|
+| déc. 2020 | 218 419 / 192 166 / 206 008 | 254 000 / 210 964 / 249 368 |
+| déc. 2021 | 206 007 / 201 892 / 223 552 | 249 318 / 226 922 / 261 077 |
+| déc. 2022 | 223 755 / 230 994 / 264 065 | 261 380 / 253 738 / 308 833 |
+| déc. 2023 | 261 563 / 264 923 / 275 690 | 306 404 / 293 221 / 338 977 |
+| déc. 2024 | 275 008 / 280 422 / 313 061 | 338 262 / 309 824 / 367 791 |
+
+Révisions : 2022 = 264 065 (éd. 2022) puis 261 563 (éd. 2023) ; 2024 = 313 061 (éd. 2024) puis 314 478 (éd. 2025, déjà en série). URL : tgr.gov.ma/wps/wcm/connect/{e46b7485-6815-4402-98c3-2d142739bc87, 4a0ad267-8c65-430a-998f-9b2f9fe38b94, 78bedc12-a3bd-419c-9299-13500ea1df20, a6813a39-e9d0-49ef-8bd1-533dd9beea73, 41b5a460-9bc0-4163-afb6-8cf7977d41dd}/BSFP+Décembre+<année>.pdf.
+
+**PIB nominal HCP, base 2014 (MDH ; relevé du sous-agent, 2019-2021 recoupé avec data/series/hcp-b111-ressources-emplois.csv)** : 2019 1 239 836 ; 2020 1 152 419 ; 2021* 1 284 154 (CN 2021, juin 2022, hcp.ma/file/233386, PDF p. 7) — 2021 révisé 1 274 727, 2022* 1 330 158 (hcp.ma/file/237651, p. 1) — 2022 1 333 539, 2023 1 479 763, 2024 1 596 799 (secteurs institutionnels 2024, déc. 2025, hcp.ma/file/246175, PDF p. 11) — 2023 1 485 635, 2024* 1 614 569, 2025 1 720 201 (secteurs 2025, déc. 2026, hcp.ma/file/249860, PDF p. 9). Aucun millésime unique 2019-2024. Pages HCP non recontrôlées sur l'image (à faire avant usage).
+
+Double compte : le BMSFP est « hors TVA des collectivités » ; la part de TVA des collectivités (BMSFL) n'est donc pas dans les recettes de l'État — additionner les deux est possible, rapporter la part de TVA aux recettes de l'État ne l'est pas sans le dire.
+
+PDF : .scratch-sources/ (bsfp-20{20..24}-12.pdf, hcp-cn-*.pdf ; SHA256SUMS), non versés au corpus (~/data, accord requis).
+
+BMSFL déc. 2025 : indécidable (liste TGR sans mars 2025-mars 2026 ; alias cf1736ad réutilisé chaque mois). Art. 45 seconde source (DGCT) : site et Internet Archive injoignables le 24/12.
