@@ -31,8 +31,6 @@ Une loi est datée par le dahir qui la promulgue ; son entrée en vigueur est do
 
 {{< include _gen/overview-adjacent.md >}}
 
-<!-- TODO (documentaliste) : texte coordonné de la loi n° 47-06 (SGG ou Adala) pour les passages que les lois modificatives impriment en pointillés : droit minimum de la taxe professionnelle (art. 9-II), barème de la taxe sur les opérations de construction pour les immeubles collectifs et les logements individuels (art. 54), tarifs des hôtels par étoiles de la taxe de séjour (art. 73-b), articles 2 à 4 après la loi n° 07-20, numérotation de l'art. 6-I-A. -->
-
 ## Les antécédents et la loi n° 47-06 de 2007 {#sec-finances-locales-loi-47-06}
 
 La loi n° 47-06 remplace un ensemble de textes épars par un code unique de la fiscalité locale. Son article 176 abroge, à compter de son entrée en vigueur, quatre textes : le dahir n° 1-61-442 du [30 décembre 1961]{.insecable} instituant l'impôt des patentes ; la loi n° 37-89 relative à la taxe urbaine, promulguée par le dahir n° 1-89-228 du [30 décembre 1989]{.insecable} ; la loi n° 22-97, qui instituait au profit des chambres de commerce, d'industrie et de services, d'artisanat et des pêches maritimes un décime additionnel à l'impôt des patentes (dahir n° 1-97-170 du [2 août 1997]{.insecable}) ; enfin la loi n° 30-89 relative à la fiscalité des collectivités locales et de leurs groupements [@bo-5584-2007, p. 1288]. Le prédécesseur direct de la taxe professionnelle est donc un texte de l'indépendance, l'impôt des patentes de 1961 ; la loi de 2007 abroge sans dresser de table de correspondance entre les anciens impôts et les nouvelles taxes.
@@ -53,9 +51,7 @@ Les articles 2 à 4 de la loi attribuent chaque taxe à un niveau de [collectivi
 
 : Les dix-sept taxes de la loi n° 47-06 et leurs bénéficiaires, 2007 {#tbl-finances-locales-taxes-2007}
 
-Sources : loi n° 47-06, articles 2 à 4 [@bo-5584-2007, p. 1261]. Note de lecture : le total de dix-sept est la somme des trois listes. La loi n° 07-20 rebaptise la taxe de séjour « taxe de séjour aux établissements touristiques et autres formes d'hébergement touristique » [@bo-7014-2021, p. 1189] ; la loi n° 14-25 ne touche pas aux articles 2 à 4 [@bo-7418-2025, pp. 2233-2234].
-
-<!-- TODO (documentaliste) : la loi n° 07-20 réécrit les articles 2 et 3 en les imprimant avec des pointillés ; le maintien de dix-sept taxes après 2021 reste à établir sur le texte coordonné. -->
+Sources : loi n° 47-06, articles 2 à 4 [@bo-5584-2007, p. 1261]. Note de lecture : le total de dix-sept est la somme des trois listes. La loi n° 07-20 rebaptise la taxe de séjour « taxe de séjour aux établissements touristiques et autres formes d'hébergement touristique » [@bo-7014-2021, p. 1189] ; la loi n° 14-25 ne touche pas aux articles 2 à 4 [@bo-7418-2025, pp. 2233-2234]. La version consolidée de 2025 compte toujours onze taxes communales, trois taxes des préfectures et provinces et trois taxes régionales [@adala-47-06-2025, pp. 3-4].
 
 Le produit de plusieurs taxes ne revient pas en entier à la collectivité bénéficiaire. En 2007, la taxe professionnelle est partagée entre les communes (80 %), les chambres professionnelles (10 %) et le budget général de l'État (10 %) ; la taxe d'habitation entre les communes (90 %) et le budget général (10 %) ; la taxe de services communaux entre les communes (95 %) et les régions (5 %) ; la taxe sur l'extraction des produits de carrières entre la commune (90 %) et la région (10 %) [@bo-5584-2007, p. 1265, pp. 1268-1269, pp. 1275-1276]. La part du budget général rémunère l'État « au titre des [frais de gestion](#g-frais-de-gestion) », c'est-à-dire de l'établissement de la taxe par ses services. La loi n° 07-20 ramène ces frais à 2 % (@sec-finances-locales-reformes).
 
@@ -85,9 +81,7 @@ La taxe est établie sur la « valeur locative annuelle brute, normale et actuel
 
 Chaque activité est rangée dans l'une des trois classes d'une nomenclature annexée à la loi, la « Nomenclature des activités soumises à la taxe professionnelle », tableau alphabétique publié à la suite du texte [@bo-5584-2007, p. 1289]. On y trouve par exemple l'accordeur de piano en classe 3, le marchand d'accessoires de téléphone en classe 2, l'exploitant de clinique d'accouchements en classe 1 [@bo-5584-2007, p. 1289]. À chaque classe correspond un taux proportionnel appliqué à la valeur locative : 10 % pour la classe 3, 20 % pour la classe 2, 30 % pour la classe 1 (article 9-I) [@bo-5584-2007, p. 1264]. La loi n° 07-20 ne modifie pas ces taux.
 
-Pour les redevables sans local fixe, tels que les marchands ambulants et les représentants visés à l'article 10-I-2°-b, la loi fixe un [droit minimum](#g-droit-minimum), c'est-à-dire un montant de taxe au-dessous duquel la cotisation ne peut descendre. En 2007, il vaut 300, 600 et 1 200 dirhams dans les communes urbaines pour les classes 3, 2 et 1, et 100, 200 et 400 dirhams dans les communes rurales (article 9-II) [@bo-5584-2007, p. 1264]. La loi n° 07-20 remplace la distinction entre communes urbaines et rurales par celle des communes dont le ressort inclut ou non un périmètre urbain [@bo-7014-2021, p. 1190].
-
-<!-- TODO (documentaliste) : montants du droit minimum après la loi n° 07-20 (art. 9-II) : seules quelques valeurs sont imprimées au BO 7014, p. 1190, le reste en pointillés ; à établir sur le texte coordonné. -->
+Pour les redevables sans local fixe, tels que les marchands ambulants et les représentants visés à l'article 10-I-2°-b, la loi fixe un [droit minimum](#g-droit-minimum), c'est-à-dire un montant de taxe au-dessous duquel la cotisation ne peut descendre. En 2007, il vaut 300, 600 et 1 200 dirhams dans les communes urbaines pour les classes 3, 2 et 1, et 100, 200 et 400 dirhams dans les communes rurales (article 9-II) [@bo-5584-2007, p. 1264]. La loi n° 07-20 remplace la distinction entre communes urbaines et rurales par celle des communes dont le ressort inclut ou non un périmètre urbain [@bo-7014-2021, p. 1190]. Selon la version consolidée, le droit minimum reste de 300, 600 et 1 200 dirhams dans les premières et passe à 200, 300 et 400 dirhams dans les secondes, pour les classes 3, 2 et 1 [@adala-47-06-2025, p. 14]. Par rapport aux montants des communes rurales de 2007, le minimum double pour la classe 3, augmente de moitié pour la classe 2 et ne change pas pour la classe 1.
 
 La [franchise](#g-franchise) est le seuil au-dessous duquel la taxe n'est pas émise. Elle est de 100 dirhams en 2007 (article 10-II) [@bo-5584-2007, p. 1265] et de 200 dirhams depuis la loi n° 07-20 [@bo-7014-2021, p. 1190]. La taxe est établie par [voie de rôle](#g-voie-de-role), c'est-à-dire sur une liste nominative des redevables dressée par l'administration (article 10-I-1°), et les redevables sont recensés chaque année par la commission chargée aussi de la taxe d'habitation (article 17) [@bo-5584-2007, pp. 1264-1265].
 
@@ -97,7 +91,7 @@ Toute activité professionnelle nouvellement créée est exonérée « pendant u
 
 Les exonérations permanentes s'allongent avec les réformes. La loi n° 05-10 y ajoute en 2010 les promoteurs immobiliers pour leurs activités de logement social [@bo-5822-2010, p. 239]. La loi n° 07-20 porte la liste de l'article 6-I-A à trente-huit cas, dont le Fonds Afrique 50, la société « Jardin zoologique national » et plusieurs fondations, et y insère les personnes physiques soumises à l'impôt sur le revenu au titre de revenus professionnels autres que ceux déterminés selon le résultat net réel, le résultat net simplifié ou le régime de l'auto-entrepreneur [@bo-7014-2021, pp. 1189-1190].
 
-<!-- TODO (documentaliste) : portée exacte de l'exonération des personnes physiques (art. 6-I-A-25° de la loi n° 07-20) et numérotation de l'art. 6-I-A entre 2010 et 2021, à établir sur le texte coordonné. -->
+<!-- TODO (documentaliste) : numérotation de l'art. 6-I-A entre 2010 et 2021 (la version consolidée Adala de 2025, p. 8, place cette exonération au 25°, sans note de renumérotation). -->
 
 ## La taxe d'habitation {#sec-finances-locales-th}
 
@@ -146,13 +140,11 @@ La [taxe sur les terrains urbains non bâtis](#g-taxe-terrains-non-batis) frappe
 
 ### Les autres taxes communales {#sec-finances-locales-autres-communales}
 
-Les autres taxes communales frappent l'urbanisation, quelques activités et quelques consommations. La taxe sur les opérations de construction se paie au mètre carré couvert : de 10 à 20 dirhams pour les immeubles collectifs et les locaux industriels ou commerciaux, de 20 à 30 dirhams pour les logements individuels, de 100 à 500 dirhams pour les opérations de restauration (article 54) [@bo-5584-2007, p. 1272]. La loi n° 07-20 étend son champ aux permis de réfection, de régularisation et de démolition [@bo-7014-2021, pp. 1192-1197].
-
-<!-- TODO (documentaliste) : barème de l'art. 54 après la loi n° 07-20 (immeubles collectifs et logements individuels imprimés en pointillés au BO 7014, p. 1193 ; montants des nouveaux permis à contrôler sur l'image) ; ne pas chiffrer avant le texte coordonné. -->
+Les autres taxes communales frappent l'urbanisation, quelques activités et quelques consommations. La taxe sur les opérations de construction se paie au mètre carré couvert : de 10 à 20 dirhams pour les immeubles collectifs et les locaux industriels ou commerciaux, de 20 à 30 dirhams pour les logements individuels, de 100 à 500 dirhams pour les opérations de restauration (article 54) [@bo-5584-2007, p. 1272]. La loi n° 07-20 étend son champ aux permis de réfection, de régularisation et de démolition [@bo-7014-2021, pp. 1192-1197]. La version consolidée maintient les fourchettes de 10 à 20 et de 20 à 30 dirhams, y ajoute un tarif de 5 à 10 dirhams pour le recasement des habitants de bidonvilles et la réhabilitation des maisons menaçant ruine, fixe un minimum de 1 000 dirhams par permis de construire ou de régularisation, et prévoit un montant forfaitaire de 200 à 500 dirhams pour la réfection et de 500 à 1 000 dirhams pour la démolition [@adala-47-06-2025, pp. 38-39].
 
 La taxe de séjour se paie par personne et par nuitée. En 2007, elle va de 15 à 30 dirhams dans les maisons d'hôtes, les centres de congrès et les hôtels de luxe, de 10 à 25 dirhams dans les hôtels cinq étoiles et les clubs privés, de 5 à 10 dirhams dans les hôtels quatre étoiles et les villages de vacances, de 3 à 7 dirhams dans les hôtels trois étoiles et les résidences touristiques, de 2 à 5 dirhams dans les hôtels d'une et deux étoiles, les motels, gîtes et relais (article 73) ; les enfants de moins de douze ans sont exonérés (article 71) [@bo-5584-2007, p. 1274]. La loi n° 07-20 étend la taxe aux formes d'hébergement régies par la loi n° 80-14 de 2015 et ajoute des catégories : clubs hôteliers et riads ou maisons loués aux touristes de 10 à 25 dirhams, autres formes d'hébergement de 2 à 5 dirhams [@bo-7014-2021, p. 1194, p. 1197].
 
-<!-- TODO (documentaliste) : alinéa b de l'art. 73 (hôtels par étoiles) imprimé en pointillés au BO 7014, p. 1194 : maintien du tarif de 2007 à établir sur le texte coordonné. -->
+La loi n° 07-20 imprime en pointillés l'alinéa relatif aux hôtels classés [@bo-7014-2021, p. 1194] : la version consolidée confirme le maintien des tarifs de 2007, de 10 à 25 dirhams pour les cinq étoiles, 5 à 10 pour les quatre étoiles, 3 à 7 pour les trois étoiles et 2 à 5 pour les deux et une étoiles [@adala-47-06-2025, p. 45].
 
 | Taxe | Assiette | Tarif ou taux de 2007 |
 |:-----|:---------|:----------------------|
@@ -221,15 +213,17 @@ Elle remplace l'article 45 relatif à la taxe sur les terrains urbains non bâti
 |:--------|:-----|:-------------------------|----------:|
 | 2008-2020 | zone immeuble | de 4 à 20 | 100 |
 | 2008-2020 | zones de villas, de logement individuel et autres | de 2 à 12 | 100 |
+| 2021-juin 2025 | zone immeuble | de 4 à 20 | 200 |
+| 2021-juin 2025 | zones de villas, de logement individuel et autres | de 2 à 12 | 200 |
 | depuis juin 2025 | zones équipées | de 15 à 30 | 200 |
 | depuis juin 2025 | zones d'équipement intermédiaire | de 5 à 15 | 200 |
 | depuis juin 2025 | zones faiblement équipées | de 0,5 à 2 | 200 |
 
 : Tarif de la taxe sur les terrains urbains non bâtis, article 45, 2008-2025 {#tbl-finances-locales-tnb}
 
-Sources : [@bo-5584-2007, p. 1270; @bo-7014-2021, p. 1193; @bo-7418-2025, p. 2233]. Note de lecture : la franchise est portée à 200 dirhams en 2021 par la loi n° 07-20 ; le tarif applicable dans chaque commune est fixé dans la fourchette par arrêté de l'ordonnateur après approbation du conseil (article 168).
+Sources : [@bo-5584-2007, p. 1270; @bo-7014-2021, p. 1193; @tgr-47-06-2021, p. 34 du PDF; @adala-47-06-2025, pp. 34-35; @bo-7418-2025, p. 2233]. Note de lecture : la franchise est portée à 200 dirhams en 2021 par la loi n° 07-20, qui laisse les fourchettes de 2007 inchangées (texte coordonné de la TGR) ; le tarif applicable dans chaque commune est fixé dans la fourchette par arrêté de l'ordonnateur après approbation du conseil (article 168).
 
-<!-- TODO (documentaliste) : tarifs de l'art. 45 entre 2021 et juin 2025 (maintien des fourchettes de 2007 sous la loi n° 07-20) à établir sur le texte coordonné. -->
+<!-- TODO (documentaliste) : tarifs de l'art. 45 entre 2021 et juin 2025 : seule source lue, le texte coordonné de la TGR (sans valeur officielle) ; recouper avec une seconde version consolidée (DGCT, décembre 2024). -->
 
 Les autres articles de la loi n° 14-25 réorganisent le recouvrement : ils rendent à la direction générale des impôts l'émission de la taxe d'habitation et de la taxe de services communaux et créent le percepteur communal (@sec-finances-locales-recouvrement).
 

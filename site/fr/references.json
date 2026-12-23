@@ -2720,5 +2720,86 @@
     },
     "publisher": "Trésorerie générale du Royaume (TGR)",
     "title-short": "TGR, finances locales, octobre 2026"
+  },
+  {
+    "id": "adala-47-06-2025",
+    "type": "legislation",
+    "title": "Dahir n° 1-07-195 du 30 novembre 2007 portant promulgation de la loi n° 47-06 relative à la fiscalité des collectivités locales, version consolidée à la date du 3 juillet 2025",
+    "publisher": "Adala (ministère de la Justice)",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          3
+        ]
+      ]
+    },
+    "URL": "https://adala.justice.gov.ma/api/uploads/2026/07/27/Dahir%20n%C2%B0%201-07-195%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2047-06%20relative%20%C3%A0%20la%20fiscalit%C3%A9%20des%20collectivit%C3%A9s%20locales-1785161433649.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "note": "Texte consolidé en français intégrant les lois n° 05-10, 07-20 et 14-25 (158 p. ; pages imprimées = pages PDF − 1) ; sans valeur officielle, seul le Bulletin officiel fait foi.",
+    "title-short": "Loi 47-06 (Adala, consolidée 2025)"
+  },
+  {
+    "id": "sgg-47-06-2025",
+    "type": "legislation",
+    "title": "القانون رقم 47.06 المتعلق بجبايات الجماعات المحلية، صيغة موطدة بتاريخ 28 أغسطس 2025",
+    "publisher": "Secrétariat général du gouvernement (SGG)",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          8,
+          28
+        ]
+      ]
+    },
+    "URL": "https://www.sgg.gov.ma/Portals/1/textesconsolides/47_06.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "note": "Texte consolidé en arabe (152 p.) ; sans valeur officielle : « لا يحتج إلا بالنصوص في صيغتها المنشورة بالجريدة الرسمية ».",
+    "title-short": "Loi 47-06 (SGG, consolidée 2025)"
+  },
+  {
+    "id": "tgr-47-06-2021",
+    "type": "legislation",
+    "title": "Dahir n° 1-07-195 portant promulgation de la loi n° 47-06 relative à la fiscalité des collectivités territoriales, texte modifié par la loi n° 07-20",
+    "publisher": "Trésorerie générale du Royaume (TGR)",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          9,
+          30
+        ]
+      ]
+    },
+    "URL": "https://www.tgr.gov.ma/wps/wcm/connect/33c059d4-b7db-4904-83ca-762e8efeaa30/dahir+1-07-195+portant+loi+47-06.pdf?MOD=AJPERES",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "note": "Texte coordonné après la loi n° 07-20 (fichier du 30 septembre 2021, 220 p., pages non numérotées : pages PDF citées) ; sans valeur officielle ; reproduit par endroits les pointillés du Bulletin officiel.",
+    "title-short": "Loi 47-06 (TGR, coordonnée 2021)"
   }
 ]
