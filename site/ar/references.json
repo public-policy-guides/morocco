@@ -2282,5 +2282,43 @@
       ]
     },
     "title-short": "BO 5266 (2004)"
+  },
+  {
+    "id": "bo-6290-2014",
+    "type": "legislation",
+    "title": "Dahir n° 1-14-143 du 22 août 2014 portant promulgation de la loi n° 03-14 complétant le dahir portant loi n° 1-72-184 relatif au régime de sécurité sociale (indemnité pour perte d'emploi)",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "6290",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6290_Ar.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "note": "BO du 11 septembre 2014, p. 6810-6812.",
+    "title-short": "BO 6290 (2014)"
+  },
+  {
+    "id": "bo-6317-2014",
+    "type": "legislation",
+    "title": "Décret n° 2-14-14 du 10 décembre 2014 modifiant le décret n° 2-01-2723 fixant le montant des cotisations dues à la CNSS",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "6317",
+    "URL": "https://web.archive.org/web/20180920150224id_/http://www.sgg.gov.ma:80/BO/AR/2014/BO_6317_Ar.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "note": "BO du 15 décembre 2014, p. 8410.",
+    "title-short": "BO 6317 (2014)"
   }
 ]

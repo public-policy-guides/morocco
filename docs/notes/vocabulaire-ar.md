@@ -324,3 +324,19 @@ Source des termes : texte consolidé arabe Adala au 3 mars 2025 (corpus sources-
 | Indemnité pour perte d'emploi | التعويض عن فقدان الشغل | Adala, art. 43, p. 28 | verifie |
 | Pension d'invalidité / de vieillesse | راتب عن الزمانة / الشيخوخة | Adala, art. 43, p. 28 | verifie |
 | Paramètre (en-tête de tableau) | المقدار | forgé | a_verifier |
+
+## Indemnité pour perte d'emploi (2026-12-24, loi 03-14, BO ar 6290 lu sur l'image ; Adala 2025 p. 29-30)
+
+| Français | Arabe | Source | Statut |
+|:--|:--|:--|:--|
+| Perte involontaire d'emploi | فقد شغله بكيفية لا إرادية | BO 6290 p. 6812, art. 46 bis ; Adala p. 29 | verifie |
+| Demandeur d'emploi (inscrit à l'ANAPEC) | طالب للشغل لدى الوكالة الوطنية لإنعاش التشغيل والكفاءات | idem | verifie |
+| Apte au travail | قادرا على العمل | idem | verifie |
+| Assurance volontaire | التأمين الاختياري | idem | verifie |
+| Salaire mensuel moyen déclaré | الأجر الشهري المتوسط المصرح به | art. 46 ter, BO p. 6812 | verifie |
+| Déchéance du droit | سقوط الحق | art. 46 quater | verifie |
+| Force majeure | قوة قاهرة | art. 46 quater | verifie |
+| Art. 46 bis / ter / quater / quinquies | الفصل 46 المكرر / المكرر مرتين / المكرر ثلاث مرات / المكرر أربع مرات | BO p. 6812 | verifie |
+| Marins pêcheurs à la part | البحارة الصيادون بالمحاصة | art. 20, BO p. 6811 | verifie |
+| Carte de conducteur professionnel | بطاقة السائق المهني | art. 20, BO p. 6811 | verifie |
+| Non-salariés (Cour des comptes) | العمال غير الأجراء | CdC 2025-2026, BO 7567 bis p. 9172 | verifie |
