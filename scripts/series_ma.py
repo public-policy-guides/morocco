@@ -220,6 +220,38 @@ def lire_s13_pdf(pdf: str, page: int, edition: str) -> list[dict]:
     return out
 
 
+# S.13, compte d'affectation des revenus primaires : impôts sur la production et les importations
+# (D.2) reçus, page qui précède celle du compte de distribution secondaire. (fichier, page, édition)
+HCP_PDF_S13_PRIMAIRE = [(f, pg - 1, ed) for f, pg, ed in HCP_PDF_S13]
+
+
+def lire_s13_d2_pdf(pdf: str, page: int, edition: str) -> list[dict]:
+    lignes = _texte(pdf)[page - 1]
+    if not any("Administrations Publiques (S.13)" in l for l in lignes):
+        raise ValueError(f"{pdf} p. {page} : pas la page des comptes de S.13")
+    entete = next(l for l in lignes if "Code" in l and "Opérations" in l)
+    annees = re.findall(r"(20\d\d)(\*{0,2})", entete)
+    debut = next(i for i, l in enumerate(lignes) if "affectation des revenus primaires" in l)
+    out = []
+    for l in lignes[debut + 1:]:
+        t = l.strip()
+        if t == "Emplois":
+            break
+        m = re.match(r"(D\.2)\s+(.+?)\s{2,}(.+)$", t)
+        if not m:
+            continue
+        nums = [c for c in re.split(r"\s{2,}", m.group(3)) if _NOMBRE.match(c)]
+        if len(nums) != len(annees):
+            raise ValueError(f"{pdf} p. {page} : D.2 : {nums} pour {annees}")
+        for (a, etoiles), c in zip(annees, nums):
+            out.append({"source": pdf, "edition": edition, "page_pdf": page, "cote": "ressources",
+                        "code": "D.2", "operation": m.group(2).strip(), "annee": int(a),
+                        "statut": etoiles, "valeur_mdh": _nombre(c)})
+    if not out:
+        raise ValueError(f"{pdf} p. {page} : D.2 introuvable")
+    return out
+
+
 # Comptes des ménages (S.14) en PDF, base 2014 : compte de distribution secondaire du revenu,
 # toutes les lignes (B.5, D.62, D.7 reçus ; D.5, D.61, D.7 versés ; B.6). (fichier, page, édition)
 HCP_PDF_S14 = [("hcp-cn-secteurs-2022-fr.pdf", 23, "Comptes des secteurs institutionnels 2022"),
@@ -1217,6 +1249,8 @@ def main() -> int:
 
     ecrire("hcp-s13-distribution-secondaire-pdf.csv",
            [l for f, pg, ed in HCP_PDF_S13 for l in lire_s13_pdf(f, pg, ed)])
+    ecrire("hcp-s13-affectation-primaire-pdf.csv",
+           [l for f, pg, ed in HCP_PDF_S13_PRIMAIRE for l in lire_s13_d2_pdf(f, pg, ed)])
 
     menages = [l for l in lire_hcp("hcp-cn-menages-2014-b451.xlsx")
                if l["compte"] == "Compte de distribution secondaire du revenu"]

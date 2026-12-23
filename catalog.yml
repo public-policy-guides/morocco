@@ -36,10 +36,10 @@
     - Instantané data/series/hcp-b441-administrations-publiques.csv.
 
 - id: ma.hcp_s13_editions
-  titre: Distribution secondaire du revenu des administrations publiques, par édition du HCP
+  titre: Distribution secondaire du revenu des administrations publiques (et impôts sur la production reçus, D.2), par édition du HCP
   unite: millions de dirhams
   perimetre: Maroc, administrations publiques (S.13)
-  titre_ar: التوزيع الثانوي لدخل الإدارات العمومية، حسب طبعة المندوبية السامية للتخطيط
+  titre_ar: التوزيع الثانوي لدخل الإدارات العمومية (والضرائب على الإنتاج والواردات المتلقاة، D.2)، حسب طبعة المندوبية السامية للتخطيط
   unite_ar: مليون درهم
   perimetre_ar: المغرب، الإدارات العمومية (S.13)
   frequence: A
@@ -58,7 +58,7 @@
       url: https://www.hcp.ma/file/249757/
       consulte_le: 2026-12-08
   caveats:
-    - Instantanés hcp-b441-administrations-publiques.csv et hcp-s13-distribution-secondaire-pdf.csv.
+    - Instantanés hcp-b441-administrations-publiques.csv, hcp-s13-distribution-secondaire-pdf.csv et hcp-s13-affectation-primaire-pdf.csv (D.2).
     - Une colonne par édition, jamais raccordées.
 
 - id: ma.hcp_s14_editions

@@ -8,8 +8,6 @@
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
-
 ## خطة المجلد {#sec-consommation-plan}
 
 - @sec-consommation-depense — متوسط النفقة السنوية للفرد سنة 2022 حسب البحث الوطني حول مستوى معيشة الأسر، 20 658 درهمًا، حسب الوسط، وبنيتها حسب المجموعات الكبرى من السلع والخدمات.

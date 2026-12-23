@@ -17,12 +17,12 @@
    ]
   },
   "ar/cadre/index.html": {
-   "empreinte": "05299f3d01efe842c0d4a7df8906a8318cb8ae3b",
-   "empreinte_cellules": "962c56f6939ff42442e191b71d69823349049ad8",
+   "empreinte": "d1e7bd13b74895e34a0faa080befadfb43920c2a",
+   "empreinte_cellules": "530439965ebf30bf533deafc0d1f6beae1b5e450",
    "empreinte_titres": "474c8b32aaf7bbe61a9c0bdefc6ec2f1eea5b861",
-   "figures": 2,
-   "mots_prose": 1275,
-   "n_cellules": 296,
+   "figures": 3,
+   "mots_prose": 1768,
+   "n_cellules": 361,
    "titres": [
     "المحتويات",
     "الإطار",
@@ -483,12 +483,12 @@
    ]
   },
   "fr/cadre/index.html": {
-   "empreinte": "8abbafb61aaeabe974ff530d2ec5ab8023715bfe",
-   "empreinte_cellules": "28118fe5e955ddc96295b0886f0ac21c0b434312",
+   "empreinte": "4ca03a11c36becb1f534e22f0a66260ae0f0692f",
+   "empreinte_cellules": "f7bfdfb6f1f8e0f7fe3d010df296a7b2afa762d0",
    "empreinte_titres": "d5cfae392001176284a666ae2254c975ccb93c65",
-   "figures": 2,
-   "mots_prose": 1387,
-   "n_cellules": 296,
+   "figures": 3,
+   "mots_prose": 1913,
+   "n_cellules": 361,
    "titres": [
     "Table des matières",
     "Le cadre",

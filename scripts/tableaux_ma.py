@@ -107,11 +107,14 @@ COURTS = {"Tableur B441": "Tableur (2014-2020)",
 def s13_editions(code: str, cote: str) -> pd.DataFrame:
     """Une opération des administrations publiques (S.13), une colonne par édition du HCP :
     les révisions se lisent d'une colonne à l'autre. 2024 : semi-définitif ; 2025 : provisoire."""
+    primaire = code == "D.2"   # D.2 : compte d'affectation des revenus primaires
+    compte = "Compte d’affectation des revenus primaires" if primaire else \
+        "Compte de distribution secondaire du revenu"
     x = lire("hcp-b441-administrations-publiques.csv")
-    x = x[(x.code == code) & (x.cote == cote)
-          & (x.compte == "Compte de distribution secondaire du revenu")].assign(
+    x = x[(x.code == code) & (x.cote == cote) & (x.compte == compte)].assign(
         edition="Tableur B441")
-    p = lire("hcp-s13-distribution-secondaire-pdf.csv")
+    p = lire("hcp-s13-affectation-primaire-pdf.csv" if primaire
+             else "hcp-s13-distribution-secondaire-pdf.csv")
     p = p[(p.code == code) & (p.cote == cote)]
     d = pd.concat([x[["edition", "annee", "valeur_mdh"]], p[["edition", "annee", "valeur_mdh"]]])
     t = d.pivot_table(index="annee", columns="edition", values="valeur_mdh")

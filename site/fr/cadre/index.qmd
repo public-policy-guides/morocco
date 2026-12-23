@@ -8,7 +8,25 @@ Ce volume est une ébauche. Il ne donne pour l'instant que le [produit intérieu
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+Les administrations publiques reçoivent trois grands prélèvements dans les comptes nationaux : les impôts sur la production et les importations, les impôts courants sur le revenu et le patrimoine, et les cotisations sociales. Leur somme passe de 26,5 % du PIB en 2014 à 30,6 % en 2025 (@fig-cadre-poids).
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+LIB = {"d2": "Impôts sur la production et les importations", "d5": "Impôts courants sur le revenu et le patrimoine",
+       "d61": "Cotisations sociales"}
+p = tm.poids_s13({k: (c, "ressources") for k, c in (("d2", "D.2"), ("d5", "D.5"), ("d61", "D.61"))})
+p.loc["total"] = p.sum()
+p = p.rename(index={**LIB, "total": "Total des trois prélèvements"}).reset_index(names="En % du PIB")
+fig = tm.figure(p, ylabel="% du PIB")
+fig.axes[0].set_ylim(0, 35)
+tm.riche(p, ("ma.hcp_s13_editions", "ma.hcp_s1_editions", "ma.hcp_b111_ressources_emplois"),
+         slug="cadre-poids", decimales=1, fig=fig,
+         caption="Ce que prélèvent les administrations publiques, 2014-2025 (en % du PIB)",
+         sources_md="Numérateurs : HCP, comptes des administrations publiques (S.13), ressources du compte d'affectation des revenus primaires (D.2) et du compte de distribution secondaire du revenu (D.5, D.61) : tableau B441 pour 2014 à 2020 [@hcp-b441], comptes des secteurs institutionnels 2022 et 2025 et comptes provisoires 2024 pour 2020 à 2025 [@hcp-secteurs-2022; @hcp-provisoires-2024; @hcp-secteurs-2025]. PIB : HCP, comptes nationaux 2014-2021 pour 2014 à 2019 [@hcp-b111], comptes des secteurs institutionnels pour 2020 à 2025 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         note_lecture="Parts calculées ici, base 2014. Chaque montant est pris dans la dernière publication du HCP qui donne l'année ; les publications se révisent. Le total additionne des opérations de nature différente (impôts liés à la production, impôts sur le revenu, cotisations) ; il omet les impôts en capital. 2024 : données semi-définitives ; 2025 : données provisoires.")
+```
 
 ## Le plan du volume {#sec-cadre-plan}
 
