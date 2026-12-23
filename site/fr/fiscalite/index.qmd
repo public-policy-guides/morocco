@@ -1,6 +1,6 @@
 # Présentation {#sec-fiscalite-presentation}
 
-Ce volume présente les trois grands impôts de l'État marocain : l'[impôt sur les sociétés](#g-impot-societes), la taxe sur la valeur ajoutée ([TVA](#g-tva)) et l'[impôt sur le revenu](#g-ir). Tous trois relèvent du code général des impôts, que chaque loi de finances réécrit article par article. Le volume dit leurs taux et leurs barèmes, la manière dont les lois de finances de 2023 à 2026 les ont transformés, le coût des exonérations et des [taux réduits](#g-taux-reduit) qui s'en écartent, puis leur rendement selon trois publications qui n'ont pas le même champ.
+Ce volume présente les trois grands impôts de l'État marocain : l'[impôt sur les sociétés](#g-impot-societes), la taxe sur la valeur ajoutée ([TVA](#g-tva)) et l'[impôt sur le revenu](#g-ir). Tous trois relèvent du code général des impôts, que chaque loi de finances réécrit article par article. Le volume dit leurs taux et leurs barèmes, la manière dont les lois de finances de 2023 à 2026 les ont transformés, le coût des exonérations et des [taux réduits](#g-taux-reduit) qui s'en écartent, puis leur rendement selon trois publications qui n'ont pas le même champ. Il présente aussi les autres impôts de l'État inscrits au code : droits d'enregistrement, droits de timbre et taxe sur les contrats d'assurances (@sec-fiscalite-autres).
 
 Entre 2023 et 2026, l'État conduit trois réformes qui se suivent d'année en année. La loi de finances 2023 engage la convergence des taux de l'impôt sur les sociétés vers trois taux cibles, atteints avec les exercices de 2026 (@sec-fiscalite-is). La loi de finances 2024 ramène la TVA de quatre taux à deux, selon un calendrier qui s'achève le 1^er^ janvier 2026 (@sec-fiscalite-tva). La loi de finances 2025 refond le barème de l'impôt sur le revenu, que la loi de finances 2026 retouche à son tour pour les charges de famille (@sec-fiscalite-ir). Le rapport sur les dépenses fiscales annexé au projet de loi de finances 2026 mesure ce que ces réformes ont retiré du coût des régimes dérogatoires (@sec-fiscalite-depenses). Les trois dernières sections donnent le rendement des impôts : les [recettes fiscales](#g-recettes-fiscales) brutes publiées par la Trésorerie générale du Royaume, les recettes nettes de la situation des charges et ressources du Trésor (@sec-fiscalite-deux-champs), enfin les impôts sur le revenu payés par les ménages selon les comptes nationaux (@sec-fiscalite-menages).
 
@@ -33,7 +33,8 @@ tm.riche(p, ("ma.tgr_bmsfp_recettes_brutes", "ma.mef_scrt_recettes_nettes", "ma.
 - @sec-fiscalite-2026 — L'état des trois impôts en 2026 : l'article du code général des impôts qui fixe chacun, ses taux et sa dernière réforme d'ensemble. Les taxes intérieures de consommation, hors du code, reposent sur le dahir portant loi du 9 octobre 1977.
 - @sec-fiscalite-is — L'impôt sur les sociétés, de ses taux de 2007 aux trois taux cibles de 20 %, 35 % et 40 % fixés par la loi de finances 2023, avec le calendrier de convergence des exercices ouverts de 2023 à 2026 et la cotisation minimale.
 - @sec-fiscalite-tva — La taxe sur la valeur ajoutée, que la loi de finances 2024 ramène de quatre taux (7 %, 10 %, 14 % et 20 %) à deux (10 % et 20 %) selon un calendrier qui s'achève le 1^er^ janvier 2026 ; la loi de finances 2027 en retouche les listes sans changer les taux.
-- @sec-fiscalite-ir — Le barème de l'impôt sur le revenu refondu par la loi de finances 2025 — tranche exonérée portée de 30 000 à 40 000 dirhams, taux marginal ramené de 38 % à 37 % —, la réduction pour charges de famille, les frais professionnels des salariés, l'exonération des pensions des régimes de base et le barème de la loi de finances 2027.
+- @sec-fiscalite-ir — Le barème de l'impôt sur le revenu refondu par la loi de finances 2025 — tranche exonérée portée de 30 000 à 40 000 dirhams, taux marginal ramené de 38 % à 37 % —, la réduction pour charges de famille, les frais professionnels des salariés, l'exonération des pensions des régimes de base et le barème de la loi de finances 2027, et les indemnités des salariés, dont les indemnités de licenciement exonérées dans la limite d'un million de dirhams depuis 2023.
+- @sec-fiscalite-autres — Les autres impôts de l'État inscrits au code : les droits d'enregistrement sur les donations (1,5 % dans la famille) et les actes qui suivent un décès, le code ne connaissant pas de droit de succession, les droits de timbre et la taxe sur les contrats d'assurances (7 %, 10 % et 14 %).
 - @sec-fiscalite-depenses — Les dépenses fiscales mesurées par le rapport annexé au projet de loi de finances 2026, selon la méthode de la perte initiale en recette : 274 mesures recensées et 32 015 millions de dirhams en 2025, dont la moitié pour la TVA, et ce que les réformes de 2023 et 2024 ont retiré.
 - @sec-fiscalite-deux-champs — Pourquoi les recettes brutes du bulletin de la Trésorerie générale du Royaume et les recettes nettes de la situation des charges et ressources du Trésor ne s'enchaînent pas : en 2024, la TVA à l'intérieur vaut 43 669 millions de dirhams dans l'une et 29 877 millions dans l'autre.
 - @sec-fiscalite-bmsfp — Les recettes fiscales brutes de l'État en 2024 et en 2025, avec la prévision de la loi de finances 2025, d'après le bulletin de décembre 2025 de la Trésorerie générale du Royaume.
@@ -215,6 +216,14 @@ La loi de finances 2025 exonère les pensions de retraite et rentes viagères ve
 
 Les pensions et rentes viagères qui restent imposables, et avant 2026 celles des régimes de base, bénéficient d'un abattement forfaitaire sur leur montant brut, déduction faite, le cas échéant, des cotisations et primes visées à l'article 59-III et IV (article 60-I). Il est de 40 % dans les éditions du code de 2008 à 2012 [@dgi-cgi-2008, p. 57; @dgi-cgi-2012, p. 62]. L'édition de 2014 distingue deux tranches, 55 % sur le montant brut annuel qui ne dépasse pas 168 000 dirhams et 40 % au-delà, en renvoyant aux lois de finances 2013 et 2014 [@dgi-cgi-2014, p. 71]. Le taux de la première tranche passe à 60 % par la loi de finances 2020 [@dgi-cgi-2021, p. 97], puis à 70 % par la loi de finances 2023 [@dgi-cgi-2026, p. 101].
 
+### Les indemnités des salariés {#sec-fiscalite-ir-indemnites}
+
+L'article 56 range parmi les revenus salariaux « les traitements », « les indemnités et émoluments » et « les salaires » [@dgi-cgi-2026, p. 89]. La liste des exonérations de l'article 57 ne nomme ni les heures supplémentaires ni l'indemnité de congés payés [@dgi-cgi-2026, pp. 89-95] ; elle exonère notamment les indemnités destinées à couvrir des frais engagés dans l'exercice de la fonction (1°), les indemnités journalières (6°), les bons représentatifs des frais de nourriture (13°) et, depuis la loi de finances 2023, les pourboires remis directement à leurs bénéficiaires (25°) [@dgi-cgi-2026, pp. 89, 91, 94].
+
+Les indemnités de rupture du contrat de travail sont exonérées dans une limite qui a changé en 2023. Jusqu'en 2022, l'indemnité de licenciement, l'indemnité de départ volontaire et les dommages et intérêts accordés en cas de licenciement l'étaient « dans la limite fixée par la législation et la réglementation en vigueur en matière de licenciement », les dommages et intérêts dans la limite de l'article 41 du code du travail [@dgi-cgi-2022, p. 88]. La loi de finances n° 50-22 pour 2023 remplace cette limite par un plafond : ces indemnités sont exonérées « dans la limite d'un million (1 000 000) de dirhams », et leur cumul « ne peut dépasser en aucun cas » ce montant [@dgi-cgi-2026, p. 90].
+
+La loi de finances n° 60-26 pour 2027 précise que l'article 56 vise les indemnités et émoluments quelle que soit leur nature ou leur qualification, et réécrit l'article 57-1° [@bo-7568bis-2026, p. 9543] ; la nouvelle rédaction de l'article 57-1° s'applique aux revenus acquis à compter du 1^er^ janvier 2030 [@bo-7568bis-2026, p. 9566].
+
 ### La loi de finances 2027 {#sec-fiscalite-ir-2027}
 
 La loi de finances n° 60-26 pour 2027, promulguée par le dahir n° 1-26-95 du 10 décembre 2026 et publiée au Bulletin officiel du 11 décembre 2026, réécrit encore l'article 73-I (article 7 de la loi) [@bo-7568bis-2026, pp. 9530, 9541, 9544]. Le barème cible exonère les revenus jusqu'à 60 000 dirhams et ne compte plus que trois taux : 10 % de 60 001 à 150 000 dirhams, 20 % de 150 001 à 500 000 dirhams, 30 % au-delà [@bo-7568bis-2026, p. 9544]. Il ne s'applique qu'à compter du 1^er^ janvier 2031 ; d'ici là, un barème transitoire fixé pour chaque année par le nouvel article 247-XXXXVII abaisse le taux marginal par paliers [@bo-7568bis-2026, pp. 9554-9555, 9567].
@@ -230,6 +239,55 @@ L'article 247-XXXXIX accorde enfin, à titre transitoire, aux personnes physique
 La même loi relève la réduction pour charges de famille à 700 dirhams par personne, dans la limite de 4 200 dirhams (@sec-fiscalite-ir-famille), et la déduction des frais professionnels à 45 % (@sec-fiscalite-ir-frais). Le texte cité est celui de l'édition arabe du Bulletin officiel ; l'édition de traduction officielle en français n'a pas été consultée.
 
 {{< include _gen/ir-textes-registre.md >}}
+
+## Les autres impôts de l'État {#sec-fiscalite-autres}
+
+À côté des trois grands impôts, le code général des impôts réunit les [droits d'enregistrement](#g-droits-enregistrement) (livre I, titre IV), les droits de timbre et la taxe sur les contrats d'assurances (livre III) [@dgi-cgi-2026, pp. 226, 488, 517]. La loi de finances 2026 en prévoit le rendement : 24 321 millions de dirhams pour les droits d'enregistrement et de timbre ensemble [@bo-7465bis-2025, p. 3849], 1 685 millions pour la taxe sur les contrats d'assurances [@bo-7465bis-2025, p. 3856]. Ce sont des prévisions de recettes, non des recettes encaissées.
+
+### Les donations et les successions {#sec-fiscalite-autres-enregistrement}
+
+Le code ne prévoit pas de droit sur la transmission par décès. Les droits d'enregistrement frappent les mutations « entre vifs, à titre gratuit ou onéreux, tels que vente, donation ou échange » (article 127-I-A-1°) [@dgi-cgi-2026, p. 227], et le tarif de l'article 133 ne contient aucun taux propre aux successions [@dgi-cgi-2026, pp. 247-254]. À l'occasion d'un décès, ce sont les actes qui l'accompagnent qui sont taxés : l'inventaire, le partage, la délivrance des legs, le testament.
+
+Les donations en ligne directe, entre époux et entre frères et sœurs sont taxées à 1,5 % (article 133-I-C-4°) ; la loi de finances 2018 a étendu ce taux aux donations entre la personne qui assure la kafala et l'enfant pris en charge [@dgi-cgi-2026, p. 249]. Le taux de 1,5 % figure déjà dans l'édition 2008 du code [@dgi-cgi-2008, p. 129] ; les taux de l'article 133 ont été fixés par la loi de finances n° 38-07 pour 2008, pour les actes établis à compter du 1^er^ janvier 2008 [@dgi-cgi-2026, p. 247]. Hors de ce cercle familial, la donation suit le taux de la vente du même bien : 3 % pour les biens meubles, 5 % pour les terrains nus, 6 % pour les fonds de commerce, les textes visant à chaque fois l'acquisition « à titre gratuit ou onéreux » [@dgi-cgi-2026, pp. 247, 248, 252-253].
+
+La donation est taxée sur la valeur des biens que les parties déclarent, « sans déduction des charges » (article 131-4°) [@dgi-cgi-2026, p. 244]. Les droits proportionnels ne peuvent être inférieurs à 100 dirhams (article 133-II) [@dgi-cgi-2026, p. 254].
+
+| Acte | Droit en 2026 | Article du code |
+|:-----|:--------------|:----------------|
+| Donation en ligne directe, entre époux, frères et sœurs, ou dans le cadre de la kafala | 1,5 % | 133-I-C-4° |
+| Donation hors de ce cercle | 3 % (meubles), 5 % (terrains nus), 6 % (fonds de commerce) | 133-I-B, G et A |
+| Partage entre copropriétaires, cohéritiers et coassociés (actif net) | 1,5 % | 133-I-C-6° |
+| Inventaire après décès (actif brut, hors habitation principale du défunt) | 1 % | 133-I-D-9° ; 131-17° |
+| Délivrance de legs | 1 % | 133-I-D-4° |
+| Testament | droit fixe de 200 dirhams | 135-II-2° |
+
+: Les droits d'enregistrement sur les donations et les actes qui suivent un décès en 2026 {#tbl-fiscalite-donations}
+
+Sources : [@dgi-cgi-2026, pp. 244, 246, 249-252, 255-256].
+
+La loi de finances 2027 ne modifie pas ces taux [@bo-7568bis-2026, pp. 9555-9556].
+
+### Les droits de timbre {#sec-fiscalite-autres-timbre}
+
+Les droits de timbre forment le livre III du code depuis la loi de finances n° 40-08 pour 2009 [@dgi-cgi-2026, p. 488]. Ils frappent les actes soumis à l'enregistrement et les écrits énumérés à l'article 252 (article 249), et les exonérations des droits d'enregistrement de l'article 129 valent aussi pour eux (article 250) [@dgi-cgi-2026, p. 488]. Le timbre mêle des droits proportionnels et des droits fixes.
+
+Le droit proportionnel le plus visible frappe les véhicules à moteur lors de leur première immatriculation au Maroc ou de leur dédouanement, selon leur valeur hors TVA : 5 % de 400 000 à 600 000 dirhams, 10 % jusqu'à 800 000, 15 % jusqu'à 1 000 000 et 20 % au-delà ; les véhicules électriques et hybrides n'y sont pas soumis [@dgi-cgi-2026, p. 494]. Ce barème est déjà en vigueur en 2017 [@dgi-cgi-2017, p. 301]. La loi de finances 2027 porte ses taux à 5 %, 12 %, 18 % et 25 % à compter du 1^er^ janvier 2027 [@bo-7568bis-2026, pp. 9555, 9567]. L'article 252 soumet aussi au droit de 0,25 % les quittances réglées en espèces par les commerçants [@dgi-cgi-2026, pp. 493-494].
+
+Les droits fixes s'attachent aux documents : 500 dirhams pour un passeport [@dgi-cgi-2026, p. 495], 75 dirhams pour la carte nationale d'identité électronique [@dgi-cgi-2026, p. 496], 20 dirhams par feuille pour les actes soumis au timbre de dimension [@dgi-cgi-2026, p. 498].
+
+### La taxe sur les contrats d'assurances {#sec-fiscalite-autres-assurances}
+
+La taxe sur les contrats d'assurances est entrée au livre III du code par la loi de finances n° 80-18 pour 2019 [@dgi-cgi-2026, p. 517], avec les taux qui sont encore les siens en 2026 [@dgi-cgi-2019, p. 439]. Elle porte sur « le montant des primes, surprimes ou cotisations » (article 283) [@dgi-cgi-2026, p. 520]. L'article 282 en exonère notamment les assurances contre les accidents du travail et les opérations dont l'exécution dépend de la durée de la vie humaine, sauf l'assurance décès des emprunteurs [@dgi-cgi-2026, pp. 518-520].
+
+| Opérations d'assurances | Taux |
+|:------------------------|:-----|
+| Corps de navires, responsabilité civile des véhicules fluviaux et maritimes | 7 % |
+| Assurances temporaires en cas de décès au bénéfice des organismes prêteurs ou des banques participatives | 10 % |
+| Crédit, véhicules terrestres et leur responsabilité civile, incendie, accidents corporels et maladie, autres risques | 14 % |
+
+: Les taux de la taxe sur les contrats d'assurances en 2026 (article 284) {#tbl-fiscalite-assurances}
+
+Source : [@dgi-cgi-2026, p. 521].
 
 ## Les dépenses fiscales {#sec-fiscalite-depenses}
 
