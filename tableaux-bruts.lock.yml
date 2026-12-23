@@ -1,5 +1,7 @@
 # Tableaux bruts admis (cliquet de `ppg-check-tables`, socle.editorial) : {fichier: {classe: n}}.
 # Ne peut que décroître : réécrire par `ppg-check-tables --record` après avoir converti des tableaux.
+site/ar/finances_locales/index.qmd:
+  serie: 1
 site/ar/fiscalite/_gen/ir-famille.md:
   serie: 1
 site/ar/fiscalite/index.qmd:
