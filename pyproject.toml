@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "AGPL-3.0-or-later" }
 dependencies = [
-    "socle-socio-fiscal",
+    "ppg-core",
 ]
 
 [project.optional-dependencies]
@@ -23,7 +23,7 @@ bypass-selection = true
 
 [tool.uv.sources]
 # Le cœur est un dépôt privé : on le tire par git (SSH).
-socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+ppg-core = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
 
 [tool.ruff]
 line-length = 100

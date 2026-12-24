@@ -14,19 +14,19 @@ from pathlib import Path
 
 import pandas as pd
 from matplotlib.ticker import FuncFormatter
-from socle import figtools_riche as fr
-from socle import quarto
-from socle.format import number
+from ppg_core import figtools_riche as fr
+from ppg_core import quarto
+from ppg_core.format import number
 
 RACINE = Path(__file__).resolve().parent.parent
 SERIES = RACINE / "data" / "series"
 POLICE_AR = RACINE / "scripts" / "fonts" / "NotoNaskhArabic-Regular.ttf"  # licence OFL, comme le précis tunisien
 
-from socle import libelles
-from socle.libelles import langue_depuis_cwd as langue
-from socle.libelles import traduire
-from socle.libelles import traduire_df as _traduire_df  # noqa: F401  (réexporté pour les tests)
-from socle.tableaux import tableau_riche
+from ppg_core import libelles
+from ppg_core.libelles import langue_depuis_cwd as langue
+from ppg_core.libelles import traduire
+from ppg_core.libelles import traduire_df as _traduire_df  # noqa: F401  (réexporté pour les tests)
+from ppg_core.tableaux import tableau_riche
 
 libelles.set_libelles(RACINE / "data")  # data/libelles-<langue>.yml
 
