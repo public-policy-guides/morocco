@@ -23,7 +23,7 @@ bypass-selection = true
 
 [tool.uv.sources]
 # Le cœur est un dépôt privé : on le tire par git (SSH).
-ppg-core = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+ppg-core = { git = "ssh://git@github.com/public-policy-guides/core.git", branch = "main" }
 
 [tool.ruff]
 line-length = 100
