@@ -1,12 +1,12 @@
 # Déclaration des socles suivis par ce dépôt (lue par `ppg-agents --configure`).
 # Convention : socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.
 [agents]
-socles = ["../../socle-socio-fiscal"]
+socles = ["../core"]
 ecartes = ["modeliste", "analyste-openfisca"]   # pas de modèle OpenFisca du pays
 
 # Démarrage de session (lu par `ppg-session start`).
 [session]
-voisins = ["${POLICY_GUIDES_SOURCES}/mena", "../../socle-socio-fiscal", "../tunisia"]
+voisins = ["${POLICY_GUIDES_SOURCES}/mena", "../core", "../tunisia"]
 relais = "docs/notes/backlog*.md"
 nb_relais = 2
 nb_fichiers = 10
