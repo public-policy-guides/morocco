@@ -2,7 +2,7 @@
 from pathlib import Path
 
 import pytest
-from socle import dispositif as d
+from ppg_core import dispositif as d
 
 RACINE = Path(__file__).resolve().parents[1] / "dispositifs"
 

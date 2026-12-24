@@ -72,7 +72,7 @@ L'âge limite de l'enfant relève du décret n° 2-72-541 du 30 décembre 1972 (
 #| output: asis
 # Tableau engendré par `ppg-tables` (tables/prestations_sociales.yml), liens vers l'explorateur de paramètres ;
 # mêmes valeurs que le dispositif (_gen/af-textes-tableau-valeurs.md, gardé pour l'édition arabe).
-from socle import vues
+from ppg_core import vues
 print(vues.table("af_cnss_evolution",
                  "Montant mensuel des allocations familiales de la CNSS (dirhams par enfant et par mois)",
                  "tbl-prestations-af", links=True, attrs=".striped"))

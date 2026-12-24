@@ -7,8 +7,8 @@ encore »).
 from __future__ import annotations
 
 import tableaux_ma as tm
-from socle import encadre_comptes as ec
-from socle.format import number
+from ppg_core import encadre_comptes as ec
+from ppg_core.format import number
 
 SCRT_CLE = {"décembre 2021": "mef-scrt-2021-12", "décembre 2022": "mef-scrt-2022-12",
             "décembre 2023": "mef-scrt-2023-12", "décembre 2024": "mef-scrt-2024-12"}
