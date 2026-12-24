@@ -1,5 +1,32 @@
 # Backlog — repères socio-fiscaux : Maroc
 
+## PROCHAINES ÉTAPES (pause du 2026-12-24, main 4dab6be ; consigne de Mahdi : reprendre par les tâches courtes)
+
+En attente d'un tiers ou de Mahdi :
+- [ ] Mail à Abderrahmane Riyad (PR #194, #195, ticket #196 d'openfisca-morocco) DÉPOSÉ dans Gmail le 24/12, à envoyer par
+  Mahdi (`~/relations-donnees/brouillons/2026-12-24-1-abderrahmane-riyad-pr-194-195-196.txt`, consigné dans echanges.yml).
+  Il demande s'il préfère que Mahdi fusionne lui-même quand la CI est verte. Selon la réponse : fusionner #194/#195 (ou attendre),
+  ouvrir une PR pour #196, puis monter openfisca-morocco ici.
+- [ ] Relecture humaine ar (§ sec-fiscalite-autres, sec-fiscalite-ir-indemnites, phrase art. 56/57-1° ajoutée le 24/12, définitions ar
+  des 3 nouvelles entrées de glossaire, sigles TGR/SCRT/LF de la page ar fiscalité) : trouver un relecteur ; une liste de points
+  précis peut être préparée.
+- [ ] Verser au corpus (sources-mena) : note circulaire DGI n° 717 tome I (téléchargement navigateur, cf. entrée relais 56), loi 15-01
+  (kafala), code du travail (indemnité de licenciement, heures sup, congés payés).
+
+Tâches COURTES faisables en autonomie (à faire en premier) :
+- [ ] Préparer la liste de points précis pour le relecteur ar (termes, sigles, passages rédigés à la main, avec liens).
+- [ ] Glossaire : relier `voir_aussi` de droits-enregistrement aux entrées droits-timbre et droit-fixe-proportionnel (golden à recapturer).
+- [ ] Barème IR ar : forme « 10 % فيما يفوق 30 000 » / « معفى » rendue par le socle (voir l'entrée plus bas) : à trancher ou à joindre à la liste ar.
+- [ ] Titre arabe officiel du dahir 1.72.184 (BO ar 3121) à verser dans `dispositifs/cotisations-cnss.yml` (entrée ci-dessous).
+- [ ] (facultatif) CST du PLF 2026 p. 41 (FAPSCS, ASD, Tadamon) : entrée plus bas.
+
+Tâches LONGUES (ensuite ; recommandation : A) :
+- A. Retraites : règles de calcul des pensions CNSS (dahir 1-72-184 art. 47-60, BO 3121) et RCAR (décret 2-77-551, BO 3389 bis ;
+  2-20-935, BO 7036) : note documentaire bornée, puis rédaction fr + ar, PR.
+- B. Indépendants : décrets 2.18.623 (AMO 6,37 %), 2.18.625 (retraite 10 %), 2.21.928 (1,57 × AMO).
+- C. Allocations familiales : sourcer le régime fondateur (1959 ou dahir 1-72-184) pour classer les ruptures.
+- D. IPC (série déjà commitée, bf1bbbb) : entrée au registre sources-mena, raccord avant 2017, page SMIG/SMAG en monnaie constante.
+
 
 ## Présentations de volume (r. 34), édition arabe (2026-12-23)
 
@@ -525,7 +552,7 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [ ] wt_qnlos0q3l3ak (3) / wt_eh8qmva475ux : exécution LF 2024 (Cour des comptes, BO 7567 bis p. 9329-9332 : IR 60,1, IS 73,5, TVA ≈ 102,1 MMDH, compensation 24,5 MMDH ; compensation par produit, FAPSCS 31 960,1 MDH ; cdc-relf-2024-ar.pdf) : à relire avant versement (volumes fiscalité, compensation). Dépenses fiscales par mesure PLF 2026 (sources-mena/data/maroc/depenses-fiscales-plf2026-{ir,tva}.csv) : facultatif.
 - [x] wt_3cu27zhwvkpn (LF 2027 votée) : déjà versée (relais 22-23).
 - [ ] wt_5woob2zwnd2j / wt_uwzh6rq3uisj : outil catalogue BO Maroc noté chez sources-mena ; attendre leur signal.
-- [ ] (2026-12-18, IPC pour SMIG/SMAG en monnaie constante, non commité) `ma.ipc` ajouté (catalog.yml, scripts/series_ma.py → data/series/hcp-ipc-2017.csv ; HCP base 2017, 2017-2025, corpus hcp-ipc-2017-grandes-divisions.xlsx). Reste : (1) entrée au registre sources-mena (`sources/registre.yml`, déjà modifié par une autre session : non touché) ; (2) profondeur avant 2017 : IPC base 2006 et ICV base 1989 non raccordés, aucun raccord publié par le HCP trouvé (chercher sur bds.hcp.ma ou l'annuaire statistique un tableau de raccord) ; (3) module `scripts/` du type `dinars_constants` (Tunisie) quand une page SMIG/SMAG en monnaie constante existera.
+- [ ] (2026-12-18, IPC pour SMIG/SMAG en monnaie constante ; commité depuis, bf1bbbb) `ma.ipc` ajouté (catalog.yml, scripts/series_ma.py → data/series/hcp-ipc-2017.csv ; HCP base 2017, 2017-2025, corpus hcp-ipc-2017-grandes-divisions.xlsx). Reste : (1) entrée au registre sources-mena (`sources/registre.yml`, déjà modifié par une autre session : non touché) ; (2) profondeur avant 2017 : IPC base 2006 et ICV base 1989 non raccordés, aucun raccord publié par le HCP trouvé (chercher sur bds.hcp.ma ou l'annuaire statistique un tableau de raccord) ; (3) module `scripts/` du type `dinars_constants` (Tunisie) quand une page SMIG/SMAG en monnaie constante existera.
 
 ## Reports du socle (20/12/2026, session policy-lab-deploy ; détail : socle-socio-fiscal/docs/notes/backlog.md, D3 et D12)
 
