@@ -49,6 +49,9 @@ prescription du recouvrement en 4 ans à compter du relevé de compte annuel ; r
 l'art. 2 de la loi 7-84 (non lu). SMIG (décision 4 de Mahdi) : 2-83-604 (BO 3691 bis, 1983), 2-85-58 (BO 3768, 14/1/1985), 2-85-679
 (BO 3801, 1/9/1985, p. 323). Conventions bilatérales (BO 3725, 3727, 3729 : avenant France 1965, Suède…) : hors champ pour l'instant.
 Toujours aucun modificatif du 2-72-543 (taux) dans les sommaires 1980-1986.
+FAIT (relais 68, PR #86, 609bc88) : ppg-core monté à a481a9b, structure fr régénérée (finances_locales), `ppg-deploy install`
+(pages.yml : contrôle des PR), synthèse prestations_sociales régénérée (texte fondateur → dahir 1-59-148), golden recapturé ;
+verify-all --tout vert. Reprise du dépouillement : décret 2-85-853 (BO 3885, sommaire p. 1 ; pas de couche texte, OCR page par page).
 FAIT (relais 67, PR #85) : BO 3923 (6/1/1988, fr p. 46-47) / BO ar 3922 (30/12/1987, p. 1340), images : décret 2-87-745 récrit l'art. 2
 du 2-79-691 : AU 1/1/1988, 54 DH par enfant dans la limite de trois enfants, 36 DH pour les suivants → le montant par rang date de 1988,
 non de 2008 (corrigé fr + ar : tableau des étapes, § 1972-2004, § 2008, note, sources de la figure). Sommaire fr : « 2-87-145 » (coquille).
