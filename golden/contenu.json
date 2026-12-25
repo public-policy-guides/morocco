@@ -166,12 +166,12 @@
    ]
   },
   "ar/cotisations_sociales/index.html": {
-   "empreinte": "941624fc6848d53479b6e9ff7b20d0156347f938",
-   "empreinte_cellules": "f9c248a63691a04a7da691d7d15cef4d70dcae24",
-   "empreinte_titres": "e55617bfc046a4004fce2fb120a29df3447eb655",
+   "empreinte": "211e034eef2e4248bbd04a623cedd141eedb52ef",
+   "empreinte_cellules": "4672609ec718d6122a6b71f6a8ae624c0474a53b",
+   "empreinte_titres": "c3ec61028f1cc24cc4e886e4de384216b65ce35b",
    "figures": 3,
-   "mots_prose": 1731,
-   "n_cellules": 171,
+   "mots_prose": 1936,
+   "n_cellules": 191,
    "titres": [
     "المحتويات",
     "الاشتراكات الاجتماعية",
@@ -180,6 +180,7 @@
     "1.2 خطة المجلد",
     "1.3 المواضيع المجاورة",
     "1.4 نسب الاشتراك في النظام العام للصندوق الوطني للضمان الاجتماعي",
+    "1.4.1 النسب المحددة سنة 1993",
     "1.5 المساهمات التي تتلقّاها الإدارات العمومية",
     "1.6 المساهمات التي تؤدّيها الأسر"
    ]
@@ -369,7 +370,7 @@
    "empreinte_cellules": "a8f77f42282bc0209c7ea2ca788908142c8117fe",
    "empreinte_titres": "3148d97a8a8c5c56afa6621da1f207ccaa2e09eb",
    "figures": 3,
-   "mots_prose": 5296,
+   "mots_prose": 5360,
    "n_cellules": 307,
    "titres": [
     "المحتويات",
@@ -420,7 +421,7 @@
    "empreinte_cellules": "82eb5c4409d2936fa2b56b6220f5e0d03f283adf",
    "empreinte_titres": "3ee8340e599172d6122ba5eaff7e18b8683e30d8",
    "figures": 1,
-   "mots_prose": 5531,
+   "mots_prose": 5600,
    "n_cellules": 554,
    "titres": [
     "المحتويات",
@@ -651,12 +652,12 @@
    ]
   },
   "fr/cotisations_sociales/index.html": {
-   "empreinte": "9a0322360b2a49a81fe68cb34bae391d0e7fac46",
-   "empreinte_cellules": "98077e46c899fed0be763fe7cbac8d8cf66e6707",
-   "empreinte_titres": "cc84a74d1f24be4707abe168f35cc93fc3c61468",
+   "empreinte": "72c3be72f894c248596f0861716241b385eb2d0c",
+   "empreinte_cellules": "f4f37f0ae50106164321696cb5c02fd85726b3d9",
+   "empreinte_titres": "5d395677a8ea0973865e88ef3b971088197140d9",
    "figures": 3,
-   "mots_prose": 1851,
-   "n_cellules": 171,
+   "mots_prose": 2088,
+   "n_cellules": 191,
    "titres": [
     "Table des matières",
     "Les cotisations sociales",
@@ -665,6 +666,7 @@
     "1.2 Le plan du volume",
     "1.3 Les sujets limitrophes",
     "1.4 Les taux du régime général de la CNSS",
+    "1.4.1 Les taux fixés en 1993",
     "1.5 Les cotisations reçues par les administrations publiques",
     "1.6 Les cotisations versées par les ménages"
    ]
@@ -855,7 +857,7 @@
    "empreinte_cellules": "2a243d36247412c26052f42d4cf149b2a60bc819",
    "empreinte_titres": "f211e1c2b395009729dc951c306e9f2d3261d38f",
    "figures": 3,
-   "mots_prose": 5876,
+   "mots_prose": 5969,
    "n_cellules": 311,
    "titres": [
     "Table des matières",
@@ -906,7 +908,7 @@
    "empreinte_cellules": "49a5ea20daeb6a48612ef729ba51bbac200165aa",
    "empreinte_titres": "736caba13373a72b6592aa8c406007dd21665fba",
    "figures": 1,
-   "mots_prose": 6202,
+   "mots_prose": 6284,
    "n_cellules": 554,
    "titres": [
     "Table des matières",
