@@ -19,6 +19,13 @@ Restes B : [x] décret 2-18-622 versé le 25/12 (relais 61 : art. 10-11, catégo
 par le 2-21-928, absent du texte de 2017) ; pages ar de la loi 99-15 (7204 et s., à reconfirmer).
 Restes courts : modificatifs RCAR 1977-2021 ; terme ar « الأجرة المرجعية » (non sourcé).
 
+FAIT le 2026-12-25 (relais 64, suite) : BO 3469 du 25/4/1979 (fr p. 258-259, ar p. 1202-1203, images ; OCR des sommaires 1978-79, sans
+couche texte) : 2-78-622 (AF 36 DH/enfant au 1/1/1979, salaire ≥ 80 DH, réserve des droits au 31/3/1961, abroge 2-63-426 du 11/11/1963) ;
+2-78-623 (cotisation AF 10 % au 1/1/1979) ; 2-78-624 (revalorisation des pensions au 1/7/1978 : 1,4 / 1,2 / 1,1 / 1,06) ; versés fr + ar
+(AF : tableau des étapes + § 1972-2004 ; cotisations § taux-1993 ; retraites § revalorisation) ; réf. bo-3469-1979, bo-3469-1979-ar.
+Restes : [ ] décret 2-63-426 (1963) et texte de la condition de salaire d'avant 1979 ; [ ] 2.79.691 (1980) ; [ ] taux AF 1972 et 1979-1993 ;
+[ ] revalorisations 1979-1993 (dépouillement OCR des sommaires 1979-1992 lancé : /tmp/somm, script run.sh).
+
 FAIT le 2026-12-25 (relais 64) : [x] suite du 2-20-659 après juillet 2022 — recherche négative (pdftotext de la collecte ar BO 7053-7469,
 sauf 7410 ; aucun texte modificatif ; note tns-forfaits § Reports). [x] montants en DH : durée 2 288 h (Code du travail art. 184, BO 5210
 p. 621, image) × SMIG horaire du volume prestations → valeur de référence 33 885,28 DH (2020) à 41 000,96 DH (2026), fr + ar ; réf.

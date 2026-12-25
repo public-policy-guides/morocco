@@ -170,7 +170,7 @@
    "empreinte_cellules": "4672609ec718d6122a6b71f6a8ae624c0474a53b",
    "empreinte_titres": "c3ec61028f1cc24cc4e886e4de384216b65ce35b",
    "figures": 3,
-   "mots_prose": 1936,
+   "mots_prose": 2006,
    "n_cellules": 191,
    "titres": [
     "المحتويات",
@@ -367,12 +367,12 @@
    ]
   },
   "ar/prestations_sociales/index.html": {
-   "empreinte": "18e090b92ff8e4bb00ab30bcf337a47c02a7aa44",
-   "empreinte_cellules": "766851f3985a10de3d898c53c4a4a3198b019ba5",
+   "empreinte": "d51c13494af2e2ade29c1038dbc63f44c20df8cd",
+   "empreinte_cellules": "7ec8dbe61390bbb15128acfb64123a5f71c8fa51",
    "empreinte_titres": "823958bda0c4ded179adda88ee9ea2031e6193b6",
    "figures": 4,
-   "mots_prose": 7267,
-   "n_cellules": 386,
+   "mots_prose": 7427,
+   "n_cellules": 389,
    "titres": [
     "المحتويات",
     "الخدمات الاجتماعية",
@@ -430,7 +430,7 @@
    "empreinte_cellules": "7ef2e846e2c013c6125085d5f978862a3078e370",
    "empreinte_titres": "055c7631c3582b488e25af395c237ffd333a1367",
    "figures": 1,
-   "mots_prose": 7156,
+   "mots_prose": 7381,
    "n_cellules": 622,
    "titres": [
     "المحتويات",
@@ -669,7 +669,7 @@
    "empreinte_cellules": "f4f37f0ae50106164321696cb5c02fd85726b3d9",
    "empreinte_titres": "5d395677a8ea0973865e88ef3b971088197140d9",
    "figures": 3,
-   "mots_prose": 2088,
+   "mots_prose": 2164,
    "n_cellules": 191,
    "titres": [
     "Table des matières",
@@ -867,12 +867,12 @@
    ]
   },
   "fr/prestations_sociales/index.html": {
-   "empreinte": "2c82b8727678dd6f0811574bf8a95e547ea5bc70",
-   "empreinte_cellules": "d1587c194d1628c45a24adedbdf138d41bdf0493",
+   "empreinte": "0ded239edb1f9c6f7a7abfee9c0055c01deec5d7",
+   "empreinte_cellules": "5e4ba5ca52d30bd171858e4c6f612f1fd2267ba3",
    "empreinte_titres": "5f30a90b45419f2ddd14a6248c191a0ad9022ad1",
    "figures": 4,
-   "mots_prose": 8073,
-   "n_cellules": 390,
+   "mots_prose": 8243,
+   "n_cellules": 393,
    "titres": [
     "Table des matières",
     "Les prestations sociales",
@@ -930,7 +930,7 @@
    "empreinte_cellules": "c2aa428e28b54debbdd15d56f2ddb09eefe6f1c4",
    "empreinte_titres": "449d4dccdfbcec3758f41b271a70f15ab5988957",
    "figures": 1,
-   "mots_prose": 8030,
+   "mots_prose": 8273,
    "n_cellules": 622,
    "titres": [
     "Table des matières",
