@@ -1603,3 +1603,98 @@ entries:
       أما الواجب الثابت فمبلغ جزافي بالدرهم تحدده المادة 135 أيًّا كانت هذه القيمة. ويجمع التمبر
       بين الطريقتين.
     synonymes: [الواجبات النسبية, الواجبات الثابتة]
+
+- id: revenu-forfaitaire
+  acronyme: null
+  statut: valide
+  source_definition: {ref: bo-6632-2017, locator: "loi n° 99-15, art. 14 à 16, p. 1355"}
+  source_traduction: {ref: bo-6745-2019, locator: "décret n° 2-18-625 (« الدخل الجزافي »)"}
+  references:
+  - bo-6745-2019
+  - bo-7043bis-2021
+  voir_aussi:
+  - amo-tns
+  fr:
+    terme: Revenu forfaitaire
+    definition: >-
+      Revenu fixé par voie réglementaire pour chaque catégorie de travailleurs non salariés, sur
+      lequel est assise la cotisation du régime de pensions ; l'adhérent peut choisir une assiette
+      plus élevée à son immatriculation.
+    synonymes: []
+  ar:
+    terme: الدخل الجزافي
+    definition: >-
+      دخل يحدَّد بنص تنظيمي لكل فئة من الأشخاص غير الأجراء، ويُحتسب الاشتراك في نظام المعاشات على
+      أساسه؛ ويمكن للمنخرط أن يختار عند تسجيله وعاءً أعلى.
+    synonymes: [المداخيل الجزافية]
+
+- id: pecule
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: bo-6632-2017, locator: "loi n° 99-15, art. 36 et 37, p. 1358"}
+  references:
+  - bo-6745-2019
+  voir_aussi:
+  - regime-par-points
+  fr:
+    terme: Pécule
+    definition: >-
+      Capital versé à la place de la pension lorsque la pension de vieillesse liquidée à partir de
+      65 ans est inférieure au minimum de la CNSS ; il égale la pension multipliée par un
+      coefficient actuariel.
+    synonymes: []
+  ar:
+    # « القنوة » : forme de la note documentaire (art. 36-37), non relue sur le texte arabe officiel ; à relire.
+    terme: القنوة
+    definition: >-
+      رأسمال يُصرف بدل المعاش إذا قلّ معاش الشيخوخة المصفى ابتداءً من 65 سنة عن الحد الأدنى لمعاشات
+      الصندوق الوطني للضمان الاجتماعي؛ ويساوي المعاش مضروبًا في معامل اكتواري.
+    synonymes: []
+
+- id: regime-par-points
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: bo-6632-2017, locator: "loi n° 99-15, art. 20 à 26, pp. 1356-1357"}
+  references:
+  - bo-6745-2019
+  voir_aussi:
+  - revenu-forfaitaire
+  - pecule
+  fr:
+    terme: Régime par points
+    definition: >-
+      Régime dans lequel chaque cotisation, nette des chargements de gestion, est convertie en
+      points inscrits au compte individuel ; la pension est le total des points multiplié par la
+      valeur du point à la liquidation.
+    synonymes: [Régime de pensions par points]
+  ar:
+    # « نظام بالنقط » : intitulé de la page arabe, absent de la note ; à relire. « نقط التقاعد »
+    # et « قيمة اقتناء النقطة » sont attestés par la note (loi 99-15, texte français lu).
+    terme: نظام بالنقط
+    definition: >-
+      نظام يُحوَّل فيه كل اشتراك، بعد خصم تكاليف التدبير، إلى نقط تقاعد تُقيَّد في الحساب الفردي؛
+      ويساوي المعاش مجموع النقط مضروبًا في قيمة النقطة عند التصفية.
+    synonymes: []
+
+- id: auto-entrepreneur
+  acronyme: null
+  statut: valide
+  source_definition: {ref: bo-6745-2019, locator: "décret n° 2-18-622, art. 10, p. 150"}
+  source_traduction: {ref: bo-7043bis-2021, locator: "décret n° 2-21-928 (« المقاولين الذاتيين »)"}
+  references:
+  - bo-7043bis-2021
+  voir_aussi:
+  - revenu-forfaitaire
+  fr:
+    terme: Auto-entrepreneur
+    definition: >-
+      Personne non salariée exerçant une activité privée sous le régime de la loi n° 114-13, rangée
+      parmi les travailleurs non salariés du régime de pensions. Sa cotisation de retraite vaut
+      1,57 fois sa cotisation d'assurance maladie.
+    synonymes: []
+  ar:
+    terme: المقاول الذاتي
+    definition: >-
+      شخص غير أجير يزاول نشاطًا خاصًا في إطار القانون رقم 114.13، ويندرج ضمن الأشخاص غير الأجراء
+      المنخرطين في نظام المعاشات. ويبلغ اشتراكه في التقاعد 1,57 مرة اشتراكه في التأمين عن المرض.
+    synonymes: [المقاولون الذاتيون]
