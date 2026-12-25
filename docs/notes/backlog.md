@@ -19,14 +19,21 @@ Restes B : [x] décret 2-18-622 versé le 25/12 (relais 61 : art. 10-11, catégo
 par le 2-21-928, absent du texte de 2017) ; pages ar de la loi 99-15 (7204 et s., à reconfirmer).
 Restes courts : modificatifs RCAR 1977-2021 ; terme ar « الأجرة المرجعية » (non sourcé).
 
+FAIT le 2026-12-25 (relais 63) : PR tns-guides-huissiers — contrôle sur image des p. 9875-9881 (BO 7043 bis : tout confirmé ; décalage
+PDF = imprimée − 9860, corrigé dans la note) ; décret 2-21-750 lu (p. 9882 : proroge jusqu'à juillet 2022 le forfait des guides
+touristiques, abroge l'art. 8 du 2-20-659) ; BO 6919 (21/09/2020) lu sur image : 2-20-658 huissiers 1,9 × (art. 5, p. 4853), 2-20-659 guides
+1,5 × jusqu'à juillet 2021 (art. 4-5, p. 4855) ; § sec-retraites-tns-forfaits fr + ar ; réf. bo-6919-2020. Repérage au sommaire des autres
+décrets 98-15/99-15 (BO 7050, 7056, 7071, 7147 bis, 7260, 7292 : note § A ter) → délégué au documentaliste (note
+`documentation/tns-forfaits-2021-2024.md`, à verser au chapitre). [ ] Suite du forfait des guides après juillet 2022 : non trouvée.
+
 FAIT le 2026-12-25 (relais 62, suite) : PR #73 (AF réorganisées : 1959 loi fondatrice, 1972 étape, tableau des étapes ; SMIG en `##`
 propre ; notes `documentation/tns-revenus-forfaitaires.md` et `af-secteur-public.md`) ; PR #74 (§ sec-retraites-tns-forfaits fr + ar :
 revenus forfaitaires en multiples du SMIG annuel — 2-21-751 : 1 / 3,2 / 6 fois, BO 7043 bis p. 9873 ; 2-22-338 transitoire, BO 7102
 p. 3815 ; 2-22-337 pêche 0,75 fois, p. 3814 ; CPU 2-21-749 : coefficient 1,57, p. 9871-9872 ; loi 31-21 art. 14, BO 7006 p. 5680 ;
 décret 2-19-763, BO 6823 p. 10026-10027 ; pages contrôlées sur la couche texte page par page).
 Restes B : [x] professions libérales (2-21-290, 2-21-528, 2-21-529, 2-21-530, 2-21-752, art. 4, p. 9875-9881) et loi 47-23 (art. 14
-dernier alinéa, BO 7278 p. 1425) versées (PR tns-liberales) ; [ ] contrôle sur image des p. 9875-9881 (couche texte + en-tête lus) ; décret 2-21-750 (p. 9882) ; [ ] BO 6919
-et 7050, décrets 2-22-858 et 2-23-562 ; [ ] montants en DH : revenu forfaitaire = multiple × SMIG annuel (table SMIG du volume des
+dernier alinéa, BO 7278 p. 1425) versées (PR tns-liberales) ; [x] contrôle sur image des p. 9875-9881 ; [x] décret 2-21-750 (p. 9882) ; [x] BO 6919 (2-20-658/659 ; 2-20-657 non lu) ; [ ] BO
+7050, décrets 2-22-858 et 2-23-562 ; [ ] montants en DH : revenu forfaitaire = multiple × SMIG annuel (table SMIG du volume des
 prestations) — calcul possible, non fait ; [ ] arrêtés (coefficients, valeur du point).
 AF secteur public (note `af-secteur-public.md`) : décret 2-58-1381 (BO 2407, 1958, lu sur la BDJ seulement), décret 2-22-613 (BO 7152
 ar p. 7967 : 300 DH × 3 + 100 DH jusqu'à 6 enfants depuis 1/1/2023 = même barème que la CNSS). [ ] DÉCISION : faut-il une section
