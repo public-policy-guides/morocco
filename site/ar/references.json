@@ -2815,5 +2815,43 @@
       ]
     },
     "title-short": "BO ar 5263 (2004)"
+  },
+  {
+    "id": "bo-4432-1996",
+    "type": "legislation",
+    "title": "Loi n° 18-96 instituant un montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale ; décret n° 2-96-318 du 1er joumada II 1417 (14 octobre 1996) fixant ce montant ; loi n° 19-96 modifiant et complétant le dahir portant loi n° 1-72-184 relatif au régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4432",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1996/bo_4432_fr.pdf",
+    "note": "BO du 21 novembre 1996, p. 750 (loi 18-96, décret 2-96-318) et p. 751 (loi 19-96) ; PDF image, lu sur l'image.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 4432 (1996)"
+  },
+  {
+    "id": "bo-4988-2002",
+    "type": "legislation",
+    "title": "Décrets du 27 hija 1422 (12 mars 2002) : n° 2-01-2847 portant augmentation du montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale ; n° 2-01-2723 fixant le taux des cotisations dues à la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4988",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2002/bo_4988_fr.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "note": "BO du 21 mars 2002, p. 158-159 (décret 2-01-2847) et p. 159-160 (décret 2-01-2723) ; PDF image, lu sur l'image (édition arabe : https://www.sgg.gov.ma/BO/bo_ar/2002/BO_4988_ar.pdf, p. 670-671).",
+    "title-short": "BO 4988 (2002)"
   }
 ]
