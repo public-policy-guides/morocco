@@ -19,6 +19,11 @@ Restes B : [x] décret 2-18-622 versé le 25/12 (relais 61 : art. 10-11, catégo
 par le 2-21-928, absent du texte de 2017) ; pages ar de la loi 99-15 (7204 et s., à reconfirmer).
 Restes courts : modificatifs RCAR 1977-2021 ; terme ar « الأجرة المرجعية » (non sourcé).
 
+FAIT le 2026-12-25 (relais 64) : [x] suite du 2-20-659 après juillet 2022 — recherche négative (pdftotext de la collecte ar BO 7053-7469,
+sauf 7410 ; aucun texte modificatif ; note tns-forfaits § Reports). [x] montants en DH : durée 2 288 h (Code du travail art. 184, BO 5210
+p. 621, image) × SMIG horaire du volume prestations → valeur de référence 33 885,28 DH (2020) à 41 000,96 DH (2026), fr + ar ; réf.
+bo-5210-2004. Golden : identique.
+
 FAIT le 2026-12-25 (relais 63) : PR tns-guides-huissiers — contrôle sur image des p. 9875-9881 (BO 7043 bis : tout confirmé ; décalage
 PDF = imprimée − 9860, corrigé dans la note) ; décret 2-21-750 lu (p. 9882 : proroge jusqu'à juillet 2022 le forfait des guides
 touristiques, abroge l'art. 8 du 2-20-659) ; BO 6919 (21/09/2020) lu sur image : 2-20-658 huissiers 1,9 × (art. 5, p. 4853), 2-20-659 guides

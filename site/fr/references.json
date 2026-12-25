@@ -3297,5 +3297,32 @@
       ]
     },
     "title-short": "BO 7278 (2024)"
+  },
+  {
+    "id": "bo-5210-2004",
+    "type": "legislation",
+    "title": "Dahir n° 1-03-194 du 14 rejeb 1424 (11 septembre 2003) portant promulgation de la loi n° 65-99 relative au Code du travail",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "5210",
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          5,
+          6
+        ]
+      ]
+    },
+    "note": "BO n° 5210 du 16 rabii I 1425 (6 mai 2004) ; art. 184 (durée normale du travail : 2 288 heures par an dans les activités non agricoles, 2 496 heures dans les activités agricoles), p. 621 ; lu sur l'image (PDF p. 25).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 5210 (2004)"
   }
 ]
