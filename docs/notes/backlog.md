@@ -27,6 +27,8 @@ FAIT (même relais) : BO 3521 du 23/4/1980 (fr p. 272-273, ar p. 504-505 ; recti
 (AF : part en espèces 36 DH + part en nature, aide sanitaire familiale 300-800 DH/an selon 1-6 enfants ; 80 DH ; abroge 2-78-622) ; 2-79-692
 (plafond 3 000 DH, cotisations des art. 2-3 du 2-72-543) ; versés fr + ar ; réf. bo-3521-1980(-ar), bo-3525-1980(-ar). [ ] 2-79-689 : SMIG
 1,96 DH/h au 1/1/1980 (table SMIG du volume prestations commence en 2004 : série SMIG antérieure à construire ?).
+FAIT (même relais) : figure F1 AF (montants par rang, courants 2008-2025, DH de 2025 2017-2025 ; tableaux_ma.af_montants_*) ; uv.lock :
+ppg-core monté (core#108 ; ppg-agreement : non mesurable ici, pas de dispositifs/).
 Restes : [ ] décret 2-63-426 (1963) et texte de la condition de salaire d'avant 1979 ; [ ] modifications du 2.79.691 1980-2008, sort de la
 part en nature après 2008 (relire BO 5649 ar, texte image, couche texte inutilisable) ; [ ] taux AF 1972 et 1979-1993 ;
 [ ] revalorisations 1979-1993 (dépouillement OCR des sommaires 1979-1992 lancé : /tmp/somm, script run.sh).
@@ -646,7 +648,7 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [x] Registre : étapes AF dans l'ordre chronologique, date_effet 2014-12-01 (loi 03-14) ; AMO : couverture-cnss (état 2024) en fin de liste.
 - [x] AF : aucune rupture classée — [x] 2026-12-25 rédaction de 1972 lue (art. 40-41) et dahir 1-59-148 lu (BO 2465) ; [x] 2026-12-25 classement tranché (Mahdi, Q1) : 1959 rupture, 1972 étape (dispositifs/allocations-familiales.yml, registre retitré 1959-2025) ; § sec-prestations-sociales-af réorganisé fr + ar selon le plan architecte (vue d'ensemble, mise en place, conditions et montant, réformes), SMIG sorti en `##` (Q2).
   - [ ] AF : ancres de ligne `#r-<id>` dans le registre engendré, pour lier les dates de la prose (r. 18a) ; TODO caché dans § sec-prestations-sociales-af-reformes.
-  - [ ] AF : figure riche F1 (montants par rang, courant 2008-, constant 2017-) ; poids (dépense, bénéficiaires : F3, F4) ; décret 2.79.691 (1980) ; décrets 2-72-541 et 2-72-543 dans leur rédaction de 1972 ; date d'effet et alinéa des 4 enfants non déclarés (loi 17-02) ; antécédent avant 1959 (plan architecte § 5).
+  - [x] AF : figure riche F1 (2026-12-25, fig. prestations-af-montants, data/af-montants.csv ; reste : marquer les réformes) ; [ ] poids (dépense, bénéficiaires : F3, F4) ; décret 2.79.691 (1980) ; décrets 2-72-541 et 2-72-543 dans leur rédaction de 1972 ; date d'effet et alinéa des 4 enfants non déclarés (loi 17-02) ; antécédent avant 1959 (plan architecte § 5).
   - [x] AF : plan YAML `prestations_sociales-af-plan.yml` (et -ar) réécrit au schéma `Plan` le 2026-12-25 (relais 63).
   - [ ] AF du secteur public (Q3) : documentaliste ; aucune mention dans le texte faute de section « sujets limitrophes » propre.
 - [x] dispositifs/impot-revenu.yml : barèmes 2009, 2010, 2025, 2027-2031 ; charges de famille 2009-2027 ; frais professionnels 2009-2027 ; test test_impot_revenu.

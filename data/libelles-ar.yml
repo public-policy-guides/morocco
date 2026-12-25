@@ -187,3 +187,12 @@ SMIG (DH courants): SMIG (درهم، بالأسعار الجارية)
 SMIG (DH de 2025): SMIG (درهم، بأسعار 2025)
 SMAG (DH courants): SMAG (درهم، بالأسعار الجارية)
 SMAG (DH de 2025): SMAG (درهم، بأسعار 2025)
+
+# Allocation familiale par rang (prestations sociales, 2026-12-25 ; « الأولاد الثلاثة الأوائل », « الأولاد التالين » :
+# forme du texte ar du volume, décret 2.08.358 ; à relire)
+Rangs 1 à 3: الأولاد الثلاثة الأوائل
+Rang 4 et plus: الأولاد من الرتبة الرابعة فما فوق
+Rangs 1 à 3 (DH courants): الأولاد الثلاثة الأوائل (درهم، بالأسعار الجارية)
+Rangs 1 à 3 (DH de 2025): الأولاد الثلاثة الأوائل (درهم، بأسعار 2025)
+Rang 4 et plus (DH courants): الأولاد من الرتبة الرابعة فما فوق (درهم، بالأسعار الجارية)
+Rang 4 et plus (DH de 2025): الأولاد من الرتبة الرابعة فما فوق (درهم، بأسعار 2025)

@@ -25,7 +25,7 @@ sections:
     etablit: "la liquidation en cinq étapes (art. 40 du dahir de 1972, rédaction des lois 17-02 et 03-14) et le montant par rang"
     blocs:
       - {id: textes-tableau-valeurs, type: tableau_valeurs, ids: [af-enfants-1-3, af-enfants-suivants], label: tbl-prestations-af, legende: "Montant mensuel des allocations familiales de la CNSS", unite: "dirhams par enfant et par mois", entete: "À compter du", libelles: {af-enfants-1-3: "Chacun des trois premiers enfants", af-enfants-suivants: "Chacun des enfants suivants"}}
-    todo: ["(figures) figure riche F1 : montants par rang, courants depuis 2008, constants de 2025 depuis 2017"]
+    todo: []  # F1 faite le 2026-12-25 (fig. prestations-af-montants)
   - id: reformes
     type: reformes
     titre: "Les réformes, de 1972 à 2023"
