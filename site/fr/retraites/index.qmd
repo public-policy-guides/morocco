@@ -225,11 +225,13 @@ Les orphelins reçoivent ensemble 50 % de la pension du défunt s'ils sont orphe
 
 Les pensions de la CNSS ne suivent aucune règle automatique d'indexation. Le dahir prévoit qu'elles « peuvent être revalorisées par décret », sur proposition du ministre chargé du travail et du ministre chargé des finances, quand l'écart avec les salaires courants le justifie [@bo-3121-1972-ar, art. 68, p. 2186; @adala-dahir-1-72-184-2025, art. 68, p. 39]. Toute modification des taux et des bases de calcul des articles 50, 51, 55, 56 et 60 s'applique de plein droit aux pensions déjà liquidées [@bo-3121-1972-ar, art. 69, p. 2186; @adala-dahir-1-72-184-2025, art. 69, p. 39].
 
+Le décret n° 2-91-717 du 2 février 1993 revalorise de 10 % toutes les pensions d'invalidité et de vieillesse en cours, et y ajoute 200 DH par mois ; il en va de même des pensions qui servent de base aux pensions de survivants. Le paiement est échelonné par tiers : au premier jour du mois qui suit la publication, puis au treizième et au vingt-cinquième mois [@bo-4188-1993, décret n° 2-91-717, art. 1 à 4, p. 46].
+
 La loi n° 18-96 institue, à compter du 1^er^ janvier 1996, un montant minimum de la pension d'invalidité ou de vieillesse, fixé par voie réglementaire. Le décret n° 2-96-318 du 14 octobre 1996 le fixe à 500 DH par mois, avec effet au 1^er^ janvier 1996 [@bo-4432-1996, p. 750]. Le décret n° 2-01-2847 du 12 mars 2002, malgré son titre (« augmentation du montant minimum »), ajoute 100 DH à toutes les pensions d'invalidité et de vieillesse en cours, ainsi qu'aux pensions qui servent de base aux pensions de survivants, avec effet au 1^er^ juillet 2001 ; il ne fixe pas de nouveau minimum [@bo-4988-2002, décret n° 2-01-2847, art. 1 à 4, pp. 158-159].
 
 Les pensions de vieillesse et d'invalidité servies par la CNSS ont été relevées de 5 % à compter du 1^er^ janvier 2020, avec un minimum de 100 DH par mois ; la hausse s'applique aussi aux pensions de survivants qui en dérivent. Le décret n° 2-22-910 qui la porte date du 25 novembre 2022 : la hausse est rétroactive [@bo-7147bis-2022, p. 7691].
 
-<!-- TODO (documentaliste) : revalorisations antérieures à 2020 (décret n° 2-91-717 du 2 février 1993, cité en note du consolidé de 2014, non lu) ; série des revalorisations à construire. -->
+<!-- TODO (documentaliste) : revalorisations entre 1972 et 1993 et entre 2002 et 2020 non cherchées ; série des revalorisations à construire. -->
 
 ### La réforme de 2025 {#sec-retraites-cnss-2025}
 
