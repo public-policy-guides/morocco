@@ -3611,5 +3611,61 @@
       ]
     },
     "title-short": "BO 4088 (1991), AF"
+  },
+  {
+    "id": "bo-3923-1988-agents",
+    "type": "legislation",
+    "title": "Décret n° 2-87-702 du 8 joumada I 1408 (30 décembre 1987) modifiant le décret n° 2-58-1381 du 15 joumada I 1378 (27 novembre 1958) fixant les conditions d'attribution des prestations familiales aux fonctionnaires, personnels militaires et agents de l'Etat, des municipalités et des établissements publics ; arrêté du Premier ministre n° 3-87-140 du même jour",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3923",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1988/bo_3923_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1988,
+          1,
+          6
+        ]
+      ]
+    },
+    "note": "BO n° 3923 du 15 joumada I 1408 (6 janvier 1988), p. 52 (PDF p. 52 ; le sommaire, mal lu par OCR, semblait indiquer p. 53) : décret n° 2-87-702, art. 1 (nouvel art. 8 du décret 2-58-1381 : indemnité familiale jusqu'à 6 enfants sans considération de rang, 54 dirhams par enfant jusqu'à trois enfants, 36 dirhams pour chacun des trois autres) et art. 2 (effet au 1er janvier 1988) ; arrêté n° 3-87-140, art. 1 (nouvel art. 7 de l'arrêté du 30 mars 1959 : sursalaire familial des agents temporaires, journaliers et occasionnels, mêmes taux, payable dans les mêmes conditions que le salaire) et art. 2 (effet au 1er janvier 1988). PDF image, lu par OCR (texte net). Édition arabe : BO ar 3922, p. 1343.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 3923 (1988), agents publics"
+  },
+  {
+    "id": "bo-3922-1987-ar-agents",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.87.702 صادر في 8 جمادى الأولى 1408 (30 ديسمبر 1987) بتغيير المرسوم رقم 2.58.1381 الصادر في 15 من جمادى الأولى 1378 (27 نوفمبر 1958) المحددة بموجبه شروط منح التعويضات العائلية للموظفين والعسكريين ومستخدمي الدولة والبلديات والمؤسسات العامة؛ قرار للوزير الأول رقم 3.87.140 صادر في التاريخ نفسه",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3922",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1987/BO_3922_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1987,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 3922 du 8 joumada I 1408 (30 décembre 1987), p. 1343 (PDF p. 55 ; numéro de page déduit de l'en-tête de la PDF p. 54, p. 1342) : décret n° 2.87.702, art. 1 (nouveau fasl 8 : 54 DH par enfant jusqu'à trois enfants, 36 DH pour chacun des trois autres, six enfants au plus sans considération de rang) et art. 2 (effet au 1er janvier 1988) ; arrêté n° 3.87.140 (fasl 7 de l'arrêté du 30 mars 1959, « الإعانة العائلية المضافة إلى الأجرة », mêmes taux, montants vérifiés sur l'image). PDF image, lu par OCR. Édition française : BO 3923, p. 52.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO ar 3922 (1987), agents publics"
   }
 ]
