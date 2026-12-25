@@ -4,7 +4,7 @@ Les taux, les assiettes et le produit des cotisations des régimes de sécurité
 
 Ce volume est une ébauche. Il donne les taux de cotisation du régime général de la CNSS, puis le produit des cotisations, reçues par les administrations publiques et versées par les ménages, vu par les comptes nationaux.
 
-<!-- TODO (documentaliste) : image du BO 4988 (décret 2-01-2723) non ouverte, taux lus sur le recueil consolidé de la CNSS ; taux CMR (28 %) et RCAR sur les textes du BO ; formation professionnelle : BO du décret 2-86-820 non ouvert ; produit par régime (ACAPS, volume « caisses »). -->
+<!-- TODO (documentaliste) : décret 2-01-2723 lu sur l'image du BO 4988 fr (rédaction de 2002) ; édition arabe non lue ; décrets modificatifs (6,40 % au 1/1/2009, perte d'emploi) cités sur le recueil consolidé de la CNSS ; taux CMR (28 %) et RCAR sur les textes du BO ; formation professionnelle : BO du décret 2-86-820 non ouvert ; produit par régime (ACAPS, volume « caisses »). -->
 
 {{< include _gen/overview-policies.md >}}
 
@@ -48,9 +48,11 @@ Le décret n° 2-01-2723 du 12 mars 2002, modifié, fixe les cotisations dues à
 
 : Taux de cotisation du régime général de la CNSS, 2024 {#tbl-cotisations-taux-cnss .striped}
 
-Source : décret n° 2-01-2723 du 12 mars 2002 (Bulletin officiel n° 4988 du 21 mars 2002), art. 1 à 4, texte consolidé du recueil de la CNSS [@cnss-recueil-ss-2024, p. 73] ; AMO : décret n° 2-14-707 [@bo-6310-2014, p. 8008]. Le taux des prestations familiales s'applique depuis le 1^er^ janvier 2009 ; celui de la perte d'emploi ne s'applique pas à l'assuré volontaire. AMO : 4,52 % à parts égales, plus 1,85 % à la charge des seuls employeurs ; la répartition 4,11 % et 2,26 % est calculée.
+Source : décret n° 2-01-2723 du 12 mars 2002, art. 1 à 4 [@bo-4988-2002-cotisations, p. 159-160], texte consolidé du recueil de la CNSS [@cnss-recueil-ss-2024, p. 73] ; AMO : décret n° 2-14-707 [@bo-6310-2014, p. 8008]. Le taux des prestations familiales s'applique depuis le 1^er^ janvier 2009 ; celui de la perte d'emploi ne s'applique pas à l'assuré volontaire. AMO : 4,52 % à parts égales, plus 1,85 % à la charge des seuls employeurs ; la répartition 4,11 % et 2,26 % est calculée.
 
 Au total, l'employeur paie 19,49 % jusqu'au [plafond](#g-plafond-cotisation) et le salarié 6,74 % (calculé). Au-delà de 6 000 DH par mois, seules les cotisations des prestations familiales et de l'AMO restent dues : les deux décrets ne leur fixent pas de plafond.
+
+L'assiette elle-même est définie par l'article 19 du dahir portant loi n° 1-72-184. La loi n° 20-02, promulguée par le dahir du 13 juin 2002, en récrit une partie : les sommes perçues directement ou par l'entremise d'un tiers à titre de pourboire entrent dans l'assiette, à l'exclusion des pourboires versés au personnel des établissements hôteliers et des résidences touristiques classés [@bo-5030-2002, article unique, p. 822; @bo-5029-2002-ar, p. 2266]. L'édition arabe du Bulletin officiel, dont l'édition française est la traduction officielle, exclut le pourboire de l'assiette « pour les établissements hôteliers et les résidences touristiques classés », sans mentionner leur personnel. Le Bulletin officiel ne publie que l'extrait modifié de l'article ; la loi ne fixe pas de date d'effet propre.
 
 La CNSS perçoit en outre, pour le compte de l'Office de la formation professionnelle et de la promotion du travail, la taxe de formation professionnelle : 1,6 % de la masse salariale, à la charge des seuls employeurs, assise sur l'ensemble des rémunérations brutes, avantages en nature compris (décret n° 2-73-633 du 22 mai 1974, art. 3 à 6 ; taux fixé par le décret n° 2-86-820 du 31 décembre 1986) [@cnss-recueil-ss-2024, p. 74].
 
@@ -67,6 +69,8 @@ Le décret n° 2-91-718 du 2 février 1993, publié au Bulletin officiel du 3 f�
 : Taux de cotisation à la CNSS fixés par le décret n° 2-91-718 de 1993 (entre parenthèses : part de l'employeur + part du salarié) {#tbl-cotisations-taux-cnss-1993 .striped}
 
 Source : décret n° 2-91-718 du 2 février 1993, art. 1 à 4 [@bo-4188-1993, p. 46-47], lu sur l'image. Le décret fait courir les taux du premier jour du mois, du treizième mois et du vingt-cinquième mois qui suivent sa publication ; les dates de la table en sont calculées. Le plafond de 5 000 DH par mois ne vaut que pour les prestations à court et à long terme (art. 4).
+
+Le décret n° 2-01-2723 du 12 mars 2002 abroge le décret de 1993. Il entre en vigueur le premier jour du mois qui suit sa publication au Bulletin officiel du 21 mars 2002, soit le 1^er^ avril 2002 (date calculée). Dans sa rédaction d'origine, il fixe la cotisation des allocations familiales, due par l'employeur, à 7,50 % de la rémunération brute mensuelle ; celle des prestations à court terme à 1 % (0,67 % pour l'employeur, 0,33 % pour le salarié) ; celle des prestations à long terme à 11,89 % (7,93 % et 3,96 %) ; et il porte à 6 000 DH par mois le plafond de ces deux dernières cotisations [@bo-4988-2002-cotisations, art. 1 à 6, p. 159-160]. La cotisation des allocations familiales est ramenée à 6,40 % au 1^er^ janvier 2009 (@tbl-cotisations-taux-cnss).
 
 D'un barème à l'autre, la cotisation des allocations familiales est passée de 8,87 % à 6,40 %, celle des pensions de 9,12 % à 11,89 % et le plafond de 5 000 DH à 6 000 DH par mois (@tbl-cotisations-taux-cnss).
 

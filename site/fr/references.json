@@ -2969,6 +2969,34 @@
     "title-short": "BO ar 5263 (2004)"
   },
   {
+    "id": "bo-4418-1996",
+    "type": "legislation",
+    "title": "Décret n° 2-96-319 du 24 rabii II 1417 (9 septembre 1996) modifiant et complétant le décret n° 2-72-541 du 23 kaada 1392 (30 décembre 1972) relatif aux prestations servies par la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4418",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1996/bo_4418_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1996,
+          10,
+          3
+        ]
+      ]
+    },
+    "note": "BO n° 4418 du 19 joumada I 1417 (3 octobre 1996), p. 635 (PDF p. 69) : art. 1 (nouvelle rédaction de l'art. 6 du décret 2-72-541 : allocations versées sous réserve que l'enfant réside au Maroc, a) jusqu'à douze ans, b) jusqu'à dix-huit ans, c) jusqu'à vingt et un ans, la fin de ces trois alinéas étant élidée par le BO ; d) sans limite d'âge pour l'enfant handicapé au sens des art. 2 et 21 de la loi n° 07-92, s'il est handicapé avant la limite d'âge ; e) fille ou sœur de moins de 21 ans se consacrant au ménage et à l'éducation d'au moins deux enfants de moins de douze ans dont la mère travaille ou est atteinte d'une incapacité d'au moins 70 %) ; art. 2 (effet au 1er janvier 1996). Le sommaire date le décret du 24 rabii I. PDF image, lu par OCR et sur l'image. Édition arabe non lue.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 4418 (1996), décret 2-96-319"
+  },
+  {
     "id": "bo-4432-1996",
     "type": "legislation",
     "title": "Loi n° 18-96 instituant un montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale ; décret n° 2-96-318 du 1er joumada II 1417 (14 octobre 1996) fixant ce montant ; loi n° 19-96 modifiant et complétant le dahir portant loi n° 1-72-184 relatif au régime de sécurité sociale",
@@ -4192,6 +4220,90 @@
       ]
     },
     "title-short": "BO 4988 (2002), AF"
+  },
+  {
+    "id": "bo-4988-2002-cotisations",
+    "type": "legislation",
+    "title": "Décret n° 2-01-2723 du 27 hija 1422 (12 mars 2002) fixant le taux des cotisations dues à la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4988",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/2002/bo_4988_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2002,
+          3,
+          21
+        ]
+      ]
+    },
+    "note": "BO n° 4988 du 6 moharrem 1423 (21 mars 2002), p. 159-160 (PDF p. 11-12) : art. 1 (allocations familiales : 7,50 % de la rémunération brute mensuelle, cotisation due par l'employeur), art. 2 (prestations à court terme : 1 %, dont 0,67 % employeur et 0,33 % salarié), art. 3 (prestations à long terme : 11,89 %, dont 7,93 % employeur et 3,96 % salarié), art. 4 (plafond de 6 000 DH pour les cotisations des art. 2 et 3), art. 5 (abrogation du décret n° 2-91-718), art. 6 (entrée en vigueur le premier jour du mois qui suit la publication au BO). PDF image, lu par OCR, taux vérifiés sur l'image. Édition arabe non lue.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 4988 (2002), cotisations CNSS"
+  },
+  {
+    "id": "bo-5030-2002",
+    "type": "legislation",
+    "title": "Dahir n° 1-02-123 du 1er rabii II 1423 (13 juin 2002) portant promulgation de la loi n° 20-02 modifiant et complétant le dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "5030",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/2002/bo_5030_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2002,
+          8,
+          15
+        ]
+      ]
+    },
+    "note": "BO n° 5030 du 6 joumada II 1423 (15 août 2002), p. 822 (PDF p. 42) : loi n° 20-02, article unique (art. 19 du dahir 1-72-184, publié en extrait : les cotisations … ainsi que les sommes perçues directement ou par l'entremise d'un tiers à titre de pourboire, à l'exclusion des pourboires versés au personnel des établissements hôteliers et des résidences touristiques classés conformément à la législation et la réglementation en vigueur ; « Toutefois, en ce qui concerne la rémunération servant … »). Aucune date d'effet propre. PDF image, lu par OCR et sur l'image. Texte arabe : BO (édition générale) n° 5029 du 12 août 2002, non lu.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 5030 (2002), loi 20-02"
+  },
+  {
+    "id": "bo-5029-2002-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.02.123 صادر في فاتح ربيع الآخر 1423 (13 يونيو 2002) بتنفيذ القانون رقم 20.02 المغير والمتمم بموجبه الظهير الشريف بمثابة قانون رقم 1.72.184 بتاريخ 15 من جمادى الآخرة 1392 (27 يوليو 1972) المتعلق بنظام الضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "5029",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2002/BO_5029_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2002,
+          8,
+          12
+        ]
+      ]
+    },
+    "note": "BO ar n° 5029 du 3 joumada II 1423 (12 août 2002), p. 2265-2266 (PDF p. 7-8) : loi n° 20.02, article unique (fasl 19, publié en extrait : « وكذا المبالغ المقبوضة بصفة مباشرة أو بواسطة الغير برسم الحلوان مع عدم إدراج هذا الحلوان ضمن عناصر أساس احتساب واجبات الاشتراك بالنسبة للمؤسسات الفندقية والإقامات السياحية المصنفة »). Le texte arabe exclut le pourboire de l'assiette « pour les établissements hôteliers et les résidences touristiques classés » ; la traduction française parle des pourboires « versés au personnel » de ces établissements. PDF image, lu par OCR. Édition française : BO 5030, p. 822.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO ar 5029 (2002), loi 20.02"
   },
   {
     "id": "bo-3766-1985",
