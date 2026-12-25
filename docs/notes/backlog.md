@@ -2,6 +2,13 @@
 
 ## PROCHAINES ÉTAPES (pause du 2026-12-24, main 4dab6be ; consigne de Mahdi : reprendre par les tâches courtes)
 
+FAIT le 2026-12-25 (session relais 59) : core PR #82 (surcharge [libelles.<langue>] avec trace) ; PR #58 (barème IR ar,
+libellés du CGI) ; #59 (RCAR 1977 : dahir 1-77-216 + décret 2-77-551, fr + ar, vocabulaire du BO ar 3389 مكرر) ; #60 (art. 61
+abrogé, loi 17-02) ; #61 (minima 1996/2002, loi 19-96, glossaire invalidite / pension-survivants / salaire-reference) ; #62
+(revalorisation 1993, décret 2-91-717). Ticket openfisca-morocco #203 : ouvert, sans réponse (25/12).
+Restes courts : AF art. 40 réécrit par la loi 17-02 (BO ar 5263 p. 3878, collecte) ; décret 2-91-718 (taux CNSS 1993, BO 4188
+p. 46-47) au volume cotisations ; modificatifs RCAR 1977-2021 ; terme ar « الأجرة المرجعية » (non sourcé).
+
 DÉCISIONS DE MAHDI du 2026-12-25 (à appliquer) :
 - [x] 2026-12-25 FAIT (core PR #82 : `[libelles.<langue>]` du socle.toml, trace `commun` + `source`, avertissement si le commun
   change ; clé facultative `taux_de_a`) ; `socle.toml` Maroc `[libelles.ar]` ; _gen ar régénérés, golden recapturé.
