@@ -97,3 +97,14 @@ paragraphe sur 2021, « متوسط أجرة المسار المهني » (non so
 
 Paragraphe ar traduit du fr (non relu) et libellés : « بالأسعار الجارية » (forme du HCP, vocabulaire-ar.md) ; « بأسعار 2025 »
 (dirhams de 2025, forgé) ; « القدرة الشرائية (رقم استدلالي، 100 سنة 2017) » (forgé ; « رقم استدلالي » = forme du HCP pour l'IPC).
+
+## Glossaire des travailleurs non salariés (2026-12-25, PR #70, § sec-retraites-tns)
+
+Entrées `pecule` et `regime-par-points` au statut **provisoire** (glossaire.yml) :
+- « القنوة » (pécule, loi 99-15 art. 36-37) : forme de la note documentaire, **non lue sur le texte arabe officiel** de la loi
+  99-15 (BO ar 6632) ; à confirmer, ou remplacer par le terme du BO ar.
+- « نظام بالنقط » (régime par points) : intitulé de la page ar, absent des textes lus ; « نقط التقاعد » et « قيمة اقتناء النقطة »
+  sont attestés. Phrase d'introduction ajoutée dans § sec-retraites-tns-points (« ويقوم النظام بالنقط على ما يلي: فكل… ») : à
+  relire pour le style.
+Entrées `revenu-forfaitaire` (« الدخل الجزافي ») et `auto-entrepreneur` (« المقاول الذاتي ») : sourcées sur le BO ar (décrets
+2-18-625 et 2-21-928), relecture de forme seulement.
