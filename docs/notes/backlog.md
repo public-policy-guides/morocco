@@ -24,8 +24,8 @@ propre ; notes `documentation/tns-revenus-forfaitaires.md` et `af-secteur-public
 revenus forfaitaires en multiples du SMIG annuel — 2-21-751 : 1 / 3,2 / 6 fois, BO 7043 bis p. 9873 ; 2-22-338 transitoire, BO 7102
 p. 3815 ; 2-22-337 pêche 0,75 fois, p. 3814 ; CPU 2-21-749 : coefficient 1,57, p. 9871-9872 ; loi 31-21 art. 14, BO 7006 p. 5680 ;
 décret 2-19-763, BO 6823 p. 10026-10027 ; pages contrôlées sur la couche texte page par page).
-Restes B : [ ] décrets des professions libérales du 29/11/2021 (2-21-290 médecins, 2-21-528, 2-21-529, 2-21-530, 2-21-752 ; multiples
-notés « pour mémoire » dans la note, à relire sur image) ; [ ] loi 47-23 (BO 7278 p. 1425 : art. 2, 3, 14 ; lue en partie) ; [ ] BO 6919
+Restes B : [x] professions libérales (2-21-290, 2-21-528, 2-21-529, 2-21-530, 2-21-752, art. 4, p. 9875-9881) et loi 47-23 (art. 14
+dernier alinéa, BO 7278 p. 1425) versées (PR tns-liberales) ; [ ] contrôle sur image des p. 9875-9881 (couche texte + en-tête lus) ; décret 2-21-750 (p. 9882) ; [ ] BO 6919
 et 7050, décrets 2-22-858 et 2-23-562 ; [ ] montants en DH : revenu forfaitaire = multiple × SMIG annuel (table SMIG du volume des
 prestations) — calcul possible, non fait ; [ ] arrêtés (coefficients, valeur du point).
 AF secteur public (note `af-secteur-public.md`) : décret 2-58-1381 (BO 2407, 1958, lu sur la BDJ seulement), décret 2-22-613 (BO 7152

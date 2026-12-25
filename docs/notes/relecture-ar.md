@@ -130,3 +130,5 @@ Deux paragraphes ar traduits du fr ; vocabulaire repris du BO ar (7006, 7043 م�
 « القيمة الناتجة عن ضرب الحد الأدنى القانوني للأجر في النشاطات غير الفلاحية », « نظام النتيجة الصافية المبسطة / الحقيقية »,
 « أرباب قوارب الصيد التقليدي », « بإرجاع مبلغ فارق الاشتراكات ». Forgés (à relire) : titre « المداخيل الجزافية », « قيمة مرجعية »,
 « الحد الأدنى السنوي للأجر », « الواجب التكميلي » (forme du décret 2-21-749 non relue : « الواجبات التكميلية » ailleurs dans la page).
+Ajout (même jour) : phrase ar des professions libérales (termes repris de la liste du décret 2-21-528,
+BO 7043 مكرر p. 9876 : القوابل، المروضون الطبيون، النظاراتيون، صناع رمامات الأسنان، المختصون في الحمية والتغذية…) ; loi 47-23 : forme du BO reprise.
