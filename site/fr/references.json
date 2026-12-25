@@ -3382,6 +3382,62 @@
     "title-short": "BO 3469 (1979)"
   },
   {
+    "id": "bo-3572-1981",
+    "type": "legislation",
+    "title": "Dahir n° 1-81-178 du 3 joumada II 1401 (8 avril 1981) portant promulgation de la loi n° 26-79 étendant le régime de sécurité sociale aux employeurs et travailleurs des exploitations agricoles, forestières et de leurs dépendances",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3572",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1981/bo_3572_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1981,
+          4,
+          15
+        ]
+      ]
+    },
+    "note": "BO n° 3572 du 10 joumada II 1401 (15 avril 1981), p. 217-218 (PDF p. 5-6 ; le sommaire, lu par OCR, semblait indiquer p. 214) : loi n° 26-79, art. 1 (extension du dahir portant loi n° 1-72-184), art. 2 (assujettissement des employeurs et travailleurs soumis au dahir n° 1-72-219 du 24 avril 1973 sur l'emploi des salariés agricoles), art. 3 à 5 (dispositions transitoires : validation forfaitaire de 72 jours par année d'âge, plafonnée à 2 592 jours ; pension immédiate de l'ouvrier permanent licencié à 60 ans), art. 6 (affiliation et immatriculation au premier jour du mois suivant la publication), art. 7 (allocations familiales à une date fixée par l'administration à la demande du conseil d'administration de la CNSS, avec le taux de la cotisation des employeurs agricoles), art. 8 (entrée en vigueur au premier jour du trimestre suivant l'expiration d'une année civile après la publication). PDF image, lu par OCR. Édition arabe : BO 3572, p. 464-465.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 3572 (1981), loi 26-79"
+  },
+  {
+    "id": "bo-3572-1981-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.81.178 بتاريخ 3 جمادى الآخرة 1401 (8 أبريل 1981) يتضمن الأمر بتنفيذ القانون رقم 26.79 بتطبيق نظام الضمان الاجتماعي على المشغلين والعملة بمؤسسات الاستغلال الفلاحية والغابوية والمرافق التابعة لها",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3572",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1981/BO_3572_ar.PDF",
+    "issued": {
+      "date-parts": [
+        [
+          1981,
+          4,
+          15
+        ]
+      ]
+    },
+    "note": "BO ar n° 3572 du 10 joumada II 1401 (15 avril 1981), p. 464-465 (PDF p. 8-9 ; page de début lue au sommaire) : loi n° 26.79, fsoul 1 à 8 (fasl 7 : « إن أحكام الباب الثالث من الجزء الخامس من الظهير الشريف رقم 1.72.184 … المتعلقة بالتعويضات العائلية يعمل بها ابتداء من تاريخ تحدده الإدارة بطلب من المجلس الإداري »). PDF image, lu par OCR. Édition française : BO 3572, p. 217-218.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO ar 3572 (1981), loi 26.79"
+  },
+  {
     "id": "bo-3469-1979-ar",
     "type": "legislation",
     "title": "مرسوم رقم 2.78.622 بتاريخ 25 من جمادى الأولى 1399 (23 أبريل 1979) بتحديد مقدار التعويض العائلي الذي يمنحه الصندوق الوطني للضمان الاجتماعي ؛ مرسوم رقم 2.78.623 بتغيير المرسوم رقم 2.72.543 ؛ مرسوم رقم 2.78.624 برفع قيمة معاشات الزمانة والشيخوخة وأزواج وأولاد المستحقين المتوفين",
