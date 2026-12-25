@@ -3774,6 +3774,62 @@
     "title-short": "BO 3923 (1988), agents publics"
   },
   {
+    "id": "bo-5278bis-2004-agents",
+    "type": "legislation",
+    "title": "Décret n° 2-04-789 du 11 kaada 1425 (24 décembre 2004) modifiant le décret n° 2-58-1381 du 15 joumada I 1378 (27 novembre 1958) fixant les conditions d'attribution des prestations familiales aux fonctionnaires, personnels militaires et agents de l'Etat, des municipalités et des établissements publics",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "5278 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/2004/bo_5278-bis_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO n° 5278 bis du 17 kaada 1425 (30 décembre 2004), p. 2214 (PDF p. 100) : art. 1 (nouvelle rédaction de l'art. 3 du décret 2-58-1381 : les enfants mentionnés à l'article précédent ne doivent pas être âgés de plus de 21 ans ; aucune limite d'âge n'est opposée… [suite sans modification]) et art. 2 (effet au 1er janvier 2005). PDF image, lu par OCR, âge vérifié sur l'image. Rédaction antérieure de l'art. 3 non lue. Édition arabe : BO 5278, p. 4257.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 5278 bis (2004), agents publics"
+  },
+  {
+    "id": "bo-5278-2004-ar-agents",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.04.789 صادر في 11 من ذي القعدة 1425 (24 ديسمبر 2004) بتغيير المرسوم رقم 2.58.1381 بتاريخ 15 من جمادى الأولى 1378 (27 نوفمبر 1958) بتحديد شروط منح التعويضات العائلية للموظفين والعسكريين وأعوان الدولة والبلديات والمؤسسات العامة",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "5278",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2004/BO_5278_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 5278 du 17 kaada 1425 (30 décembre 2004), p. 4257 (PDF p. 119 ; page repérée au sommaire) : art. 1 (nouveau fasl 3 : « يجب ألا يتجاوز سن الأولاد المشار إليهم في الفصل السابق 21 سنة ») et art. 2 (entrée en vigueur au 1er janvier 2005). PDF image, lu par OCR. Édition française : BO 5278 bis, p. 2214.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO ar 5278 (2004), agents publics"
+  },
+  {
     "id": "bo-3922-1987-ar-agents",
     "type": "legislation",
     "title": "مرسوم رقم 2.87.702 صادر في 8 جمادى الأولى 1408 (30 ديسمبر 1987) بتغيير المرسوم رقم 2.58.1381 الصادر في 15 من جمادى الأولى 1378 (27 نوفمبر 1958) المحددة بموجبه شروط منح التعويضات العائلية للموظفين والعسكريين ومستخدمي الدولة والبلديات والمؤسسات العامة؛ قرار للوزير الأول رقم 3.87.140 صادر في التاريخ نفسه",
