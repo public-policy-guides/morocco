@@ -3415,5 +3415,61 @@
       ]
     },
     "title-short": "BO ar 3670 (1983)"
+  },
+  {
+    "id": "bo-3675-1983",
+    "type": "legislation",
+    "title": "Décret n° 2-82-197 du 17 joumada II 1403 (1er avril 1983) modifiant et complétant le décret n° 2-79-691 du 2 joumada II 1400 (18 avril 1980) fixant le taux de l'allocation familiale servie par la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3675",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1983/bo_3675_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1983,
+          4,
+          6
+        ]
+      ]
+    },
+    "note": "BO n° 3675 du 22 joumada II 1403 (6 avril 1983), p. 241 (art. 1 : nouvel art. 5 du décret 2-79-691, condition de salaire, activité saisonnière ; art. 2 : effet au 1er janvier 1982 ; art. 3) ; PDF image, lu sur l'image (PDF p. 3). Le seuil des saisonniers y est de quatre-vingts dirhams ; l'édition arabe porte quatre-vingt-quatre. Édition arabe : BO ar 3675, p. 619-620.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 3675 (1983)"
+  },
+  {
+    "id": "bo-3675-1983-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.82.197 صادر في 17 من جمادى الآخرة 1403 (فاتح أبريل 1983) بتغيير وتتميم المرسوم رقم 2.79.691 الصادر في 2 جمادى الآخرة 1400 (18 أبريل 1980) بتحديد مبلغ التعويض العائلي الذي يمنحه الصندوق الوطني للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3675",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1983/BO_3675_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1983,
+          4,
+          6
+        ]
+      ]
+    },
+    "note": "BO ar du 22 joumada II 1403 (6 avril 1983), p. 619 (titre, visas) et p. 620 (art. 1 : nouveau fasl 5 ; art. 2 : effet au 1er janvier 1982 ; art. 3) ; PDF image, lu sur l'image (PDF p. 3-4). Seuil des saisonniers : « أربعة وثمانين درهما » (84 DH), contre 80 DH dans l'édition française.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO ar 3675 (1983)"
   }
 ]

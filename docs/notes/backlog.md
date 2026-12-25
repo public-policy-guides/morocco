@@ -40,6 +40,15 @@ FAIT (relais 65) : BO 3670 (2/3/1983, fr p. 196-197, ar p. 360-361, images) : 2-
 pensionnés invalidité/vieillesse, rente AT ≥ 70 %, travailleur ou pensionné décédé ; né ≤ 300 j ; effet 1/4/1983) ; toujours en vigueur (recueil
 CNSS 2024 p. 79-80) ; versé fr + ar (tableau des étapes, étape 3 du calcul, § 1972-2004) ; réf. bo-3670-1983(-ar). Repéré au recueil : art. 12 du
 2-72-541 modifié par 2-85-853 (19/1/1987) et 2-91-52 (BO 4088, 6/3/1991) — objet à lire.
+FAIT (relais 66) : BO 3675 (6/4/1983, fr p. 241, ar p. 619-620, images) : 2-82-197 récrit l'art. 5 du 2-79-691 (saisonniers : droit toute
+l'année si salaire mensuel moyen = 1/12 des salaires cotisés de l'année précédente ≥ seuil ; effet rétroactif 1/1/1982). ÉCART ENTRE ÉDITIONS :
+seuil 84 DH en ar (« أربعة وثمانين »), 80 DH en fr — écrit tel quel dans les deux langues. Versé fr + ar (tableau des étapes, § 1972-2004).
+Dépouillement des sommaires 1983-1986 (suite) : BO 3766 (2/1/1985, p. 36) loi 7-84 (dahir 1-84-195) : art. 76 du dahir 1-72-184,
+prescription du recouvrement en 4 ans à compter du relevé de compte annuel ; remise des majorations de retard si apurement avant le
+31/12/1985 ; effet 17/1/1985 — [ ] à verser au volume cotisations (recouvrement) ; BO 3825 (1986, p. 86) : texte d'application de
+l'art. 2 de la loi 7-84 (non lu). SMIG (décision 4 de Mahdi) : 2-83-604 (BO 3691 bis, 1983), 2-85-58 (BO 3768, 14/1/1985), 2-85-679
+(BO 3801, 1/9/1985, p. 323). Conventions bilatérales (BO 3725, 3727, 3729 : avenant France 1965, Suède…) : hors champ pour l'instant.
+Toujours aucun modificatif du 2-72-543 (taux) dans les sommaires 1980-1986.
 FAIT le 2026-12-25 (relais 64) : [x] suite du 2-20-659 après juillet 2022 — recherche négative (pdftotext de la collecte ar BO 7053-7469,
 sauf 7410 ; aucun texte modificatif ; note tns-forfaits § Reports). [x] montants en DH : durée 2 288 h (Code du travail art. 184, BO 5210
 p. 621, image) × SMIG horaire du volume prestations → valeur de référence 33 885,28 DH (2020) à 41 000,96 DH (2026), fr + ar ; réf.
