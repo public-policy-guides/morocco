@@ -49,6 +49,16 @@ prescription du recouvrement en 4 ans à compter du relevé de compte annuel ; r
 l'art. 2 de la loi 7-84 (non lu). SMIG (décision 4 de Mahdi) : 2-83-604 (BO 3691 bis, 1983), 2-85-58 (BO 3768, 14/1/1985), 2-85-679
 (BO 3801, 1/9/1985, p. 323). Conventions bilatérales (BO 3725, 3727, 3729 : avenant France 1965, Suède…) : hors champ pour l'instant.
 Toujours aucun modificatif du 2-72-543 (taux) dans les sommaires 1980-1986.
+FAIT (relais 67, PR #85) : BO 3923 (6/1/1988, fr p. 46-47) / BO ar 3922 (30/12/1987, p. 1340), images : décret 2-87-745 récrit l'art. 2
+du 2-79-691 : AU 1/1/1988, 54 DH par enfant dans la limite de trois enfants, 36 DH pour les suivants → le montant par rang date de 1988,
+non de 2008 (corrigé fr + ar : tableau des étapes, § 1972-2004, § 2008, note, sources de la figure). Sommaire fr : « 2-87-145 » (coquille).
+[ ] REPORT modèle openfisca-morocco : historique des paramètres AF CNSS avant 2008 (36 DH 1979 ; 54/36 DH 1988) — le modèle commence en 2008.
+Repérés (sommaires 1987-1988, OCR à 1988) : [ ] BO 3885 (1987) décret 2-85-853 du 19/1/1987 : art. 12 du 2-72-541, minimum de
+l'allocation au décès 6 000 DH, effet 1er jour du mois suivant la publication (éd. ar BO 3884 du 8/4/1987) — à lire sur image (fr + ar)
+puis verser au § Décès (actuellement : 10 000 DH depuis 1991 seul) ; SMIG (décision 4) : 2-87-764 (BO 3923 p. 47 / ar 3922 p. 1340 :
+4,32 DH/h ; SMAG 22,35 DH/j ; 1/1/1988), 2-88-144 (BO 3933, 14/3/1988, pourboires et avantages en nature) ; BO 3923 p. 53 : décret
+2-87-702 (AF des fonctionnaires, 2-58-1381) → décision 1 ; BO 3910 : convention bilatérale (hors champ). Sommaires après 1992 non OCRés
+(run.sh couvre 1979-1992) : [ ] étendre à 1993-2008 pour d'autres modificatifs du 2-79-691.
 FAIT le 2026-12-25 (relais 64) : [x] suite du 2-20-659 après juillet 2022 — recherche négative (pdftotext de la collecte ar BO 7053-7469,
 sauf 7410 ; aucun texte modificatif ; note tns-forfaits § Reports). [x] montants en DH : durée 2 288 h (Code du travail art. 184, BO 5210
 p. 621, image) × SMIG horaire du volume prestations → valeur de référence 33 885,28 DH (2020) à 41 000,96 DH (2026), fr + ar ; réf.
