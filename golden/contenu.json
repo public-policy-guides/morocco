@@ -350,11 +350,11 @@
    ]
   },
   "ar/prestations_sociales/_glossaire.html": {
-   "empreinte": "6df68037a23b00a22f305844c182d41b702458fa",
+   "empreinte": "8277250f81f1bdf4a524e37fa3937ace7ba8fcd8",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "124dcb1e20573181d0255768ccfb6a9d2bba26c5",
+   "empreinte_titres": "c603e27ea9141652f55c6e4d79ed5392c2e5e1cf",
    "figures": 0,
-   "mots_prose": 374,
+   "mots_prose": 442,
    "n_cellules": 0,
    "titres": [
     "المحتويات",
@@ -362,16 +362,17 @@
     "التعويضات العائلية",
     "الدعم الاجتماعي المباشر",
     "السجل الاجتماعي الموحد",
-    "سقف الاشتراك"
+    "سقف الاشتراك",
+    "الصندوق الوطني للضمان الاجتماعي (CNSS)"
    ]
   },
   "ar/prestations_sociales/index.html": {
-   "empreinte": "e723b5fdde837b29072bba1452b6a1fb5f4a843e",
-   "empreinte_cellules": "25d211c37723def5a764bd0ef8431491b7cd5e2f",
-   "empreinte_titres": "3148d97a8a8c5c56afa6621da1f207ccaa2e09eb",
+   "empreinte": "18e090b92ff8e4bb00ab30bcf337a47c02a7aa44",
+   "empreinte_cellules": "766851f3985a10de3d898c53c4a4a3198b019ba5",
+   "empreinte_titres": "823958bda0c4ded179adda88ee9ea2031e6193b6",
    "figures": 4,
-   "mots_prose": 5979,
-   "n_cellules": 357,
+   "mots_prose": 7267,
+   "n_cellules": 386,
    "titres": [
     "المحتويات",
     "الخدمات الاجتماعية",
@@ -381,15 +382,19 @@
     "1.3 المواضيع المجاورة",
     "1.4 الدعم الاجتماعي المباشر",
     "1.5 التعويضات العائلية للصندوق الوطني للضمان الاجتماعي",
-    "1.5.1 الحد الأدنى القانوني للأجر",
-    "1.6 التعويضات القصيرة الأمد للصندوق الوطني للضمان الاجتماعي",
-    "1.7 التعويض عن فقدان الشغل",
-    "1.8 التعويضات التي تؤدّيها الإدارات العمومية",
-    "1.9 التعويضات التي تتلقّاها الأسر",
-    "1.10 داخل الحسابات",
-    "1.10.1 الدعم الاجتماعي المباشر",
-    "1.10.2 التعويضات العائلية للصندوق الوطني للضمان الاجتماعي",
-    "1.11 من التعويضات إلى أرقام الحسابات"
+    "1.5.1 نظرة عامة",
+    "1.5.2 الإرساء، 1959-1972",
+    "1.5.3 الشروط والمبلغ الجاري بهما العمل",
+    "1.5.4 الإصلاحات، من 1972 إلى 2023",
+    "1.6 الحد الأدنى القانوني للأجر",
+    "1.7 التعويضات القصيرة الأمد للصندوق الوطني للضمان الاجتماعي",
+    "1.8 التعويض عن فقدان الشغل",
+    "1.9 التعويضات التي تؤدّيها الإدارات العمومية",
+    "1.10 التعويضات التي تتلقّاها الأسر",
+    "1.11 داخل الحسابات",
+    "1.11.1 الدعم الاجتماعي المباشر",
+    "1.11.2 التعويضات العائلية للصندوق الوطني للضمان الاجتماعي",
+    "1.12 من التعويضات إلى أرقام الحسابات"
    ]
   },
   "ar/retraites/_glossaire.html": {
@@ -844,28 +849,29 @@
    ]
   },
   "fr/prestations_sociales/_glossaire.html": {
-   "empreinte": "a8a5ada71289eebf6133e32425ef0ccb7ed3d7c7",
+   "empreinte": "70e240456e03eec304d5c98929565fd765ef3c1e",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "a2fb4df3f9b7a4aa99a0848d16f150177fab908a",
+   "empreinte_titres": "b41d3357eaa1a714482240241055bb92d26f53cd",
    "figures": 0,
-   "mots_prose": 429,
+   "mots_prose": 504,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
     "Glossaire",
     "Aide sociale directe",
     "Allocations familiales",
+    "Caisse nationale de sécurité sociale (CNSS)",
     "Plafond de cotisation",
     "Registre social unifié"
    ]
   },
   "fr/prestations_sociales/index.html": {
-   "empreinte": "d0b2f345e7eccd7a37965d02df7098a911119326",
-   "empreinte_cellules": "b40d25bf48e2ff65e549b6d067d9b69330ff2678",
-   "empreinte_titres": "f211e1c2b395009729dc951c306e9f2d3261d38f",
+   "empreinte": "2c82b8727678dd6f0811574bf8a95e547ea5bc70",
+   "empreinte_cellules": "d1587c194d1628c45a24adedbdf138d41bdf0493",
+   "empreinte_titres": "5f30a90b45419f2ddd14a6248c191a0ad9022ad1",
    "figures": 4,
-   "mots_prose": 6651,
-   "n_cellules": 361,
+   "mots_prose": 8073,
+   "n_cellules": 390,
    "titres": [
     "Table des matières",
     "Les prestations sociales",
@@ -875,15 +881,19 @@
     "1.3 Les sujets limitrophes",
     "1.4 L'aide sociale directe",
     "1.5 Les allocations familiales de la CNSS",
-    "1.5.1 Le salaire minimum légal",
-    "1.6 Les prestations de court terme de la CNSS",
-    "1.7 L'indemnité pour perte d'emploi",
-    "1.8 Les prestations versées par les administrations publiques",
-    "1.9 Les prestations reçues par les ménages",
-    "1.10 Dans les comptes",
-    "1.10.1 L'aide sociale directe",
-    "1.10.2 Les allocations familiales de la CNSS",
-    "1.11 Des prestations au chiffre des comptes"
+    "1.5.1 Vue d'ensemble",
+    "1.5.2 La mise en place, 1959-1972",
+    "1.5.3 Les conditions et le montant en vigueur",
+    "1.5.4 Les réformes, de 1972 à 2023",
+    "1.6 Le salaire minimum légal",
+    "1.7 Les prestations de court terme de la CNSS",
+    "1.8 L'indemnité pour perte d'emploi",
+    "1.9 Les prestations versées par les administrations publiques",
+    "1.10 Les prestations reçues par les ménages",
+    "1.11 Dans les comptes",
+    "1.11.1 L'aide sociale directe",
+    "1.11.2 Les allocations familiales de la CNSS",
+    "1.12 Des prestations au chiffre des comptes"
    ]
   },
   "fr/retraites/_glossaire.html": {

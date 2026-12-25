@@ -19,6 +19,64 @@ titre: Allocations familiales de la CNSS
 traductions:
   ar: {titre: 'التعويضات العائلية للصندوق الوطني للضمان الاجتماعي'}
 etapes:
+  # Classement tranché par Mahdi le 2026-12-25 (Q1 de docs/notes/documentation/allocations-familiales-ruptures.md) :
+  # le dahir de 1959 est la loi fondatrice (rupture), la rédaction de 1972 une étape.
+  - id: dahir-1-59-148
+    periode: de 1959 à 1972 (date d'effet non relevée)
+    date_effet: "1959-12-31"        # date de l'acte ; date d'effet non relevée
+    portee: rupture
+    statut: verifie
+    population: >
+      assurés justifiant de six mois d'assurance ; chaque enfant à charge autre que l'enfant unique
+    nature: >
+      Crée la Caisse nationale de sécurité sociale et la charge de servir les allocations
+      familiales (art. 1). Allocation pour chaque enfant à charge autre que l'enfant unique, dans
+      la limite de six enfants déclarés à l'état civil et de quatre enfants non déclarés ; taux
+      unique fixé par décret, quel que soit le salaire (art. 39 à 41).
+    # Lu sur l'image du BO 2465 (fr), 2026-12-25 ; traductions arabes : travail de la session (à relire, docs/notes/relecture-ar.md).
+    traductions:
+      ar:
+        periode: "من 1959 إلى 1972 (تاريخ السريان غير مرصود)"
+        nature: "يُحدث الصندوق الوطني للضمان الاجتماعي ويكلّفه بأداء التعويضات العائلية (الفصل الأول). يُستحق التعويض عن كل ولد متكفل به غير الولد الوحيد، في حدود ستة أولاد مصرح بهم في الحالة المدنية وأربعة أولاد غير مصرح بهم؛ ومقداره موحد يحدد بمرسوم كيفما كانت الأجرة (الفصول 39 إلى 41)."
+    textes:
+      - titre: Dahir n° 1-59-148 du 30 joumada II 1379 (31 décembre 1959) instituant un régime de sécurité sociale
+        article: art. 1, p. 170 ; art. 39 à 41, p. 172-173
+        jo: BO (édition française) n° 2465 du 22 janvier 1960
+        lecture: image, PDF p. 4 et 6-7, lu le 2026-12-25
+        cle: bo-2465-1960
+        traductions:
+          ar:
+            titre: "الظهير الشريف رقم 1.59.148 بتاريخ 30 جمادى الثانية 1379 (31 دجنبر 1959) بإحداث نظام للضمان الاجتماعي"
+            article: "الفصل الأول، ص. 170؛ الفصول 39 إلى 41، ص. 172-173"
+
+  - id: dahir-1-72-184-redaction-1972
+    periode: de 1972 à 2004 (rédaction d'origine ; date d'effet non relevée)
+    date_effet: "1972-07-27"        # date de l'acte ; date d'effet non relevée
+    portee: etape
+    statut: verifie
+    population: >
+      assurés domiciliés au Maroc justifiant de 108 jours de cotisation pendant six mois civils
+      d'immatriculation ; chaque enfant à charge résidant au Maroc
+    nature: >
+      Refond le régime institué en 1959 (art. 1). Les six mois d'assurance deviennent 108 jours de
+      cotisation pendant six mois civils d'immatriculation ; la résidence au Maroc est ajoutée ;
+      l'exclusion de l'enfant unique n'est pas reprise. Six enfants déclarés à l'état civil et
+      quatre non déclarés au plus ; taux unique fixé par décret (art. 40 et 41).
+    traductions:
+      ar:
+        periode: "من 1972 إلى 2004 (الصيغة الأصلية؛ تاريخ السريان غير مرصود)"
+        nature: "يعيد تنظيم النظام المحدث سنة 1959 (الفصل الأول). وتُستبدل بالأشهر الستة من التأمين مائة وثمانية أيام من الاشتراك خلال ستة أشهر مدنية من التسجيل، ويُضاف شرط الإقامة في المغرب، ولا يُحتفظ باستثناء الولد الوحيد. ستة أولاد مصرح بهم في الحالة المدنية وأربعة غير مصرح بهم على الأكثر؛ ومقدار موحد يحدد بمرسوم (الفصلان 40 و41)."
+    textes:
+      - titre: Dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale, rédaction d'origine
+        article: art. 1, p. 1150 ; art. 40 et 41, p. 1153-1154
+        jo: BO (édition française) n° 3121 du 23 août 1972
+        lecture: image, lu le 2026-12-24
+        cle: bo-3121-1972
+        traductions:
+          ar:
+            titre: "الظهير الشريف بمثابة قانون رقم 1.72.184 بتاريخ 15 جمادى الثانية 1392 (27 يوليوز 1972) يتعلق بنظام الضمان الاجتماعي، الصيغة الأصلية"
+            article: "الفصل الأول، ص. 1150؛ الفصلان 40 و41، ص. 1153-1154"
+
   - id: decret-2-72-541-art-6
     periode: rédaction issue du décret n° 2-96-319 du 9 septembre 1996 (date d'effet non relevée)
     portee: etape

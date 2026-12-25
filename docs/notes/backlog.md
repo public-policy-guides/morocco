@@ -19,6 +19,9 @@ Restes B : [x] décret 2-18-622 versé le 25/12 (relais 61 : art. 10-11, catégo
 par le 2-21-928, absent du texte de 2017) ; pages ar de la loi 99-15 (7204 et s., à reconfirmer).
 Restes courts : modificatifs RCAR 1977-2021 ; terme ar « الأجرة المرجعية » (non sourcé).
 
+FAIT le 2026-12-25 (relais 62) : PR #70 (glossaire TNS : revenu forfaitaire, auto-entrepreneur, pécule et régime par points provisoires ;
+golden recapturé) et #72 (القنوة, نظام بالنقط ajoutés à relecture-ar.md). Ticket #203 : toujours 0 commentaire.
+
 DÉCISIONS DE MAHDI du 2026-12-25, 2e lot (« tout me va sauf le nettoyage ») :
 - [x] ~/data : manifeste copié, chmod a-w des fichiers bruts fait (core PR #102) ; corpus : ajouts sans accord → BO 2465 (1960) et
   3121 (1972) versés dans official-gazettes/morocco/pdf/fr/{1960,1972} + provenance.csv (SHA256) le 25/12.
@@ -26,7 +29,12 @@ DÉCISIONS DE MAHDI du 2026-12-25, 2e lot (« tout me va sauf le nettoyage ») :
 - AF (plan de l'architecte § 6, recommandations acceptées) : 1959 = loi fondatrice (rupture, lue le 25/12), 1972 = étape (refonte) ;
   [ ] SMIG en section `##` propre du volume des prestations (option a) ; [ ] AF du secteur public : demander au documentaliste (option b).
 - Restent en attente : mail Riyad (à envoyer par Mahdi) ; relecteur ar ; collecte BO avant 1987 (« tout me va » : reprendre la collecte
-  — [ ] identifier l'outil de collecte, puis relancer avant 1987, en ajout seulement).
+  — [x] outil identifié le 25/12 (relais 62) : `~/rendus-brouillons/index-bo-maroc/pilote/collecter.py` (session « relations », liste
+  `issues-complet.json` de l'index openmoroccangovernment, 12 744 adresses de 1912 à 2026 ; reprise automatique sur provenance.csv).
+  Collecte avant 1987 DÉJÀ RELANCÉE par cette session (`--max-go 36`, en cours à 11 h : ar 1985) : ne pas la doubler. Reste ≈ 7 700 PDF
+  (1912-1986), ≈ 17 Go ; disque ~/data à 94 % (63 Go libres le 25/12). [ ] Quand elle aura fini : `--reessayer-echecs` (5 URLError,
+  6 × 404, 1 non-pdf) ; ajouter ar 7500 et fr 6577 bis (manques de l'index, cf. compte-rendu.md du pilote) ; l'outil n'est pas un
+  rédacteur déclaré au manifeste (writers : ppg-corpus, ppg-collect) → à régulariser (monter au socle ou déclarer).).
 
 DÉCISIONS DE MAHDI du 2026-12-25 (à appliquer) :
 - [x] 2026-12-25 FAIT (core PR #82 : `[libelles.<langue>]` du socle.toml, trace `commun` + `source`, avertissement si le commun
@@ -43,7 +51,7 @@ DÉCISIONS DE MAHDI du 2026-12-25 (à appliquer) :
   la collecte (outil du dépôt de sources), pas par copie à la main. Lire désormais les BO dans cette collecte.
   Noté le 2026-12-25 dans `docs/notes/sources-bo.md` et transmis aux agents marocains `juriste` et `documentaliste`
   (héritages `.pi/agents/herites/*.md`, assemblés par `ppg-agents --configure .`). [ ] Outil qui a fait la collecte
-  `official-gazettes/morocco` (pas de corpus.yml/corpus_cache.db, donc pas `ppg-corpus`) à identifier pour la reprendre avant 1987.
+  `official-gazettes/morocco` : identifié le 25/12 (voir le 2e lot ci-dessus).
 
 En attente d'un tiers ou de Mahdi :
 - [ ] Mail à Abderrahmane Riyad (PR #194, #195, ticket #196 d'openfisca-morocco) DÉPOSÉ dans Gmail le 24/12, à envoyer par
@@ -588,7 +596,11 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 
 - [x] Taux des dispositifs en fraction (convention du socle) : AF seuil-salaire 0.60, AMO 0.05/0.0585/0.0637 ; tests adaptés.
 - [x] Registre : étapes AF dans l'ordre chronologique, date_effet 2014-12-01 (loi 03-14) ; AMO : couverture-cnss (état 2024) en fin de liste.
-- [ ] AF : aucune rupture classée — [x] 2026-12-25 rédaction de 1972 lue (art. 40-41) et dahir 1-59-148 identifié (texte non lu) ; classement à faire par l'architecte (régime fondateur — dahir 1-72-184 de 1972 ou régime de 1959 — non documenté) : à sourcer avant de classer.
+- [x] AF : aucune rupture classée — [x] 2026-12-25 rédaction de 1972 lue (art. 40-41) et dahir 1-59-148 lu (BO 2465) ; [x] 2026-12-25 classement tranché (Mahdi, Q1) : 1959 rupture, 1972 étape (dispositifs/allocations-familiales.yml, registre retitré 1959-2025) ; § sec-prestations-sociales-af réorganisé fr + ar selon le plan architecte (vue d'ensemble, mise en place, conditions et montant, réformes), SMIG sorti en `##` (Q2).
+  - [ ] AF : ancres de ligne `#r-<id>` dans le registre engendré, pour lier les dates de la prose (r. 18a) ; TODO caché dans § sec-prestations-sociales-af-reformes.
+  - [ ] AF : figure riche F1 (montants par rang, courant 2008-, constant 2017-) ; poids (dépense, bénéficiaires : F3, F4) ; décret 2.79.691 (1980) ; décrets 2-72-541 et 2-72-543 dans leur rédaction de 1972 ; date d'effet et alinéa des 4 enfants non déclarés (loi 17-02) ; antécédent avant 1959 (plan architecte § 5).
+  - [ ] AF : plan YAML `prestations_sociales-af-plan.yml` à réécrire au schéma `Plan` (types en_bref, mise_en_place, calcul, reformes) — le chapitre suit déjà cette ossature à la main.
+  - [ ] AF du secteur public (Q3) : documentaliste ; aucune mention dans le texte faute de section « sujets limitrophes » propre.
 - [x] dispositifs/impot-revenu.yml : barèmes 2009, 2010, 2025, 2027-2031 ; charges de famille 2009-2027 ; frais professionnels 2009-2027 ; test test_impot_revenu.
 - [x] Plans des blocs engendrés : docs/notes/{prestations_sociales-af,prestations_sociales-asd,sante-amo,fiscalite-ir}-plan.yml ; registres repliés inclus (site/fr/{prestations_sociales,sante,fiscalite}/_gen/).
 - [x] Socle (agent socle-blocs, NON COMMITÉ) : garde-fou % > 1 ; LIBELLES ar ; mois surchargeables (clé de plan `mois`) ; bloc `tableau_valeurs` (orientation, dates, format_date, libelles, unite, entete, barèmes) ; `traductions: {ar: {champ: …}}` sur dispositif/étape/texte/paramètre. Ajouts de la session : clés `etapes` en année seule ; `Texte.cle` (rendu [@cle] à la place de jo). Socle : 914 passed.
