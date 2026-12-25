@@ -10,7 +10,7 @@ book:
   author: Mahdi Ben Jelloul
   page-footer:
     center: '[Guide des politiques publiques — Maroc](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)
-      · [Tous les pays](https://tax-benefit.org/) · [العربية](../../ar/index.html){lang="ar"
+      · [Tous les pays](https://tax-benefit.org/) · [العربية](../../ar/finances_locales/index.html){lang="ar"
       hreflang="ar"}'
   chapters:
   - index.qmd
