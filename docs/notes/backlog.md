@@ -19,6 +19,21 @@ Restes B : [x] décret 2-18-622 versé le 25/12 (relais 61 : art. 10-11, catégo
 par le 2-21-928, absent du texte de 2017) ; pages ar de la loi 99-15 (7204 et s., à reconfirmer).
 Restes courts : modificatifs RCAR 1977-2021 ; terme ar « الأجرة المرجعية » (non sourcé).
 
+FAIT le 2026-12-25 (relais 62, suite) : PR #73 (AF réorganisées : 1959 loi fondatrice, 1972 étape, tableau des étapes ; SMIG en `##`
+propre ; notes `documentation/tns-revenus-forfaitaires.md` et `af-secteur-public.md`) ; PR #74 (§ sec-retraites-tns-forfaits fr + ar :
+revenus forfaitaires en multiples du SMIG annuel — 2-21-751 : 1 / 3,2 / 6 fois, BO 7043 bis p. 9873 ; 2-22-338 transitoire, BO 7102
+p. 3815 ; 2-22-337 pêche 0,75 fois, p. 3814 ; CPU 2-21-749 : coefficient 1,57, p. 9871-9872 ; loi 31-21 art. 14, BO 7006 p. 5680 ;
+décret 2-19-763, BO 6823 p. 10026-10027 ; pages contrôlées sur la couche texte page par page).
+Restes B : [ ] décrets des professions libérales du 29/11/2021 (2-21-290 médecins, 2-21-528, 2-21-529, 2-21-530, 2-21-752 ; multiples
+notés « pour mémoire » dans la note, à relire sur image) ; [ ] loi 47-23 (BO 7278 p. 1425 : art. 2, 3, 14 ; lue en partie) ; [ ] BO 6919
+et 7050, décrets 2-22-858 et 2-23-562 ; [ ] montants en DH : revenu forfaitaire = multiple × SMIG annuel (table SMIG du volume des
+prestations) — calcul possible, non fait ; [ ] arrêtés (coefficients, valeur du point).
+AF secteur public (note `af-secteur-public.md`) : décret 2-58-1381 (BO 2407, 1958, lu sur la BDJ seulement), décret 2-22-613 (BO 7152
+ar p. 7967 : 300 DH × 3 + 100 DH jusqu'à 6 enfants depuis 1/1/2023 = même barème que la CNSS). [ ] DÉCISION : faut-il une section
+(ou un encadré de frontière) sur les AF des agents publics ? Options : A encadré de frontière dans la section AF (reco : peu coûteux,
+chiffres déjà sourcés) ; B section `##` propre (exige BO 2407 et l'historique des montants) ; C rien. [ ] BO 2407 (1958) et BO 7102 fr
+absents de la collecte (BO 2407 viendra avec la collecte avant 1987).
+
 FAIT le 2026-12-25 (relais 62) : PR #70 (glossaire TNS : revenu forfaitaire, auto-entrepreneur, pécule et régime par points provisoires ;
 golden recapturé) et #72 (القنوة, نظام بالنقط ajoutés à relecture-ar.md). Ticket #203 : toujours 0 commentaire.
 
