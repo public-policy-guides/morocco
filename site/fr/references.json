@@ -2891,5 +2891,43 @@
     },
     "publisher": "Trésorerie générale du Royaume (TGR)",
     "title-short": "TGR, finances publiques, décembre 2024"
+  },
+  {
+    "id": "bo-3121-1972-ar",
+    "type": "legislation",
+    "title": "ظهير شريف بمثابة قانون رقم 1.72.184 بتاريخ 15 جمادى الثانية 1392 (27 يوليوز 1972) يتعلق بنظام الضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3121",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1972/BO_3121_ar.pdf",
+    "note": "BO ar du 13 rajab 1392 (23 août 1972), p. 2178-2188 ; PDF image, lu sur l'image (art. 47 à 70, p. 2184-2186).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO ar 3121 (1972)"
+  },
+  {
+    "id": "bo-7036-2021",
+    "type": "legislation",
+    "title": "Décret n° 2-20-935 du 16 hija 1442 (27 juillet 2021) modifiant et complétant le décret n° 2-77-551 du 20 chaoual 1397 (4 octobre 1977) fixant les modalités d'application du régime collectif d'allocation de retraite (régime général)",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "7036",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/2021/BO_7036_fr.pdf",
+    "note": "BO du 4 novembre 2021, p. 2169-2172 ; couche texte.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 7036 (2021)"
   }
 ]

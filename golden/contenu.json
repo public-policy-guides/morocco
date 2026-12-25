@@ -392,11 +392,11 @@
    ]
   },
   "ar/retraites/_glossaire.html": {
-   "empreinte": "7b62b7249495ce2ae4ea75eed14ea330f1b0377a",
+   "empreinte": "f6cf2125f7a06b44830ad478c1e71162e014e24a",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "d9f4f70c35291794999c7060e149bd0fbf58cb6e",
+   "empreinte_titres": "f59e370b90d77994529e064c2fac4e098f6f2559",
    "figures": 0,
-   "mots_prose": 638,
+   "mots_prose": 706,
    "n_cellules": 0,
    "titres": [
     "المحتويات",
@@ -405,6 +405,7 @@
     "الأنظمة التكميلية",
     "الحد الأدنى للمعاش",
     "سقف الاشتراك",
+    "الصندوق الوطني للضمان الاجتماعي (CNSS)",
     "المؤشر الديموغرافي",
     "مدة التأمين",
     "المعاش النسبي",
@@ -412,12 +413,12 @@
    ]
   },
   "ar/retraites/index.html": {
-   "empreinte": "362e2b7367e41220c61544bab33d8165f90b0f06",
-   "empreinte_cellules": "35dbca01850183c351cb5b28d4308582ea12baf3",
-   "empreinte_titres": "966530b349c5eb497ca2f83387d6f9c804a4a7ea",
+   "empreinte": "0596e2d0422d087ee6335050998b50f86fe3a5f7",
+   "empreinte_cellules": "73c3c5eb60e2c2a8aabf8f89cd9a1ac8a0ea0806",
+   "empreinte_titres": "2b4b1558b36d72aee496ef6f38a0a17e16e1a30b",
    "figures": 1,
-   "mots_prose": 2939,
-   "n_cellules": 499,
+   "mots_prose": 5063,
+   "n_cellules": 527,
    "titres": [
     "المحتويات",
     "التقاعد",
@@ -427,8 +428,14 @@
     "1.3 بنية الأنظمة",
     "1.3.1 الأعداد من 2012 إلى 2023",
     "1.3.2 الأنظمة التكميلية",
+    "1.3.3 النظام العام للنظام الجماعي لمنح رواتب التقاعد: إعادة التقدير والتعجيل والتأجيل",
     "1.4 نظام المعاشات المدنية منذ إصلاح 2016",
     "1.5 الصندوق الوطني للضمان الاجتماعي منذ قانون 2025",
+    "1.5.1 معاش الشيخوخة",
+    "1.5.2 الزمانة",
+    "1.5.3 المتوفّى عنهم",
+    "1.5.4 إعادة تقدير المعاشات",
+    "1.5.5 إصلاح 2025",
     "1.6 الاحتياطيات والإسقاطات"
    ]
   },
@@ -868,15 +875,16 @@
    ]
   },
   "fr/retraites/_glossaire.html": {
-   "empreinte": "f65ce9578abbe12860c23e92fcb0360c76303d39",
+   "empreinte": "a2f08527e62fcd1965b081465514e3ec0adc083e",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "99016cd0ddd24a0b54fd7e24aee45c349b46609b",
+   "empreinte_titres": "50c3ff074ddc186ae01cfa9bddfbb22243b6f6ce",
    "figures": 0,
-   "mots_prose": 684,
+   "mots_prose": 759,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
     "Glossaire",
+    "Caisse nationale de sécurité sociale (CNSS)",
     "Durée d'assurance",
     "Pension minimale",
     "Pension proportionnelle",
@@ -888,12 +896,12 @@
    ]
   },
   "fr/retraites/index.html": {
-   "empreinte": "c9681bcdca3f8fc01b15ad1205ec59ee5b28f4e3",
-   "empreinte_cellules": "037e859cb5d3e319ce2efe60c08d1a518d647b78",
-   "empreinte_titres": "a1ab5c6b78353c3844b4546f6e3a0b83e0f419fa",
+   "empreinte": "c9388cdbfdd7217317be35d06cf44425a0a5b759",
+   "empreinte_cellules": "1403d1d3916e7741b4316ac7e2dd2549b5a405f2",
+   "empreinte_titres": "f02303bc5abc0faf4e27a296a144ecd9a96813d5",
    "figures": 1,
-   "mots_prose": 3247,
-   "n_cellules": 499,
+   "mots_prose": 5642,
+   "n_cellules": 527,
    "titres": [
     "Table des matières",
     "Les retraites",
@@ -903,8 +911,14 @@
     "1.3 L'architecture des régimes",
     "1.3.1 Les effectifs de 2012 à 2023",
     "1.3.2 Les régimes complémentaires",
+    "1.3.3 Le régime général du RCAR : revalorisation, anticipation et ajournement",
     "1.4 Le régime des pensions civiles depuis la réforme de 2016",
     "1.5 La CNSS depuis la loi de 2025",
+    "1.5.1 La pension de vieillesse",
+    "1.5.2 L'invalidité",
+    "1.5.3 Les survivants",
+    "1.5.4 La revalorisation des pensions",
+    "1.5.5 La réforme de 2025",
     "1.6 Les réserves et les projections"
    ]
   },
