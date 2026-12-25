@@ -599,3 +599,41 @@ def smig_smag_indice_reel(base: int = ANNEE_BASE_CONSTANTS) -> pd.DataFrame:
         col = t[f"{nom} (DH de {base})"]
         out[nom] = (100 * col / col.iloc[0]).round(1)
     return out
+
+
+AF_RANGS = (("rangs_1_3", "Rangs 1 à 3"), ("rang_4_plus", "Rang 4 et plus"))
+
+
+def af_montants_courants(debut: int = 2008, fin: int = 2025) -> pd.DataFrame:
+    """Allocation familiale de la CNSS par enfant et par mois, selon le rang : moyenne annuelle
+    des montants en vigueur au 1er de chaque mois (barème des décrets, data/af-montants.csv, à la
+    date d'effet légale, rétroactivité comprise), en dirhams courants."""
+    from ppg_core.frise import moyenne_annuelle_escalier
+
+    bareme = pd.read_csv(RACINE / "data" / "af-montants.csv", dtype={"date_effet": str})
+    lignes = []
+    for annee in range(debut, fin + 1):
+        ligne = {"Année": annee}
+        for g, nom in AF_RANGS:
+            b = bareme[bareme["grandeur"] == g]
+            ligne[nom] = round(moyenne_annuelle_escalier(list(zip(b["date_effet"], b["valeur"])), annee), 2)
+        lignes.append(ligne)
+    return pd.DataFrame(lignes)
+
+
+def af_montants_constants(base: int = ANNEE_BASE_CONSTANTS) -> pd.DataFrame:
+    """Les mêmes montants en dirhams courants et en dirhams de `base` (IPC du HCP, base 2017,
+    sans raccord avant 2017). Seul calcul : la moyenne des douze mois et la division par l'indice."""
+    from ppg_core import monnaie_constante
+
+    ipc = ipc_hcp()
+    t = af_montants_courants(min(ipc), max(ipc))
+    lignes = []
+    for _, r in t.iterrows():
+        annee = int(r["Année"])
+        ligne = {"Année": annee}
+        for _g, nom in AF_RANGS:
+            ligne[f"{nom} (DH courants)"] = r[nom]
+            ligne[f"{nom} (DH de {base})"] = round(monnaie_constante.en_monnaie_constante(r[nom], annee, ipc, base), 2)
+        lignes.append(ligne)
+    return pd.DataFrame(lignes)

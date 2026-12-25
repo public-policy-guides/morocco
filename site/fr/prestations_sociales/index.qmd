@@ -138,7 +138,7 @@ print(vues.table("af_cnss_evolution",
 
 L'allocation familiale ne se cumule pas avec l'[aide sociale directe](#g-aide-sociale-directe) pour un même enfant, et l'aide spéciale aux enfants orphelins ou abandonnés placés en institution ne vise que l'enfant qui n'est couvert par aucun régime d'allocations familiales [@bo-7253-2023, art. 5; @bo-7468-2025, art. 1, p. 9966] (@sec-prestations-sociales-asd).
 
-<!-- TODO (figures) : figure riche F1 (montants par rang en dirhams courants depuis 2008 et en dirhams constants de 2025 depuis 2017, réformes de 2008, 2019 et 2023 marquées) ; tbl-prestations-af en deviendra l'onglet « tableau » (plan architecte, § 4). -->
+<!-- TODO (figures) : figure riche F1 faite le 2026-12-25 (fig. prestations-af-montants, § réformes, courants 2008-2025, constants 2017-2025) ; restent : marquer les réformes de 2008, 2019 et 2023 sur la figure ; tbl-prestations-af en deviendra l'onglet « tableau » (plan architecte, § 4). -->
 
 ### Les réformes, de 1972 à 2023 {#sec-prestations-sociales-af-reformes}
 
@@ -157,6 +157,16 @@ L'allocation familiale ne se cumule pas avec l'[aide sociale directe](#g-aide-so
 **En 2014**, la loi n° 03-14 crée l'indemnité pour perte d'emploi (@sec-prestations-sociales-ipe) et ajoute à l'article 40 un alinéa : depuis son entrée en vigueur, le 1^er^ décembre 2014, les allocations familiales sont versées au salarié pendant qu'il perçoit cette indemnité, quel qu'en soit le montant mensuel [@adala-dahir-1-72-184-2025, art. 40 et note 34]. Aucun texte n'a modifié l'article depuis : la limite de six enfants figure toujours dans le texte consolidé au 3 mars 2025 [@adala-dahir-1-72-184-2025, art. 40 et note 34].
 
 **Entre 2008 et 2023**, seuls les montants changent. Le décret n° 2.19.750 porte l'allocation de chacun des trois premiers enfants de 200 à 300 DH au 1^er^ juillet 2019 [@bo-6808-2019, art. 1 et 2, p. 5929]. Le montant des enfants suivants reste de 36 DH de 2008 à 2022 ; le décret n° 2.23.715 du 29 octobre 2025 le porte à 100 DH avec effet au 1^er^ janvier 2023, soit près de trois ans après sa date d'effet [@bo-7453-2025, art. 1, p. 8357].
+
+```{python}
+#| output: asis
+t = tm.af_montants_constants()
+fig = tm.figure(tm.af_montants_courants(), ylabel="DH par enfant et par mois, courants", en_colonnes=True)
+tm.riche(t, "ma.ipc", slug="prestations-af-montants", decimales=2, fig=fig,
+         caption="Allocation familiale de la CNSS par enfant et par mois, selon le rang de l'enfant, en dirhams courants (figure, 2008-2025) et en dirhams de 2025 (tableau, 2017-2025), moyennes annuelles",
+         sources_md="Montants : décrets n° 2-78-622 et 2-79-691 (36 DH, 1979-2008) [@bo-3469-1979; @bo-3521-1980], n° 2.08.358 [@bo-5649-2008], n° 2.19.750 [@bo-6808-2019] et n° 2.23.715 [@bo-7453-2025] ; moyenne des montants en vigueur au 1^er^ de chaque mois, à la date d'effet légale. Prix : HCP, indice des prix à la consommation, base 2017, indice général.",
+         note_lecture="Calculs faits ici : montant de l'année × IPC 2025 / IPC de l'année. Le montant des enfants de rang 4 et plus est compté à 100 DH dès 2023, date d'effet du décret n° 2.23.715, publié en 2025. La part en nature de 1980 (aide sanitaire familiale) n'est pas comptée. L'IPC base 2017 commence en 2017 ; le HCP ne publie pas de série raccordée aux bases antérieures, d'où le départ du tableau en 2017.")
+```
 
 ::: {.callout-note collapse="true" title="Comment l'article 40 et le décret n° 2-72-541 sont lus, 1972-2025"}
 Au Bulletin officiel, la loi n° 17-02 ne reproduit l'article 40 que par fragments : chaque alinéa est réduit à ses premiers et derniers mots, séparés de points de suite, et la publication s'achève sur la mention « La suite sans modification ». Seule la fin de l'alinéa sur les conjoints assurés y est imprimée en entier [@bo-5266-2004, art. 40, p. 2057]. Le reste de l'article est donc lu dans les versions consolidées de 2014 et de 2025 [@acaps-dahir-1-72-184; @adala-dahir-1-72-184-2025]. La rédaction d'origine de 1972 est lue au Bulletin officiel [@bo-3121-1972, art. 40 et 41, p. 1153-1154]. Le décret n° 2-72-541 est lu dans le recueil consolidé de la CNSS, non au Bulletin officiel [@cnss-recueil-ss-2024, p. 79].
