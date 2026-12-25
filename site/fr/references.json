@@ -4444,5 +4444,117 @@
       ]
     },
     "title-short": "BO 4055 (1990)"
+  },
+  {
+    "id": "bo-5248-2004",
+    "type": "legislation",
+    "title": "Arrêté du ministre de l'emploi et de la formation professionnelle n° 1392-04 du 18 joumada II 1425 (5 août 2004) fixant la date d'application de la revalorisation du salaire minimum dans certains secteurs qui connaissent des difficultés particulières",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "5248",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2004/bo_5248_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          9,
+          16
+        ]
+      ]
+    },
+    "note": "BO n° 5248 du 1er chaabane 1425 (16 septembre 2004), p. 1972 (titre, visas : décret n° 2-04-421, art. 3) et p. 1973 (art. 1 : salaire minimum horaire de 9,66 DH dans le tourisme, le textile, le cuir et les industries alimentaires à compter du 1er janvier 2005) ; PDF image, lu sur l'image. Édition arabe : BO ar 5237 du 9 août 2004, p. 3066.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO 5248 (2004)"
+  },
+  {
+    "id": "bo-5237-2004-ar",
+    "type": "legislation",
+    "title": "قرار لوزير التشغيل والتكوين المهني رقم 1392.04 صادر في 18 من جمادى الآخرة 1425 (5 أغسطس 2004) يتعلق بتحديد تاريخ تطبيق الزيادة في الأجرة الدنيا بالنسبة لبعض القطاعات التي تعرف صعوبات خاصة",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "5237",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/2004/BO_5237_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          8,
+          9
+        ]
+      ]
+    },
+    "note": "BO ar n° 5237 du 22 joumada II 1425 (9 août 2004), p. 3066 (art. 1 : 9,66 DH de l'heure dans le tourisme, le textile, le cuir et les industries alimentaires à compter du 1er janvier 2005) ; PDF image, lu sur l'image.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO 5237 (2004)"
+  },
+  {
+    "id": "bo-4203-1993",
+    "type": "legislation",
+    "title": "Décret n° 2-93-1 du 7 kaada 1413 (29 avril 1993) fixant les conditions d'application du régime de sécurité sociale aux salariés travaillant dans les entreprises artisanales",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4203",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1993/bo_4203_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1993,
+          5,
+          19
+        ]
+      ]
+    },
+    "note": "BO n° 4203 du 27 kaada 1413 (19 mai 1993), p. 191 (titre, visas, art. 1, premier alinéa : dahir portant loi n° 1-72-184 applicable aux salariés des entreprises artisanales à compter du premier jour du treizième mois qui suit celui de la publication) et p. 192 (art. 1, second alinéa : affiliation et immatriculation au premier jour du mois suivant la publication ; art. 2 : taux de cotisation identiques à ceux de l'industrie et du commerce ; art. 3) ; PDF image, lu sur l'image (PDF p. 3-4). Le même numéro publie, p. 191, le décret n° 2-92-965 du 29 avril 1993 abrogeant les articles 1 et 2 du décret n° 2-87-738 (attributions rendues au ministre chargé de l'emploi). Édition arabe : BO ar 4203 du 19 mai 1993, p. 792 (2-92-965 : p. 791-792).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO 4203 (1993)"
+  },
+  {
+    "id": "bo-4203-1993-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.93.1 صادر في 7 ذي القعدة 1413 (29 أبريل 1993) بتحديد الشروط التي يطبق بها نظام الضمان الاجتماعي على الأجراء العاملين بالمنشآت الحرفية",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "4203",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1993/BO_4203_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1993,
+          5,
+          19
+        ]
+      ]
+    },
+    "note": "BO ar n° 4203 du 27 kaada 1413 (19 mai 1993), p. 792 (art. 1 à 3) ; PDF image, lu sur l'image (PDF p. 6).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO 4203 (1993, ar)"
   }
 ]
