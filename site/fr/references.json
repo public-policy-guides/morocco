@@ -3492,5 +3492,61 @@
       ]
     },
     "title-short": "BO ar 3525 (1980)"
+  },
+  {
+    "id": "bo-3670-1983",
+    "type": "legislation",
+    "title": "Décret n° 2-82-667 du 15 joumada I 1403 (1er mars 1983) modifiant le décret n° 2-72-541 du 23 kaada 1392 (30 décembre 1972) relatif aux prestations servies par la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3670",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1983/bo_3670_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1983,
+          3,
+          2
+        ]
+      ]
+    },
+    "note": "BO n° 3670 du 16 joumada I 1403 (2 mars 1983), p. 196 (art. 1 : nouvel art. 8, premier alinéa, du décret 2-72-541) et p. 197 (art. 2 : effet le 1er du mois qui suit la publication ; art. 3) ; PDF image, lu sur l'image (PDF p. 8-9). Édition arabe : BO ar 3670, p. 360-361.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 3670 (1983)"
+  },
+  {
+    "id": "bo-3670-1983-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.82.667 صادر في 15 من جمادى الأولى 1403 (فاتح مارس 1983) بتغيير المرسوم رقم 2.72.541 الصادر في 23 من ذي القعدة 1392 (30 دجنبر 1972) بشأن التعويضات التي يدفعها الصندوق الوطني للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3670",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1983/BO_3670_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1983,
+          3,
+          2
+        ]
+      ]
+    },
+    "note": "BO ar du 16 joumada I 1403 (2 mars 1983), p. 360 (visas, art. 1) et p. 361 (fin de l'art. 8 nouveau, art. 2 et 3) ; PDF image, lu sur l'image (PDF p. 10-11).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO ar 3670 (1983)"
   }
 ]
