@@ -769,7 +769,7 @@
     "container-title": "Bulletin officiel (édition générale, en arabe)",
     "number": "6745",
     "URL": "https://web.archive.org/web/20241021160538id_/http://www.sgg.gov.ma/BO/bo_ar/2019/BO_6745_Ar.pdf",
-    "note": "BO du 21 janvier 2019, p. 151 (p. 15 du PDF) : décret 2-18-623 ; p. 153-154 (PDF p. 17-18) : décret 2-18-625 (pensions des non-salariés), art. 1 à 4 lus sur l'image.",
+    "note": "BO du 21 janvier 2019, p. 148-151 (PDF p. 12-15) : décret 2-18-622 (art. 10 et 11 lus sur l'image, p. 150) ; p. 151 (p. 15 du PDF) : décret 2-18-623 ; p. 153-154 (PDF p. 17-18) : décret 2-18-625 (pensions des non-salariés), art. 1 à 4 lus sur l'image.",
     "title-short": "BO 6745 (2019)"
   },
   {
@@ -3032,7 +3032,7 @@
     "container-title": "Bulletin officiel (édition générale, en arabe)",
     "number": "7043 bis",
     "URL": "http://www.sgg.gov.ma/BO/bo_ar/2021/BO_7043-bis_Ar.pdf",
-    "note": "BO n° 7043 bis du 30 novembre 2021, p. 9869-9871 ; art. 4, al. 2 (coefficient 1,57), p. 9870, lu sur l'image.",
+    "note": "p. 9866-9868 (PDF p. 6-8) : décret 2-21-930 complétant l'annexe du décret 2-18-622 (catégories 15 à 19), lu sur l'image ; BO n° 7043 bis du 30 novembre 2021, p. 9869-9871 ; art. 4, al. 2 (coefficient 1,57), p. 9870, lu sur l'image.",
     "accessed": {
       "date-parts": [
         [
@@ -3062,5 +3062,24 @@
       ]
     },
     "title-short": "BO 7082 (2022)"
+  },
+  {
+    "id": "bo-2465-1960",
+    "type": "legislation",
+    "title": "Dahir n° 1-59-148 du 30 joumada II 1379 (31 décembre 1959) instituant un régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "2465",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1960/bo_2465_fr.pdf",
+    "note": "BO du 22 janvier 1960, p. 170 (PDF p. 4 : art. 1) et p. 172-173 (PDF p. 6-7 : titre V, chapitre III, art. 39 à 41, allocations familiales) ; PDF image (fr/es), lu sur l'image le 2026-12-25.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 2465 (1960)"
   }
 ]

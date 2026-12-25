@@ -14,7 +14,7 @@ FAIT le 2026-12-25 (relais 60, suite) : C (AF) — rédaction d'origine de l'art
 images) : 4 enfants non déclarés admis, pas d'interdiction du double versement ; art. 1 (p. 1150) : le dahir 1-59-148 du 31/12/1959 institue
 le régime (texte de 1959 non lu ; BO fr 1960 accessibles sur sgg, numéro du BO non trouvé dans 2462-2464). B (TNS) — section
 sec-retraites-tns fr + ar (loi 99-15 BO 6632, décrets 2-18-625, 2-21-928, 2-22-208 ; note docs/notes/documentation/retraites-tns.md).
-Restes B : décret 2-18-622 (catégories, revenus forfaitaires, BO 6745) ; décrets frères du 29/11/2021 (2-21-749 CPU, 2-21-751, 2-21-529,
+Restes B : [x] décret 2-18-622 versé le 25/12 (relais 61 : art. 10-11, catégories ; il ne fixe AUCUN revenu forfaitaire ; annexe complétée par 2-21-930, cat. 15-19) — reste : revenus forfaitaires dans les décrets sectoriels 2-21-749, 2-21-751, 2-22-337, BO du 2-19-763, BO 6919/7050 ; décrets frères du 29/11/2021 (2-21-749 CPU, 2-21-751, 2-21-529,
 2-21-530, 2-21-752, 2-21-929, 2-21-930) ; arrêtés des Finances (coefficients, valeur du point) ; loi modifiant la 99-15 (art. 14 al. 3 cité
 par le 2-21-928, absent du texte de 2017) ; pages ar de la loi 99-15 (7204 et s., à reconfirmer).
 Restes courts : modificatifs RCAR 1977-2021 ; terme ar « الأجرة المرجعية » (non sourcé).
@@ -59,7 +59,12 @@ Tâches LONGUES (ensuite ; recommandation : A) :
 - A. (restes) Retraites : règles de calcul des pensions CNSS (dahir 1-72-184 art. 47-60, BO 3121) et RCAR (décret 2-77-551, BO 3389 bis ;
   2-20-935, BO 7036) : note documentaire bornée, puis rédaction fr + ar, PR.
 - B. Indépendants : décrets 2.18.623 (AMO 6,37 %), 2.18.625 (retraite 10 %), 2.21.928 (1,57 × AMO).
-- C. Allocations familiales : sourcer le régime fondateur (1959 ou dahir 1-72-184) pour classer les ruptures.
+- [x] 2026-12-25 C (partie 1959) : dahir 1-59-148 trouvé au BO n° 2465 du 22/01/1960 (sgg bo_fr/1960, PDF image fr/es) : art. 1 p. 170
+  (AF parmi les prestations de la CNSS), art. 39-41 p. 172-173 (6 mois d'assurance, enfant unique EXCLU, 6 enfants déclarés / 4 non
+  déclarés, taux unique) ; 1972 n'exclut plus l'enfant unique (BO 3121 p. 1153, image). Versé fr + ar (clé bo-2465-1960). PDF dans /tmp
+  seulement : à verser au corpus official-gazettes (décision « ajouts au corpus sans accord » en attente). Plan de l'architecte :
+  docs/notes/documentation/allocations-familiales-ruptures.md (rédigé AVANT la lecture de 1959 : 1959 devient la loi fondatrice ; à
+  reprendre par le redacteur ; 3 décisions au § 6 : classement de 1972, place du SMIG, AF du secteur public).
 - D. EN ATTENTE : le registre sources-mena est sous ~/data. Décision de l'utilisateur (25/12) : ~/data = microdonnées et sorties de modèles
   seulement ; les sources sortiront de ~/data (plan core docs/notes/plan-sources-hors-data.md, core PR #96). D reprend après le déplacement,
   ou plus tôt si l'utilisateur classe les dépôts de sources comme dépôts voisins (§ 2 du plan).
