@@ -34,7 +34,12 @@ part en nature après 2008 (relire BO 5649 ar, texte image, couche texte inutili
 [ ] revalorisations 1979-1993 (dépouillement OCR des sommaires 1979-1992 lancé : /tmp/somm, script run.sh).
 
 EN COURS (relais 64 → 65) : dépouillement OCR des sommaires BO fr 1980-1992 (/tmp/somm) → modificatifs 2-72-543, 2-79-691, revalorisations ;
-repérés : BO 3572 (1981, extension aux exploitations agricoles), BO 3526 (1980, SMIG : pourboires, avantages en nature).
+repérés : BO 3572 (1981, loi 26-79 étendant le régime aux exploitations agricoles et forestières, dahir 1-81-178, p. 214), BO 3526 (1980, SMIG :
+pourboires, avantages en nature, 2-79-513), BO 3623 (1982, 2-81-619, idem), BO 3627 (1982, 2-82-561 : revalorisation du SMIG, p. 288).
+FAIT (relais 65) : BO 3670 (2/3/1983, fr p. 196-197, ar p. 360-361, images) : 2-82-667 récrit l'art. 8 al. 1 du 2-72-541 (AF pour enfants de
+pensionnés invalidité/vieillesse, rente AT ≥ 70 %, travailleur ou pensionné décédé ; né ≤ 300 j ; effet 1/4/1983) ; toujours en vigueur (recueil
+CNSS 2024 p. 79-80) ; versé fr + ar (tableau des étapes, étape 3 du calcul, § 1972-2004) ; réf. bo-3670-1983(-ar). Repéré au recueil : art. 12 du
+2-72-541 modifié par 2-85-853 (19/1/1987) et 2-91-52 (BO 4088, 6/3/1991) — objet à lire.
 FAIT le 2026-12-25 (relais 64) : [x] suite du 2-20-659 après juillet 2022 — recherche négative (pdftotext de la collecte ar BO 7053-7469,
 sauf 7410 ; aucun texte modificatif ; note tns-forfaits § Reports). [x] montants en DH : durée 2 288 h (Code du travail art. 184, BO 5210
 p. 621, image) × SMIG horaire du volume prestations → valeur de référence 33 885,28 DH (2020) à 41 000,96 DH (2026), fr + ar ; réf.
