@@ -19,7 +19,7 @@ Mécanisme : le revenu forfaitaire n'est pas un montant en dirhams dans les déc
 Effet d'immatriculation (commerçants/artisans, 2.21.751, art. 3, p. 9873) : 1er du mois suivant le début de la comptabilité ; pour ceux qui tenaient déjà une comptabilité : **1er janvier 2022**. Cotisations mensuelles dues dès le 1er jour de chaque mois (art. 6). V-txt.
 Pêche (2.22.337, art. 3, p. 3814) : effet au 1er du mois suivant celui où le patron remplit les conditions de la loi 98-15 ; pas de date fixe. V-txt. Entrée en vigueur : à la publication, non lue explicitement.
 
-**Professions libérales (même BO ar 7043 bis du 30 nov. 2021 ; décrets du 23 rabii II 1443 = 29 nov. 2021 ; passe du 2026-12-26, lecture page par page).** Méthode : `pdftotext -layout` page par page (le numéro imprimé est en en-tête de chaque page, PDF p. = imprimée − 9849) ; la page des dentistes est de plus **confirmée sur l'image** (110 dpi). Les autres : **V-txt+p** = chiffre et article lus en clair dans la couche texte, page imprimée lue en en-tête, article situé par sa colonne, pas de contrôle sur image. Même multiple de base que ci-dessus (SMIG non agricole × durée annuelle, art. 356 loi 65-99 et art. 184), fondement art. 22 loi 98-15 et art. 14 loi 99-15 ; formulation identique dans chaque art. 4.
+**Professions libérales (même BO ar 7043 bis du 30 nov. 2021 ; décrets du 23 rabii II 1443 = 29 nov. 2021 ; passe du 2026-12-26, lecture page par page).** Méthode : `pdftotext -layout` page par page (le numéro imprimé est en en-tête de chaque page, PDF p. = imprimée − 9860, constaté page par page le 2026-12-25, relais 63 ; l'ancien « − 9849 » était faux) ; la page des dentistes est de plus **confirmée sur l'image** (110 dpi). **Contrôle sur image fait le 2026-12-25 (relais 63, 100 dpi) pour les p. 9875, 9876, 9877, 9879, 9880, 9881** : tous les multiples, articles, pages, la liste de l'art. 1 du 2.21.528 et les dates d'effet du tableau ci-dessous sont confirmés ; les statuts « V-txt+p » valent donc **V (image)**. Conseil de gouvernement : 19 rabii II 1443 (25 nov. 2021) pour chacun. Même multiple de base que ci-dessus (SMIG non agricole × durée annuelle, art. 356 loi 65-99 et art. 184), fondement art. 22 loi 98-15 et art. 14 loi 99-15 ; formulation identique dans chaque art. 4.
 
 | Décret (début) | Catégorie / sous-catégorie | Multiple du SMIG annuel non agricole | Art. et page imprimée | Effet de l'immatriculation (art. 3) | Statut |
 |---|---|---|---|---|---|
@@ -36,6 +36,31 @@ Pêche (2.22.337, art. 3, p. 3814) : effet au 1er du mois suivant celui où le p
 **Dentistes : lequel des deux multiples ?** Le multiple dépend des **années d'exercice** : **3 ×** avant 5 ans et au-delà de 35 ans ; **4 ×** entre 5 ans et 35 ans complets (art. 4). La note précédente (« 3 × puis 4 ×, seuil < 5 ans ») était incomplète : il y a un troisième palier (> 35 ans, retour à 3 ×). Le décret ne dit pas, dans ces articles, à quelle date l'ancienneté est appréciée (non lu ailleurs). **Médecins** : deux taux selon la spécialité (4 × généraliste, 5,5 × spécialiste) ; la note précédente ne donnait que le premier. **Notaires** : le décret est bien le **2.21.752** (la note précédente et la consigne concordent ; le « 2.21.750 » de p. 9882 est un autre décret). Les taux de cotisation n'ont pas été lus (non demandés ici). Chaque décret fixe aussi le paiement mensuel à partir du 1er jour de chaque mois dû (art. 6) et désigne l'organisme de liaison (DGI/ministère de la Santé/ordre des notaires) (art. 7).
 
 Ce que les décrets sectoriels ne contiennent pas : pas de montant en dirhams, pas de date d'indexation sur le SMIG (le multiple s'applique au SMIG « en vigueur », formulation non détaillée dans ce qui a été lu).
+
+## A bis. Premiers forfaits : huissiers de justice et guides touristiques (BO 6919, 2020) ; décret 2-21-750 (2021)
+
+Passe du 2026-12-25 (relais 63), **lue sur image** (100 dpi) et sur la couche texte. BO ar **6919 du 3 safar 1442 (21 sept. 2020)**
+(en-tête de la p. 1, image), `ar/2020/BO_6919_Ar.pdf` (PDF p. = imprimée − 4846). Les deux décrets sont du **29 moharrem 1442
+(18 sept. 2020)**, délibérés en conseil de gouvernement le 28 moharrem 1442 (17 sept. 2020), après consultation de la profession.
+Même base que les décrets de 2021 : SMIG non agricole (art. 356 loi 65-99) × durée annuelle normale du travail (art. 184).
+
+| Décret | Catégorie | Multiple | Art. et page imprimée | Durée | Statut |
+|---|---|---|---|---|---|
+| **2.20.658** (titre p. 4853) | huissiers de justice (« المفوضون القضائيون », loi 81-03) | **1,9 ×** (« 1.9 مرة ») | art. 5, p. 4853 | non bornée dans l'art. 5 | **V (image p. 4853)** |
+| **2.20.659** (titre p. 4854) | guides touristiques (« المرشدون السياحيون », loi 05-12) | **1,5 ×** (« 1.5 مرة ») | art. 4, p. 4855 | art. 5 : forfait appliqué à partir du premier mois où les cotisations sont dues à la CNSS « jusqu'à juillet 2021 » (« إلى غاية يوليو 2021 ») | **V (image p. 4855)** |
+| **2.21.750** du 23 rabii II 1443 (29 nov. 2021), BO 7043 bis p. **9882** | modifie le 2.20.659 (guides) | — | art. 1 : nouvelle rédaction de l'art. 5, abrégée au BO : « يتم العمل بالدخل الجزافي ........، إلى غاية يوليو 2022 » = forfait **prorogé jusqu'à juillet 2022** ; art. 2 : **abroge l'art. 8** du 2.20.659 (point de départ des majorations de retard, art. 27 loi 98-15 et art. 17 loi 99-15) | **V (image p. 9882)** |
+
+Ce que le 2.20.659 prévoit après juillet 2022 : rien dans le texte lu ; un décret postérieur (BO 7056, 7071 ou 7147 bis ?) peut l'avoir
+modifié — non cherché. Huissiers : art. 6 (cotisations sur ce forfait) et date d'effet de l'immatriculation non relevés (p. 4854, couche texte
+seulement pour l'art. 6).
+
+## A ter. Autres décrets d'application des lois 98-15 / 99-15 repérés au sommaire (non lus)
+
+Repérage du 2026-12-25 (relais 63) : sommaires (PDF p. 1-3) des BO ar 2019-2026 de la collecte qui citent la loi 98-15, numéros de
+décret extraits de la couche texte (à confirmer, la couche est désordonnée) : **6919** (2.20.657) ; **7050** (2.20.605 ?, 2.21.966,
+2.21.969, 2.21.970, 2.21.971) ; **7056** (2.21.1017 à 2.21.1020) ; **7071** (2.21.1097, 2.22.138, 2.22.139) ; **7082** (2.22.207, 2.22.208) ;
+**7147 bis** (2.22.797, 2.22.857 à 2.22.861, 2.22.910, 2.22.911, 2.22.923, 2.22.924) ; **7260** (2.23.561, 2.23.562, 2.23.1065) ;
+**7292** (2.24.264, 2.24.365). Tous ne fixent pas forcément un revenu forfaitaire (certains peuvent modifier le 2.18.622 ou viser l'AMO).
 
 ## B. Décret n° 2-19-763
 
@@ -69,7 +94,7 @@ Modification éventuelle autre (loi 60-22 sur l'AMO, 2022 ; loi-cadre 09-21) : l
 ## Recherches infructueuses / fiches
 - Aucun revenu forfaitaire **en dirhams** dans les textes lus. À chercher : décrets/arrêtés fixant le SMIG non agricole par année (2019-2026) pour convertir en DH — fiche proposée **TNS-SMIG-forfait** (où : BO, décrets SMIG ; requêtes non lancées).
 - Pour les textes postérieurs (2.22.858, 2.23.562, 2.24.264…, citation de `retraites-tns.md`) : non lus.
-- Décrets libéraux 2.21.290/528/529/530/752 : lus (voir A), image seulement pour p. 9878 (dentistes). Fiche proposée **TNS-forfaits-autres-décrets** (cible : contrôle sur image des pp. 9875-9881 ; décret 2.21.750 p. 9882 non lu ; BO 6919, 7050).
+- Décrets libéraux 2.21.290/528/529/530/752 : lus (voir A), **contrôlés sur image p. 9875-9881 le 25/12 (relais 63)**. 2.21.750 (p. 9882) et BO 6919 : lus, voir A bis.
 
 ## Références candidates
 ```json
@@ -85,7 +110,7 @@ Modification éventuelle autre (loi 60-22 sur l'AMO, 2022 ; loi-cadre 09-21) : l
 ## Reports et lacunes
 - **Montants en DH** : non calculés (SMIG par année non sourcé).
 - Pages exactes des art. 3 (2.21.749), 4 (2.21.751), 4 (2.22.337) déduites de l'ordre du texte (ordre colonnes brouillé) : relire sur image pour citation finale.
-- Décrets 2.21.750, 2.20.657 (BO 6919), décret BO 7050 (vétérinaires), 2.22.858, 2.23.562 : non lus ici.
+- 2.21.750 et 2.20.658/659 (BO 6919) : lus (A bis). 2.20.657 (BO 6919), BO 7050, 7056, 7071, 7147 bis, 7260, 7292 : non lus ici (voir A ter).
 - Loi 47-23 : le BO abrège les art. 2 et 14 ; texte antérieur de la loi 99-15 (BO 2017) non relu ; date d'appréciation de l'ancienneté des dentistes non lue ; art. 2 de la loi 31-21 non lu.
 - Éditions françaises des BO ci-dessus non cherchées (le BO fr 7102 est absent de la collecte fr : 7100 et 7106 présents).
 - Fichiers temporaires : `/tmp/bo/` (extraits texte, PNG, consolidé SGG `c9915.pdf`), non versionnés.
