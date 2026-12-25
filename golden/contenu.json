@@ -166,11 +166,11 @@
    ]
   },
   "ar/cotisations_sociales/index.html": {
-   "empreinte": "211e034eef2e4248bbd04a623cedd141eedb52ef",
+   "empreinte": "e657191356fc36468097b89134f6221f3abea2e4",
    "empreinte_cellules": "4672609ec718d6122a6b71f6a8ae624c0474a53b",
-   "empreinte_titres": "c3ec61028f1cc24cc4e886e4de384216b65ce35b",
+   "empreinte_titres": "15687bbbdae2dd539ff1a9c40bb546037d438abe",
    "figures": 3,
-   "mots_prose": 2069,
+   "mots_prose": 2410,
    "n_cellules": 191,
    "titres": [
     "المحتويات",
@@ -181,8 +181,9 @@
     "1.3 المواضيع المجاورة",
     "1.4 نسب الاشتراك في النظام العام للصندوق الوطني للضمان الاجتماعي",
     "1.4.1 النسب المحددة سنة 1993",
-    "1.5 المساهمات التي تتلقّاها الإدارات العمومية",
-    "1.6 المساهمات التي تؤدّيها الأسر"
+    "1.5 تحصيل الاشتراكات: التقادم والإعفاءات، 1985-1990",
+    "1.6 المساهمات التي تتلقّاها الإدارات العمومية",
+    "1.7 المساهمات التي تؤدّيها الأسر"
    ]
   },
   "ar/finances_locales/_glossaire.html": {
@@ -665,11 +666,11 @@
    ]
   },
   "fr/cotisations_sociales/index.html": {
-   "empreinte": "72c3be72f894c248596f0861716241b385eb2d0c",
+   "empreinte": "5e9c8b44d878b78a381a55762d2a4ec1f141556c",
    "empreinte_cellules": "f4f37f0ae50106164321696cb5c02fd85726b3d9",
-   "empreinte_titres": "5d395677a8ea0973865e88ef3b971088197140d9",
+   "empreinte_titres": "6e549f5fa6c425e398e363d63a9a739f512e681f",
    "figures": 3,
-   "mots_prose": 2233,
+   "mots_prose": 2646,
    "n_cellules": 191,
    "titres": [
     "Table des matières",
@@ -680,8 +681,9 @@
     "1.3 Les sujets limitrophes",
     "1.4 Les taux du régime général de la CNSS",
     "1.4.1 Les taux fixés en 1993",
-    "1.5 Les cotisations reçues par les administrations publiques",
-    "1.6 Les cotisations versées par les ménages"
+    "1.5 Le recouvrement des cotisations : prescription et remises, 1985-1990",
+    "1.6 Les cotisations reçues par les administrations publiques",
+    "1.7 Les cotisations versées par les ménages"
    ]
   },
   "fr/finances_locales/_glossaire.html": {
