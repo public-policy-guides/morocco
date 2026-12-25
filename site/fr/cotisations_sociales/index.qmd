@@ -25,7 +25,7 @@ tm.riche(p, ("ma.hcp_s13_editions", "ma.hcp_s1_editions", "ma.hcp_b111_ressource
 
 ## Le plan du volume {#sec-cotisations-sociales-plan}
 
-- @sec-cotisations-sociales-taux-cnss — Les taux de cotisation du régime général de la CNSS par branche, fixés par le décret du 12 mars 2002 modifié, et celui de l'assurance maladie obligatoire : jusqu'au plafond de 6 000 dirhams par mois, l'employeur paie 19,49 % et le salarié 6,74 %, auxquels s'ajoute la taxe de formation professionnelle.
+- @sec-cotisations-sociales-taux-cnss — Les taux de cotisation du régime général de la CNSS par branche, fixés par le décret du 12 mars 2002 modifié, et celui de l'assurance maladie obligatoire : jusqu'au plafond de 6 000 dirhams par mois, l'employeur paie 19,49 % et le salarié 6,74 %, auxquels s'ajoute la taxe de formation professionnelle ; en 1993, le décret n° 2-91-718 fixait trois paliers, sous un plafond de 5 000 dirhams.
 - @sec-cotisations-sociales-d61 — Les cotisations sociales reçues par les administrations publiques dans les comptes nationaux du HCP, par édition ; la révision de 2022, de 82 449 à 89 830 millions de dirhams, se retrouve dans les cotisations à la charge des employeurs.
 - @sec-cotisations-sociales-menages — Les cotisations versées par les ménages, plus élevées que celles que reçoivent les administrations publiques, une partie allant aux sociétés financières et non financières et au reste du monde.
 
@@ -52,6 +52,22 @@ Source : décret n° 2-01-2723 du 12 mars 2002 (Bulletin officiel n° 4988 du 21
 Au total, l'employeur paie 19,49 % jusqu'au [plafond](#g-plafond-cotisation) et le salarié 6,74 % (calculé). Au-delà de 6 000 DH par mois, seules les cotisations des prestations familiales et de l'AMO restent dues : les deux décrets ne leur fixent pas de plafond.
 
 La CNSS perçoit en outre, pour le compte de l'Office de la formation professionnelle et de la promotion du travail, la taxe de formation professionnelle : 1,6 % de la masse salariale, à la charge des seuls employeurs, assise sur l'ensemble des rémunérations brutes, avantages en nature compris (décret n° 2-73-633 du 22 mai 1974, art. 3 à 6 ; taux fixé par le décret n° 2-86-820 du 31 décembre 1986) [@cnss-recueil-ss-2024, p. 74].
+
+### Les taux fixés en 1993 {#sec-cotisations-sociales-taux-1993}
+
+Le décret n° 2-91-718 du 2 février 1993, publié au Bulletin officiel du 3 février 1993, abroge le décret n° 2-72-543 du 30 décembre 1972, qui fixait jusque-là les taux, et les fixe en trois paliers annuels : d'un palier à l'autre, la cotisation patronale des allocations familiales baisse, celle des prestations à long terme monte et celle des prestations à court terme reste à 0,66 % [@bo-4188-1993, décret n° 2-91-718, art. 1 à 5, p. 46-47]. Le même numéro du Bulletin officiel publie le décret n° 2-91-717, qui revalorise les pensions (volume des retraites).
+
+| Branche | Assiette | 1^er^ mars 1993 (art. 1) | 1^er^ mars 1994 (art. 2) | 1^er^ mars 1995 (art. 3) |
+|---|---|---:|---:|---:|
+| Allocations familiales (employeur seul) | ensemble de la rémunération brute mensuelle | 9,40 % | 9,15 % | 8,87 % |
+| Prestations à court terme | rémunération plafonnée à 5 000 DH par mois | 0,66 % (0,44 + 0,22) | 0,66 % (0,44 + 0,22) | 0,66 % (0,44 + 0,22) |
+| Prestations à long terme | rémunération plafonnée à 5 000 DH par mois | 7,20 % (4,80 + 2,40) | 8,10 % (5,40 + 2,70) | 9,12 % (6,08 + 3,04) |
+
+: Taux de cotisation à la CNSS fixés par le décret n° 2-91-718 de 1993 (entre parenthèses : part de l'employeur + part du salarié) {#tbl-cotisations-taux-cnss-1993 .striped}
+
+Source : décret n° 2-91-718 du 2 février 1993, art. 1 à 4 [@bo-4188-1993, p. 46-47], lu sur l'image. Le décret fait courir les taux du premier jour du mois, du treizième mois et du vingt-cinquième mois qui suivent sa publication ; les dates de la table en sont calculées. Le plafond de 5 000 DH par mois ne vaut que pour les prestations à court et à long terme (art. 4).
+
+D'un barème à l'autre, la cotisation des allocations familiales est passée de 8,87 % à 6,40 %, celle des pensions de 9,12 % à 11,89 % et le plafond de 5 000 DH à 6 000 DH par mois (@tbl-cotisations-taux-cnss).
 
 ## Les cotisations reçues par les administrations publiques {#sec-cotisations-sociales-d61}
 
