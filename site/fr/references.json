@@ -3604,5 +3604,61 @@
       ]
     },
     "title-short": "BO ar 3675 (1983)"
+  },
+  {
+    "id": "bo-3923-1988",
+    "type": "legislation",
+    "title": "Décret n° 2-87-745 du 8 joumada I 1408 (30 décembre 1987) modifiant et complétant le décret n° 2-79-691 du 2 joumada II 1400 (18 avril 1980) fixant le taux de l'allocation familiale servie par la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3923",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1988/bo_3923_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1988,
+          1,
+          6
+        ]
+      ]
+    },
+    "note": "BO n° 3923 du 15 joumada I 1408 (6 janvier 1988), p. 46 (titre, visas) et p. 47 (art. 1 : nouvel art. 2 du décret 2-79-691, 54 DH par enfant dans la limite de trois enfants et 36 DH pour chacun des suivants, à compter du 1er janvier 1988 ; art. 2) ; PDF image, lu sur l'image (PDF p. 46-47). Le numéro du décret est peu lisible sur l'image (2-87-745 ou 748) et le sommaire l'imprime « 2-87-145 » ; l'édition arabe porte 2.87.745. Édition arabe : BO ar 3922 du 30 décembre 1987, p. 1340. Le même numéro publie le décret n° 2-87-764 (salaire minimum au 1er janvier 1988, p. 47).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 3923 (1988)"
+  },
+  {
+    "id": "bo-3922-1987-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.87.745 صادر في 8 جمادى الأولى 1408 (30 ديسمبر 1987) بتغيير وتتميم المرسوم رقم 2.79.691 بتاريخ 2 جمادى الآخرة 1400 (18 أبريل 1980) المحدد بموجبه مبلغ التعويض العائلي الذي يصرفه الصندوق الوطني للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3922",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1987/BO_3922_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1987,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 3922 du 8 joumada I 1408 (30 décembre 1987), p. 1340 (titre, visas, art. 1 : nouveau fasl 2, « بأربعة وخمسين (54) درهما » par enfant dans la limite de trois enfants, 36 DH pour chacun des suivants, à compter du 1er janvier 1988 ; art. 2) ; PDF image, lu sur l'image (PDF p. 52 ; numéro de page lu par OCR de l'en-tête). Même page : décret n° 2.87.764 (salaire minimum au 1er janvier 1988). Édition française : BO 3923, p. 46-47.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO ar 3922 (1987)"
   }
 ]
