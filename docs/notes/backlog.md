@@ -65,7 +65,10 @@ Tâches LONGUES (ensuite ; recommandation : A) :
   ou plus tôt si l'utilisateur classe les dépôts de sources comme dépôts voisins (§ 2 du plan).
   Options : (a) autoriser l'ajout de l'entrée hcp-ipc-2017 au registre, puis page SMIG/SMAG constant 2017-2025 (reco) ; (b) page sans
   entrée au registre (contraire à l'invariant des sources) ; (c) attendre un raccord HCP avant 2017. Ce qui ferait changer : un raccord publié.
-- D. IPC (série déjà commitée, bf1bbbb) : entrée au registre sources-mena, raccord avant 2017, page SMIG/SMAG en monnaie constante.
+- [x] 2026-12-25 D FAIT : entrée « HCP — IPC base 2017 » au registre sources-mena (benjello/policy-guides-sources-mena PR #2, par
+  worktree + PR, règle « dépôts de sources = git/PR » du 25/12) ; figure fig-prestations-smig-constant fr + ar (SMIG/SMAG en DH de 2025
+  et pouvoir d'achat 2017-2025 ; barème data/smig-smag.csv = tbl-prestations-smig ; tableaux_ma.smig_smag_constants). Reste : raccord
+  avant 2017 (aucun raccord HCP publié trouvé ; ne rien chaîner soi-même) ; libellés ar à relire (relecture-ar.md).
 
 
 ## Présentations de volume (r. 34), édition arabe (2026-12-23)

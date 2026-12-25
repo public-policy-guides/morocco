@@ -555,3 +555,47 @@ def poids_finances_locales() -> pd.DataFrame:
                       "propres_etat": propres / etat.reindex(ans) * 100}).T
     t.columns = [str(a) for a in t.columns]
     return t
+
+
+# --- salaire minimum légal en dirhams constants (IPC du HCP, base 2017) ----------------------
+
+ANNEE_BASE_CONSTANTS = 2025   # dernière année dont l'IPC annuel est publié
+
+
+def ipc_hcp() -> dict[int, float]:
+    """IPC du HCP base 2017, indice général, moyennes annuelles (série ma.ipc)."""
+    d = lire("hcp-ipc-2017.csv")
+    d = d[d["agregat"] == "ensemble"]
+    return {int(a): float(v) for a, v in zip(d["annee"], d["indice"])}
+
+
+def smig_smag_constants(base: int = ANNEE_BASE_CONSTANTS) -> pd.DataFrame:
+    """SMIG (DH par heure) et SMAG (DH par jour) : moyenne annuelle des montants en vigueur au
+    1er de chaque mois (barème des décrets, data/smig-smag.csv), en dirhams courants et en
+    dirhams de `base` (IPC du HCP, base 2017, sans raccord avant 2017). Seul calcul : la
+    moyenne des douze mois et la division par l'indice."""
+    from ppg_core import monnaie_constante
+    from ppg_core.frise import moyenne_annuelle_escalier
+
+    bareme = pd.read_csv(RACINE / "data" / "smig-smag.csv", dtype={"date_effet": str})
+    ipc = ipc_hcp()
+    lignes = []
+    for annee in sorted(ipc):
+        ligne = {"Année": annee}
+        for g, nom in (("smig", "SMIG"), ("smag", "SMAG")):
+            b = bareme[bareme["grandeur"] == g]
+            m = moyenne_annuelle_escalier(list(zip(b["date_effet"], b["valeur"])), annee)
+            ligne[f"{nom} (DH courants)"] = round(m, 2)
+            ligne[f"{nom} (DH de {base})"] = round(monnaie_constante.en_monnaie_constante(m, annee, ipc, base), 2)
+        lignes.append(ligne)
+    return pd.DataFrame(lignes)
+
+
+def smig_smag_indice_reel(base: int = ANNEE_BASE_CONSTANTS) -> pd.DataFrame:
+    """Pouvoir d'achat du SMIG et du SMAG, indice base 100 la première année de l'IPC (2017)."""
+    t = smig_smag_constants(base)
+    out = pd.DataFrame({"Année": t["Année"]})
+    for nom in ("SMIG", "SMAG"):
+        col = t[f"{nom} (DH de {base})"]
+        out[nom] = (100 * col / col.iloc[0]).round(1)
+    return out
