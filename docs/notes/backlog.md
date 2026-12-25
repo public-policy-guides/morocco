@@ -58,6 +58,14 @@ au 1/5/1987 ; décret 2-91-51 (BO 4088 fr p. 105 ; éd. ar non trouvée dans BO 
 Repérages SMIG (sommaires) : BO 3471 (1979), 3691 bis (2-83-604), 3768 (2-85-58), 3801 (2-85-679), 3923 (2-87-764), 3992 (2-89-247),
 4049 (2-90-349) ; avantages en nature : 4012 (2-89-447), 4084 (2-91-32), 4159 (2-92-486). Dahir 1-72-184 modifié : BO 3940
 (décret 2-87-738), 4183-bis (loi 2-91) ; BO 4055 (loi 47-90, prescription des créances CNSS). [ ] à lire et verser.
+FAIT (relais 72, PR à venir) : BO 5248 (arrêté 1392-04 du 5/8/2004, p. 1973 / ar 5237 p. 3066 : SMIG 9,66 DH reporté au 1/1/2005 dans le
+tourisme, textile, cuir, industries alimentaires ; phrase sous le tableau SMIG fr + ar) ; décret 2-93-1 (BO 4203 p. 191-192 / ar 4203 p. 792 :
+régime étendu aux salariés de l'artisanat, AF comprises, au 1er jour du 13e mois après la publication du 19/5/1993 ; ligne au tableau des étapes
+et § fr + ar). Repéré au même BO : décret 2-92-965 (p. 191 / ar p. 791-792) abroge les art. 1-2 du 2-87-738, attributions rendues au ministre
+de l'emploi → à joindre à la décision 2-87-738 (gouvernance). Sommaires fr 1981-1992 (/tmp/somm) relus : aucun texte fixant la date des AF
+agricoles (loi 26-79 art. 7) ; piste suivante : éd. ar 1981-1995 ou sommaires fr 1993-2004. MOD-19 : plan proposé à roadmap
+(docs/notes/plan-mod19-incidence-ceq.md) ; décisions Q26-Q29 dans la file de l'auteur côté roadmap ; aucun calcul avant réponse, lot 0
+(inventaire des entrées) possible en lecture seule.
 FAIT (relais 71, PR #91 b977c3e, #92 3ad0068, #93 ; openfisca-morocco#226 fusionnée, v0.25.0 publiée par le CD) : sommaires BO fr 1993-2008
 relevés (/tmp/somm ; le corpus fr est complet : l'édition de traduction ne paraît qu'un numéro sur 2 à 4, vérifié par 404 sur sgg.gov.ma) →
 aucun modificatif du 2-79-691 en 2004-2008 ; 2-08-358/359 absents des sommaires fr 2008 ; note du tableau des étapes corrigée. Décret 2-04-789
@@ -86,8 +94,7 @@ et non 17/1 ; 1-86 BO 3825 p. 86, report au 30/9/1986 ; 47-90 BO 4055 p. 395, co
 Restes : [x] sommaires 2004-2008 (relais 71) ; [x] openfisca-morocco : historique
 AF (36 DH 1979 ; 54 DH 1988 ; 80 DH 1991 ; 100 DH 1994 ; 150 DH 1996 ; 36 DH rangs 4-6 depuis 1979 ; condition 80 DH puis 500 DH 2002 —
 structure différente de la part du SMIG 2008, à décider) ; [ ] éditions arabes des décrets AF/SMIG 1991-2002 ; [ ] SMIG 1992-1993 (aucun
-décret repéré, OCR des sommaires faillible) ; [ ] BO 5248 (2004) : arrêté fixant la date d'application du SMIG 2004 dans le tourisme, le
-textile, le cuir et l'agroalimentaire ; [x] décret 2-01-2723 (relais 71) ;
+décret repéré, OCR des sommaires faillible) ; [x] BO 5248 (2004, relais 72) ; [x] décret 2-01-2723 (relais 71) ;
 [~] décret 2-87-738 (lu, relais 71, non versé) ; [x] loi 26-79 ; [x] loi 20-02 ; [x] décret 2-96-319 ;
 [x] loi 19-96 (déjà au volume retraites).
 [ ] Piste (roadmap, 25/12, sans action) : microdonnées HCP ENCDM 2014 / ENNVM 2007 sous ~/data/morocco/hcp/ (dépenses seules, 303 postes NABS) ;
