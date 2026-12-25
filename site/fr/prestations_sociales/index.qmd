@@ -108,6 +108,20 @@ La condition de 60 % renvoie au salaire minimum légal, fixé par décret sous d
 
 Source : décret n° 2.04.421 du 4 juin 2004, art. 2 [@bo-5219-2004, p. 2508] ; décret n° 2.08.292 du 9 juillet 2008, art. 1 et 2 [@bo-5649-2008, p. 2233-2234] ; décret n° 2.11.247 du 1^er^ juillet 2011 [@bo-5959-2011, p. 3306] ; décret n° 2.14.343 du 24 juin 2014, art. 1 et 2 [@bo-6272-2014, p. 5716] ; décret n° 2.19.424 du 26 juin 2019 [@bo-6790-2019, p. 4597] ; décret n° 2.22.606 du 7 septembre 2022, art. 1 et 2 [@bo-7125-2022, p. 6045] ; décret n° 2.23.799 du 13 octobre 2023, art. 1 [@bo-7240-2023, p. 8037] ; décret n° 2.24.1122 du 3 janvier 2025 [@bo-7367-2025, p. 62] ; décret n° 2.25.983 du 29 décembre 2025 [@bo-7469-2025, p. 10038]. Le décret de 2004 fixe d'abord, à son article 1, 9,22 DH par heure et 47,77 DH par jour, sans date d'effet propre ; le tableau retient la hausse du 1^er^ juillet 2004 (art. 2). Le décret de 2008 fixe pour le textile et l'habillement un SMIG distinct, rattrapé par étapes : 9,90 DH au 1^er^ juillet 2008, 10,14 DH en 2009, 10,39 DH en 2010 et 10,64 DH en 2011 (art. 3). Le décret de 2022 n'applique le nouveau SMIG au secteur du tourisme qu'à compter du 1^er^ janvier 2023. Depuis 2025, le SMAG augmente trois mois après le SMIG. Les montants sont lus dans l'édition arabe du Bulletin officiel : sur l'image pour les décrets de 2004, 2008, 2011 et 2019, dans la couche texte pour les autres.
 
+Rapporté aux prix, le salaire minimum progresse moins que ses montants. De 2017 à 2025, le SMIG passe en moyenne annuelle de 13,46 à 17,10 DH par heure (+27 %), mais son pouvoir d'achat ne gagne que 6 % ; celui du SMAG, relevé plus fort en 2022 (+10 % contre +5 % pour le SMIG), gagne 10 % (@fig-prestations-smig-constant). Les hausses de 2019-2020 ont été effacées par celle des prix de 2022 : en 2023, le SMIG achetait à peu près ce qu'il achetait en 2017.
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+t = tm.smig_smag_constants()
+fig = tm.figure(tm.smig_smag_indice_reel(), ylabel="Pouvoir d'achat (indice, 100 en 2017)", en_colonnes=True)
+tm.riche(t, "ma.ipc", slug="prestations-smig-constant", decimales=2, fig=fig,
+         caption="SMIG et SMAG en dirhams courants et en dirhams de 2025, moyennes annuelles, 2017-2025",
+         sources_md="Montants : décrets du @tbl-prestations-smig ; moyenne des montants en vigueur au 1^er^ de chaque mois. Prix : HCP, indice des prix à la consommation, base 2017, indice général.",
+         note_lecture="Calculs faits ici : montant de l'année × IPC 2025 / IPC de l'année. La figure donne le pouvoir d'achat en indice (100 en 2017). L'IPC base 2017 commence en 2017 ; le HCP ne publie pas de série raccordée aux bases antérieures, d'où le départ en 2017.")
+```
+
 ## Les prestations de court terme de la CNSS {#sec-prestations-sociales-court-terme}
 
 Le titre V du dahir portant loi n° 1-72-184 relatif au régime de sécurité sociale ouvre aux salariés du secteur privé, avant les allocations familiales et les pensions, des prestations en espèces de court terme : les indemnités journalières de maladie ou d'accident, les indemnités journalières de maternité et l'allocation au décès, auxquelles la loi n° 03-14 a ajouté en 2014 l'indemnité pour perte d'emploi, traitée à la section suivante [@adala-dahir-1-72-184-2025, art. 1, p. 5]. Les trois premières se calculent sur les salaires soumis à cotisation, donc dans la limite du [plafond](#g-plafond-cotisation) de la CNSS (volume des cotisations sociales). Elles sont décrites ici dans la rédaction en vigueur, lue dans deux versions consolidées du dahir [@acaps-dahir-1-72-184; @adala-dahir-1-72-184-2025], puis dans leur histoire, lue au Bulletin officiel.

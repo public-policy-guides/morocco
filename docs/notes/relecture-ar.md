@@ -92,3 +92,8 @@ Termes repris du texte ar officiel (BO ar 3389 مكرر, OCR tesseract relu sur 
 القابل للتحويل », « تكوين رؤوس الأموال », « الدفتر الفردي ». NB : « الأجرة المتوسطة للحياة العملية » remplace aussi, dans le
 paragraphe sur 2021, « متوسط أجرة المسار المهني » (non sourcé) ; le décret 2-20-935 ar (BO 7014) n'a pas été lu et peut dire autrement.
 À relire : le tableau tbl-retraites-rcar-regles ar face au fr.
+
+## SMIG/SMAG en dirhams constants (2026-12-25, § sec-prestations-sociales-smig, fig-prestations-smig-constant)
+
+Paragraphe ar traduit du fr (non relu) et libellés : « بالأسعار الجارية » (forme du HCP, vocabulaire-ar.md) ; « بأسعار 2025 »
+(dirhams de 2025, forgé) ; « القدرة الشرائية (رقم استدلالي، 100 سنة 2017) » (forgé ; « رقم استدلالي » = forme du HCP pour l'IPC).
