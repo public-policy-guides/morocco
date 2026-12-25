@@ -23,7 +23,12 @@ FAIT le 2026-12-25 (relais 64, suite) : BO 3469 du 25/4/1979 (fr p. 258-259, ar 
 couche texte) : 2-78-622 (AF 36 DH/enfant au 1/1/1979, salaire ≥ 80 DH, réserve des droits au 31/3/1961, abroge 2-63-426 du 11/11/1963) ;
 2-78-623 (cotisation AF 10 % au 1/1/1979) ; 2-78-624 (revalorisation des pensions au 1/7/1978 : 1,4 / 1,2 / 1,1 / 1,06) ; versés fr + ar
 (AF : tableau des étapes + § 1972-2004 ; cotisations § taux-1993 ; retraites § revalorisation) ; réf. bo-3469-1979, bo-3469-1979-ar.
-Restes : [ ] décret 2-63-426 (1963) et texte de la condition de salaire d'avant 1979 ; [ ] 2.79.691 (1980) ; [ ] taux AF 1972 et 1979-1993 ;
+FAIT (même relais) : BO 3521 du 23/4/1980 (fr p. 272-273, ar p. 504-505 ; rectificatif BO 3525 fr p. 346, ar p. 646 ; images) : 2-79-691
+(AF : part en espèces 36 DH + part en nature, aide sanitaire familiale 300-800 DH/an selon 1-6 enfants ; 80 DH ; abroge 2-78-622) ; 2-79-692
+(plafond 3 000 DH, cotisations des art. 2-3 du 2-72-543) ; versés fr + ar ; réf. bo-3521-1980(-ar), bo-3525-1980(-ar). [ ] 2-79-689 : SMIG
+1,96 DH/h au 1/1/1980 (table SMIG du volume prestations commence en 2004 : série SMIG antérieure à construire ?).
+Restes : [ ] décret 2-63-426 (1963) et texte de la condition de salaire d'avant 1979 ; [ ] modifications du 2.79.691 1980-2008, sort de la
+part en nature après 2008 (relire BO 5649 ar, texte image, couche texte inutilisable) ; [ ] taux AF 1972 et 1979-1993 ;
 [ ] revalorisations 1979-1993 (dépouillement OCR des sommaires 1979-1992 lancé : /tmp/somm, script run.sh).
 
 FAIT le 2026-12-25 (relais 64) : [x] suite du 2-20-659 après juillet 2022 — recherche négative (pdftotext de la collecte ar BO 7053-7469,
