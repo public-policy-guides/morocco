@@ -426,11 +426,11 @@
    ]
   },
   "ar/retraites/index.html": {
-   "empreinte": "ed8fadc9dbf4a09df4e2ee886f9f9cabbb96eaf0",
+   "empreinte": "7f4563267b4e6c30c42324ff41a06c8e2a9db88e",
    "empreinte_cellules": "c4522b36cea2c80047ef30f9272d4a0cd20181d9",
-   "empreinte_titres": "df0c500d0150ccf99767f5294545cd0459be98d9",
+   "empreinte_titres": "055c7631c3582b488e25af395c237ffd333a1367",
    "figures": 1,
-   "mots_prose": 6299,
+   "mots_prose": 6729,
    "n_cellules": 578,
    "titres": [
     "المحتويات",
@@ -451,7 +451,8 @@
     "1.5.5 إصلاح 2025",
     "1.6 نظام المعاشات لفائدة الأشخاص غير الأجراء",
     "1.6.1 نظام بالنقط",
-    "1.6.2 المقاولون الذاتيون",
+    "1.6.2 المداخيل الجزافية",
+    "1.6.3 المقاولون الذاتيون",
     "1.7 الاحتياطيات والإسقاطات"
    ]
   },
@@ -925,11 +926,11 @@
    ]
   },
   "fr/retraites/index.html": {
-   "empreinte": "e36405c66c772bd0996ba31b5b3250c2c211ff43",
+   "empreinte": "e9e153b559f2dac9332daf9e60f05a69c508a210",
    "empreinte_cellules": "a2010d0d968fadceccd063d40031f5be9c6ecead",
-   "empreinte_titres": "da0e450370cd65208b07dd4d702ab56c6cd62673",
+   "empreinte_titres": "449d4dccdfbcec3758f41b271a70f15ab5988957",
    "figures": 1,
-   "mots_prose": 7143,
+   "mots_prose": 7578,
    "n_cellules": 578,
    "titres": [
     "Table des matières",
@@ -950,7 +951,8 @@
     "1.5.5 La réforme de 2025",
     "1.6 Le régime de pensions des travailleurs non salariés",
     "1.6.1 Un régime par points",
-    "1.6.2 Les auto-entrepreneurs",
+    "1.6.2 Les revenus forfaitaires",
+    "1.6.3 Les auto-entrepreneurs",
     "1.7 Les réserves et les projections"
    ]
   },

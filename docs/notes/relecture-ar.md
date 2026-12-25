@@ -123,3 +123,10 @@ et 2ᵉ phrases) ; titre de l'encadré replié et ses deux phrases sur les conso
 Dispositif `allocations-familiales.yml` : traductions ar des étapes dahir-1-59-148 et dahir-1-72-184-redaction-1972 (période,
 nature) ; **titre ar du dahir de 1959 forgé** (« بإحداث نظام للضمان الاجتماعي »), non lu au BO ar.
 Coquilles corrigées dans des phrases reprises : « ويُُموَّل » → « ويُموَّل » ; « لـلـ صندوق » → « للصندوق ».
+
+## Revenus forfaitaires des travailleurs non salariés (2026-12-25, relais 62, § sec-retraites-tns-forfaits)
+
+Deux paragraphes ar traduits du fr ; vocabulaire repris du BO ar (7006, 7043 مكرر, 7102, couche texte) : « الدخل الجزافي »,
+« القيمة الناتجة عن ضرب الحد الأدنى القانوني للأجر في النشاطات غير الفلاحية », « نظام النتيجة الصافية المبسطة / الحقيقية »,
+« أرباب قوارب الصيد التقليدي », « بإرجاع مبلغ فارق الاشتراكات ». Forgés (à relire) : titre « المداخيل الجزافية », « قيمة مرجعية »,
+« الحد الأدنى السنوي للأجر », « الواجب التكميلي » (forme du décret 2-21-749 non relue : « الواجبات التكميلية » ailleurs dans la page).
