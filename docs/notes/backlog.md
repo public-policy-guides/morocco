@@ -49,6 +49,15 @@ prescription du recouvrement en 4 ans à compter du relevé de compte annuel ; r
 l'art. 2 de la loi 7-84 (non lu). SMIG (décision 4 de Mahdi) : 2-83-604 (BO 3691 bis, 1983), 2-85-58 (BO 3768, 14/1/1985), 2-85-679
 (BO 3801, 1/9/1985, p. 323). Conventions bilatérales (BO 3725, 3727, 3729 : avenant France 1965, Suède…) : hors champ pour l'instant.
 Toujours aucun modificatif du 2-72-543 (taux) dans les sommaires 1980-1986.
+FAIT (relais 69, PR #87, 08d87f1) : décret 2-85-853 (BO 3885 fr p. 112 / BO ar 3884 p. 355) : minimum allocation au décès 6 000 DH
+au 1/5/1987 ; décret 2-91-51 (BO 4088 fr p. 105 ; éd. ar non trouvée dans BO ar 4086-4090) : AF 80 DH (trois premiers) / 36 DH au
+1/1/1991 → ligne 2008 corrigée (80 → 200 DH) ; ppg-core 49caf11 (≥ e19a8a8, `ppg-collect --list`). Décisions de Mahdi du 25/12
+(recommandations suivies) : 1 A encadré AF secteur public ; 2 déjà fait par roadmap (INF-10) ; 3 FAIT au socle (#157, `ppg-collect
+--list`, appel dans le relais) — [ ] retirer collecter.py des writers du MANIFEST (roadmap/Mahdi, écriture ~/data) ; 4 A SMIG depuis 1980 ;
+6 A historique AF dans openfisca-morocco (attendre le dépouillement 1993-2008, sinon la valeur 1991-2008 peut être fausse).
+Repérages SMIG (sommaires) : BO 3471 (1979), 3691 bis (2-83-604), 3768 (2-85-58), 3801 (2-85-679), 3923 (2-87-764), 3992 (2-89-247),
+4049 (2-90-349) ; avantages en nature : 4012 (2-89-447), 4084 (2-91-32), 4159 (2-92-486). Dahir 1-72-184 modifié : BO 3940
+(décret 2-87-738), 4183-bis (loi 2-91) ; BO 4055 (loi 47-90, prescription des créances CNSS). [ ] à lire et verser.
 [ ] Piste (roadmap, 25/12, sans action) : microdonnées HCP ENCDM 2014 / ENNVM 2007 sous ~/data/morocco/hcp/ (dépenses seules, 303 postes NABS) ;
 analyse roadmap docs/notes/hcp-maroc-microsimulation.md ; cible : incidence TVA + compensation (butane, sucre, farine). Chantier sur décision de l'auteur.
 FAIT (relais 68, PR #86, 609bc88) : ppg-core monté à a481a9b, structure fr régénérée (finances_locales), `ppg-deploy install`
