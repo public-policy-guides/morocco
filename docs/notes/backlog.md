@@ -60,7 +60,9 @@ Tâches LONGUES (ensuite ; recommandation : A) :
   2-20-935, BO 7036) : note documentaire bornée, puis rédaction fr + ar, PR.
 - B. Indépendants : décrets 2.18.623 (AMO 6,37 %), 2.18.625 (retraite 10 %), 2.21.928 (1,57 × AMO).
 - C. Allocations familiales : sourcer le régime fondateur (1959 ou dahir 1-72-184) pour classer les ruptures.
-- D. EN ATTENTE (décision Mahdi, 2026-12-25) : le registre sources-mena est dans ~/data/policy-guides-sources/mena (écriture soumise à accord).
+- D. EN ATTENTE : le registre sources-mena est sous ~/data. Décision de l'utilisateur (25/12) : ~/data = microdonnées et sorties de modèles
+  seulement ; les sources sortiront de ~/data (plan core docs/notes/plan-sources-hors-data.md, core PR #96). D reprend après le déplacement,
+  ou plus tôt si l'utilisateur classe les dépôts de sources comme dépôts voisins (§ 2 du plan).
   Options : (a) autoriser l'ajout de l'entrée hcp-ipc-2017 au registre, puis page SMIG/SMAG constant 2017-2025 (reco) ; (b) page sans
   entrée au registre (contraire à l'invariant des sources) ; (c) attendre un raccord HCP avant 2017. Ce qui ferait changer : un raccord publié.
 - D. IPC (série déjà commitée, bf1bbbb) : entrée au registre sources-mena, raccord avant 2017, page SMIG/SMAG en monnaie constante.
