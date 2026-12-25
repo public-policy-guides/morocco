@@ -2758,5 +2758,43 @@
       ]
     },
     "title-short": "BO 7036 (2021)"
+  },
+  {
+    "id": "bo-3389bis-1977",
+    "type": "legislation",
+    "title": "Dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de retraite ; décret n° 2-77-551 du 20 chaoual 1397 (4 octobre 1977) fixant les modalités d'application du régime collectif d'allocation de retraite (régime général)",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3389 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1977/BO_3389-bis_fr.pdf",
+    "note": "BO du 13 octobre 1977, p. 1246-1248 (dahir) et 1253-1255 (décret) ; PDF image, lu sur l'image (PDF p. 26-28 et 34-35).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 3389 bis (1977)"
+  },
+  {
+    "id": "bo-3389bis-1977-ar",
+    "type": "legislation",
+    "title": "ظهير شريف بمثابة قانون رقم 1.77.216 بتاريخ 20 شوال 1397 (4 أكتوبر 1977) يتعلق بإحداث نظام جماعي لمنح رواتب التقاعد؛ المرسوم رقم 2.77.551 بتاريخ 20 شوال 1397 (4 أكتوبر 1977) (النظام العام)",
+    "container-title": "الجريدة الرسمية",
+    "number": "3389 مكرر",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1977/BO_3389-bis_ar.pdf",
+    "note": "الجريدة الرسمية بتاريخ 13 أكتوبر 1977، ص. 3007-3012 (الظهير) و3019-3020 (المرسوم)؛ ملف PDF مصوَّر، قُرئ على الصورة (OCR مع مراجعة).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "ج.ر. 3389 مكرر (1977)"
   }
 ]
