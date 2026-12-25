@@ -4136,5 +4136,89 @@
       ]
     },
     "title-short": "BO 4988 (2002), AF"
+  },
+  {
+    "id": "bo-3766-1985",
+    "type": "legislation",
+    "title": "Dahir n° 1-84-195 du 5 rebia II 1405 (28 décembre 1984) portant promulgation de la loi n° 7-84 modifiant et complétant le dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3766",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1985/bo_3766_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1985,
+          1,
+          2
+        ]
+      ]
+    },
+    "note": "BO n° 3766 du 10 rebia II 1405 (2 janvier 1985), p. 36 (PDF p. 36) : art. 1 (nouvel art. 76 du dahir 1-72-184 : l'action en recouvrement intentée indépendamment de l'action publique se prescrit par quatre ans à dater du premier jour du mois suivant l'émission du relevé de compte annuel ; la CNSS doit adresser au débiteur, avant le 31 décembre de chaque année et sous peine de forclusion, un relevé de ses débits et crédits de l'exercice précédent) ; art. 2 (remise de la totalité des majorations pour versement tardif, calculées selon l'art. 26, à l'employeur qui règle avant le 31 décembre 1985 l'intégralité des cotisations dues au 31 décembre 1984 ; quitus après apurement) ; art. 3 (effet au 1er janvier 1985). Loi adoptée par la Chambre des représentants le 17 décembre 1984. PDF image, lu par OCR (texte net).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 3766 (1985)"
+  },
+  {
+    "id": "bo-3825-1986",
+    "type": "legislation",
+    "title": "Dahir n° 1-86-41 du 27 joumada I 1406 (7 février 1986) portant promulgation de la loi n° 1-86 modifiant l'article 2 de la loi n° 7-84 promulguée par le dahir n° 1-84-195 du 5 rebia II 1405 (28 décembre 1984) modifiant et complétant le dahir portant loi n° 1-72-184 relatif au régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3825",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1986/bo_3825_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1986,
+          2,
+          19
+        ]
+      ]
+    },
+    "note": "BO n° 3825 du 9 joumada II 1406 (19 février 1986), p. 86 (PDF p. 2) : article unique, nouvel art. 2 de la loi 7-84 : remise de la totalité des majorations pour versement tardif à l'employeur qui règle avant le 30 septembre 1986 l'intégralité des cotisations dues au 31 décembre 1984 (année peu lisible sur l'image, « 1986 » d'après le contexte). Loi adoptée par la Chambre des représentants le 23 décembre 1985. PDF image, lu par OCR.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 3825 (1986)"
+  },
+  {
+    "id": "bo-4055-1990",
+    "type": "legislation",
+    "title": "Dahir n° 1-90-77 du 20 hija 1410 (13 juillet 1990) portant promulgation de la loi n° 47-90 instituant une prescription anticipée sur des créances dues par les employeurs à la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4055",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1990/bo_4055_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1990,
+          7,
+          18
+        ]
+      ]
+    },
+    "note": "BO n° 4055 du 25 hija 1410 (18 juillet 1990), p. 395 (PDF p. 3) : art. 1 (prescription anticipée des infractions commises avant le 1er janvier 1990, hors période couverte par la prescription légale, traduites par des insuffisances ou dissimulations de la base de calcul ou du montant des cotisations, pour l'employeur qui règle une cotisation libératoire) ; art. 2 (cotisation libératoire de 0,50 % de l'ensemble des rémunérations versées pendant la période couverte, au sens de l'art. 19 al. 1 du dahir 1-72-184 ; deux versements égaux avant la fin des 5e et 9e mois suivant la publication) ; art. 3 (plus de constatation, redressement, sanction ni poursuite) ; art. 4 (exclusions : cotisations salariales retenues à la source et non versées ; sommes dues sur déclarations de salaires ou états de produits antérieurs à la publication) ; art. 5 (demande avant la fin du 3e mois suivant la publication). Loi adoptée par la Chambre des représentants le 25 juin 1990. PDF image, lu par OCR (texte net). Même numéro : décret n° 2-90-454 (prescription anticipée au titre de la taxe de formation professionnelle, non lu).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 4055 (1990)"
   }
 ]
