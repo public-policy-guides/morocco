@@ -90,3 +90,17 @@ Régime de pensions des TNS (نظام المعاشات للمهنيين…), rev
 
 ## 6. Recherches infructueuses / fiches
 Aucune fiche rejouable ouverte. À proposer : **TNS-décret-2.18.622** (objet : annexe catégories/revenu forfaitaire ; où : BO 6745 ar, pp. ≈145-150 ; requête : OCR ar de PDF 9-15 ; à faire) et **TNS-arrêtés-finances** (arrêtés coefficients/point ; où : BO 2019-2022 ; requête ar « معاملات التخفيض » / « قيمة اقتناء النقطة » ; non lancée). Méthode utile : `pdftotext` sur tous les `ar/<année>/BO_*.pdf` avec motif `928.21.2|2.21.928` (ordre RTL brouillé) a localisé le BO 7043 bis en quelques minutes.
+
+## Décret 2.18.622 lu (2026-12-25, relais 61 ; juriste + vérification sur l'image)
+
+- **Corrige l'hypothèse ci-dessus** : le décret 2.18.622 (BO ar 6745, p. 148-151, PDF 12-15) ne fixe **aucun revenu forfaitaire**.
+  Art. 10 (p. 150, image) : composition des trois catégories (المهنيون ; العمال المستقلون ; الأشخاص غير الأجراء الذين يزاولون نشاطا خاصا,
+  dont المقاولون الذاتيون, loi 114.13). Art. 11 (p. 150, image) : liste des أصناف et أصناف فرعية fixée par « مقرر لرئيس الحكومة ».
+  Pas d'annexe dans le BO 6745 ; version initiale de l'annexe (catégories 1 à 14) non trouvée.
+- Annexe complétée : décret 2.21.930 (BO ar 7043 bis, p. 9866-9868, image) : catégories 15 (tourisme) à 19 (auto-entrepreneurs :
+  CA ≤ 500 000 DH industrie/commerce/artisanat, ≤ 200 000 DH services) ; aussi 2.20.657 (BO ar 6919, couche texte), un décret du
+  BO 7050 (catégorie 21 vétérinaires, couche texte), 2.19.763 du 3/10/2019 (connu par le rapport ACAPS 2019, BO non localisé).
+- Arrêté du ministre du Travail n° 762.19 du 18/12/2019 (art. 2, 3, 4 et 9 du 2.18.622), BO ar 6854, p. 567 (non lu).
+- Vocabulaire : الدخل الجزافي (revenu forfaitaire), صنف / صنف فرعي, وعاء الاشتراك (assiette).
+- Reports : revenus forfaitaires par catégorie → décrets sectoriels de 2021 (2.21.749 CPU, 2.21.751, 2.22.337 « 0,75 × SMIG ») non lus ;
+  BO du 2.19.763 ; BO ar 6919 et 7050 sur l'image ; BO fr 6754 non lu ; édition fr du 2.18.622 non trouvée (fr 6750 lu en OCR : absent).
