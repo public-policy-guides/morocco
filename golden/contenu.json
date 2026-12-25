@@ -370,7 +370,7 @@
    "empreinte_cellules": "25d211c37723def5a764bd0ef8431491b7cd5e2f",
    "empreinte_titres": "3148d97a8a8c5c56afa6621da1f207ccaa2e09eb",
    "figures": 4,
-   "mots_prose": 5809,
+   "mots_prose": 5979,
    "n_cellules": 357,
    "titres": [
     "المحتويات",
@@ -393,11 +393,11 @@
    ]
   },
   "ar/retraites/_glossaire.html": {
-   "empreinte": "19d3e4d842a321002bf45f9b279c231099d2c041",
+   "empreinte": "2819739719b7f7ef34f8f38789a5d605a3bc4022",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "4f66bc7d38e2c8e57a0bd32b2fc2f7227ba1c0df",
+   "empreinte_titres": "7c24cd0f132f7ef0e906a84879cde6da50080f3d",
    "figures": 0,
-   "mots_prose": 1131,
+   "mots_prose": 1404,
    "n_cellules": 0,
    "titres": [
     "المحتويات",
@@ -406,14 +406,18 @@
     "الأنظمة الأساسية",
     "الأنظمة التكميلية",
     "الحد الأدنى للمعاش",
+    "الدخل الجزافي",
     "راتب المتوفى عنهم",
     "سقف الاشتراك",
     "الصندوق الوطني للضمان الاجتماعي (CNSS)",
+    "القنوة",
     "المؤشر الديموغرافي",
     "مدة التأمين",
     "معاش الزمانة",
     "المعاش النسبي",
-    "نسبة التغطية"
+    "المقاول الذاتي",
+    "نسبة التغطية",
+    "نظام بالنقط"
    ]
   },
   "ar/retraites/index.html": {
@@ -421,7 +425,7 @@
    "empreinte_cellules": "c4522b36cea2c80047ef30f9272d4a0cd20181d9",
    "empreinte_titres": "df0c500d0150ccf99767f5294545cd0459be98d9",
    "figures": 1,
-   "mots_prose": 6097,
+   "mots_prose": 6299,
    "n_cellules": 578,
    "titres": [
     "المحتويات",
@@ -860,7 +864,7 @@
    "empreinte_cellules": "b40d25bf48e2ff65e549b6d067d9b69330ff2678",
    "empreinte_titres": "f211e1c2b395009729dc951c306e9f2d3261d38f",
    "figures": 4,
-   "mots_prose": 6446,
+   "mots_prose": 6651,
    "n_cellules": 361,
    "titres": [
     "Table des matières",
@@ -883,25 +887,29 @@
    ]
   },
   "fr/retraites/_glossaire.html": {
-   "empreinte": "12d45259e304a657cb19706949bbd6c950728eb8",
+   "empreinte": "da1d39b03c1fa33de289daf240c4235c2e58e742",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "cc6f0a06ba40f8feb30e391e89b49047139b738b",
+   "empreinte_titres": "db125827ebf107c8cd47d403b2d2a152a6df07ca",
    "figures": 0,
-   "mots_prose": 1207,
+   "mots_prose": 1520,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
     "Glossaire",
+    "Auto-entrepreneur",
     "Caisse nationale de sécurité sociale (CNSS)",
     "Durée d'assurance",
+    "Pécule",
     "Pension d'invalidité",
     "Pension de survivants",
     "Pension minimale",
     "Pension proportionnelle",
     "Plafond de cotisation",
     "Rapport démographique",
+    "Régime par points",
     "Régimes complémentaires",
     "Régimes de base",
+    "Revenu forfaitaire",
     "Salaire de référence",
     "Taux de couverture"
    ]
@@ -911,7 +919,7 @@
    "empreinte_cellules": "a2010d0d968fadceccd063d40031f5be9c6ecead",
    "empreinte_titres": "da0e450370cd65208b07dd4d702ab56c6cd62673",
    "figures": 1,
-   "mots_prose": 6906,
+   "mots_prose": 7143,
    "n_cellules": 578,
    "titres": [
     "Table des matières",
