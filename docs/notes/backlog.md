@@ -49,6 +49,8 @@ prescription du recouvrement en 4 ans à compter du relevé de compte annuel ; r
 l'art. 2 de la loi 7-84 (non lu). SMIG (décision 4 de Mahdi) : 2-83-604 (BO 3691 bis, 1983), 2-85-58 (BO 3768, 14/1/1985), 2-85-679
 (BO 3801, 1/9/1985, p. 323). Conventions bilatérales (BO 3725, 3727, 3729 : avenant France 1965, Suède…) : hors champ pour l'instant.
 Toujours aucun modificatif du 2-72-543 (taux) dans les sommaires 1980-1986.
+[ ] Piste (roadmap, 25/12, sans action) : microdonnées HCP ENCDM 2014 / ENNVM 2007 sous ~/data/morocco/hcp/ (dépenses seules, 303 postes NABS) ;
+analyse roadmap docs/notes/hcp-maroc-microsimulation.md ; cible : incidence TVA + compensation (butane, sucre, farine). Chantier sur décision de l'auteur.
 FAIT (relais 68, PR #86, 609bc88) : ppg-core monté à a481a9b, structure fr régénérée (finances_locales), `ppg-deploy install`
 (pages.yml : contrôle des PR), synthèse prestations_sociales régénérée (texte fondateur → dahir 1-59-148), golden recapturé ;
 verify-all --tout vert. Reprise du dépouillement : décret 2-85-853 (BO 3885, sommaire p. 1 ; pas de couche texte, OCR page par page).
