@@ -413,12 +413,12 @@
    ]
   },
   "ar/retraites/index.html": {
-   "empreinte": "0596e2d0422d087ee6335050998b50f86fe3a5f7",
-   "empreinte_cellules": "73c3c5eb60e2c2a8aabf8f89cd9a1ac8a0ea0806",
-   "empreinte_titres": "2b4b1558b36d72aee496ef6f38a0a17e16e1a30b",
+   "empreinte": "7a802cbd61eb270131af991f8a999d2d330898e9",
+   "empreinte_cellules": "82eb5c4409d2936fa2b56b6220f5e0d03f283adf",
+   "empreinte_titres": "3ee8340e599172d6122ba5eaff7e18b8683e30d8",
    "figures": 1,
-   "mots_prose": 5063,
-   "n_cellules": 527,
+   "mots_prose": 5313,
+   "n_cellules": 554,
    "titres": [
     "المحتويات",
     "التقاعد",
@@ -428,7 +428,7 @@
     "1.3 بنية الأنظمة",
     "1.3.1 الأعداد من 2012 إلى 2023",
     "1.3.2 الأنظمة التكميلية",
-    "1.3.3 النظام العام للنظام الجماعي لمنح رواتب التقاعد: إعادة التقدير والتعجيل والتأجيل",
+    "1.3.3 النظام العام للنظام الجماعي لمنح رواتب التقاعد: احتساب المعاش",
     "1.4 نظام المعاشات المدنية منذ إصلاح 2016",
     "1.5 الصندوق الوطني للضمان الاجتماعي منذ قانون 2025",
     "1.5.1 معاش الشيخوخة",
@@ -896,12 +896,12 @@
    ]
   },
   "fr/retraites/index.html": {
-   "empreinte": "c9388cdbfdd7217317be35d06cf44425a0a5b759",
-   "empreinte_cellules": "1403d1d3916e7741b4316ac7e2dd2549b5a405f2",
-   "empreinte_titres": "f02303bc5abc0faf4e27a296a144ecd9a96813d5",
+   "empreinte": "da57b84bcffd71fe7f80b3eb3ec963e4f7a6b5f0",
+   "empreinte_cellules": "49a5ea20daeb6a48612ef729ba51bbac200165aa",
+   "empreinte_titres": "736caba13373a72b6592aa8c406007dd21665fba",
    "figures": 1,
-   "mots_prose": 5642,
-   "n_cellules": 527,
+   "mots_prose": 5954,
+   "n_cellules": 554,
    "titres": [
     "Table des matières",
     "Les retraites",
@@ -911,7 +911,7 @@
     "1.3 L'architecture des régimes",
     "1.3.1 Les effectifs de 2012 à 2023",
     "1.3.2 Les régimes complémentaires",
-    "1.3.3 Le régime général du RCAR : revalorisation, anticipation et ajournement",
+    "1.3.3 Le régime général du RCAR : calcul de la pension",
     "1.4 Le régime des pensions civiles depuis la réforme de 2016",
     "1.5 La CNSS depuis la loi de 2025",
     "1.5.1 La pension de vieillesse",

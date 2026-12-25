@@ -82,3 +82,12 @@ Non attestés (traduction descriptive) — à relire :
   المعاقون (à aligner sur la loi 07-92), المعاشات المصفّاة, الواقعة المنشئة للحق (en-tête du tableau), الصيغة المحيَّنة.
 - Paraphrases à remplacer par le libellé d'Adala (p. 31-32, 40, 42) : art. 49 (« مؤقت في جميع الأحوال »), art. 69 مكرر,
   art. 77 مكرر.
+
+## 5. Retraites, § sec-retraites-rcar (2026-12-25) : vocabulaire du BO ar 3389 مكرر (1977)
+
+Termes repris du texte ar officiel (BO ar 3389 مكرر, OCR tesseract relu sur l'extrait, pp. 3007-3020) : « معاش التقاعد العادي
+الإجمالي », « معاش التقاعد النسبي الإجمالي », « الأجرة المتوسطة للحياة العملية » (salaire moyen de carrière), « الخدمات المنجزة
+بالمكتب » / « المصالح العاملة » (services sédentaires / actifs), « معاش الزمانة », « الراتب المحوَّل » (réversion), « الإيراد العمري
+القابل للتحويل », « تكوين رؤوس الأموال », « الدفتر الفردي ». NB : « الأجرة المتوسطة للحياة العملية » remplace aussi, dans le
+paragraphe sur 2021, « متوسط أجرة المسار المهني » (non sourcé) ; le décret 2-20-935 ar (BO 7014) n'a pas été lu et peut dire autrement.
+À relire : le tableau tbl-retraites-rcar-regles ar face au fr.

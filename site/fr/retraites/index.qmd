@@ -4,7 +4,7 @@ Les régimes de retraite : conditions d'ouverture, calcul de la pension, réform
 
 Ce volume est une ébauche. Il présente l'architecture des régimes, les paramètres du régime des pensions civiles après la réforme de 2016, les règles de calcul des pensions de la Caisse nationale de sécurité sociale (CNSS) et la réforme de 2025, puis les projections publiées par la Cour des comptes en 2013 et par l'autorité de contrôle en 2023. Les cotisations et les prestations des [régimes de base](#g-regimes-base), année par année, sont dans le volume sur les caisses.
 
-<!-- TODO : taux d'annuité, salaire de référence et âges du RCAR (dahir portant loi 1-77-216) ; paramètres de la CIMR et des régimes internes ; minima de la pension CNSS avant 2025 (1996, BO 4432 ; 2002, BO 4988) ; hypothèses des horizons de l'ACAPS. -->
+<!-- TODO : modificatifs du dahir 1-77-216 (RCAR) entre 1977 et 2021 ; paramètres de la CIMR et des régimes internes ; minima de la pension CNSS avant 2025 (1996, BO 4432 ; 2002, BO 4988) ; hypothèses des horizons de l'ACAPS. -->
 
 {{< include _gen/overview-policies.md >}}
 
@@ -12,7 +12,7 @@ Le poids des régimes de retraite de base, cotisations et prestations en part du
 
 ## Le plan du volume {#sec-retraites-plan}
 
-- @sec-retraites-architecture — Les sept régimes de base et les trois régimes complémentaires, leurs effectifs de 2012 à 2023 et leur rapport démographique : en 2023, 4,8 millions de cotisants, 1,4 million de pensionnés et 49,1 % de la population active occupée couverte. La section présente aussi les règles de revalorisation, d'anticipation et d'ajournement du régime général du RCAR, fixées en 2021 (@sec-retraites-rcar).
+- @sec-retraites-architecture — Les sept régimes de base et les trois régimes complémentaires, leurs effectifs de 2012 à 2023 et leur rapport démographique : en 2023, 4,8 millions de cotisants, 1,4 million de pensionnés et 49,1 % de la population active occupée couverte. La section présente aussi le calcul de la pension du régime général du RCAR : 2 % du salaire moyen de carrière par année de service à 60 ans selon le dahir de 1977, et la revalorisation, l'anticipation et l'ajournement fixés en 2021 (@sec-retraites-rcar).
 - @sec-retraites-cmr — Le régime des pensions civiles après les quatre lois des 19 et 20 août 2016, qui réforment aussi la limite d'âge des fonctionnaires, les pensions militaires et le RCAR : annuité, départ anticipé et pension minimale.
 - @sec-retraites-cnss — Les pensions de vieillesse, d'invalidité et de survivants de la CNSS : conditions d'ouverture, salaire de référence, taux de 50 à 70 % et revalorisation, de la rédaction de 1972 à celle de 2025 ; puis la loi n° 02-24 de 2025, qui abaisse de 3 240 à 1 320 jours la durée d'assurance ouvrant droit à pension, avec effet rétroactif au 1^er^ janvier 2023, et le minimum de pension fixé par le décret du 24 avril 2025.
 - @sec-retraites-projections — Les réserves et les projections des régimes : les engagements non couverts chiffrés par la Cour des comptes en 2013, les horizons publiés par l'autorité de contrôle en 2023 et le déficit technique du régime des pensions civiles de 2023 à 2025.
@@ -98,15 +98,32 @@ tm.riche(t, "ma.acaps_effectifs_retraite", slug="retraites-complementaires-retra
          caption="Retraités principaux des régimes complémentaires", sources_md="ACAPS, tableau 6, p. 25 du PDF [@acaps-ps-2023].")
 ```
 
-### Le régime général du RCAR : revalorisation, anticipation et ajournement {#sec-retraites-rcar}
+### Le régime général du RCAR : calcul de la pension {#sec-retraites-rcar}
 
-Les modalités d'application du régime général du RCAR sont fixées par le décret n° 2-77-551 du 4 octobre 1977, que le décret n° 2-20-935 du 27 juillet 2021 modifie et complète [@bo-7036-2021, pp. 2169-2170].
+Le Régime collectif d'allocation de retraite (RCAR) a été créé par le dahir portant loi n° 1-77-216 du 4 octobre 1977. Il comprend un régime général, obligatoire pour les agents contractuels, temporaires et occasionnels de l'État et des collectivités locales et pour le personnel des établissements publics soumis au contrôle financier de l'État, et un régime complémentaire facultatif. Le dahir fixe les cotisations et la formule des pensions ; le décret n° 2-77-551 du même jour en règle les modalités d'application [@bo-3389bis-1977, art. 1, 2 et 41, pp. 1246 et 1248].
 
-Depuis 2021, les droits du régime sont revalorisés selon une règle fixée par le décret. Le salaire annuel moyen du régime est la somme des salaires annuels de tous les assujettis déclarés au titre des années antérieures, rapportée au cumul des durées de services correspondantes. Il est fixé à 9 000 DH pour la première année d'application du régime. Le taux de revalorisation annuelle est égal aux deux tiers du taux d'évolution de ce salaire moyen. Il ne peut dépasser le taux d'évolution de l'indice des prix à la consommation, et il n'est jamais inférieur à zéro. Le salaire moyen de carrière est la moyenne arithmétique des salaires annuels qui ont servi d'assiette aux cotisations, chacun corrigé des taux de revalorisation du régime jusqu'à l'année où les droits sont ouverts [@bo-7036-2021, art. 35 modifié, p. 2170].
+Dans sa rédaction d'origine, le dahir fixe la cotisation salariale à 6 % des émoluments fixes, hors indemnités représentatives de frais et de charges familiales. La contribution patronale comprend une part fixe égale à la cotisation salariale et une part variable fixée chaque année par le régime. L'assiette est plafonnée à quatre fois le salaire annuel moyen du régime [@bo-3389bis-1977, art. 15 à 17, p. 1247]. Le décret fixe ce salaire moyen à 9 000 DH pour la première année ; le plafond de départ est donc de 36 000 DH par an [@bo-3389bis-1977, décret n° 2-77-551, art. 35, p. 1254].
 
-L'affilié peut partir avant ou après l'âge normal du régime. En cas d'anticipation, la pension est réduite de 0,5 % par mois d'anticipation, sans que la réduction dépasse 30 % du montant normal ; elle prend effet le lendemain de la radiation si la demande est faite dans les trois mois. En cas d'ajournement, elle est majorée de 0,5 % par mois, dans la limite des cinq premières années [@bo-7036-2021, art. 33, 34 et 44 modifiés, p. 2169]. La pension minimale du régime, portée à 1 500 DH par mois en 2018, est présentée avec la réforme de 2016 (@sec-retraites-cmr).
+La pension se calcule sur le salaire moyen de carrière, c'est-à-dire la moyenne des salaires annuels cotisés, chacun corrigé de l'évolution du salaire moyen du régime. Le tableau ci-dessous résume les règles du dahir et du décret de 1977.
 
-<!-- TODO (documentaliste) : taux d'annuité, salaire de référence et âges normaux du RCAR-RG (dahir portant loi n° 1-77-216, BO 3389 bis, art. 15 à 33, et modificatifs) non établis ; valeurs de 1977 du décret 2-77-551 (anticipation, plafond, réversion) lues par OCR seulement, non publiées ici. -->
+| Règle | Rédaction de 1977 | Texte |
+|---|---|---|
+| Âge normal | 60 ans ; jamais moins de 55 ans, ou des âges équivalents pour les emplois dits actifs | dahir, art. 19 (p. 1247) |
+| Pension normale | 60 % du salaire moyen de carrière pour 30 années de services sédentaires à 60 ans ; 2 % de plus par année supplémentaire, dans la limite de 15 années | dahir, art. 20 (pp. 1247-1248) |
+| Pension proportionnelle | 2 % du salaire moyen de carrière par année de services sédentaires, après au moins 3 années de services, versée à 60 ans (55 ans pour les services actifs) | dahir, art. 21 (p. 1248) |
+| Services actifs | durée effective majorée de 20 % | décret, art. 32 (p. 1254) |
+| Anticipation et ajournement | 0,4 % de moins (ou de plus) par mois ; anticipation de 5 ans au plus, majoration limitée aux 5 premières années | décret, art. 33 et 34 (p. 1254) |
+| Pension d'invalidité | 2 % du salaire moyen de carrière par année de service, années restant à courir jusqu'à l'âge normal comprises, sans dépasser 60 % ; au moins 2 % par année de cotisation effectivement payée | dahir, art. 31 (p. 1248) |
+| Réversion | la moitié de la pension d'invalidité ou de retraite au conjoint ou aux conjoints, à parts égales ; aux orphelins, une allocation égale, partagée entre eux et non réversible | décret, art. 39 et 41 (p. 1255) |
+| Garantie | la pension n'est jamais inférieure à la rente viagère réversible que procurerait, en capitalisation, le montant inscrit au livret individuel | dahir, art. 22 (p. 1248) ; décret, art. 37 (p. 1255) |
+
+: Règles de calcul du régime général du RCAR en 1977 {#tbl-retraites-rcar-regles .striped}
+
+Ces règles sont celles de 1977 ; tous les textes modificatifs n'ont pas été relus. La loi n° 96-15 de 2016 ajoute une pension minimale (@sec-retraites-cmr) sans toucher au taux de 2 % ni à l'âge normal [@bo-6496-2016, p. 1384].
+
+Le décret n° 2-20-935 du 27 juillet 2021 modifie le décret de 1977 [@bo-7036-2021, pp. 2169-2170]. Il change d'abord la revalorisation. Le salaire annuel moyen du régime devient la somme des salaires annuels de tous les assujettis déclarés au titre des années antérieures, rapportée au cumul des durées de services correspondantes. Le taux de revalorisation annuelle est égal aux deux tiers du taux d'évolution de ce salaire moyen. Il ne peut dépasser le taux d'évolution de l'indice des prix à la consommation, et il n'est jamais inférieur à zéro. Le salaire moyen de carrière est désormais la moyenne arithmétique des salaires annuels cotisés, chacun corrigé des taux de revalorisation du régime jusqu'à l'année où les droits sont ouverts [@bo-7036-2021, art. 35 modifié, p. 2170]. En 1977, salaires de carrière et pensions étaient corrigés de toute la variation du salaire moyen du régime [@bo-3389bis-1977, décret n° 2-77-551, art. 35 et 36, pp. 1254-1255].
+
+Le décret de 2021 change aussi l'anticipation et l'ajournement. En cas d'anticipation, la pension est réduite de 0,5 % par mois, au lieu de 0,4 %, sans que la réduction dépasse 30 % du montant normal ; elle prend effet le lendemain de la radiation si la demande est faite dans les trois mois. En cas d'ajournement, elle est majorée de 0,5 % par mois, dans la limite des cinq premières années [@bo-7036-2021, art. 33, 34 et 44 modifiés, p. 2169]. La pension minimale du régime, portée à 1 500 DH par mois en 2018, est présentée avec la réforme de 2016 (@sec-retraites-cmr).
 
 ## Le régime des pensions civiles depuis la réforme de 2016 {#sec-retraites-cmr}
 
