@@ -2,6 +2,18 @@
 
 ## PROCHAINES ÉTAPES (pause du 2026-12-24, main 4dab6be ; consigne de Mahdi : reprendre par les tâches courtes)
 
+DÉCISIONS DE MAHDI du 2026-12-25 (à appliquer) :
+- [ ] Barème IR ar : option A retenue (libellés propres au Maroc), MAIS dans un glossaire/table de libellés fr/ar PAR PAYS au socle
+  (surcharge de `repere.LIBELLES`), en gardant la trace de l'écart avec le libellé commun (Tunisie) : on convergera peut-être,
+  l'un des deux est peut-être faux. Pas de relecture lourde. Travail socle (../core) : mécanisme de surcharge + trace, puis
+  libellés Maroc « الشريحة / معفاة / من … إلى » (CGI 2025 ar, art. 73-I, p. 120).
+- [x] Signalement openfisca-morocco : ticket MasterSwords1/openfisca-morocco#203 ouvert le 2026-12-25 (plafond 6 000 DH et taux
+  2002 = décret 2-01-2723, BO 4988, et non décret 2-02-175). Suivre la réponse.
+- [x] Corpus : les sources législatives du pays vont dans ~/data/policy-guides-sources/ (pas avec les microdonnées). Constaté le
+  2026-12-25 : la collecte `official-gazettes/morocco` (provenance.csv, 4 954 BO) contient déjà BO 7036, 7014, 5263 (ar), 4432,
+  4988 ; elle s'est arrêtée en 1987 (ar) sur 5 échecs réseau → BO 3121 (1972) et 3389 bis (1977) manquent : à reprendre par
+  la collecte (outil du dépôt de sources), pas par copie à la main. Lire désormais les BO dans cette collecte.
+
 En attente d'un tiers ou de Mahdi :
 - [ ] Mail à Abderrahmane Riyad (PR #194, #195, ticket #196 d'openfisca-morocco) DÉPOSÉ dans Gmail le 24/12, à envoyer par
   Mahdi (`~/relations-donnees/brouillons/2026-12-24-1-abderrahmane-riyad-pr-194-195-196.txt`, consigné dans echanges.yml).
