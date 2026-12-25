@@ -19,6 +19,9 @@ Restes B : [x] décret 2-18-622 versé le 25/12 (relais 61 : art. 10-11, catégo
 par le 2-21-928, absent du texte de 2017) ; pages ar de la loi 99-15 (7204 et s., à reconfirmer).
 Restes courts : modificatifs RCAR 1977-2021 ; terme ar « الأجرة المرجعية » (non sourcé).
 
+FAIT le 2026-12-25 (relais 62) : PR #70 (glossaire TNS : revenu forfaitaire, auto-entrepreneur, pécule et régime par points provisoires ;
+golden recapturé) et #72 (القنوة, نظام بالنقط ajoutés à relecture-ar.md). Ticket #203 : toujours 0 commentaire.
+
 DÉCISIONS DE MAHDI du 2026-12-25, 2e lot (« tout me va sauf le nettoyage ») :
 - [x] ~/data : manifeste copié, chmod a-w des fichiers bruts fait (core PR #102) ; corpus : ajouts sans accord → BO 2465 (1960) et
   3121 (1972) versés dans official-gazettes/morocco/pdf/fr/{1960,1972} + provenance.csv (SHA256) le 25/12.
@@ -26,7 +29,12 @@ DÉCISIONS DE MAHDI du 2026-12-25, 2e lot (« tout me va sauf le nettoyage ») :
 - AF (plan de l'architecte § 6, recommandations acceptées) : 1959 = loi fondatrice (rupture, lue le 25/12), 1972 = étape (refonte) ;
   [ ] SMIG en section `##` propre du volume des prestations (option a) ; [ ] AF du secteur public : demander au documentaliste (option b).
 - Restent en attente : mail Riyad (à envoyer par Mahdi) ; relecteur ar ; collecte BO avant 1987 (« tout me va » : reprendre la collecte
-  — [ ] identifier l'outil de collecte, puis relancer avant 1987, en ajout seulement).
+  — [x] outil identifié le 25/12 (relais 62) : `~/rendus-brouillons/index-bo-maroc/pilote/collecter.py` (session « relations », liste
+  `issues-complet.json` de l'index openmoroccangovernment, 12 744 adresses de 1912 à 2026 ; reprise automatique sur provenance.csv).
+  Collecte avant 1987 DÉJÀ RELANCÉE par cette session (`--max-go 36`, en cours à 11 h : ar 1985) : ne pas la doubler. Reste ≈ 7 700 PDF
+  (1912-1986), ≈ 17 Go ; disque ~/data à 94 % (63 Go libres le 25/12). [ ] Quand elle aura fini : `--reessayer-echecs` (5 URLError,
+  6 × 404, 1 non-pdf) ; ajouter ar 7500 et fr 6577 bis (manques de l'index, cf. compte-rendu.md du pilote) ; l'outil n'est pas un
+  rédacteur déclaré au manifeste (writers : ppg-corpus, ppg-collect) → à régulariser (monter au socle ou déclarer).).
 
 DÉCISIONS DE MAHDI du 2026-12-25 (à appliquer) :
 - [x] 2026-12-25 FAIT (core PR #82 : `[libelles.<langue>]` du socle.toml, trace `commun` + `source`, avertissement si le commun
@@ -43,7 +51,7 @@ DÉCISIONS DE MAHDI du 2026-12-25 (à appliquer) :
   la collecte (outil du dépôt de sources), pas par copie à la main. Lire désormais les BO dans cette collecte.
   Noté le 2026-12-25 dans `docs/notes/sources-bo.md` et transmis aux agents marocains `juriste` et `documentaliste`
   (héritages `.pi/agents/herites/*.md`, assemblés par `ppg-agents --configure .`). [ ] Outil qui a fait la collecte
-  `official-gazettes/morocco` (pas de corpus.yml/corpus_cache.db, donc pas `ppg-corpus`) à identifier pour la reprendre avant 1987.
+  `official-gazettes/morocco` : identifié le 25/12 (voir le 2e lot ci-dessus).
 
 En attente d'un tiers ou de Mahdi :
 - [ ] Mail à Abderrahmane Riyad (PR #194, #195, ticket #196 d'openfisca-morocco) DÉPOSÉ dans Gmail le 24/12, à envoyer par
