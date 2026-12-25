@@ -19,6 +19,15 @@ Restes B : [x] décret 2-18-622 versé le 25/12 (relais 61 : art. 10-11, catégo
 par le 2-21-928, absent du texte de 2017) ; pages ar de la loi 99-15 (7204 et s., à reconfirmer).
 Restes courts : modificatifs RCAR 1977-2021 ; terme ar « الأجرة المرجعية » (non sourcé).
 
+DÉCISIONS DE MAHDI du 2026-12-25, 2e lot (« tout me va sauf le nettoyage ») :
+- [x] ~/data : manifeste copié, chmod a-w des fichiers bruts fait (core PR #102) ; corpus : ajouts sans accord → BO 2465 (1960) et
+  3121 (1972) versés dans official-gazettes/morocco/pdf/fr/{1960,1972} + provenance.csv (SHA256) le 25/12.
+- [ ] Nettoyage : jamais sans vérifier l'existence ailleurs, sinon arbitrage de Mahdi avec un avis (cf. core plan-sources-hors-data.md).
+- AF (plan de l'architecte § 6, recommandations acceptées) : 1959 = loi fondatrice (rupture, lue le 25/12), 1972 = étape (refonte) ;
+  [ ] SMIG en section `##` propre du volume des prestations (option a) ; [ ] AF du secteur public : demander au documentaliste (option b).
+- Restent en attente : mail Riyad (à envoyer par Mahdi) ; relecteur ar ; collecte BO avant 1987 (« tout me va » : reprendre la collecte
+  — [ ] identifier l'outil de collecte, puis relancer avant 1987, en ajout seulement).
+
 DÉCISIONS DE MAHDI du 2026-12-25 (à appliquer) :
 - [x] 2026-12-25 FAIT (core PR #82 : `[libelles.<langue>]` du socle.toml, trace `commun` + `source`, avertissement si le commun
   change ; clé facultative `taux_de_a`) ; `socle.toml` Maroc `[libelles.ar]` ; _gen ar régénérés, golden recapturé.
