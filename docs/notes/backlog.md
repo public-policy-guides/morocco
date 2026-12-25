@@ -25,6 +25,15 @@ touristiques, abroge l'art. 8 du 2-20-659) ; BO 6919 (21/09/2020) lu sur image :
 1,5 × jusqu'à juillet 2021 (art. 4-5, p. 4855) ; § sec-retraites-tns-forfaits fr + ar ; réf. bo-6919-2020. Repérage au sommaire des autres
 décrets 98-15/99-15 (BO 7050, 7056, 7071, 7147 bis, 7260, 7292 : note § A ter) → délégué au documentaliste (note
 `documentation/tns-forfaits-2021-2024.md`, à verser au chapitre). [ ] Suite du forfait des guides après juillet 2022 : non trouvée.
+FAIT le 2026-12-25 (relais 63, suite) : PR #76 fusionnée ; PR tns-forfaits-2021-2024 — note du documentaliste (chiffres sur image ; p. 7686,
+7690 et 153 recontrôlées) versée : 2-22-859 (25/11/2022) remplace 3,2/6 du 2-21-751 par 5 tranches 2-6 (déclarations dès le 1/1/2023 ;
+attente 2 ×) et 2-22-858 (comptabilité) en prose ; tableau tbl-retraites-tns-forfaits fr + ar (vétérinaires, géomètres, taxis, agriculteurs,
+artisans, artistes, sportifs, journalistes, préposés religieux) ; réf. bo-7050-2021, 7056-2022, 7071-2022, 7260-2023 ; golden recapturé.
+Plans AF fr + ar réécrits au schéma Plan (en_bref, mise_en_place, calcul, reformes, comptes ; _gen inchangés).
+Reports (note § Reports) : [ ] suite du 2-20-659 après juillet 2022 (chercher dans toute la collecte ar 2022-2024) ; [ ] catégories sans
+décret de forfait (15.1, 15.3, 26, 28, 30) ; [ ] annexe consolidée des catégories ; [ ] 2-21-1097, 2-23-1065, 2-24-365 (hors champ
+présumé, NV) ; [ ] BO 7050 bis, 7147 ; [ ] montants en DH (multiple × SMIG annuel) ; [ ] éditions fr ; [ ] vocabulaire ar du tableau
+(titres des décrets au BO) à relire.
 
 FAIT le 2026-12-25 (relais 62, suite) : PR #73 (AF réorganisées : 1959 loi fondatrice, 1972 étape, tableau des étapes ; SMIG en `##`
 propre ; notes `documentation/tns-revenus-forfaitaires.md` et `af-secteur-public.md`) ; PR #74 (§ sec-retraites-tns-forfaits fr + ar :
@@ -621,7 +630,7 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [x] AF : aucune rupture classée — [x] 2026-12-25 rédaction de 1972 lue (art. 40-41) et dahir 1-59-148 lu (BO 2465) ; [x] 2026-12-25 classement tranché (Mahdi, Q1) : 1959 rupture, 1972 étape (dispositifs/allocations-familiales.yml, registre retitré 1959-2025) ; § sec-prestations-sociales-af réorganisé fr + ar selon le plan architecte (vue d'ensemble, mise en place, conditions et montant, réformes), SMIG sorti en `##` (Q2).
   - [ ] AF : ancres de ligne `#r-<id>` dans le registre engendré, pour lier les dates de la prose (r. 18a) ; TODO caché dans § sec-prestations-sociales-af-reformes.
   - [ ] AF : figure riche F1 (montants par rang, courant 2008-, constant 2017-) ; poids (dépense, bénéficiaires : F3, F4) ; décret 2.79.691 (1980) ; décrets 2-72-541 et 2-72-543 dans leur rédaction de 1972 ; date d'effet et alinéa des 4 enfants non déclarés (loi 17-02) ; antécédent avant 1959 (plan architecte § 5).
-  - [ ] AF : plan YAML `prestations_sociales-af-plan.yml` à réécrire au schéma `Plan` (types en_bref, mise_en_place, calcul, reformes) — le chapitre suit déjà cette ossature à la main.
+  - [x] AF : plan YAML `prestations_sociales-af-plan.yml` (et -ar) réécrit au schéma `Plan` le 2026-12-25 (relais 63).
   - [ ] AF du secteur public (Q3) : documentaliste ; aucune mention dans le texte faute de section « sujets limitrophes » propre.
 - [x] dispositifs/impot-revenu.yml : barèmes 2009, 2010, 2025, 2027-2031 ; charges de famille 2009-2027 ; frais professionnels 2009-2027 ; test test_impot_revenu.
 - [x] Plans des blocs engendrés : docs/notes/{prestations_sociales-af,prestations_sociales-asd,sante-amo,fiscalite-ir}-plan.yml ; registres repliés inclus (site/fr/{prestations_sociales,sante,fiscalite}/_gen/).

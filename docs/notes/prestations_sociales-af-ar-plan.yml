@@ -1,16 +1,31 @@
-# Plan des blocs engendrés (ppg-generate) du dispositif allocations-familiales, édition arabe.
-# Même schéma que prestations_sociales-af-plan.yml ; libellés repris du tableau arabe fait main ; registre : traductions ar de periode, nature et des textes dans le dispositif.
-chapitre: {titre: "التعويض العائلي الممنوح من لدن الصندوق الوطني للضمان الاجتماعي", ancre: sec-prestations-sociales-af, prefixe: af}
+# Plan du chapitre « allocations familiales de la CNSS », édition arabe, au schéma Plan du socle (même ossature que
+# prestations_sociales-af-plan.yml ; titres repris de site/ar/prestations_sociales/index.qmd). Libellés du tableau repris
+# du tableau arabe fait main ; registre : traductions ar de periode, nature et des textes dans le dispositif.
+chapitre: {titre: "التعويضات العائلية للصندوق الوطني للضمان الاجتماعي", ancre: sec-prestations-sociales-af, prefixe: af}
 dispositif: dispositifs/allocations-familiales.yml
 qmd: site/ar/prestations_sociales/index.qmd
 date_etat: "2026-12-15"
 mois: {ar: [يناير, فبراير, مارس, أبريل, ماي, يونيو, يوليوز, غشت, شتنبر, أكتوبر, نونبر, دجنبر]}
 premier_jour: {ar: فاتح}
 sections:
-  - id: textes
-    type: autre
-    titre: "التعويض العائلي"
+  - id: vue
+    type: en_bref
+    titre: "نظرة عامة"
+    ancre: sec-prestations-sociales-af-vue
+  - id: mise-en-place
+    type: mise_en_place
+    titre: "الإرساء، 1959-1972"
+    ancre: sec-prestations-sociales-af-mise-en-place
+  - id: calcul
+    type: calcul
+    titre: "الشروط والمبلغ الجاري بهما العمل"
+    ancre: sec-prestations-sociales-af-calcul
     blocs:
-      - {type: tableau_valeurs, ids: [af-enfants-1-3, af-enfants-suivants], label: tbl-prestations-af, legende: "المبلغ الشهري للتعويض العائلي الممنوح من لدن الصندوق الوطني للضمان الاجتماعي", unite: "بالدرهم عن كل ولد في الشهر", entete: "ابتداء من", libelles: {af-enfants-1-3: "عن كل ولد من الأولاد الثلاثة الأوائل", af-enfants-suivants: "عن كل ولد من الأولاد التالين"}}
-      - {type: registre, titre: "التعويض العائلي الممنوح من لدن الصندوق الوطني للضمان الاجتماعي: النصوص تاريخًا بتاريخ، 1959-2025"}
+      - {id: textes-tableau-valeurs, type: tableau_valeurs, ids: [af-enfants-1-3, af-enfants-suivants], label: tbl-prestations-af, legende: "المبلغ الشهري للتعويض العائلي الممنوح من لدن الصندوق الوطني للضمان الاجتماعي", unite: "بالدرهم عن كل ولد في الشهر", entete: "ابتداء من", libelles: {af-enfants-1-3: "عن كل ولد من الأولاد الثلاثة الأوائل", af-enfants-suivants: "عن كل ولد من الأولاد التالين"}}
+  - id: reformes
+    type: reformes
+    titre: "الإصلاحات، من 1972 إلى 2023"
+    ancre: sec-prestations-sociales-af-reformes
+    blocs:
+      - {id: textes-registre, type: registre, titre: "التعويض العائلي الممنوح من لدن الصندوق الوطني للضمان الاجتماعي: النصوص تاريخًا بتاريخ، 1959-2025"}
 base_legislative: false

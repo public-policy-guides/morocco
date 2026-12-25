@@ -807,7 +807,7 @@
     "container-title": "Bulletin officiel (édition générale, en arabe)",
     "number": "7147 bis",
     "URL": "https://www.sgg.gov.ma/BO/AR/3111/2022/BO_7147-bis_Ar.pdf",
-    "note": "BO du 30 novembre 2022, p. 7678-7691.",
+    "note": "BO du 30 novembre 2022, p. 7678-7691. Lois 98-15 et 99-15 : 2-22-858 (comptabilité, art. 4, p. 7684-7685), 2-22-859 (modifie l'art. 4 du 2-21-751, p. 7686), 2-22-860 (football, p. 7687), 2-22-911 (autres sports, p. 7689), 2-22-861 (journalistes, p. 7690) ; articles 4 lus sur l'image.",
     "title-short": "BO 7147 bis (2022)"
   },
   {
@@ -3128,6 +3128,118 @@
       ]
     },
     "title-short": "BO 7006 (2021)"
+  },
+  {
+    "id": "bo-7050-2021",
+    "type": "legislation",
+    "title": "Décrets n° 2-21-969 (annexe), 2-21-970 (vétérinaires) et 2-21-971 (ingénieurs géomètres-topographes) du 15 décembre 2021, pris pour l'application des lois 98-15 et 99-15",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7050",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          12,
+          23
+        ]
+      ]
+    },
+    "note": "BO n° 7050 du 23 décembre 2021, pp. 10587-10590 ; articles 4 lus sur l'image.",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2021/BO_7050_Ar.pdf",
+    "title-short": "BO 7050 (2021)",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bo-7056-2022",
+    "type": "legislation",
+    "title": "Décrets n° 2-21-1017 (annexe : agriculteurs, artisans), 2-21-1018 (chauffeurs de taxi), 2-21-1019 (agriculteurs), 2-21-1020 (artisans traditionnels) et 2-21-991 (liste des activités artisanales) du 4 janvier 2022",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7056",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          13
+        ]
+      ]
+    },
+    "note": "BO n° 7056 du 13 janvier 2022, pp. 146-155 ; articles 4 lus sur l'image.",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2022/BO_7056_Ar.pdf",
+    "title-short": "BO 7056 (2022)",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bo-7071-2022",
+    "type": "legislation",
+    "title": "Décrets n° 2-22-138 (annexe : artistes) et 2-22-139 (artistes travaillant pour leur propre compte) du 4 mars 2022, pris pour l'application des lois 98-15 et 99-15",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7071",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          3,
+          7
+        ]
+      ]
+    },
+    "note": "BO n° 7071 du 7 mars 2022, pp. 1110-1112 ; articles 4 lus sur l'image.",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2022/BO_7071_Ar.pdf",
+    "title-short": "BO 7071 (2022)",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bo-7260-2023",
+    "type": "legislation",
+    "title": "Décrets n° 2-23-561 (annexe : préposés religieux) et 2-23-562 (préposés religieux chargés) du 21 décembre 2023, pris pour l'application des lois 98-15 et 99-15",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7260",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          28
+        ]
+      ]
+    },
+    "note": "BO n° 7260 du 28 décembre 2023, pp. 11653-11655 ; articles 4 lus sur l'image.",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2023/BO_7260_Ar.pdf",
+    "title-short": "BO 7260 (2023)",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
   },
   {
     "id": "bo-7102-2022",
