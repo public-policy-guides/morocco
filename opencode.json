@@ -156,7 +156,7 @@
       "prompt": "{file:../core/.pi/agents/developpeur-socle.md}"
     },
     "documentaliste": {
-      "description": "Générique (socle : tous pays). Rassemble la matière sourcée d'UNE section d'un dépôt-pays « repères » (textes de loi, sources académiques, presse) et rend une note documentaire : premier de la chaîne éditoriale, il exige une consigne cadrée ; ses références candidates alimentent la bibliographie, ses notions le glossaire. Ne rédige pas le contenu, ne modifie aucun fichier du site. Surchargeable par le dépôt-pays.",
+      "description": "SPÉCIFIQUE MAROC. Documentaliste du dépôt repères Maroc : méthode générique du socle plus le savoir marocain (où sont les BO et le corpus, repérage, pièges de lecture fr/ar).",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -168,7 +168,7 @@
         "write": false,
         "edit": false
       },
-      "prompt": "{file:../core/.pi/agents/documentaliste.md}"
+      "prompt": "{file:.pi/agents/documentaliste.md}"
     },
     "extracteur-tableaux": {
       "description": "Générique (socle : tous pays, toutes sources). Lit un tableau imprimé dans un PDF (comptes nationaux, finances publiques, rapports de caisses, annuaires) et en fait une série sûre : pages repérées par leur titre, défauts de la couche texte corrigés et marqués, libellés normalisés par une table, contrôles arithmétiques à l'arrondi de la publication, sondage contre les pages, tests figés. Valeurs lues, jamais calculées. Écrit le script d'extraction ; les agents cartographe-libelles et controleur-tableaux prennent ensuite la table et les anomalies. Surchargeable : le dépôt donne ses sources, ses dossiers et ses outils dans son héritage.",
@@ -211,7 +211,7 @@
       "prompt": "{file:../core/.pi/agents/integrateur-pr.md}"
     },
     "juriste": {
-      "description": "Juriste fiscal/social générique d'un dépôt-pays « repères ». Trouve et identifie les textes de loi (code des impôts, lois de finances, décrets) et leurs références de Journal officiel (numéro, date, article), reconstitue la lignée d'un dispositif (continuités/ruptures) et fournit les liens vers la législation. Appuie le modèle « dispositif → textes » (socle.dispositif). Tranche aussi un écart de calcul par le droit (mode arbitrage). Lecture seule + web ; surchargeable par le dépôt-pays.",
+      "description": "SPÉCIFIQUE MAROC. Juriste fiscal et social du dépôt repères Maroc : méthode générique du socle plus le savoir marocain (où sont les BO, repérage, pièges de lecture fr/ar). Lecture seule + web.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-5-5",
       "tools": {
@@ -223,7 +223,7 @@
         "write": false,
         "edit": false
       },
-      "prompt": "{file:../core/.pi/agents/juriste.md}"
+      "prompt": "{file:.pi/agents/juriste.md}"
     },
     "monteur-versions": {
       "description": "Générique (socle : tous pays). Monte une dépendance Python (modèle OpenFisca, openfisca-ceq, survey-manager…) d'une version à une autre : écart publié (ppg-diff-packages), imports cassés, dépendances retirées, adaptations minimales, preuve par les garde-fous inchangés. Surchargeable.",

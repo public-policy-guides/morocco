@@ -13,6 +13,9 @@ DÉCISIONS DE MAHDI du 2026-12-25 (à appliquer) :
   2026-12-25 : la collecte `official-gazettes/morocco` (provenance.csv, 4 954 BO) contient déjà BO 7036, 7014, 5263 (ar), 4432,
   4988 ; elle s'est arrêtée en 1987 (ar) sur 5 échecs réseau → BO 3121 (1972) et 3389 bis (1977) manquent : à reprendre par
   la collecte (outil du dépôt de sources), pas par copie à la main. Lire désormais les BO dans cette collecte.
+  Noté le 2026-12-25 dans `docs/notes/sources-bo.md` et transmis aux agents marocains `juriste` et `documentaliste`
+  (héritages `.pi/agents/herites/*.md`, assemblés par `ppg-agents --configure .`). [ ] Outil qui a fait la collecte
+  `official-gazettes/morocco` (pas de corpus.yml/corpus_cache.db, donc pas `ppg-corpus`) à identifier pour la reprendre avant 1987.
 
 En attente d'un tiers ou de Mahdi :
 - [ ] Mail à Abderrahmane Riyad (PR #194, #195, ticket #196 d'openfisca-morocco) DÉPOSÉ dans Gmail le 24/12, à envoyer par
