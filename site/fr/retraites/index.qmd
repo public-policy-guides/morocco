@@ -15,6 +15,7 @@ Le poids des régimes de retraite de base, cotisations et prestations en part du
 - @sec-retraites-architecture — Les sept régimes de base et les trois régimes complémentaires, leurs effectifs de 2012 à 2023 et leur rapport démographique : en 2023, 4,8 millions de cotisants, 1,4 million de pensionnés et 49,1 % de la population active occupée couverte. La section présente aussi le calcul de la pension du régime général du RCAR : 2 % du salaire moyen de carrière par année de service à 60 ans selon le dahir de 1977, et la revalorisation, l'anticipation et l'ajournement fixés en 2021 (@sec-retraites-rcar).
 - @sec-retraites-cmr — Le régime des pensions civiles après les quatre lois des 19 et 20 août 2016, qui réforment aussi la limite d'âge des fonctionnaires, les pensions militaires et le RCAR : annuité, départ anticipé et pension minimale.
 - @sec-retraites-cnss — Les pensions de vieillesse, d'invalidité et de survivants de la CNSS : conditions d'ouverture, salaire de référence, taux de 50 à 70 % et revalorisation, de la rédaction de 1972 à celle de 2025 ; puis la loi n° 02-24 de 2025, qui abaisse de 3 240 à 1 320 jours la durée d'assurance ouvrant droit à pension, avec effet rétroactif au 1^er^ janvier 2023, et le minimum de pension fixé par le décret du 24 avril 2025.
+- @sec-retraites-tns — Le régime de pensions des travailleurs non salariés institué par la loi n° 99-15 de 2017 : un régime par points géré par la CNSS, cotisation de 10 % du revenu forfaitaire, pension à 65 ans, pécule sous le minimum, et la cotisation des auto-entrepreneurs.
 - @sec-retraites-projections — Les réserves et les projections des régimes : les engagements non couverts chiffrés par la Cour des comptes en 2013, les horizons publiés par l'autorité de contrôle en 2023 et le déficit technique du régime des pensions civiles de 2023 à 2025.
 
 {{< include _gen/overview-families.md >}}
@@ -256,6 +257,34 @@ Le décret n° 2-25-265 du 24 avril 2025 fixe le montant minimum de la pension d
 : Pension minimale de vieillesse de la CNSS {#tbl-retraites-cnss-minimum .striped}
 
 Le même décret fixe à 1 000 DH par mois le minimum de la pension d'invalidité [@bo-7399-2025].
+
+## Le régime de pensions des travailleurs non salariés {#sec-retraites-tns}
+
+La loi n° 99-15, promulguée par le dahir n° 1-17-109 du 5 décembre 2017, institue un régime de pensions pour les catégories des professionnels, des travailleurs indépendants et des personnes non salariées exerçant une activité libérale. L'adhésion y est obligatoire pour les personnes soumises à la loi n° 98-15, qui leur ouvre l'assurance maladie obligatoire (volume de la santé) ; la Caisse nationale de sécurité sociale (CNSS) le gère, dans un budget séparé de ceux de ses autres régimes [@bo-6632-2017, art. 1, 8 et 12, p. 1354-1355]. La cotisation est assise sur le revenu forfaitaire de la catégorie, fixé par voie réglementaire ; l'adhérent peut choisir, à son immatriculation, une assiette plus élevée [@bo-6632-2017, art. 14 à 16, p. 1355]. Le décret n° 2-18-625 du 17 janvier 2019 fixe le taux de cotisation à 10 % et les chargements de gestion à 1 % des cotisations, 2 % au plus ; il rend l'adhésion facultative lorsque le revenu forfaitaire ne dépasse pas une fois et demie le salaire minimum annuel non agricole [@bo-6745-2019, décret n° 2-18-625, art. 1 à 3, p. 153].
+
+### Un régime par points {#sec-retraites-tns-points}
+
+La loi ne fixe ni durée minimale d'assurance ni salaire de référence. Chaque cotisation, nette des chargements de gestion, est convertie en points de retraite inscrits au compte individuel de l'adhérent, au prix de la valeur d'acquisition du point de l'année. La pension de vieillesse est le produit du total des points par la valeur du point à la liquidation, affecté le cas échéant d'un coefficient de réduction ou de prorogation ; les deux valeurs du point suivent l'évolution de la moyenne annuelle des revenus soumis à cotisation, et la valeur à la liquidation vaut un les deux premières années du régime [@bo-6632-2017, art. 20 à 26, p. 1356-1357]. Le décret de 2019 retient un taux d'actualisation de 3,5 % pour calculer la valeur d'acquisition du point [@bo-6745-2019, décret n° 2-18-625, art. 4, p. 154].
+
+| Règle | Contenu | Article |
+|---|---|---|
+| Âge de la pension de vieillesse | 65 ans | art. 24 |
+| Liquidation anticipée | dès 60 ans, avec un coefficient de réduction, si la pension atteint au moins le minimum de la CNSS fixé en application de la loi n° 18-96 | art. 24 |
+| Ajournement | jusqu'à 75 ans, avec un coefficient de prorogation | art. 24 |
+| Pension du conjoint ou des épouses | 50 % de la pension de vieillesse, partagée à parts égales entre les épouses | art. 33 |
+| Pension des orphelins | 50 % de la pension de vieillesse pour l'ensemble des orphelins de moins de 16 ans (21 ans en cas d'études, 18 ans en formation professionnelle, sans limite en cas d'incapacité totale) | art. 30 et 34 |
+| Pécule | pension liquidée à partir de 65 ans inférieure à ce minimum : transformée en un capital égal à la pension multipliée par un coefficient actuariel | art. 36 et 37 |
+| Revalorisation | le cas échéant au 1^er^ janvier, selon les résultats de la gestion financière du régime | art. 38 |
+
+: Règles de la pension du régime des travailleurs non salariés, loi n° 99-15 de 2017 {#tbl-retraites-tns-regles .striped}
+
+Source : loi n° 99-15 [@bo-6632-2017, p. 1356-1358], lue sur l'image. Les coefficients de réduction, de prorogation et actuariel sont fixés par voie réglementaire, et ne sont pas lus ici.
+
+Le régime ne garantit donc pas de pension minimale : le minimum des pensions de la CNSS (section précédente) n'y sert que de seuil, en deçà duquel la pension est versée en capital.
+
+### Les auto-entrepreneurs {#sec-retraites-tns-auto-entrepreneurs}
+
+Pour les auto-entrepreneurs, le décret n° 2-21-928 du 29 novembre 2021 fixe la cotisation de retraite à 1,57 fois la cotisation d'assurance maladie, elle-même calculée sur les droits complémentaires dus au titre de l'article 73-III du code général des impôts [@bo-7043bis-2021, art. 3 et 4, p. 9870]. Le décret n° 2-22-208 du 1^er^ avril 2022 ne modifie que la date d'effet de leur immatriculation [@bo-7082-2022, p. 2498]. Les autres catégories font l'objet de décrets du même jour, publiés au même Bulletin officiel, qui ne sont pas lus ici, pas plus que le décret n° 2-18-622 qui fixe les catégories et leurs revenus forfaitaires. Le décret de 2021 vise enfin un alinéa 3 de l'article 14 de la loi n° 99-15 « telle que modifiée et complétée », qui ne figure pas dans le texte de 2017 : la loi a donc été modifiée depuis, et le texte modificatif n'est pas lu ici.
 
 ## Les réserves et les projections {#sec-retraites-projections}
 
