@@ -138,7 +138,7 @@ Je ne les ai pas téléchargés : l'arabe de 1972 est lu sur l'image, et l'ACAPS
 
 ## (e) Reports et lacunes
 
-1. **Contradiction sur l'art. 61.** ADALA-ar (consolidé de 2025) indique « (نسخ) » : abrogé par l'art. 3 de la loi 17-02. ACAPS-fr (consolidé de 2014) imprime encore l'art. 61 comme en vigueur. Non tranché : il faut lire la loi 17-02 (BO n° 5263 du 8 novembre 2004, p. 3876).
+1. **[TRANCHÉ 2026-12-25 : abrogé par l'art. 3 de la loi 17-02, BO ar 5263 p. 3880, lu sur l'image ; l'art. 60 réécrit par la même loi, p. 3879 (taux des orphelins pour l'ensemble)]** **Contradiction sur l'art. 61.** ADALA-ar (consolidé de 2025) indique « (نسخ) » : abrogé par l'art. 3 de la loi 17-02. ACAPS-fr (consolidé de 2014) imprime encore l'art. 61 comme en vigueur. Non tranché : il faut lire la loi 17-02 (BO n° 5263 du 8 novembre 2004, p. 3876).
 2. **Minimum CNSS avant 2025.** La consigne mentionnait 1996 et 2002 (BO 4432, BO 4988). Je n'ai lu ni l'un ni l'autre. Le décret 2-25-265 est déjà documenté dans `retraites.md`.
 3. **Décret 2-91-717 (2 février 1993, revalorisation).** Cité en note par ACAPS-fr, non lu. Les revalorisations effectives de la CNSS (dates, taux) ne sont pas documentées.
 4. **Décret 2-72-541 (30 décembre 1972).** Il fixe les conditions de suppression ou de suspension de la pension d'invalidité (art. 49). Non lu.
