@@ -10,6 +10,13 @@ FAIT le 2026-12-25 (relais 60) : AF art. 40 (loi 17-02) cité au BO, rédaction 
 bo-5263-2004-ar p. 3878 ; images lues) ; décret 2-91-718 (sec-cotisations-sociales-taux-1993, tbl-cotisations-taux-cnss-1993,
 paliers 1993-1995, plafond 5 000 DH ; BO 4188 p. 46-47, image). Reste : taux entre 1972 (décret 2-72-543 modifié par 2-78-623) et 1993,
 et de 1995 à 2002 (non cherchés).
+FAIT le 2026-12-25 (relais 60, suite) : C (AF) — rédaction d'origine de l'art. 40-41 (dahir 1972, BO 3121 p. 1153-1154 / ar p. 2183-2184,
+images) : 4 enfants non déclarés admis, pas d'interdiction du double versement ; art. 1 (p. 1150) : le dahir 1-59-148 du 31/12/1959 institue
+le régime (texte de 1959 non lu ; BO fr 1960 accessibles sur sgg, numéro du BO non trouvé dans 2462-2464). B (TNS) — section
+sec-retraites-tns fr + ar (loi 99-15 BO 6632, décrets 2-18-625, 2-21-928, 2-22-208 ; note docs/notes/documentation/retraites-tns.md).
+Restes B : décret 2-18-622 (catégories, revenus forfaitaires, BO 6745) ; décrets frères du 29/11/2021 (2-21-749 CPU, 2-21-751, 2-21-529,
+2-21-530, 2-21-752, 2-21-929, 2-21-930) ; arrêtés des Finances (coefficients, valeur du point) ; loi modifiant la 99-15 (art. 14 al. 3 cité
+par le 2-21-928, absent du texte de 2017) ; pages ar de la loi 99-15 (7204 et s., à reconfirmer).
 Restes courts : modificatifs RCAR 1977-2021 ; terme ar « الأجرة المرجعية » (non sourcé).
 
 DÉCISIONS DE MAHDI du 2026-12-25 (à appliquer) :
@@ -542,7 +549,7 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [ ] RCAR régime général (TODO de retraites l. 7) : décret 2-77-551 (BO 3389 bis : 2 %/an, 3 ans min., 55/60 ans, -0,5 %/mois d'anticipation, pécule 4,75 %) ; décret 2-20-935 (BO 7036, art. 2 et 35 : salaire moyen 9 000 DH, revalorisation aux 2/3 du salaire moyen, 2021). PDF absents du corpus → demander à sources-mena.
   - [x] 2026-12-25 (PR rcar-1977) : dahir 1-77-216 lu sur l'image (fr pp. 1246-1248 ; ar pp. 3007-3012) et décret 2-77-551 de 1977 (0,4 %, 9 000 DH, réversion) ; tbl-retraites-rcar-regles fr + ar ; clés bo-3389bis-1977 (fr) et bo-3389bis-1977-ar. [ ] Restent : modificatifs du dahir et du décret entre 1977 et 2021 (rien ne dit que 2 %/60 % valent encore) ; décret 2-20-935 ar (BO 7014) non lu ; annexe 1 du décret (âges des services actifs).
   - [x] 2026-12-25 (fr) : § sec-retraites-rcar (sous l'architecture) : art. 33-35, 44 du décret 2-77-551 modifié par le décret 2-20-935 (BO 7036, statut T) ; aucun chiffre OCR de 1977. [ ] Restent : taux d'annuité et salaire de référence (dahir portant loi 1-77-216, BO 3389 bis PDF 20-31) ; relecture sur l'image des valeurs de 1977 ; version ar.
-- [ ] Indépendants : décret 2.18.623 (AMO 6,37 %, BO 6745 p. 151, PDF ar au corpus), 2.18.625 (retraite 10 %, loi 99-15, p. 153), 2.21.928 (retraite = 1,57 × AMO, modifié par 2.22.208). Volumes santé / cotisations.
+- [x] 2026-12-25 Indépendants, retraite : sec-retraites-tns (restes en tête du backlog). Ancien point : décret 2.18.623 (AMO 6,37 %, BO 6745 p. 151, PDF ar au corpus), 2.18.625 (retraite 10 %, loi 99-15, p. 153), 2.21.928 (retraite = 1,57 × AMO, modifié par 2.22.208). Volumes santé / cotisations.
 - [x] 2026-12-24 (PR #41) Abattement sur pensions, art. 60-I : versé fr + ar dans § sec-fiscalite-ir-pensions d'après les éditions du CGI (40 % 2008-2012 ; 55 %/40 % à 168 000 DH, édition 2014, renvoi aux LF 2013 et 2014 ; 60 % LF 2020 ; 70 % LF 2023). L'ancienne mention « LF 2016, BO 6423 bis » était erronée. Reste : lire les LF elles-mêmes au BO (LF 2013 art. 9, LF 2014 art. 4, LF 2020 art. 6, LF 2023 art. 6) pour citer la loi plutôt que le code.
 - [x] FAIT 2026-12-24 (relais 55, PR #45 fusionnée, déploiement vert) : périmètre élargi, fr + ar. Fiscalité : § sec-fiscalite-autres (droits d'enregistrement sur donations 1,5 % famille / 3-6 % hors famille, actes après décès — le CGI ne connaît pas de droit de succession —, timbre : véhicules 5-20 % puis 5/12/18/25 % LF 2027, quittances 0,25 %, droits fixes ; TCA 7/10/14 %, prévisions LF 2026) et § sec-fiscalite-ir-indemnites (art. 56-57 : heures sup et congés payés non nommés ; indemnités de licenciement plafonnées à 1 MDH depuis LF 2023 ; LF 2027 art. 56 et 57-1° au 1/1/2030). Glossaire : entrée droits-enregistrement (provisoire). Golden recapturé. Reports :
   [ ] Doctrine DGI (note circulaire) sur l'imposition des heures supplémentaires et de l'indemnité de congés payés : non cherchée ; termes ar « الساعات الإضافية » et « العطلة المؤدى عنها » employés sans source officielle lue (Code du travail, loi 65-99, BO ar 5167 sans couche texte) → relecture humaine.
@@ -559,7 +566,7 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 
 - [x] Taux des dispositifs en fraction (convention du socle) : AF seuil-salaire 0.60, AMO 0.05/0.0585/0.0637 ; tests adaptés.
 - [x] Registre : étapes AF dans l'ordre chronologique, date_effet 2014-12-01 (loi 03-14) ; AMO : couverture-cnss (état 2024) en fin de liste.
-- [ ] AF : aucune rupture classée (régime fondateur — dahir 1-72-184 de 1972 ou régime de 1959 — non documenté) : à sourcer avant de classer.
+- [ ] AF : aucune rupture classée — [x] 2026-12-25 rédaction de 1972 lue (art. 40-41) et dahir 1-59-148 identifié (texte non lu) ; classement à faire par l'architecte (régime fondateur — dahir 1-72-184 de 1972 ou régime de 1959 — non documenté) : à sourcer avant de classer.
 - [x] dispositifs/impot-revenu.yml : barèmes 2009, 2010, 2025, 2027-2031 ; charges de famille 2009-2027 ; frais professionnels 2009-2027 ; test test_impot_revenu.
 - [x] Plans des blocs engendrés : docs/notes/{prestations_sociales-af,prestations_sociales-asd,sante-amo,fiscalite-ir}-plan.yml ; registres repliés inclus (site/fr/{prestations_sociales,sante,fiscalite}/_gen/).
 - [x] Socle (agent socle-blocs, NON COMMITÉ) : garde-fou % > 1 ; LIBELLES ar ; mois surchargeables (clé de plan `mois`) ; bloc `tableau_valeurs` (orientation, dates, format_date, libelles, unite, entete, barèmes) ; `traductions: {ar: {champ: …}}` sur dispositif/étape/texte/paramètre. Ajouts de la session : clés `etapes` en année seule ; `Texte.cle` (rendu [@cle] à la place de jo). Socle : 914 passed.

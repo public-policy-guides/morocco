@@ -769,7 +769,7 @@
     "container-title": "Bulletin officiel (édition générale, en arabe)",
     "number": "6745",
     "URL": "https://web.archive.org/web/20241021160538id_/http://www.sgg.gov.ma/BO/bo_ar/2019/BO_6745_Ar.pdf",
-    "note": "BO du 21 janvier 2019, p. 151 (p. 15 du PDF).",
+    "note": "BO du 21 janvier 2019, p. 151 (p. 15 du PDF) : décret 2-18-623 ; p. 153-154 (PDF p. 17-18) : décret 2-18-625 (pensions des non-salariés), art. 1 à 4 lus sur l'image.",
     "title-short": "BO 6745 (2019)"
   },
   {
@@ -2423,7 +2423,7 @@
     "container-title": "Bulletin officiel (édition française)",
     "number": "3121",
     "URL": "https://www.sgg.gov.ma/BO/bo_fr/1972/bo_3121_fr.pdf",
-    "note": "BO du 23 août 1972, p. 1153-1154 (titre V, art. 32 à 46) ; PDF image, lu sur l'image.",
+    "note": "BO du 23 août 1972, p. 1150 (art. 1) et p. 1153-1154 (titre V, art. 32 à 46, dont art. 40 et 41 : allocations familiales) ; PDF image, lu sur l'image.",
     "accessed": {
       "date-parts": [
         [
@@ -2899,7 +2899,7 @@
     "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
     "number": "3121",
     "URL": "http://www.sgg.gov.ma/BO/bo_ar/1972/BO_3121_ar.pdf",
-    "note": "BO ar du 13 rajab 1392 (23 août 1972), p. 2178-2188 ; PDF image, lu sur l'image (art. 47 à 70, p. 2184-2186).",
+    "note": "BO ar du 13 rajab 1392 (23 août 1972), p. 2178-2188 ; PDF image, lu sur l'image (art. 40 et 41, p. 2183-2184 ; art. 47 à 70, p. 2184-2186).",
     "accessed": {
       "date-parts": [
         [
@@ -3005,5 +3005,62 @@
       ]
     },
     "title-short": "BO 4188 (1993)"
+  },
+  {
+    "id": "bo-6632-2017",
+    "type": "legislation",
+    "title": "Dahir n° 1-17-109 du 16 rabii I 1439 (5 décembre 2017) portant promulgation de la loi n° 99-15 instituant un régime de pensions pour les catégories des professionnels, des travailleurs indépendants et des personnes non salariées exerçant une activité libérale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "6632",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/2017/BO_6632_Fr.pdf",
+    "note": "BO du 21 décembre 2017, p. 1354-1359 (PDF p. 18-23) ; PDF image, lu par OCR, art. 24 à 38 lus sur l'image (p. 1356-1358). Édition générale en arabe : même numéro, p. 7204 et suivantes.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 6632 (2017)"
+  },
+  {
+    "id": "bo-7043bis-2021",
+    "type": "legislation",
+    "title": "Décret n° 2-21-928 du 23 rabii II 1443 (29 novembre 2021) pris pour l'application de la loi n° 98-15 et de la loi n° 99-15 ainsi que de l'article 73-III du code général des impôts, en ce qui concerne les auto-entrepreneurs",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7043 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2021/BO_7043-bis_Ar.pdf",
+    "note": "BO n° 7043 bis du 30 novembre 2021, p. 9869-9871 ; art. 4, al. 2 (coefficient 1,57), p. 9870, lu sur l'image.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 7043 bis (2021)"
+  },
+  {
+    "id": "bo-7082-2022",
+    "type": "legislation",
+    "title": "Décret n° 2-22-208 du 29 chaabane 1443 (1er avril 2022) modifiant et complétant le décret n° 2-21-928 (auto-entrepreneurs)",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7082",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2022/BO_7082_Ar.pdf",
+    "note": "BO du 14 avril 2022, p. 2498, lu sur l'image. Traduction française : BO 7376 du 6 février 2025, p. 218-219.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 7082 (2022)"
   }
 ]

@@ -370,7 +370,7 @@
    "empreinte_cellules": "a8f77f42282bc0209c7ea2ca788908142c8117fe",
    "empreinte_titres": "3148d97a8a8c5c56afa6621da1f207ccaa2e09eb",
    "figures": 3,
-   "mots_prose": 5360,
+   "mots_prose": 5529,
    "n_cellules": 307,
    "titres": [
     "المحتويات",
@@ -417,12 +417,12 @@
    ]
   },
   "ar/retraites/index.html": {
-   "empreinte": "7a802cbd61eb270131af991f8a999d2d330898e9",
-   "empreinte_cellules": "82eb5c4409d2936fa2b56b6220f5e0d03f283adf",
-   "empreinte_titres": "3ee8340e599172d6122ba5eaff7e18b8683e30d8",
+   "empreinte": "ed8fadc9dbf4a09df4e2ee886f9f9cabbb96eaf0",
+   "empreinte_cellules": "c4522b36cea2c80047ef30f9272d4a0cd20181d9",
+   "empreinte_titres": "df0c500d0150ccf99767f5294545cd0459be98d9",
    "figures": 1,
-   "mots_prose": 5600,
-   "n_cellules": 554,
+   "mots_prose": 6097,
+   "n_cellules": 578,
    "titres": [
     "المحتويات",
     "التقاعد",
@@ -440,7 +440,10 @@
     "1.5.3 المتوفّى عنهم",
     "1.5.4 إعادة تقدير المعاشات",
     "1.5.5 إصلاح 2025",
-    "1.6 الاحتياطيات والإسقاطات"
+    "1.6 نظام المعاشات لفائدة الأشخاص غير الأجراء",
+    "1.6.1 نظام بالنقط",
+    "1.6.2 المقاولون الذاتيون",
+    "1.7 الاحتياطيات والإسقاطات"
    ]
   },
   "ar/sante/_glossaire.html": {
@@ -857,7 +860,7 @@
    "empreinte_cellules": "2a243d36247412c26052f42d4cf149b2a60bc819",
    "empreinte_titres": "f211e1c2b395009729dc951c306e9f2d3261d38f",
    "figures": 3,
-   "mots_prose": 5969,
+   "mots_prose": 6150,
    "n_cellules": 311,
    "titres": [
     "Table des matières",
@@ -904,12 +907,12 @@
    ]
   },
   "fr/retraites/index.html": {
-   "empreinte": "da57b84bcffd71fe7f80b3eb3ec963e4f7a6b5f0",
-   "empreinte_cellules": "49a5ea20daeb6a48612ef729ba51bbac200165aa",
-   "empreinte_titres": "736caba13373a72b6592aa8c406007dd21665fba",
+   "empreinte": "e36405c66c772bd0996ba31b5b3250c2c211ff43",
+   "empreinte_cellules": "a2010d0d968fadceccd063d40031f5be9c6ecead",
+   "empreinte_titres": "da0e450370cd65208b07dd4d702ab56c6cd62673",
    "figures": 1,
-   "mots_prose": 6284,
-   "n_cellules": 554,
+   "mots_prose": 6906,
+   "n_cellules": 578,
    "titres": [
     "Table des matières",
     "Les retraites",
@@ -927,7 +930,10 @@
     "1.5.3 Les survivants",
     "1.5.4 La revalorisation des pensions",
     "1.5.5 La réforme de 2025",
-    "1.6 Les réserves et les projections"
+    "1.6 Le régime de pensions des travailleurs non salariés",
+    "1.6.1 Un régime par points",
+    "1.6.2 Les auto-entrepreneurs",
+    "1.7 Les réserves et les projections"
    ]
   },
   "fr/sante/_glossaire.html": {
