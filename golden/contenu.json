@@ -392,22 +392,25 @@
    ]
   },
   "ar/retraites/_glossaire.html": {
-   "empreinte": "f6cf2125f7a06b44830ad478c1e71162e014e24a",
+   "empreinte": "19d3e4d842a321002bf45f9b279c231099d2c041",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "f59e370b90d77994529e064c2fac4e098f6f2559",
+   "empreinte_titres": "4f66bc7d38e2c8e57a0bd32b2fc2f7227ba1c0df",
    "figures": 0,
-   "mots_prose": 706,
+   "mots_prose": 1131,
    "n_cellules": 0,
    "titres": [
     "المحتويات",
     "المعجم",
+    "الأجرة المرجعية",
     "الأنظمة الأساسية",
     "الأنظمة التكميلية",
     "الحد الأدنى للمعاش",
+    "راتب المتوفى عنهم",
     "سقف الاشتراك",
     "الصندوق الوطني للضمان الاجتماعي (CNSS)",
     "المؤشر الديموغرافي",
     "مدة التأمين",
+    "معاش الزمانة",
     "المعاش النسبي",
     "نسبة التغطية"
    ]
@@ -417,7 +420,7 @@
    "empreinte_cellules": "82eb5c4409d2936fa2b56b6220f5e0d03f283adf",
    "empreinte_titres": "3ee8340e599172d6122ba5eaff7e18b8683e30d8",
    "figures": 1,
-   "mots_prose": 5313,
+   "mots_prose": 5531,
    "n_cellules": 554,
    "titres": [
     "المحتويات",
@@ -875,23 +878,26 @@
    ]
   },
   "fr/retraites/_glossaire.html": {
-   "empreinte": "a2f08527e62fcd1965b081465514e3ec0adc083e",
+   "empreinte": "12d45259e304a657cb19706949bbd6c950728eb8",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "50c3ff074ddc186ae01cfa9bddfbb22243b6f6ce",
+   "empreinte_titres": "cc6f0a06ba40f8feb30e391e89b49047139b738b",
    "figures": 0,
-   "mots_prose": 759,
+   "mots_prose": 1207,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
     "Glossaire",
     "Caisse nationale de sécurité sociale (CNSS)",
     "Durée d'assurance",
+    "Pension d'invalidité",
+    "Pension de survivants",
     "Pension minimale",
     "Pension proportionnelle",
     "Plafond de cotisation",
     "Rapport démographique",
     "Régimes complémentaires",
     "Régimes de base",
+    "Salaire de référence",
     "Taux de couverture"
    ]
   },
@@ -900,7 +906,7 @@
    "empreinte_cellules": "49a5ea20daeb6a48612ef729ba51bbac200165aa",
    "empreinte_titres": "736caba13373a72b6592aa8c406007dd21665fba",
    "figures": 1,
-   "mots_prose": 5954,
+   "mots_prose": 6202,
    "n_cellules": 554,
    "titres": [
     "Table des matières",

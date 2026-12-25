@@ -323,6 +323,105 @@ entries:
       حسب شطر أيام التأمين.
     synonymes: [الحد الأدنى لمعاش الشيخوخة]
 
+- id: invalidite
+  acronyme: null
+  statut: valide
+  source_definition: {ref: bo-3121-1972-ar, locator: 'dahir 1-72-184, chapitre V, art. 47 à 52'}
+  source_traduction: {ref: bo-5263-2004-ar, locator: 'loi 17-02, art. 51 (راتب الزمانة)'}
+  references:
+  - bo-3121-1972-ar
+  - bo-5263-2004-ar
+  - adala-dahir-1-72-184-2025
+  - bo-3389bis-1977
+  voir_aussi:
+  - pension-survivants
+  - salaire-reference
+  - duree-assurance
+  - cnss
+  fr:
+    terme: Pension d'invalidité
+    definition: >-
+      Pension servie à l'assuré dont l'incapacité de travail entraîne une invalidité. À la CNSS,
+      elle suppose 1 080 jours d'assurance, dont 108 dans les douze derniers mois (aucune durée en
+      cas d'accident), et elle est temporaire ; son taux est de 50 % du salaire mensuel moyen de
+      1 080 à 3 240 jours, puis de 1 point par période de 216 jours, jusqu'à 70 %. Au RCAR, en 1977,
+      elle est de 2 % du salaire moyen de carrière par année de service, sans dépasser 60 %.
+    synonymes: [pension d'invalidité de la CNSS]
+  ar:
+    terme: معاش الزمانة
+    definition: >-
+      معاش يُصرف للمؤمَّن له الذي يترتب عن عجزه عن العمل زمانة. ففي الصندوق الوطني للضمان
+      الاجتماعي، يشترط 1 080 يومًا من التأمين، منها 108 أيام خلال الأشهر المدنية الاثني عشر
+      السابقة (ولا شرط في حالة الحادثة)، وهو مؤقت؛ ونسبته 50 % من معدل الأجرة الشهرية من 1 080 إلى
+      3 240 يومًا، ثم نقطة واحدة عن كل 216 يومًا، في حدود 70 %. وفي النظام الجماعي لمنح رواتب
+      التقاعد سنة 1977، تبلغ 2 % من الأجرة المتوسطة للحياة العملية عن كل سنة خدمة، دون أن تتجاوز
+      60 %.
+    synonymes: [راتب الزمانة]
+
+- id: pension-survivants
+  acronyme: null
+  statut: valide
+  source_definition: {ref: bo-3121-1972-ar, locator: 'dahir 1-72-184, chapitre VII, art. 57 à 61'}
+  source_traduction: {ref: bo-5263-2004-ar, locator: 'loi 17-02, art. 59-60, p. 3879 (راتب المتوفى عنهم)'}
+  references:
+  - bo-3121-1972-ar
+  - bo-5263-2004-ar
+  - adala-dahir-1-72-184-2025
+  - bo-3389bis-1977
+  voir_aussi:
+  - invalidite
+  - salaire-reference
+  - duree-assurance
+  - cnss
+  fr:
+    terme: Pension de survivants
+    definition: >-
+      Pension due aux ayants droit d'un titulaire de pension d'invalidité ou de vieillesse, ou d'un
+      assuré qui remplissait les conditions d'ouverture de ces pensions. À la CNSS, le conjoint
+      reçoit 50 % de la pension du défunt, partagés à parts égales entre les épouses, et les
+      orphelins ensemble 50 % (de père et de mère) ou 25 % (de père ou de mère). Au RCAR, la
+      réversion est de la moitié de la pension au conjoint.
+    synonymes: [pension de réversion, réversion, pension d'ayants cause]
+  ar:
+    terme: راتب المتوفى عنهم
+    definition: >-
+      راتب يُستحق لذوي حقوق صاحب معاش زمانة أو شيخوخة، أو مؤمَّن له كان يستوفي شروط استحقاق هذين
+      المعاشين. ففي الصندوق الوطني للضمان الاجتماعي، يتقاضى الزوج 50 % من معاش المتوفى، يُوزَّع
+      بالتساوي بين الزوجات، ويتقاضى الأيتام مجتمعين 50 % إن كانوا يتامى الأب والأم و25 % إن كانوا
+      يتامى الأب أو الأم. وفي النظام الجماعي لمنح رواتب التقاعد، يُحوَّل نصف المعاش إلى الزوج.
+    synonymes: [معاش المتوفّى عنهم, الراتب المحوَّل]
+
+- id: salaire-reference
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: bo-3121-1972-ar, locator: 'dahir 1-72-184, art. 50 et 55'}
+  references:
+  - bo-3121-1972-ar
+  - adala-dahir-1-72-184-2025
+  - bo-3389bis-1977
+  voir_aussi:
+  - invalidite
+  - pension-survivants
+  - pension-minimale
+  fr:
+    terme: Salaire de référence
+    definition: >-
+      Salaire servant de base au calcul d'une pension. À la CNSS, c'est le salaire mensuel moyen,
+      moyenne mensuelle des salaires soumis à cotisation sur une période fixée par pension : 96
+      mois pour la vieillesse (trois ou cinq ans en 1972) et 12 ou 60 mois pour l'invalidité. Au
+      RCAR, la notion correspondante est le salaire moyen de carrière.
+    synonymes: [salaire mensuel moyen, salaire moyen de carrière]
+  ar:
+    # terme non sourcé, à relire : « الأجرة المرجعية » est la forme de la page arabe ; le dahir
+    # 1-72-184 dit « معدل الأجرة الشهرية » (art. 50, 55), le RCAR « الأجرة المتوسطة للحياة العملية »
+    terme: الأجرة المرجعية
+    definition: >-
+      الأجرة التي يُحتسب على أساسها المعاش. ففي الصندوق الوطني للضمان الاجتماعي، هي معدل الأجرة
+      الشهرية، أي المتوسط الشهري للأجور المفروض عليها واجب الاشتراك خلال فترة تحدَّد لكل معاش: 96
+      شهرًا في معاش الشيخوخة (ثلاث أو خمس سنوات سنة 1972) و12 أو 60 شهرًا في معاش الزمانة. وفي
+      النظام الجماعي لمنح رواتب التقاعد، يقابلها الأجرة المتوسطة للحياة العملية.
+    synonymes: [معدل الأجرة الشهرية, الأجرة المتوسطة للحياة العملية]
+
 - id: plafond-cotisation
   acronyme: null
   statut: provisoire

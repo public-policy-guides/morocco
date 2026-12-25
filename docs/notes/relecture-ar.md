@@ -44,6 +44,7 @@ Recommandation : A pour (a) et (b) dès maintenant ; (c) seulement si le relecte
 | Terme | Où | Sens voulu | Question |
 |---|---|---|---|
 | الأنظمة الاستثنائية | fiscalité, § presentation (l. 5) et § sec-fiscalite-depenses-reformes | régimes dérogatoires | forme usuelle au Maroc ? (le rapport ar sur les dépenses fiscales n'a pas été dépouillé) |
+| الأجرة المرجعية | retraites, § sec-retraites-cnss (l. 159) ; glossaire `salaire-reference` | salaire de référence (CNSS : « معدل الأجرة الشهرية », art. 50 et 55 du dahir 1-72-184) | forme de la page ; non attestée dans un texte officiel ar (CNSS) ; vocabulaire-ar : a_verifier |
 | السكان المسجلين | santé, § sec-sante-cdc | population immatriculée (AMO) | « المسجلين » ou « المؤمَّنين » / « المنخرطين » ? |
 
 ## 4. Sigles laissés en caractères latins dans la page ar de fiscalité
