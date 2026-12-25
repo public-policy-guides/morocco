@@ -3,7 +3,9 @@
 ## PROCHAINES ÉTAPES (pause du 2026-12-24, main 4dab6be ; consigne de Mahdi : reprendre par les tâches courtes)
 
 DÉCISIONS DE MAHDI du 2026-12-25 (à appliquer) :
-- [ ] Barème IR ar : option A retenue (libellés propres au Maroc), MAIS dans un glossaire/table de libellés fr/ar PAR PAYS au socle
+- [x] 2026-12-25 FAIT (core PR #82 : `[libelles.<langue>]` du socle.toml, trace `commun` + `source`, avertissement si le commun
+  change ; clé facultative `taux_de_a`) ; `socle.toml` Maroc `[libelles.ar]` ; _gen ar régénérés, golden recapturé.
+  Ancien : Barème IR ar : option A retenue (libellés propres au Maroc), MAIS dans un glossaire/table de libellés fr/ar PAR PAYS au socle
   (surcharge de `repere.LIBELLES`), en gardant la trace de l'écart avec le libellé commun (Tunisie) : on convergera peut-être,
   l'un des deux est peut-être faux. Pas de relecture lourde. Travail socle (../core) : mécanisme de surcharge + trace, puis
   libellés Maroc « الشريحة / معفاة / من … إلى » (CGI 2025 ar, art. 73-I, p. 120).

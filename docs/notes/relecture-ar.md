@@ -8,6 +8,10 @@ Les pages se lisent sur le site rendu (édition ar) ou dans `site/ar/<volume>/in
 
 ## 1. Barème de l'IR (tableaux engendrés par le socle) — décision de forme
 
+**Tranché le 2026-12-25 (Mahdi) : option A appliquée** — `socle.toml` `[libelles.ar]` : « الشريحة n », « معفاة إلى غاية … »,
+« t % من … إلى … » (dernière tranche : « فيما يفوق »). L'écart au libellé commun est tracé (`commun`). Reste au relecteur :
+seulement confirmer la forme ; texte ci-dessous conservé pour mémoire.
+
 Où : `site/ar/fiscalite/_gen/ir-bareme-2010.md`, `ir-bareme-2025.md`, `ir-bareme-2027.md` (§ sec-fiscalite-ir,
 sec-fiscalite-ir-bareme, sec-fiscalite-ir-2027). Libellés tirés de `ppg_core/repere.py` (`LIBELLES["ar"]`), communs
 à tous les pays arabophones (Tunisie comprise).
