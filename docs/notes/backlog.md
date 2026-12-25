@@ -58,7 +58,16 @@ au 1/5/1987 ; décret 2-91-51 (BO 4088 fr p. 105 ; éd. ar non trouvée dans BO 
 Repérages SMIG (sommaires) : BO 3471 (1979), 3691 bis (2-83-604), 3768 (2-85-58), 3801 (2-85-679), 3923 (2-87-764), 3992 (2-89-247),
 4049 (2-90-349) ; avantages en nature : 4012 (2-89-447), 4084 (2-91-32), 4159 (2-92-486). Dahir 1-72-184 modifié : BO 3940
 (décret 2-87-738), 4183-bis (loi 2-91) ; BO 4055 (loi 47-90, prescription des créances CNSS). [ ] à lire et verser.
-FAIT (relais 72, PR à venir) : BO 5248 (arrêté 1392-04 du 5/8/2004, p. 1973 / ar 5237 p. 3066 : SMIG 9,66 DH reporté au 1/1/2005 dans le
+FAIT (relais 72, suite, PR à venir) : SMIG 1992 — décret 2.92.316 du 4/5/1992 (BO ar 4151 p. 585-586, image : 6,60 DH/h, 34,18 DH/j
+payables en argent dans l'agriculture, effet 1/5/1992) ; ligne au tableau SMIG fr + ar ; édition fr non trouvée (fr 4149-4157 parcourus).
+Repéré par le décret 2-92-486 du 26/6/1992 (BO fr 4159 p. 323 : valeur de la nourriture dans l'hôtellerie pour le calcul du salaire minimum,
+barème en multiples du SMIG ; non versé). Étude Q26 de mutualisation CEQ : docs/notes/etude-mutualisation-ceq.md (reco B allégée ; résumé
+envoyé à roadmap). Décisions roadmap : Q27 a (2014 : Tayssir, RAMED ; ASD et AMO Tadamon au lot 7), Q28 a (entrées sous
+~/data/morocco/hcp/derive/encdm-2014/, écrivain ceq-maroc), Q29 b (HCP après le lot 2) ; Q26 en attente de l'auteur.
+[ ] openfisca-morocco : smig.yaml commence en 2004 ; série 1979-2000 (14 décrets lus, tableau SMIG du volume) à ajouter (+ 1992).
+[ ] Décret 2-92-486 (pourboires, avantages en nature, 1992) : à verser au § salaire minimum si utile.
+[ ] MOD-19 lot 0 : nombre de postes à trancher (303 NABS dans la note roadmap ; 375 sous-groupes DAM_G* dans encdm-prototype.md).
+FAIT (relais 72, PR #94 02550b3) : BO 5248 (arrêté 1392-04 du 5/8/2004, p. 1973 / ar 5237 p. 3066 : SMIG 9,66 DH reporté au 1/1/2005 dans le
 tourisme, textile, cuir, industries alimentaires ; phrase sous le tableau SMIG fr + ar) ; décret 2-93-1 (BO 4203 p. 191-192 / ar 4203 p. 792 :
 régime étendu aux salariés de l'artisanat, AF comprises, au 1er jour du 13e mois après la publication du 19/5/1993 ; ligne au tableau des étapes
 et § fr + ar). Repéré au même BO : décret 2-92-965 (p. 191 / ar p. 791-792) abroge les art. 1-2 du 2-87-738, attributions rendues au ministre
@@ -93,8 +102,7 @@ AF : 100 DH au 1/7/1994 (2-94-529, BO 4268 p. 401-402), 150 DH au 1/7/1996 (2-96
 et non 17/1 ; 1-86 BO 3825 p. 86, report au 30/9/1986 ; 47-90 BO 4055 p. 395, cotisation libératoire 0,50 %). Registre de traduction recalé.
 Restes : [x] sommaires 2004-2008 (relais 71) ; [x] openfisca-morocco : historique
 AF (36 DH 1979 ; 54 DH 1988 ; 80 DH 1991 ; 100 DH 1994 ; 150 DH 1996 ; 36 DH rangs 4-6 depuis 1979 ; condition 80 DH puis 500 DH 2002 —
-structure différente de la part du SMIG 2008, à décider) ; [ ] éditions arabes des décrets AF/SMIG 1991-2002 ; [ ] SMIG 1992-1993 (aucun
-décret repéré, OCR des sommaires faillible) ; [x] BO 5248 (2004, relais 72) ; [x] décret 2-01-2723 (relais 71) ;
+structure différente de la part du SMIG 2008, à décider) ; [ ] éditions arabes des décrets AF/SMIG 1991-2002 ; [x] SMIG 1992 (2.92.316, relais 72 ; rien en 1993) ; [x] BO 5248 (2004, relais 72) ; [x] décret 2-01-2723 (relais 71) ;
 [~] décret 2-87-738 (lu, relais 71, non versé) ; [x] loi 26-79 ; [x] loi 20-02 ; [x] décret 2-96-319 ;
 [x] loi 19-96 (déjà au volume retraites).
 [ ] Piste (roadmap, 25/12, sans action) : microdonnées HCP ENCDM 2014 / ENNVM 2007 sous ~/data/morocco/hcp/ (dépenses seules, 303 postes NABS) ;
