@@ -62,3 +62,19 @@ Fichier : `glossaire.yml` (champ `ar.definition`).
 Les titres ar des textes (`traductions.ar.titre` dans `dispositifs/*.yml`) sont lus aux BO arabes ; à signaler seulement
 s'il y a une faute de recopie. Dernier ajouté : dahir portant loi 1.72.184 (BO ar 3121, p. 2178, lu sur l'image le
 2026-12-25).
+
+## 7. Volume retraites : règles de calcul CNSS et RCAR (ajouté le 2026-12-25)
+
+Où : `site/ar/retraites/index.qmd`, § sec-retraites-cnss (vieillesse, invalidité, survivants, revalorisation, 2025) et
+§ sec-retraites-rcar. Termes du dahir 1.72.184 repris du BO ar 3121 et du consolidé Adala (معاش/راتب الشيخوخة، الزمانة،
+المتوفى عنهم، التمرين، معدل الأجرة الشهرية…) : sourcés. Choix : « معاش » (comme la loi 02-24 et le reste du volume)
+plutôt que « راتب » (dahir de 1972).
+
+Non attestés (traduction descriptive) — à relire :
+- RCAR (décret 2-20-935 lu en fr seulement ; texte ar au BO ar 7014, non lu) : متوسط الأجرة السنوية للنظام (salaire annuel
+  moyen du régime), الخاضعون للنظام, مدد الخدمة, نسبة إعادة التقدير السنوية, متوسط أجرة المسار المهني (salaire moyen de
+  carrière), التعجيل / التأجيل (anticipation / ajournement), السن العادية, السنة التي تُستحق فيها الحقوق.
+- CNSS : مساعدة دائمة من شخص آخر (tierce personne), استرجاع الاشتراكات, التنسيق بين الأنظمة, طور التدريب المهني, الأولاد
+  المعاقون (à aligner sur la loi 07-92), المعاشات المصفّاة, الواقعة المنشئة للحق (en-tête du tableau), الصيغة المحيَّنة.
+- Paraphrases à remplacer par le libellé d'Adala (p. 31-32, 40, 42) : art. 49 (« مؤقت في جميع الأحوال »), art. 69 مكرر,
+  art. 77 مكرر.
