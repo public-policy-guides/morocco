@@ -108,3 +108,18 @@ Entrées `pecule` et `regime-par-points` au statut **provisoire** (glossaire.yml
   relire pour le style.
 Entrées `revenu-forfaitaire` (« الدخل الجزافي ») et `auto-entrepreneur` (« المقاول الذاتي ») : sourcées sur le BO ar (décrets
 2-18-625 et 2-21-928), relecture de forme seulement.
+
+## Allocations familiales : réorganisation (2026-12-25, § sec-prestations-sociales-af et sec-prestations-sociales-smig)
+
+Phrases ar **nouvelles** (traduites du fr par la session, non relues) : 1ᵉʳ paragraphe, dernière phrase (« وقد أحدثت الدولة… ») ;
+§ « نظرة عامة » en entier (paragraphe d'ouverture, tableau « القانون المؤسِّس وأهم المراحل », note, trois points en gras — sauf la
+fin du troisième, reprise —, paragraphe du plan) ; § « الإرساء » : début du 2ᵉ paragraphe (« وأصبح ظهير 1972… وتتضمن صيغته
+الأصلية… ») retouché, fin du 3ᵉ (« وتحتفظ بسقف… » et les deux décrets de 1972) ; § « الشروط والمبلغ » : phrase d'ouverture, titres
+des cinq étapes, étape 4, encadré de la formule, phrase sur le non-cumul avec le DSA ; § « الإصلاحات » : paragraphes « بين 1972
+و2004 », « سنة 2004 » (sauf la citation du BO, reprise), « في يوليوز 2008 », « سنة 2014 » (1ʳᵉ phrase), « بين 2008 و2023 » (1ʳᵉ
+et 2ᵉ phrases) ; titre de l'encadré replié et ses deux phrases sur les consolidés et la rédaction de 1972 ; § SMIG : 1ʳᵉ phrase
+(« يُعدّ الحد الأدنى القانوني للأجر مرجعًا… »). Plan du volume : les deux puces af et smig. Titres forgés : « نظرة عامة »,
+« الإرساء، 1959-1972 », « الشروط والمبلغ الجاري بهما العمل », « الإصلاحات، من 1972 إلى 2023 ».
+Dispositif `allocations-familiales.yml` : traductions ar des étapes dahir-1-59-148 et dahir-1-72-184-redaction-1972 (période,
+nature) ; **titre ar du dahir de 1959 forgé** (« بإحداث نظام للضمان الاجتماعي »), non lu au BO ar.
+Coquilles corrigées dans des phrases reprises : « ويُُموَّل » → « ويُموَّل » ; « لـلـ صندوق » → « للصندوق ».
