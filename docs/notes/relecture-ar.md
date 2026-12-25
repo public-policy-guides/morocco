@@ -1,0 +1,64 @@
+# Points précis pour le relecteur arabe (préparé le 2026-12-25)
+
+Objet : ce qu'un locuteur arabe (de préférence marocain, familier du vocabulaire fiscal et social officiel) doit
+relire en priorité. Chaque point dit **où** (fichier, section), **quoi**, **ce qui est déjà sourcé** et **la question**.
+Les pages se lisent sur le site rendu (édition ar) ou dans `site/ar/<volume>/index.qmd`. Référence de vocabulaire :
+`docs/notes/vocabulaire-ar.md`. Source ar principale : CGI 2025 ar (`dgi-cgi-2025-ar`, corpus sources-mena
+`corpus/maroc/dgi-cgi-2025-ar.pdf` ; page imprimée = page PDF + 1).
+
+## 1. Barème de l'IR (tableaux engendrés par le socle) — décision de forme
+
+Où : `site/ar/fiscalite/_gen/ir-bareme-2010.md`, `ir-bareme-2025.md`, `ir-bareme-2027.md` (§ sec-fiscalite-ir,
+sec-fiscalite-ir-bareme, sec-fiscalite-ir-2027). Libellés tirés de `ppg_core/repere.py` (`LIBELLES["ar"]`), communs
+à tous les pays arabophones (Tunisie comprise).
+
+Forme actuelle : en-tête « الشريحة », lignes « الشطر 1… », cellules « معفى إلى حدود 40 000 », « 10 % فيما يفوق 40 000 ».
+
+Forme du CGI ar (art. 73-I, PDF p. 119, imprimée p. 120 ; lue sur la couche texte le 2026-12-25) :
+« شريحة الدخل إلى غاية 40 000 درهم معفاة من الضريبة » ; « 10 % بالنسبة لشريحة الدخل من 40 001 إلى 60 000 درهم » ;
+« 37 % بالنسبة لما زاد على ذلك ».
+
+Écarts : (a) deux mots pour « tranche » dans le même tableau (الشريحة / الشطر) — le CGI marocain dit « شريحة » ;
+(b) « معفى » (masculin) alors que « شريحة » appelle « معفاة » ; (c) présentation « au-delà de » (فيما يفوق) au lieu de
+« de … à … » (من … إلى …) du CGI — équivalente en droit, mais pas la forme du texte.
+Question : retenir le vocabulaire du CGI (« شريحة », « معفاة », « إلى غاية ») ? Options :
+- A. Surcharge marocaine des libellés (seul le Maroc change) — sans effet sur la Tunisie ;
+- B. Changer `LIBELLES["ar"]` au socle — à faire seulement si le relecteur tunisien confirme « شريحة » en Tunisie ;
+- C. Laisser tel quel (compréhensible, mais incohérent en (a)).
+Recommandation : A pour (a) et (b) dès maintenant ; (c) seulement si le relecteur le demande.
+
+## 2. Passages rédigés à la main, à relire phrase à phrase face au français
+
+- § sec-fiscalite-autres (« الضرائب الأخرى للدولة », sous-sections التسجيل / التمبر / عقود التأمين).
+- § sec-fiscalite-ir-indemnites (« تعويضات الأجراء »), en particulier la phrase sur les art. 56 et 57-1° de la LF 2027
+  (ajoutée le 2026-12-24 ; BO ar 7568 bis, p. 9543 et 9566-9567) : « ويوضح قانون المالية رقم 60-26 … ».
+  Vérifier : « 60-26 » (le BO ar écrit-il « 60.26 » ?), « فاتح يناير 2030 », « الجاري بها العمل ».
+- Corps des volumes fiscalité, santé, consommation, caisses : jamais relus phrase à phrase face au français.
+
+## 3. Termes non sourcés
+
+| Terme | Où | Sens voulu | Question |
+|---|---|---|---|
+| الأنظمة الاستثنائية | fiscalité, § presentation (l. 5) et § sec-fiscalite-depenses-reformes | régimes dérogatoires | forme usuelle au Maroc ? (le rapport ar sur les dépenses fiscales n'a pas été dépouillé) |
+| السكان المسجلين | santé, § sec-sante-cdc | population immatriculée (AMO) | « المسجلين » ou « المؤمَّنين » / « المنخرطين » ? |
+
+## 4. Sigles laissés en caractères latins dans la page ar de fiscalité
+
+« TGR », « SCRT », « LF 2025 » (colonne de tableau) dans `site/ar/fiscalite/index.qmd` (§ sec-fiscalite-deux-champs,
+sec-fiscalite-bmsfp, sec-fiscalite-scrt). Les noms développés sont donnés à la première occurrence (« الخزينة العامة
+للمملكة (TGR) », « وضعية تحملات وموارد الخزينة (SCRT) »). Question : garder les sigles latins (usage des publications
+ar marocaines ?) ou écrire le nom développé / « ق.م. 2025 » ?
+
+## 5. Glossaire : définitions arabes rédigées par l'agent
+
+Termes sourcés au CGI 2025 ar (vérifiés le 2026-12-25 sur la couche texte, hamza comprise) ; **définitions** à relire :
+- `droits-timbre` — « واجبات التمبر » (art. 249, p. 485) ;
+- `taxe-contrats-assurances` — « الرسم على عقود التأمين » (art. 280, p. 515) ;
+- `droit-fixe-proportionnel` — « الواجبات النسبية والواجب الثابت » (art. 133 et 135, p. 255, 261).
+Fichier : `glossaire.yml` (champ `ar.definition`).
+
+## 6. Titres de textes juridiques en arabe
+
+Les titres ar des textes (`traductions.ar.titre` dans `dispositifs/*.yml`) sont lus aux BO arabes ; à signaler seulement
+s'il y a une faute de recopie. Dernier ajouté : dahir portant loi 1.72.184 (BO ar 3121, p. 2178, lu sur l'image le
+2026-12-25).

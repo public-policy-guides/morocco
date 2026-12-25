@@ -14,10 +14,10 @@ En attente d'un tiers ou de Mahdi :
   (kafala), code du travail (indemnité de licenciement, heures sup, congés payés).
 
 Tâches COURTES faisables en autonomie (à faire en premier) :
-- [ ] Préparer la liste de points précis pour le relecteur ar (termes, sigles, passages rédigés à la main, avec liens).
-- [ ] Glossaire : relier `voir_aussi` de droits-enregistrement aux entrées droits-timbre et droit-fixe-proportionnel (golden à recapturer).
-- [ ] Barème IR ar : forme « 10 % فيما يفوق 30 000 » / « معفى » rendue par le socle (voir l'entrée plus bas) : à trancher ou à joindre à la liste ar.
-- [ ] Titre arabe officiel du dahir 1.72.184 (BO ar 3121) à verser dans `dispositifs/cotisations-cnss.yml` (entrée ci-dessous).
+- [x] 2026-12-25 : liste de points pour le relecteur ar : `docs/notes/relecture-ar.md` (barème IR, passages faits main, termes non sourcés, sigles, glossaire).
+- [x] 2026-12-25 : glossaire, `voir_aussi` de droits-enregistrement → droit-fixe-proportionnel, droits-timbre.
+- [x] 2026-12-25 : barème IR ar joint à la liste ar (§ 1) : le CGI 2025 ar (art. 73-I, p. 120) dit « شريحة … معفاة » et « من … إلى » ; DÉCISION en attente (options A surcharge Maroc / B socle / C statu quo ; reco A). NB : A suppose une surcharge des libellés `repere.LIBELLES` par pays, inexistante au socle → report socle.
+- [x] 2026-12-25 : titre ar du dahir 1.72.184 versé (`traductions.ar` du texte, BO ar 3121 p. 2178 lu sur l'image) ; overview ar régénéré (`ppg-volume-overview --manifest structure-ar.yml` : ppg-assemble ne le régénère PAS), golden recapturé.
 - [ ] (facultatif) CST du PLF 2026 p. 41 (FAPSCS, ASD, Tadamon) : entrée plus bas.
 
 Tâches LONGUES (ensuite ; recommandation : A) :

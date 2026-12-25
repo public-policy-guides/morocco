@@ -52,6 +52,12 @@ etapes:
         jo: BO n° 3121 du 13 rajab 1392 (23 août 1972), p. 1150 (note 1 du consolidé ACAPS)
         lecture: couche texte du consolidé ACAPS (corpus acaps-dahir-1-72-184-securite-sociale-fr.pdf) relue le 2026-12-15 ; BO 3121 non ouvert
         cle: acaps-dahir-1-72-184
+        # Titre arabe lu sur l'image du BO arabe n° 3121 du 13 رجب 1392 (23 غشت 1972), p. 2178 (PDF p. 2),
+        # http://www.sgg.gov.ma/BO/bo_ar/1972/BO_3121_ar.pdf, ouvert le 2026-12-25.
+        traductions:
+          ar:
+            titre: "ظهير شريف بمثابة قانون رقم 1.72.184 بتاريخ 15 جمادى الثانية 1392 (27 يوليوز 1972) يتعلق بنظام الضمان الاجتماعي"
+            article: "الفصول 1 و19 و20 (صيغة موحدة 2014)"
 
   - id: decret-2-01-2723
     periode: depuis avril 2002
