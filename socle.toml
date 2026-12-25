@@ -63,3 +63,13 @@ sorties = ["site"]
 [verifier]
 # Notes de travail (« à reconstituer », « non consulté ») purgées le 23/12/2026 : bloquantes.
 working_notes_blocking = true
+
+# Libellés des tableaux engendrés propres au Maroc (ppg_core.repere ; convention : core
+# docs/conventions/multilingue.md). Décision de Mahdi du 2026-12-25 : vocabulaire du CGI ar, art. 73-I
+# (CGI 2025 ar, PDF p. 119, imprimée p. 120) : « شريحة الدخل إلى غاية 40 000 درهم معفاة من الضريبة »,
+# « 10 % بالنسبة لشريحة الدخل من 40 001 إلى 60 000 درهم ». `commun` garde la trace de l'écart au libellé
+# commun (Tunisie comprise) : l'un des deux est peut-être faux ; convergence possible.
+[libelles.ar]
+tranche_n = { texte = "الشريحة {n}", commun = "الشطر {n}", source = "CGI 2025 (ar), art. 73-I, p. 120" }
+exonere_jusqua = { texte = "معفاة إلى غاية {a}", commun = "معفى إلى حدود {a}", source = "CGI 2025 (ar), art. 73-I, p. 120" }
+taux_de_a = { texte = "{t} من {a} إلى {b}", source = "CGI 2025 (ar), art. 73-I, p. 120 (clé facultative ; commun : « {t} فيما يفوق {a} »)" }
