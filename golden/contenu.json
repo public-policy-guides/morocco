@@ -166,8 +166,8 @@
    ]
   },
   "ar/cotisations_sociales/index.html": {
-   "empreinte": "e84e46b72dd5a7f34698d688e9c0e7224af2e3ae",
-   "empreinte_cellules": "41fe64f97cfd83ca16a365d940b92cfeae172fac",
+   "empreinte": "941624fc6848d53479b6e9ff7b20d0156347f938",
+   "empreinte_cellules": "f9c248a63691a04a7da691d7d15cef4d70dcae24",
    "empreinte_titres": "e55617bfc046a4004fce2fb120a29df3447eb655",
    "figures": 3,
    "mots_prose": 1731,
@@ -259,7 +259,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "815fa7da8c99b8a7fed5e1140387a757351df234",
    "figures": 0,
-   "mots_prose": 1565,
+   "mots_prose": 1575,
    "n_cellules": 0,
    "titres": [
     "المحتويات",
@@ -289,7 +289,7 @@
    "empreinte_cellules": "b34c8c986c375e7834e251d4d734934406d75e20",
    "empreinte_titres": "1f5421ba42d8a56cfcf816e92d89ef0661b7b972",
    "figures": 2,
-   "mots_prose": 9315,
+   "mots_prose": 9345,
    "n_cellules": 650,
    "titres": [
     "المحتويات",
@@ -734,7 +734,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "2394a2e9a9566e8de8d4e4623c5a316bd7e13231",
    "figures": 0,
-   "mots_prose": 1795,
+   "mots_prose": 1807,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -764,7 +764,7 @@
    "empreinte_cellules": "d83286e7650406eb73246b650a68b5b1769e9623",
    "empreinte_titres": "7d57a2901c4a358f1156d5ef6c603771db0f53f1",
    "figures": 2,
-   "mots_prose": 11102,
+   "mots_prose": 11129,
    "n_cellules": 650,
    "titres": [
     "Table des matières",

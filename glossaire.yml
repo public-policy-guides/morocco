@@ -998,6 +998,9 @@ entries:
   source_traduction: {ref: dgi-cgi-2025-ar, locator: "p. 234 (« واجبات التسجيل »)"}
   references:
   - dgi-cgi-2008
+  voir_aussi:
+  - droit-fixe-proportionnel
+  - droits-timbre
   fr:
     terme: Droits d'enregistrement
     definition: >-
