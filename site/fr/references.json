@@ -3324,5 +3324,61 @@
       ]
     },
     "title-short": "BO 5210 (2004)"
+  },
+  {
+    "id": "bo-3469-1979",
+    "type": "legislation",
+    "title": "Décret n° 2-78-622 du 25 joumada I 1399 (23 avril 1979) fixant le taux de l'allocation familiale servie par la Caisse nationale de sécurité sociale ; décret n° 2-78-623 du même jour modifiant le décret n° 2-72-543 du 23 kaada 1392 (30 décembre 1972) fixant les taux des cotisations patronales et ouvrières à verser à la Caisse nationale de sécurité sociale ; décret n° 2-78-624 du même jour portant revalorisation des pensions d'invalidité, de vieillesse et de survivants servies par la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3469",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1979/bo_3469_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1979,
+          4,
+          25
+        ]
+      ]
+    },
+    "note": "BO n° 3469 du 27 joumada I 1399 (25 avril 1979), p. 258 (décret 2-78-622, art. 1 à 4 ; décret 2-78-623, art. 1 et 2) et p. 258-259 (décret 2-78-624, art. 1) ; PDF image, lu sur l'image (PDF p. 10-11). Édition arabe : BO ar 3469, p. 1202-1203.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO 3469 (1979)"
+  },
+  {
+    "id": "bo-3469-1979-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.78.622 بتاريخ 25 من جمادى الأولى 1399 (23 أبريل 1979) بتحديد مقدار التعويض العائلي الذي يمنحه الصندوق الوطني للضمان الاجتماعي ؛ مرسوم رقم 2.78.623 بتغيير المرسوم رقم 2.72.543 ؛ مرسوم رقم 2.78.624 برفع قيمة معاشات الزمانة والشيخوخة وأزواج وأولاد المستحقين المتوفين",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3469",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1979/BO_3469_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1979,
+          4,
+          25
+        ]
+      ]
+    },
+    "note": "BO ar du 27 joumada I 1399 (25 avril 1979), p. 1202 (décret 2.78.622) et p. 1203 (décrets 2.78.623 et 2.78.624) ; PDF image, lu sur l'image (PDF p. 22-23).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "title-short": "BO ar 3469 (1979)"
   }
 ]
