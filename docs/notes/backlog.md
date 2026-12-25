@@ -58,20 +58,38 @@ au 1/5/1987 ; décret 2-91-51 (BO 4088 fr p. 105 ; éd. ar non trouvée dans BO 
 Repérages SMIG (sommaires) : BO 3471 (1979), 3691 bis (2-83-604), 3768 (2-85-58), 3801 (2-85-679), 3923 (2-87-764), 3992 (2-89-247),
 4049 (2-90-349) ; avantages en nature : 4012 (2-89-447), 4084 (2-91-32), 4159 (2-92-486). Dahir 1-72-184 modifié : BO 3940
 (décret 2-87-738), 4183-bis (loi 2-91) ; BO 4055 (loi 47-90, prescription des créances CNSS). [ ] à lire et verser.
+FAIT (relais 71, PR #91 b977c3e, #92 3ad0068, #93 ; openfisca-morocco#226 fusionnée, v0.25.0 publiée par le CD) : sommaires BO fr 1993-2008
+relevés (/tmp/somm ; le corpus fr est complet : l'édition de traduction ne paraît qu'un numéro sur 2 à 4, vérifié par 404 sur sgg.gov.ma) →
+aucun modificatif du 2-79-691 en 2004-2008 ; 2-08-358/359 absents des sommaires fr 2008 ; note du tableau des étapes corrigée. Décret 2-04-789
+(agents publics : enfants de 21 ans au plus au 1/1/2005, BO 5278 bis p. 2214 / ar 5278 p. 4257) → encadré. Décret 2-01-2723 lu sur l'image
+(7,50 % AF ; 1 % CT 0,67+0,33 ; 11,89 % LT 7,93+3,96 ; plafond 6 000 DH ; effet 1/4/2002 calculé) → § cotisations 2002. Loi 20-02 (art. 19 :
+pourboires dans l'assiette sauf hôtels et résidences touristiques classés ; BO 5030 p. 822 / ar 5029 p. 2266, « الحلوان » ; écart fr/ar
+noté) → cotisations. Décret 2-96-319 cité sur BO 4418 p. 635 (effet 1/1/1996). Loi 26-79 (BO 3572 p. 217-218 — et non 214 — / ar p. 464-465 :
+extension aux salariés agricoles ; AF à une date fixée par l'administration) → ligne du tableau + § réformes. Loi 19-96 : déjà au volume
+retraites (survivants). openfisca-morocco : montants AF 1979-2008 dans cnss.yaml (36/54/80/100/150 ; 4-6 : 36 depuis 1979) ; condition de
+salaire pré-2008 non modélisée (voir décision D-AF ci-dessous).
+[ ] Décision D-AF (Mahdi) : condition de salaire AF avant 2008 dans openfisca-morocco. Options : (A) rien (actuel : simulation < 2008-07
+→ ParameterNotFoundError ; simple, honnête, mais pas de série AF simulée avant 2008) ; (B) nouveau paramètre salaire_minimum_mensuel
+(80 DH 1979, 500 DH 21/3/2002, fin 2008-07) + formule datée de remplit_condition_salaire_af, plafond_enfants 6 depuis 1979 (permet des
+simulations 1979-2008 ; impose de trancher le plafond « 6 déclarés + 4 non déclarés » d'avant 2004). Recommandation : B si l'on veut des
+séries longues de microsimulation, sinon A ; ce qui ferait changer : identification du texte qui retire les 4 enfants non déclarés.
+[ ] Décret 2-87-738 lu (BO 3940 p. 152, 2/5/1988) : art. 1, attributions du ministre du travail (art. 1, 6, 10, 12, 29, 80 du dahir 1-72-184)
+transférées au ministre de la santé publique ; art. 2, pouvoir de proposer concurremment (art. 3, 19, 20, 40, 41, 44, 68) ; art. 3, membres du
+CA nommés par décret ; art. 4, comité (art. 8, 7e al.). Non versé : le volume caisses n'a pas de section gouvernance (à décider par l'architecte).
+[ ] Texte fixant la date d'application des AF aux salariés agricoles (loi 26-79, art. 7) et le taux de leur cotisation.
 FAIT (relais 70, PR #88 6122c3f, #89 d450fff, #90 1a39fd6) : encadré AF agents publics (décret 2-87-702 + arrêté 3-87-140, BO 3923 p. 52 —
 et non 53 — / ar 3922 p. 1343 : 54/36 DH au 1/1/1988) ; SMIG/SMAG 1979-2000 (13 décrets lus BO fr : 2-79-216, 2-79-689, 2-82-561, 2-83-604,
 2-85-58, 2-85-679, 2-87-764, 2-89-247, 2-90-349, 2-91-33, 2-94-343, 2-96-678, 2-00-525 ; montants vérifiés sur l'image ; éd. ar non lues) ;
 AF : 100 DH au 1/7/1994 (2-94-529, BO 4268 p. 401-402), 150 DH au 1/7/1996 (2-96-808, BO 4436 p. 785-786), condition de salaire 500 DH au
 21/3/2002 (2-01-2722, BO 4988 p. 159 ; réserve 1961 non reprise) ; § recouvrement des cotisations (lois 7-84 BO 3766 p. 36, effet 1/1/1985 —
 et non 17/1 ; 1-86 BO 3825 p. 86, report au 30/9/1986 ; 47-90 BO 4055 p. 395, cotisation libératoire 0,50 %). Registre de traduction recalé.
-Restes : [ ] sommaires 2004-2008 (/tmp/somm, fin attendue) → modificatifs AF 2004-2008 avant openfisca ; [ ] openfisca-morocco : historique
+Restes : [x] sommaires 2004-2008 (relais 71) ; [x] openfisca-morocco : historique
 AF (36 DH 1979 ; 54 DH 1988 ; 80 DH 1991 ; 100 DH 1994 ; 150 DH 1996 ; 36 DH rangs 4-6 depuis 1979 ; condition 80 DH puis 500 DH 2002 —
 structure différente de la part du SMIG 2008, à décider) ; [ ] éditions arabes des décrets AF/SMIG 1991-2002 ; [ ] SMIG 1992-1993 (aucun
 décret repéré, OCR des sommaires faillible) ; [ ] BO 5248 (2004) : arrêté fixant la date d'application du SMIG 2004 dans le tourisme, le
-textile, le cuir et l'agroalimentaire ; [ ] décret 2-01-2723 (taux CNSS 2002, BO 4988 p. 159-160) à citer sur le BO au volume cotisations ;
-[ ] décret 2-87-738 (BO 3940 p. 152 : tutelle CNSS transférée au ministre de la santé publique, 1988) → volume caisses ; [ ] loi 26-79
-(BO 3572 : p. 214 n'est pas la bonne page) ; [ ] loi 20-02 (BO 5030) modifiant le dahir 1-72-184 ; [ ] décret 2-96-319 (BO 4418) modifiant
-le 2-72-541 ; [ ] loi 19-96 (BO 4432).
+textile, le cuir et l'agroalimentaire ; [x] décret 2-01-2723 (relais 71) ;
+[~] décret 2-87-738 (lu, relais 71, non versé) ; [x] loi 26-79 ; [x] loi 20-02 ; [x] décret 2-96-319 ;
+[x] loi 19-96 (déjà au volume retraites).
 [ ] Piste (roadmap, 25/12, sans action) : microdonnées HCP ENCDM 2014 / ENNVM 2007 sous ~/data/morocco/hcp/ (dépenses seules, 303 postes NABS) ;
 analyse roadmap docs/notes/hcp-maroc-microsimulation.md ; cible : incidence TVA + compensation (butane, sucre, farine). Chantier sur décision de l'auteur.
 FAIT (relais 68, PR #86, 609bc88) : ppg-core monté à a481a9b, structure fr régénérée (finances_locales), `ppg-deploy install`
