@@ -18,7 +18,7 @@ Tâches COURTES faisables en autonomie (à faire en premier) :
 - [x] 2026-12-25 : glossaire, `voir_aussi` de droits-enregistrement → droit-fixe-proportionnel, droits-timbre.
 - [x] 2026-12-25 : barème IR ar joint à la liste ar (§ 1) : le CGI 2025 ar (art. 73-I, p. 120) dit « شريحة … معفاة » et « من … إلى » ; DÉCISION en attente (options A surcharge Maroc / B socle / C statu quo ; reco A). NB : A suppose une surcharge des libellés `repere.LIBELLES` par pays, inexistante au socle → report socle.
 - [x] 2026-12-25 : titre ar du dahir 1.72.184 versé (`traductions.ar` du texte, BO ar 3121 p. 2178 lu sur l'image) ; overview ar régénéré (`ppg-volume-overview --manifest structure-ar.yml` : ppg-assemble ne le régénère PAS), golden recapturé.
-- [ ] (facultatif) CST du PLF 2026 p. 41 (FAPSCS, ASD, Tadamon) : entrée plus bas.
+- [ ] (facultatif) CST du PLF 2026 p. 41 (FAPSCS, ASD, Tadamon) : relu le 2026-12-25 sur l'image (PDF p. 41 = imprimée 35 ; chiffres = registre sources-mena). NON versé : apport marginal au § ASD (19,2 MMDH déjà cité via la note PLF 2026) et nom ar du fonds attesté seulement tronqué (« صندوق دعم الحماية الاجتماعية والتماسك », note de présentation PLF 2026 ar, PDF p. 175, tableau des CAS). À verser avec un § « financement » (FAPSCS = CAS) quand le nom ar complet sera lu (Rapport-CST_Ar.pdf, non capturé).
 
 Tâches LONGUES (ensuite ; recommandation : A) :
 - A. Retraites : règles de calcul des pensions CNSS (dahir 1-72-184 art. 47-60, BO 3121) et RCAR (décret 2-77-551, BO 3389 bis ;
@@ -66,10 +66,12 @@ limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (
   de Legimaroc ne sert que d'aide au repérage. À tester : recherche d'un texte témoin (dahir 1-72-184, BO 3121),
   couverture (années, fr/ar), liens vers les PDF officiels, possibilité d'interroger sans navigateur ; comparer avec
   journal.openmoroccangovernment.site (section précédente).
+  - 2026-12-25 : testé sans navigateur. `http://www.sgg.gov.ma/legimaroc/` répond (l'https de sgg.gov.ma, non : délai), page « Bulletin officiel — Recherche plein texte » (sommaires + pages, lien vers le PDF officiel). API JS (`api/fulltext`, `api/sommaire`, `api/liste`, `api/suggest`) protégée par un jeton « anti-aspiration » (`api/session`, en-tête X-BO-Session) ; `api/session` en curl → 500. Conclusion : outil de repérage **au navigateur seulement** (ne pas contourner le jeton) ; pour l'automatique, garder l'API du journal openmoroccangovernment. PDF officiels : motif `http://www.sgg.gov.ma/BO/bo_<fr|ar>/<année>/BO_<n°>_<fr|ar>.pdf` (vérifié sur BO ar 3121).
 - [ ] **openfisca-morocco ≥ 0.20.0 sur PyPI** (0.20.1 publiée) : `metadata.reference` des paramètres devient un
   dictionnaire **indexé par dates** (au lieu d'une liste) : les références BO par période de chaque paramètre. À tester :
   les lire pour alimenter/contrôler `sources/registre.yml` et les citations datées du guide (et adapter tout code qui
   lisait une liste, p. ex. `/parameter/{id}`).
+  - 2026-12-25 : fait pour 0.20.1 : `scripts/references_openfisca.py` → `docs/notes/revue-openfisca/references-openfisca-morocco-0.20.1.csv` (476 références datées ; 383 vers des PDF du BO sur sgg.gov.ma, 44 Cour des comptes, 21 ANSS, 15 cnss.ma, 10 rcar.ma). Sert d'**aide au repérage** des BO (URL exactes, p. ex. `bo_fr/1977/bo_3389-bis_fr.pdf`), jamais de source citée. [ ] Reste : rapprocher avec les `textes` de `dispositifs/*.yml` (BO cités chez eux et absents chez nous, et inversement) ; NB : ils datent le plafond CNSS 6 000 DH du décret 2-02-175 du 11/07/2002 (href cnss.ma), nous du décret 2-01-2723 du 12/03/2002, art. 4 (BO 4988, lu sur l'image, statut verifie) → leur référence est probablement erronée ; à signaler à openfisca-morocco (envoi à un tiers : accord de Mahdi, à joindre au prochain échange avec A. Riyad).
 - [ ] **Libellés arabes des paramètres** : PR brouillon #172 d'openfisca-morocco, en attente de `label_ar` dans
   `@tax-benefit/openfisca-json-model` ; utile au vocabulaire arabe (`vocabulaire-ar.md`) une fois relue.
 - Il accepte nos tableaux CSV (`revue-openfisca/`) pour recouper l'historique des paramètres ; Mahdi a les droits
