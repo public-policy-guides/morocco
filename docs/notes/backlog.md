@@ -2,6 +2,19 @@
 
 ## PROCHAINES ÉTAPES (pause du 2026-12-24, main 4dab6be ; consigne de Mahdi : reprendre par les tâches courtes)
 
+FAIT le 2026-12-26 (relais 73) : openfisca-morocco #239 (dividendes 10 % 2007-2012 / 15 % au 1/1/2013, LF 115-12) et #240
+(calendrier SMIG textile, suite de #229) ouvertes depuis le fork benjello (droits redescendus en lecture ; droits par l'org openfisca après
+transfert ~28/12) ; guide PR #97 (textile 2011-2013) ; openfisca-data-manager PR #19 → **7.7.0 publiée** (MOD-19 étape 1 : Injector,
+ColumnSpec, échantillon synthétique, point d'entrée `openfisca_data_manager.injectors`) ; note `docs/notes/encdm-2014-genealogie.md` ;
+**dépôt privé benjello/ceq-maroc** (MOD-19 étape 2) : injecteur `morocco:encdm:2014`, 383 totaux de la note technique HCP reproduits
+à 1e-6, conservation 303 rubriques = DAM à 2 DH (arrondi), jeu figé écrit sous ~/data/morocco/hcp/derive/encdm-2014 (fiche.json, CI verte).
+[ ] Signal relock : quand openfisca-morocco publie une release contenant #211 et #240 → prévenir deploy ET roadmap (deploy attend).
+[ ] Q60 (roadmap) : arborescence pays par cp -al pour official-gazettes/morocco — ATTENDRE fin du pilote egypt + feu vert roadmap ; aucune
+collecte à lancer d'ici là (dossier figé, dernière collecte finie le 25/12 22:09).
+[ ] MOD-19 suite (ceq-maroc) : lignage colonne par colonne (`openfisca_data_manager.lineage`) ; libellés des 303 rubriques (nomenclature
+du corpus) ; lot 1 table rubriques → TVA CGI 2014 ; lot 2 compensation ; contrôle DAMP par milieu (tableau 1) et parts par groupe (tableau 4).
+[ ] Choix à confirmer (Mahdi) : ceq-maroc en dépôt PRIVÉ sous benjello (comme ceq-tunisie) — alternative : org openfisca, public (aucune
+donnée dans le dépôt) ; reco : rester privé jusqu'au premier résultat d'incidence.
 FAIT le 2026-12-25 (session relais 59) : core PR #82 (surcharge [libelles.<langue>] avec trace) ; PR #58 (barème IR ar,
 libellés du CGI) ; #59 (RCAR 1977 : dahir 1-77-216 + décret 2-77-551, fr + ar, vocabulaire du BO ar 3389 مكرر) ; #60 (art. 61
 abrogé, loi 17-02) ; #61 (minima 1996/2002, loi 19-96, glossaire invalidite / pension-survivants / salaire-reference) ; #62
