@@ -33,10 +33,7 @@ BO 3469 p. 258, art. 4 effet 1/1/1979) puis 500 DH au 21/3/2002 (2-01-2722, BO 4
 formule datée ; plafond 6 enfants depuis 1979. CHOIX NOTÉS : non modélisés = 4 enfants non déclarés du régime antérieur (sous-estime les
 familles > 6 enfants avant le texte de suppression, non identifié), réserve 1961, salaire moyen des saisonniers. PR sur main (l'historique
 AF 1979-2008 y est depuis 0.25.0 ; pas d'empilement sur #211). MANIFEST collecter.py : transmis à roadmap (intercom 26/12).
-[x] FAIT (relais 75) : section #sec-caisses-cnss-tutelle versée fr + ar (art. 1, 6-12, 29-30 du dahir d'origine lus : BO 3121 p. 1150-1153 / ar p. 2178-2182 ; 2-87-738 BO 3940 p. 152 / ar p. 415 ; 2-92-965 du 29/4/1993, BO 4203 p. 191 / ar p. 791 ; clés bo-3940-1988[-ar], bo-4203-1993-cnss[-ar]). CORRECTION : 2-87-738 art. 1 vise les art. 1, 6, 10, 12, 29 et 30 (et non 80 : lu sur l'image). Reste : rédactions postérieures des art. 6-12 (lois 17-02, 02-24), non lues. Ancien point : Gouvernance CNSS (2-87-738, 2-92-965) : plan rendu (docs/notes/plan-gouvernance-cnss.md). CHOIX RETENU (reco architecte) : option A,
-section courte `## L'administration de la CNSS et sa tutelle {#sec-caisses-cnss-tutelle}` à la fin de site/fr/caisses/index.qmd (+ ar),
-tableau-registre 2 lignes ; repli B (encadré) si l'antécédent n'est pas relu. Prérequis : lire BO 3121 (dahir 1-72-184 d'origine, art. 1,
-6-12, 29, 80) ; puis rédacteur + clés BO 3940 et BO 1992.
+[x] FAIT (relais 75) : section #sec-caisses-cnss-tutelle versée fr + ar (art. 1, 6-12, 29-30 du dahir d'origine lus : BO 3121 p. 1150-1153 / ar p. 2178-2182 ; 2-87-738 BO 3940 p. 152 / ar p. 415 ; 2-92-965 du 29/4/1993, BO 4203 p. 191 / ar p. 791 ; clés bo-3940-1988[-ar], bo-4203-1993-cnss[-ar]). CORRECTION : 2-87-738 art. 1 vise les art. 1, 6, 10, 12, 29 et 30 (et non 80 : lu sur l'image). Reste : rédactions postérieures des art. 6-12 (lois 17-02, 02-24), non lues.
 FAIT le 2026-12-26 (relais 73) : openfisca-morocco #239 (dividendes 10 % 2007-2012 / 15 % au 1/1/2013, LF 115-12) et #240
 (calendrier SMIG textile, suite de #229) ouvertes depuis le fork benjello (droits redescendus en lecture ; droits par l'org openfisca après
 transfert ~28/12) ; guide PR #97 (textile 2011-2013) ; openfisca-data-manager PR #19 → **7.7.0 publiée** (MOD-19 étape 1 : Injector,
@@ -57,10 +54,8 @@ provenance.csv) ; aplatir le dépôt morocco actuel (PDF à la racine) vers corp
 nomenclature hcp.ma/file/231077, coupures de cellule recollées) ; 59 valeurs des tableaux 1, 3, 4 de hcp.ma/file/229767 reproduites à
 l'arrondi : DAMP = Σ(DAM/taille × coef_indiv)/Σ coef_indiv ; coefficients budgétaires pondérés coef_indiv/taille sur toute la DAM, « autres »
 = groupes 8+9 et résidu à 100 de la publication. Jeu figé régénéré (+ resultats_publies.csv, lignage.json).
-[ ] MOD-19 lot 1 : table rubriques → TVA CGI 2014 (juriste en cours → ceq-maroc/docs/tva-2014-rubriques.csv + tva-2014-sources.md) ;
-lot 2 compensation (documentaliste en cours → docs/notes/compensation-2014-unitaires.md).
-[ ] Choix à confirmer (Mahdi) : ceq-maroc en dépôt PRIVÉ sous benjello (comme ceq-tunisie) — alternative : org openfisca, public (aucune
-donnée dans le dépôt) ; reco : rester privé jusqu'au premier résultat d'incidence.
+[x] MOD-19 lot 1 FAIT (ceq-maroc main : src/ceq_maroc/incidence/tva_2014_rubriques.csv, docs/tva-2014-sources.md ; PR #2 et #3 fusionnées) ; la suite vit sous « Lot 1 suite ».
+[ ] MOD-19 lot 2 compensation : note docs/notes/compensation-2014-unitaires.md (documentaliste, 26/12, versionnée) ; à valider avant tout calcul d'incidence de la compensation.
 FAIT le 2026-12-25 (session relais 59) : core PR #82 (surcharge [libelles.<langue>] avec trace) ; PR #58 (barème IR ar,
 libellés du CGI) ; #59 (RCAR 1977 : dahir 1-77-216 + décret 2-77-551, fr + ar, vocabulaire du BO ar 3389 مكرر) ; #60 (art. 61
 abrogé, loi 17-02) ; #61 (minima 1996/2002, loi 19-96, glossaire invalidite / pension-survivants / salaire-reference) ; #62
@@ -84,7 +79,7 @@ couche texte) : 2-78-622 (AF 36 DH/enfant au 1/1/1979, salaire ≥ 80 DH, réser
 (AF : tableau des étapes + § 1972-2004 ; cotisations § taux-1993 ; retraites § revalorisation) ; réf. bo-3469-1979, bo-3469-1979-ar.
 FAIT (même relais) : BO 3521 du 23/4/1980 (fr p. 272-273, ar p. 504-505 ; rectificatif BO 3525 fr p. 346, ar p. 646 ; images) : 2-79-691
 (AF : part en espèces 36 DH + part en nature, aide sanitaire familiale 300-800 DH/an selon 1-6 enfants ; 80 DH ; abroge 2-78-622) ; 2-79-692
-(plafond 3 000 DH, cotisations des art. 2-3 du 2-72-543) ; versés fr + ar ; réf. bo-3521-1980(-ar), bo-3525-1980(-ar). [ ] 2-79-689 : SMIG
+(plafond 3 000 DH, cotisations des art. 2-3 du 2-72-543) ; versés fr + ar ; réf. bo-3521-1980(-ar), bo-3525-1980(-ar). [x] 2-79-689 : SMIG
 1,96 DH/h au 1/1/1980 (table SMIG du volume prestations commence en 2004 : série SMIG antérieure à construire ?).
 FAIT (même relais) : figure F1 AF (montants par rang, courants 2008-2025, DH de 2025 2017-2025 ; tableaux_ma.af_montants_*) ; uv.lock :
 ppg-core monté (core#108 ; ppg-agreement : non mesurable ici, pas de dispositifs/).
@@ -104,7 +99,7 @@ l'année si salaire mensuel moyen = 1/12 des salaires cotisés de l'année préc
 seuil 84 DH en ar (« أربعة وثمانين »), 80 DH en fr — écrit tel quel dans les deux langues. Versé fr + ar (tableau des étapes, § 1972-2004).
 Dépouillement des sommaires 1983-1986 (suite) : BO 3766 (2/1/1985, p. 36) loi 7-84 (dahir 1-84-195) : art. 76 du dahir 1-72-184,
 prescription du recouvrement en 4 ans à compter du relevé de compte annuel ; remise des majorations de retard si apurement avant le
-31/12/1985 ; effet 17/1/1985 — [ ] à verser au volume cotisations (recouvrement) ; BO 3825 (1986, p. 86) : texte d'application de
+31/12/1985 ; effet 17/1/1985 — [x] versé (relais 70, § recouvrement) ; BO 3825 (1986, p. 86) : texte d'application de
 l'art. 2 de la loi 7-84 (non lu). SMIG (décision 4 de Mahdi) : 2-83-604 (BO 3691 bis, 1983), 2-85-58 (BO 3768, 14/1/1985), 2-85-679
 (BO 3801, 1/9/1985, p. 323). Conventions bilatérales (BO 3725, 3727, 3729 : avenant France 1965, Suède…) : hors champ pour l'instant.
 Toujours aucun modificatif du 2-72-543 (taux) dans les sommaires 1980-1986.
@@ -112,11 +107,11 @@ FAIT (relais 69, PR #87, 08d87f1) : décret 2-85-853 (BO 3885 fr p. 112 / BO ar 
 au 1/5/1987 ; décret 2-91-51 (BO 4088 fr p. 105 ; éd. ar non trouvée dans BO ar 4086-4090) : AF 80 DH (trois premiers) / 36 DH au
 1/1/1991 → ligne 2008 corrigée (80 → 200 DH) ; ppg-core 49caf11 (≥ e19a8a8, `ppg-collect --list`). Décisions de Mahdi du 25/12
 (recommandations suivies) : 1 A encadré AF secteur public ; 2 déjà fait par roadmap (INF-10) ; 3 FAIT au socle (#157, `ppg-collect
---list`, appel dans le relais) — [ ] retirer collecter.py des writers du MANIFEST (roadmap/Mahdi, écriture ~/data) ; 4 A SMIG depuis 1980 ;
+--list`, appel dans le relais) — retrait de collecter.py des writers du MANIFEST : transmis à roadmap le 26/12 (voir tête) ; 4 A SMIG depuis 1980 ;
 6 A historique AF dans openfisca-morocco (attendre le dépouillement 1993-2008, sinon la valeur 1991-2008 peut être fausse).
 Repérages SMIG (sommaires) : BO 3471 (1979), 3691 bis (2-83-604), 3768 (2-85-58), 3801 (2-85-679), 3923 (2-87-764), 3992 (2-89-247),
 4049 (2-90-349) ; avantages en nature : 4012 (2-89-447), 4084 (2-91-32), 4159 (2-92-486). Dahir 1-72-184 modifié : BO 3940
-(décret 2-87-738), 4183-bis (loi 2-91) ; BO 4055 (loi 47-90, prescription des créances CNSS). [ ] à lire et verser.
+(décret 2-87-738), 4183-bis (loi 2-91) ; BO 4055 (loi 47-90, prescription des créances CNSS). Versés : 3940, 4183-bis (court terme), 4055 et les 13 décrets SMIG (relais 70, 24-26/12) ; [ ] avantages en nature (4012, 4084, 4159) non versés.
 [x] (relais 73, PR smig-textile-2011) Guide, tableau SMIG : décret 2.11.247 art. 3 (BO ar 5959 p. 3306-3307, image lue 26/12) — SMIG textile et habillement 10,91 (1/7/2011),
 11,17 (1/12/2011), 11,44 (1/7/2012), 11,70 (1/12/2012), 11,97 (1/7/2013), 12,24 (1/12/2013) ; à ajouter à la phrase sur le textile.
 Relectures openfisca-morocco postées le 26/12 (demande roadmap ; rien fusionné) : #211 COMMENT (pension minimale CNSS modifiée : 500 DH 2002-2008,
@@ -130,9 +125,8 @@ Repéré par le décret 2-92-486 du 26/6/1992 (BO fr 4159 p. 323 : valeur de la 
 barème en multiples du SMIG ; non versé). Étude Q26 de mutualisation CEQ : docs/notes/etude-mutualisation-ceq.md (reco B allégée ; résumé
 envoyé à roadmap). Décisions roadmap : Q27 a (2014 : Tayssir, RAMED ; ASD et AMO Tadamon au lot 7), Q28 a (entrées sous
 ~/data/morocco/hcp/derive/encdm-2014/, écrivain ceq-maroc), Q29 b (HCP après le lot 2) ; Q26 en attente de l'auteur.
-[ ] openfisca-morocco : smig.yaml commence en 2004 ; série 1979-2000 (14 décrets lus, tableau SMIG du volume) à ajouter (+ 1992).
+[x] openfisca-morocco : SMIG horaire 1979-2000 (14 décrets du tableau du volume) → PR #243 (fork, relais 76) ; SMIG mensuel toujours depuis 2004-07 (base 191 h du code du travail). [ ] Reste : durée de référence avant 2004 (48 h ?) à sourcer si un SMIG mensuel antérieur devient utile.
 [ ] Décret 2-92-486 (pourboires, avantages en nature, 1992) : à verser au § salaire minimum si utile.
-[ ] MOD-19 lot 0 : nombre de postes à trancher (303 NABS dans la note roadmap ; 375 sous-groupes DAM_G* dans encdm-prototype.md).
 FAIT (relais 72, PR #94 02550b3) : BO 5248 (arrêté 1392-04 du 5/8/2004, p. 1973 / ar 5237 p. 3066 : SMIG 9,66 DH reporté au 1/1/2005 dans le
 tourisme, textile, cuir, industries alimentaires ; phrase sous le tableau SMIG fr + ar) ; décret 2-93-1 (BO 4203 p. 191-192 / ar 4203 p. 792 :
 régime étendu aux salariés de l'artisanat, AF comprises, au 1er jour du 13e mois après la publication du 19/5/1993 ; ligne au tableau des étapes
@@ -151,14 +145,6 @@ noté) → cotisations. Décret 2-96-319 cité sur BO 4418 p. 635 (effet 1/1/199
 extension aux salariés agricoles ; AF à une date fixée par l'administration) → ligne du tableau + § réformes. Loi 19-96 : déjà au volume
 retraites (survivants). openfisca-morocco : montants AF 1979-2008 dans cnss.yaml (36/54/80/100/150 ; 4-6 : 36 depuis 1979) ; condition de
 salaire pré-2008 non modélisée (voir décision D-AF ci-dessous).
-[ ] Décision D-AF (Mahdi) : condition de salaire AF avant 2008 dans openfisca-morocco. Options : (A) rien (actuel : simulation < 2008-07
-→ ParameterNotFoundError ; simple, honnête, mais pas de série AF simulée avant 2008) ; (B) nouveau paramètre salaire_minimum_mensuel
-(80 DH 1979, 500 DH 21/3/2002, fin 2008-07) + formule datée de remplit_condition_salaire_af, plafond_enfants 6 depuis 1979 (permet des
-simulations 1979-2008 ; impose de trancher le plafond « 6 déclarés + 4 non déclarés » d'avant 2004). Recommandation : B si l'on veut des
-séries longues de microsimulation, sinon A ; ce qui ferait changer : identification du texte qui retire les 4 enfants non déclarés.
-[ ] Décret 2-87-738 lu (BO 3940 p. 152, 2/5/1988) : art. 1, attributions du ministre du travail (art. 1, 6, 10, 12, 29, 80 du dahir 1-72-184)
-transférées au ministre de la santé publique ; art. 2, pouvoir de proposer concurremment (art. 3, 19, 20, 40, 41, 44, 68) ; art. 3, membres du
-CA nommés par décret ; art. 4, comité (art. 8, 7e al.). Non versé : le volume caisses n'a pas de section gouvernance (à décider par l'architecte).
 [ ] Texte fixant la date d'application des AF aux salariés agricoles (loi 26-79, art. 7) et le taux de leur cotisation.
 FAIT (relais 70, PR #88 6122c3f, #89 d450fff, #90 1a39fd6) : encadré AF agents publics (décret 2-87-702 + arrêté 3-87-140, BO 3923 p. 52 —
 et non 53 — / ar 3922 p. 1343 : 54/36 DH au 1/1/1988) ; SMIG/SMAG 1979-2000 (13 décrets lus BO fr : 2-79-216, 2-79-689, 2-82-561, 2-83-604,
@@ -169,23 +155,16 @@ et non 17/1 ; 1-86 BO 3825 p. 86, report au 30/9/1986 ; 47-90 BO 4055 p. 395, co
 Restes : [x] sommaires 2004-2008 (relais 71) ; [x] openfisca-morocco : historique
 AF (36 DH 1979 ; 54 DH 1988 ; 80 DH 1991 ; 100 DH 1994 ; 150 DH 1996 ; 36 DH rangs 4-6 depuis 1979 ; condition 80 DH puis 500 DH 2002 —
 structure différente de la part du SMIG 2008, à décider) ; [ ] éditions arabes des décrets AF/SMIG 1991-2002 ; [x] SMIG 1992 (2.92.316, relais 72 ; rien en 1993) ; [x] BO 5248 (2004, relais 72) ; [x] décret 2-01-2723 (relais 71) ;
-[~] décret 2-87-738 (lu, relais 71, non versé) ; [x] loi 26-79 ; [x] loi 20-02 ; [x] décret 2-96-319 ;
+[x] décret 2-87-738 (versé, relais 75) ; [x] loi 26-79 ; [x] loi 20-02 ; [x] décret 2-96-319 ;
 [x] loi 19-96 (déjà au volume retraites).
-[ ] Piste (roadmap, 25/12, sans action) : microdonnées HCP ENCDM 2014 / ENNVM 2007 sous ~/data/morocco/hcp/ (dépenses seules, 303 postes NABS) ;
-analyse roadmap docs/notes/hcp-maroc-microsimulation.md ; cible : incidence TVA + compensation (butane, sucre, farine). Chantier sur décision de l'auteur.
 FAIT (relais 68, PR #86, 609bc88) : ppg-core monté à a481a9b, structure fr régénérée (finances_locales), `ppg-deploy install`
 (pages.yml : contrôle des PR), synthèse prestations_sociales régénérée (texte fondateur → dahir 1-59-148), golden recapturé ;
 verify-all --tout vert. Reprise du dépouillement : décret 2-85-853 (BO 3885, sommaire p. 1 ; pas de couche texte, OCR page par page).
 FAIT (relais 67, PR #85) : BO 3923 (6/1/1988, fr p. 46-47) / BO ar 3922 (30/12/1987, p. 1340), images : décret 2-87-745 récrit l'art. 2
 du 2-79-691 : AU 1/1/1988, 54 DH par enfant dans la limite de trois enfants, 36 DH pour les suivants → le montant par rang date de 1988,
 non de 2008 (corrigé fr + ar : tableau des étapes, § 1972-2004, § 2008, note, sources de la figure). Sommaire fr : « 2-87-145 » (coquille).
-[ ] REPORT modèle openfisca-morocco : historique des paramètres AF CNSS avant 2008 (36 DH 1979 ; 54/36 DH 1988) — le modèle commence en 2008.
-Repérés (sommaires 1987-1988, OCR à 1988) : [ ] BO 3885 (1987) décret 2-85-853 du 19/1/1987 : art. 12 du 2-72-541, minimum de
-l'allocation au décès 6 000 DH, effet 1er jour du mois suivant la publication (éd. ar BO 3884 du 8/4/1987) — à lire sur image (fr + ar)
-puis verser au § Décès (actuellement : 10 000 DH depuis 1991 seul) ; SMIG (décision 4) : 2-87-764 (BO 3923 p. 47 / ar 3922 p. 1340 :
-4,32 DH/h ; SMAG 22,35 DH/j ; 1/1/1988), 2-88-144 (BO 3933, 14/3/1988, pourboires et avantages en nature) ; BO 3923 p. 53 : décret
-2-87-702 (AF des fonctionnaires, 2-58-1381) → décision 1 ; BO 3910 : convention bilatérale (hors champ). Sommaires après 1992 non OCRés
-(run.sh couvre 1979-1992) : [ ] étendre à 1993-2008 pour d'autres modificatifs du 2-79-691.
+Repérés (sommaires 1987-1988) : [x] 2-85-853 (relais 69), 2-87-764 et 2-87-702 (relais 70) versés ; [ ] 2-88-144 (BO 3933, 14/3/1988, pourboires et
+avantages en nature, non versé, voir 2-92-486) ; BO 3910 : convention bilatérale (hors champ). [x] Sommaires 1993-2008 relevés (relais 71).
 FAIT le 2026-12-25 (relais 64) : [x] suite du 2-20-659 après juillet 2022 — recherche négative (pdftotext de la collecte ar BO 7053-7469,
 sauf 7410 ; aucun texte modificatif ; note tns-forfaits § Reports). [x] montants en DH : durée 2 288 h (Code du travail art. 184, BO 5210
 p. 621, image) × SMIG horaire du volume prestations → valeur de référence 33 885,28 DH (2020) à 41 000,96 DH (2026), fr + ar ; réf.
@@ -301,9 +280,6 @@ Tâches LONGUES (ensuite ; recommandation : A) :
 Fait : 9 `index.qmd` ar repris (plan commenté traduit par `ppg-translate`, relu par le terminologue), 34 sujets
 limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (glossaire), `[format]` mois et
 `first_day` (« فاتح ») dans `socle.toml`. Reports :
-- [ ] Titre arabe officiel du dahir portant loi 1.72.184 (BO ar 3121, p. 2178-2188) à verser en
-  `traductions.ar` de `dispositifs/cotisations-cnss.yml` (la carte ar l'affiche en fr) ; l'API du journal n'a
-  pas répondu le 23/12.
 - [ ] Encadrés « Dans les comptes » : fr seulement (`ppg-accounts-boxes` monolingue, report socle G5) ; en ar,
   les sections « في الحسابات » renvoient à la version française.
 - [ ] Termes non sourcés laissés par la relecture : « الأنظمة الاستثنائية » (régimes dérogatoires, fiscalité),
@@ -676,13 +652,9 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       TVA (BO 5382 bis 2006, OCR dans leur docs/evidence) ; IS, cotisation minimale. À faire lire au BO
       par sources-mena avant tout versement ; décider d'abord si le recueil documente la législation fiscale.
 - [x] 2026-12-15 : revue des sources de TOUS les paramètres d'openfisca-morocco FAITE (synthèse dans revue-openfisca-morocco-2026-12-14.md). [x] Commentaire publié sur issues/131 le 2026-12-15 (issuecomment-7725182898). [ ] Catalogues JSON TVA non audités.
-      4 agents chercheur-sources en cours (src-ir, src-irpro, src-is-tva, src-travail), consigne
-      /tmp/ofma-src/CONSIGNE.md, livrables /tmp/ofma-src/<lot>.csv. À faire au retour : sondage, synthèse dans
-      docs/notes/revue-openfisca-morocco-2026-12-14.md, commentaire sur issues/131, transmission à sources-mena.
-      NB : /tmp est volatil — copier les CSV dans docs/notes/revue-openfisca/ au retour.
 - [ ] DÉCIDÉ (utilisateur, 2026-12-14) : OUTIL MAROC POUR LES SOURCES = catalogue du BO marocain + recherche et serveur MCP comme pour la Tunisie (modèle JORT tunisien : catalogue SQLite + profil
       maroc.json pour ~/projets/jort-comptoir). Porté par sources-mena / socle, pas par cette session. Demande
-      envoyée : wt_pg4xj45c51d6 (en file). Session Maroc : tester le catalogue quand il existera.
+      envoyée : wt_pg4xj45c51d6 (en file). Session Maroc : tester le catalogue quand il existera ; sources-mena note l'outil (wt_5woob2zwnd2j, wt_uwzh6rq3uisj) : attendre leur signal.
 - [ ] Sources de la revue openfisca à cataloguer (registre sources-mena) : liste docs/notes/revue-openfisca/sources-a-cataloguer.csv
       (18 textes au 2026-12-14 ; à compléter avec les lots irpro et is_tva_enr), PDF dans ${POLICY_GUIDES_SOURCES}/morocco/
       (SHA256SUMS). Transmis : wt_7582orhw29xg. Lacunes : BO 5800 bis, 5695 bis, 5959, 6790 non obtenus.
@@ -691,7 +663,6 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       p. 3831, 3833 ; Cour des comptes p. 9190), frais professionnels 59-I 35 %/25 %, 78 000, plafond 35 000 (LF 50-22,
       BO 7154 bis p. 2155, 2170), pensions de base 57-27° (BO 7362 p. 2980, 2993), encadré PLF 2027 (Cour p. 9190-9191).
       Réf. bo-7154bis-2022, bo-7362-2024, bo-7465bis-2025 (site/{fr,ar}/references.json). Vocabulaire ar : CGI 2025 ar.
-      [ ] Barème 2010-2024 complet : BO 5800 bis (LF 2010) non lu (sgg.gov.ma injoignable) — demandé à sources-mena : wt_rxq38050j9qz.
       [x] Frais professionnels LF 2010 (20 %, 30 000 DH) : BO 5800 bis p. 1741, versé. Le CGI 2026 (p. 98, note 335) rattache 20 % à la LF 40-08 (2009) puis la LF 2023 : aucune LF intermédiaire citée. [x] 2026-12-15 (relais 25, message wt_6xj178bjkw16) : LF 2009 (loi 40-08, BO ar 5695 bis) relue sur l'image : barème 73-I 2009 (28 000 ; 12/24/34/38/40 %, p. 4562), frais pro 20 % plafond 28 000 (59-I, p. 4562), charges de famille 360/2 160 (74-I, p. 4563), effet 1/1/2009 (p. 4577) ; versé fiscalité fr + ar (§ sec-fiscalite-ir, famille, frais), clé bo-5695bis-2008. [ ] Barème 2008 (CGI 2007 / LF 2008 BO fr 5591 bis, « barème non modifié ») non versé. [x] openfisca « TVA 6 % » : étiquette erronée de notre relevé ; le paramètre est enregistrement.fonds_commerce 6 % = art. 133-I-A, BO fr 5591 bis p. 1757 (OCR tesseract PDF p. 13 ; art. 99 TVA p. 1755 : 10 % et 14 %, pas de 6 %) ; sources-a-cataloguer.csv corrigé. [ ] Pour issues/131 (PR) : charges de famille et frais pro 20 % d'openfisca datés 2010 citent « BO 5695 bis p. 1695 » : page réelle 4562-4563, effet 1/1/2009 (barème 2009 et plafond 28 000 absents du modèle) ; ir.csv mis à jour (lignes 2010 du barème, charges de famille, frais pro). [ ] ANAM AMO 2021 (chiffres clés) au registre sources-mena : à examiner pour le volume santé.
       [x] 2026-12-15 Glossaire (terminologue) : barème progressif, taux marginal, charges de famille, frais professionnels (4 entrées valide, ancres fr + ar ; termes ar sondés dans le CGI arabe 2025, art. 73-74). Commité (960def6).
       [x] Clés dgi-cgi-2025-ar, dgi-cgi-2026, bo-7259bis-2023, mef-depenses-fiscales-plf2026 créées (2026-12-15). [ ] Remplir source_traduction des 4 entrées du glossaire IR (dgi-cgi-2025-ar). « Revenu net imposable » : pas d'entrée (non employé).
@@ -737,14 +708,13 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
 - [x] Explorateur de paramètres public déclaré (`[modele] explorateur` = parameters.ma.tax-benefit.org, `/ar` ; HTTP 200 vérifié) : fichiers `*.liens.yml` écrits.
 - [x] Job programmé : `[modele] installation` = git+…@main (PyPI s'arrête à 0.18.19) ; workflow régénéré. Aucune modification du socle nécessaire.
 - [x] 2026-12-23 (décision B) : tableau des AF du livre fr remplacé par le tableau engendré (`vues.table("af_cnss_evolution", …, links=True)`, onglet « Base législative » vers l'explorateur ; label tbl-prestations-af conservé). Édition ar : garde `_gen/af-textes-tableau-valeurs.md` (tables en fr seulement ; arabe possible après #172, label_ar).
-- [ ] L'explorateur en ligne n'affiche encore que le 1/7/2019 pour montant_enfants_1_a_3 (déploiement antérieur à #167) : à signaler à Emmanuel si cela persiste.
 - [ ] Non repris dans le guide (loi déjà documentée) : condition de 60 % du SMIG (#168), exclusions de l'art. 7 de la loi 58-23 (#164) : à rattacher aux tableaux si l'on étend les specs (ASD).
 - [x] 2026-12-23 (option A) : PR #171 (références datées) rebasée sur 0.19.2 et poussée (57840f8) ; conflit cnss.yaml résolu : références datées 2008-07-01 / 2019-07-01 / 2023-01-01, décrets 2-19-750 et 2-23-715 cités au BO (6808 p. 5929, 7453 p. 8357, PDF sgg.gov.ma, HTTP 200) ; make test 840 passed ; CI verte, MERGEABLE ; commentaire issuecomment-7960239202.
 - [x] 2026-12-23 : titres courts poussés dans #171 (9e3e32d : « Décret n° 2-19-750 du 29 août 2019, art. 1 et 2 (BO n° 6808, p. 5929) », etc.), make test 840 passed.
 - [x] 2026-12-23 (option A, #171 fusionnée) : `citations` retirées de af_cnss_evolution (l'état af_cnss_etat les garde) ; `version_minimale` 0.23.0 ; `ppg-tables --sans-depot` puis `--capturer` (modèle 0.23.0 installé @main) ; valeurs inchangées (200/36, 300/36, 300/100) ; colonne « Texte » = titres datés du modèle en liens vers les PDF du BO (3 × HTTP 200). `--verifier` OK, pytest 120 passed. COMMITÉ (632f5cf), PR public-policy-guides/morocco#10 FUSIONNÉE (6b5f704).
 - [x] Colonne « Texte » en liens (non plus `[@clé]`) : sans perte bibliographique, bo-5649-2008, bo-6808-2019 et bo-7453-2025 restent cités ailleurs dans site/fr (3-4 fichiers chacun).
 - [x] 2026-12-23 : #170 et #171 fusionnées (avec 12 autres PR, main = 0.23.0). Reste ouverte : #172 (label_ar : tableaux en arabe).
-- [ ] Nouveautés d'openfisca-morocco 0.20-0.23 à relire sur source primaire avant tout versement : #186 (CNSS court terme : IJ maladie, maternité, allocation au décès ; folios BO 4183 bis / 4088 vérifiés en #189), #193 (remboursement AMO plafonné, loi 65-00, décret 2-05-737), #187 (taxe de séjour, taxe sur les débits de boissons, loi 47-06), #185 (convergence IS 2023-2025, BO loi 17-02 et TIC), #180 (citations BO vérifiées via Legimaroc).
+- [ ] Nouveautés d'openfisca-morocco 0.20-0.23 : #186, #193, #187 et #185 traitées (sous-points ci-dessous) ; reste #180 (citations BO vérifiées via Legimaroc) à relire sur source primaire avant tout versement.
   - [x] 2026-12-24 (#186 versé) : § sec-prestations-sociales-court-terme fr + ar (IJ maladie et maternité, allocation au décès ; règles en vigueur d'après ACAPS 2014 et Adala 2025 ; paramètres 1972, 1992, 2004 lus sur l'image des BO fr 3121 p. 1153, 4183 bis p. 678, 5266 p. 2056 ; minimum décès 10 000 DH, BO 4088 p. 106, confirmé par le recueil CNSS 2024 p. 80) ; tbl-prestations-court-terme ; 4 clés bo-3121-1972, bo-4088-1991, bo-4183bis-1992, bo-5266-2004 ; vocabulaire-ar § « Prestations de court terme ». PR morocco#16 FUSIONNÉE.
   - [x] 2026-12-24 (#185) : trajectoire IS 2023-2026 du modèle (taux_normal_tranche_1, tranche_3, taux_eleve, taux_financier) = tbl-fiscalite-is-calendrier du guide, déjà lue au BO 7154 bis : rien à verser.
   - [ ] Écarts du modèle relevés au BO, PR MasterSwords1/openfisca-morocco#194 (FUSIONNÉE, constaté le 26/12) : délai de carence IJM (0 de 1992 à 2004, 3 depuis la loi 17-02 ; la référence de 1972 était fausse), durée de maternité 70 j (1972) et 84 j (1992). Non corrigé : taux IJM 1972 (1/2 pendant 26 semaines puis 2/3 ; un seul taux ne peut l'encoder).
@@ -806,7 +776,7 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
   - [ ] AF du secteur public (Q3) : documentaliste ; aucune mention dans le texte faute de section « sujets limitrophes » propre.
 - [x] dispositifs/impot-revenu.yml : barèmes 2009, 2010, 2025, 2027-2031 ; charges de famille 2009-2027 ; frais professionnels 2009-2027 ; test test_impot_revenu.
 - [x] Plans des blocs engendrés : docs/notes/{prestations_sociales-af,prestations_sociales-asd,sante-amo,fiscalite-ir}-plan.yml ; registres repliés inclus (site/fr/{prestations_sociales,sante,fiscalite}/_gen/).
-- [x] Socle (agent socle-blocs, NON COMMITÉ) : garde-fou % > 1 ; LIBELLES ar ; mois surchargeables (clé de plan `mois`) ; bloc `tableau_valeurs` (orientation, dates, format_date, libelles, unite, entete, barèmes) ; `traductions: {ar: {champ: …}}` sur dispositif/étape/texte/paramètre. Ajouts de la session : clés `etapes` en année seule ; `Texte.cle` (rendu [@cle] à la place de jo). Socle : 914 passed.
+- [x] Socle (agent socle-blocs, NON COMMITÉ) : garde-fou % > 1 ; LIBELLES ar ; mois surchargeables (clé de plan `mois`) ; bloc `tableau_valeurs` (orientation, dates, format_date, libelles, unite, entete, barèmes) ; `traductions: {ar: {champ: …}}` sur dispositif/étape/texte/paramètre. Ajouts de la session : clés `etapes` en année seule ; `Texte.cle` (rendu « @cle » (citation) à la place de jo). Socle : 914 passed.
 - [x] Tableaux fr remplacés par des blocs engendrés : tbl-prestations-af, tbl-prestations-asd, tbl-fiscalite-bareme-2010, tbl-fiscalite-ir-bareme, tbl-fiscalite-ir-famille, tbl-fiscalite-ir-2027 ; `cle:` posée sur 39 textes des 4 dispositifs ; ASD : valeurs rattachées à decrets-2023#1. Assembler fr exit 0 ; ppg-verify-all OK avec `--with-editable` (socle publié le 2026-12-15 : OK sans --with-editable).
 - [ ] Restent faits main (hétérogènes) : tbl-sante-amo-cotisations (texte), tbl-sante-chamil (barème par indice : paramètre `bareme` à créer dans amo.yml), tbl-prestations-smig (pas de dispositif SMIG), tbl-retraites-*, tbl-fiscalite-is-*, tbl-fiscalite-tva-*.
 - [x] Socle (agent socle-libelles) : socle.libelles (langue par chemin, libellés traduits data/libelles-<lang>.yml, variantes _ar du catalogue) et socle.tableaux (tableau_riche), tests test_libelles.py ; tableaux_ma.py délègue au socle avec REPLI local (try/except ImportError).
@@ -821,14 +791,12 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [ ] Barème IR ar : le socle rend « 10 % فيما يفوق 30 000 » et « معفى » ; l'ancien tableau fait main disait « من 30 001 إلى 50 000 » et « معفاة » : forme à relire par un locuteur.
 - [x] DÉPENDANCE (2026-12-15, accord utilisateur) : socle commité et poussé (02bc0fb), uv.lock du Maroc mis à jour ; ppg-verify-all OK sans `--with-editable`. Rappel : le Maroc installe le socle depuis git (branche main) ; toute nouveauté du socle demande commit + push puis `uv lock --upgrade-package socle-socio-fiscal`. Test local : `uv run --with-editable ../../socle-socio-fiscal …`.
 
-- [ ] (facultatif) CST du PLF 2026 (sources-mena wt_d1iia22i9vmt, corpus/maroc/mef-rapport-cst-plf2026-fr.pdf, p. 41 image) : FAPSCS recettes/dépenses 2022-2024, ASD > 19,2 MMDH et Tadamon > 10,5 MMDH en janv.-sept. 2025 ; à relire avant de verser (§ ASD, § AMO, volume compensation ou caisses).
 
 ## Messages sources-mena relus (2026-12-15, `collie walky inbox --all`)
 - [x] wt_qnlos0q3l3ak (1) loi 54.23 (BO ar 7478, p. 859-865) : VERSÉE — étape `loi-54-23` de dispositifs/amo.yml (art. 73, 5, 13, 18, 19 relus dans la couche texte ; effet 1/2/2027 déduit), clé bo-7478-2026 (fr + ar), § santé (Cour des comptes) fr + ar. Non repris (non relu ici) : majorations de retard 3 % puis 0,5 %/mois, prestations préventives (art. 8 bis/ter), anciens résistants (art. 2) — à verser après lecture sur l'image si utile.
 - [ ] wt_qnlos0q3l3ak (2) arrêtés 230.26 (coefficients de réévaluation, profits fonciers, art. 65-II) et 231.26 (taux des comptes courants d'associés 2026 = 2,15 %), BO ar 7486 p. 1355-1356 : hors IR des personnes, facultatif (fiscalité).
 - [ ] wt_qnlos0q3l3ak (3) / wt_eh8qmva475ux : exécution LF 2024 (Cour des comptes, BO 7567 bis p. 9329-9332 : IR 60,1, IS 73,5, TVA ≈ 102,1 MMDH, compensation 24,5 MMDH ; compensation par produit, FAPSCS 31 960,1 MDH ; cdc-relf-2024-ar.pdf) : à relire avant versement (volumes fiscalité, compensation). Dépenses fiscales par mesure PLF 2026 (sources-mena/data/maroc/depenses-fiscales-plf2026-{ir,tva}.csv) : facultatif.
 - [x] wt_3cu27zhwvkpn (LF 2027 votée) : déjà versée (relais 22-23).
-- [ ] wt_5woob2zwnd2j / wt_uwzh6rq3uisj : outil catalogue BO Maroc noté chez sources-mena ; attendre leur signal.
 - [ ] (2026-12-18, IPC pour SMIG/SMAG en monnaie constante ; commité depuis, bf1bbbb) `ma.ipc` ajouté (catalog.yml, scripts/series_ma.py → data/series/hcp-ipc-2017.csv ; HCP base 2017, 2017-2025, corpus hcp-ipc-2017-grandes-divisions.xlsx). Reste : (1) entrée au registre sources-mena (`sources/registre.yml`, déjà modifié par une autre session : non touché) ; (2) profondeur avant 2017 : IPC base 2006 et ICV base 1989 non raccordés, aucun raccord publié par le HCP trouvé (chercher sur bds.hcp.ma ou l'annuaire statistique un tableau de raccord) ; (3) module `scripts/` du type `dinars_constants` (Tunisie) quand une page SMIG/SMAG en monnaie constante existera.
 
 ## Reports du socle (20/12/2026, session policy-lab-deploy ; détail : socle-socio-fiscal/docs/notes/backlog.md, D3 et D12)
@@ -836,3 +804,5 @@ Rien versé : chaque valeur à relire sur la source primaire avant versement.
 - [x] 2026-12-24 (PR #39) FAIT : figdata ar régénérées et commitées. (Ancien : régénérer et commiter une fois les `site/ar/*/figdata/` : ils portent l'en-tête FRANÇAIS d'avant les libellés arabes du socle ; chaque rendu local le traduit et change la date `generated:` (96 fichiers lors de la nuit du 20/12). Une fois régénérés, ils restent stables (vérifié sur `cadre-emplois-editions`).
 - [x] 2026-12-24 (PR #39) FAIT. (Ancien : capturer un golden (`uv run ppg-golden capture`, puis commiter `golden/contenu.json`) : sans lui la CI saute le garde-fou de contenu, et `ppg-doctor` passera ce contrôle en `fail` (D12 b).
 - [x] 2026-12-24 (PR #39) FAIT : `/.claude/` retiré du .gitignore ; aucun `.claude/agents/` engendré ici (`ppg-agents --check` : 0 écart), reprise.md et settings.local.json restent ignorés. (Ancien : la ligne `/.claude/` a été retirée du gabarit du socle (les variantes `.claude/agents/` engendrées par `ppg-agents` sont suivies dans CI, ML, SN, TN). La retirer ici aussi et commiter `.claude/agents/` (garder `.claude/settings.local.json` ignoré), ou dire pourquoi ce guide fait exception.
+
+- Nettoyage du backlog 2026-12-26 : 24 lignes retirées (MOD-19 lots 0-1, choix ceq-maroc privé tranché en tête, D-AF, décret 2-87-738, revue openfisca « en cours », barème 2010 lu, explorateur et CST en double, titre ar du dahir 1-72-184, restes 1983-1992 faits) ; 8 resserrées ; 0 renvoyée ; à l'humain : fusion de openfisca-morocco #239-#242 (ouvertes), relecteur ar, accord pour signaler l'explorateur.
