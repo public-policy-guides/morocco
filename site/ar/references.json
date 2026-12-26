@@ -4667,7 +4667,7 @@
         ]
       ]
     },
-    "note": "BO du 29 novembre 1963, p. 1848 (intitulé, visas : dahir n° 1-59-148, notamment art. 39 et 40) et p. 1849 (art. 1 : 16 DH par enfant et par mois ; art. 2 : salaire d'au moins 80 DH dans le mois, droits acquis au 31 mars 1961 ; signature) ; sommaire p. 1838 ; PDF image (PDF p. 12-13, page imprimée = page PDF + 1836), lu sur l'image. Édition arabe non lue.",
+    "note": "BO du 29 novembre 1963, p. 1848 (intitulé, visas : dahir n° 1-59-148, notamment art. 39 et 40) et p. 1849 (art. 1 : 16 DH par enfant et par mois ; art. 2 : salaire d'au moins 80 DH dans le mois, droits acquis au 31 mars 1961 ; signature) ; sommaire p. 1838 ; PDF image (PDF p. 12-13, page imprimée = page PDF + 1836), lu sur l'image. Édition arabe : voir la clé -ar.",
     "accessed": {
       "date-parts": [
         [
@@ -4723,7 +4723,7 @@
         ]
       ]
     },
-    "note": "BO du 3 janvier 1973, p. 59-60 (décret 2-72-541 : art. 5 à 10, enfants ouvrant droit, âges, assimilations ; art. 20, abrogation du décret 2-60-319 du 25 juillet 1960) et p. 60-61 (décret 2-72-543 : art. 1, cotisation AF 9,80 % de la rémunération brute mensuelle ; art. 2 et 3, court et long terme ; art. 4, plafond de 1 000 DH ; art. 5, abrogation du décret royal 1008-65 du 31 décembre 1965 ; art. 6, effet au 1er janvier 1973) ; PDF image (page imprimée = page PDF), lu sur l'image. Édition arabe (BO ar 3140) non lue.",
+    "note": "BO du 3 janvier 1973, p. 59-60 (décret 2-72-541 : art. 5 à 10, enfants ouvrant droit, âges, assimilations ; art. 20, abrogation du décret 2-60-319 du 25 juillet 1960) et p. 60-61 (décret 2-72-543 : art. 1, cotisation AF 9,80 % de la rémunération brute mensuelle ; art. 2 et 3, court et long terme ; art. 4, plafond de 1 000 DH ; art. 5, abrogation du décret royal 1008-65 du 31 décembre 1965 ; art. 6, effet au 1er janvier 1973) ; PDF image (page imprimée = page PDF), lu sur l'image. Édition arabe : voir bo-3140-1973-ar.",
     "accessed": {
       "date-parts": [
         [
@@ -4839,7 +4839,7 @@
       ]
     },
     "page": "323-324",
-    "note": "BO n° 4159 du 15 juillet 1992, p. 323-324 (PDF p. 19-20) : article unique, barème de la nourriture du personnel des hôtels, cafés et restaurants ; pas de date d'effet propre. Visa : décret 2-92-316. PDF image, lu sur l'image ; édition arabe non lue.",
+    "note": "BO n° 4159 du 15 juillet 1992, p. 323-324 (PDF p. 19-20) : article unique, barème de la nourriture du personnel des hôtels, cafés et restaurants ; pas de date d'effet propre. Visa : décret 2-92-316. PDF image, lu sur l'image ; édition arabe : voir bo-4159-1992-ar.",
     "accessed": {
       "date-parts": [
         [
@@ -4850,5 +4850,92 @@
       ]
     },
     "title-short": "BO 4159 (1992)"
+  },
+  {
+    "id": "bo-2666-1963-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.63.426 بتحديد مقدار التعويض العائلي الممنوح من طرف الصندوق الوطني للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2666",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1963/BO_2666_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1963,
+          11,
+          29
+        ]
+      ]
+    },
+    "page": "2690",
+    "note": "BO ar du 12 rajab 1383 (29 novembre 1963), p. 2690 (PDF p. 14, col. droite) : intitulé, art. 1 (16 DH) et 2 (80 DH, droits au 31 mars 1961 « طبقا للتشريع المعمول به »), signature ; PDF image, lu sur l'image. Mention ar « صدر النص بالفرنسية في عدد 2665 » non vérifiée. URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO ar 2666 (1963)"
+  },
+  {
+    "id": "bo-3140-1973-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.72.541 بتاريخ 23 ذي القعدة 1392 (30 دجنبر 1972) بشأن التعويضات التي يدفعها الصندوق الوطني للضمان الاجتماعي ؛ مرسوم رقم 2.72.543 بتاريخ 23 ذي القعدة 1392 (30 دجنبر 1972) بتحديد مقدار واجبات الاشتراك المفروضة على المؤجرين والمأجورين والمقرر دفعها الى الصندوق الوطني للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3140",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1973/BO_3140_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1973,
+          1,
+          3
+        ]
+      ]
+    },
+    "page": "71-73",
+    "note": "BO ar du 27 kaada 1392 (3 janvier 1973), p. 71 (2.72.541, art. 1 à 6) et p. 73 (2.72.541, art. 20 ; 2.72.543, art. 1 à 6) ; page imprimée = page PDF ; PDF image, lu sur l'image. P. 72 (art. 7 à 19 du 2.72.541) non lue. URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO ar 3140 (1973)"
+  },
+  {
+    "id": "bo-4159-1992-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.92.486 صادر في 24 من ذي الحجة 1412 (26 يونيو 1992) بتغيير القرار الصادر في 19 من رمضان 1368 (16 يوليو 1949) بتحديد قيمة الوهبات والمنافع العينية الممنوحة لبعض فئات الشغالين والداخلة في تقدير الأجرة الدنيا",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "4159",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1992/BO_4159_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1992,
+          7,
+          15
+        ]
+      ]
+    },
+    "page": "899",
+    "note": "BO ar du 14 moharram 1413 (15 juillet 1992), p. 899 (PDF p. 23) : intitulé, visa du décret 2.92.316, art. 1 (barème de la nourriture) et 2 ; PDF image, lu sur l'image. URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO ar 4159 (1992)"
   }
 ]
