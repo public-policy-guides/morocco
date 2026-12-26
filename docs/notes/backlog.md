@@ -155,7 +155,7 @@ noté) → cotisations. Décret 2-96-319 cité sur BO 4418 p. 635 (effet 1/1/199
 extension aux salariés agricoles ; AF à une date fixée par l'administration) → ligne du tableau + § réformes. Loi 19-96 : déjà au volume
 retraites (survivants). openfisca-morocco : montants AF 1979-2008 dans cnss.yaml (36/54/80/100/150 ; 4-6 : 36 depuis 1979) ; condition de
 salaire pré-2008 non modélisée (voir décision D-AF ci-dessous).
-[ ] Texte fixant la date d'application des AF aux salariés agricoles (loi 26-79, art. 7) et le taux de leur cotisation.
+[x] (relais 78) Texte fixant la date d'application des AF aux salariés agricoles : décret 2.08.357 du 9/7/2008 (BO ar 5649 pp. 2234-2235, image) — 1/7/2008, cotisation de l'industrie et du commerce ; versé fr + ar (note docs/notes/note-af-agricoles.md). [ ] Absence d'acte antérieur non prouvée (sommaires fr 1993-2004, ar 1981-1995) ; BO fr 5649 absent.
 FAIT (relais 70, PR #88 6122c3f, #89 d450fff, #90 1a39fd6) : encadré AF agents publics (décret 2-87-702 + arrêté 3-87-140, BO 3923 p. 52 —
 et non 53 — / ar 3922 p. 1343 : 54/36 DH au 1/1/1988) ; SMIG/SMAG 1979-2000 (13 décrets lus BO fr : 2-79-216, 2-79-689, 2-82-561, 2-83-604,
 2-85-58, 2-85-679, 2-87-764, 2-89-247, 2-90-349, 2-91-33, 2-94-343, 2-96-678, 2-00-525 ; montants vérifiés sur l'image ; éd. ar non lues) ;
@@ -209,7 +209,7 @@ AF secteur public (note `af-secteur-public.md`) : décret 2-58-1381 (BO 2407, 19
 ar p. 7967 : 300 DH × 3 + 100 DH jusqu'à 6 enfants depuis 1/1/2023 = même barème que la CNSS). [ ] DÉCISION : faut-il une section
 (ou un encadré de frontière) sur les AF des agents publics ? Options : A encadré de frontière dans la section AF (reco : peu coûteux,
 chiffres déjà sourcés) ; B section `##` propre (exige BO 2407 et l'historique des montants) ; C rien. [ ] BO 2407 (1958) et BO 7102 fr
-absents de la collecte (BO 2407 viendra avec la collecte avant 1987).
+absents de la collecte (BO 2407 viendra avec la collecte avant 1987). MAJ relais 78 : BO 2407 PRÉSENT et lu sur l'image (pp. 2016-2017 : décret 2-58-1381 « prestations familiales » des fonctionnaires, militaires et agents de l'État, municipalités, EP ; 28 800 F/an/enfant sans rang, 6 enfants max., naissance 15 000 F, effet 1/10/1958 ; note docs/notes/documentation/af-secteur-public-bo-2407.md) ; décret 2.19.461 (BO ar 6790 p. 4603, image) : 300/36 DH depuis 1/7/2019 (note af-secteur-public-2026-12-26.md). L'option B devient faisable (reste : modificatifs 1959-2019, dépense via rapport RH du PLF). Recommandation inchangée : A maintenant, B si Mahdi veut l'historique.
 
 FAIT le 2026-12-25 (relais 62) : PR #70 (glossaire TNS : revenu forfaitaire, auto-entrepreneur, pécule et régime par points provisoires ;
 golden recapturé) et #72 (القنوة, نظام بالنقط ajoutés à relecture-ar.md). Ticket #203 : toujours 0 commentaire.

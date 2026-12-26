@@ -369,11 +369,11 @@
    ]
   },
   "ar/prestations_sociales/index.html": {
-   "empreinte": "dd6215db4bdcf04d8c9206acf4a6bf12b37e63a5",
-   "empreinte_cellules": "76c5bbe570a8e2a72a4574dc7d1f5b54c5ecdc09",
+   "empreinte": "8c52d7ff6cc755facf016f7a2a3accd99fea1487",
+   "empreinte_cellules": "a83bf04fb9a237700f42f356b2eccd6df9c2ce1f",
    "empreinte_titres": "823958bda0c4ded179adda88ee9ea2031e6193b6",
    "figures": 5,
-   "mots_prose": 10340,
+   "mots_prose": 11065,
    "n_cellules": 531,
    "titres": [
     "المحتويات",
@@ -871,11 +871,11 @@
    ]
   },
   "fr/prestations_sociales/index.html": {
-   "empreinte": "c476029b145b1a98eb0d019b228e3228080e4aad",
-   "empreinte_cellules": "75e1fd557e7dfcb28530348b834ca08e02fe61c7",
+   "empreinte": "f6a564d701769f3ac8d98c78b7279734554b33b5",
+   "empreinte_cellules": "515c4c17a18a84bc58c614fb3f5ae58e3f0c4515",
    "empreinte_titres": "5f30a90b45419f2ddd14a6248c191a0ad9022ad1",
    "figures": 5,
-   "mots_prose": 11522,
+   "mots_prose": 12388,
    "n_cellules": 535,
    "titres": [
     "Table des matières",
