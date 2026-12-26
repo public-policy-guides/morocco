@@ -58,12 +58,12 @@ au 1/5/1987 ; décret 2-91-51 (BO 4088 fr p. 105 ; éd. ar non trouvée dans BO 
 Repérages SMIG (sommaires) : BO 3471 (1979), 3691 bis (2-83-604), 3768 (2-85-58), 3801 (2-85-679), 3923 (2-87-764), 3992 (2-89-247),
 4049 (2-90-349) ; avantages en nature : 4012 (2-89-447), 4084 (2-91-32), 4159 (2-92-486). Dahir 1-72-184 modifié : BO 3940
 (décret 2-87-738), 4183-bis (loi 2-91) ; BO 4055 (loi 47-90, prescription des créances CNSS). [ ] à lire et verser.
-[ ] Guide, tableau SMIG : décret 2.11.247 art. 3 (BO ar 5959 p. 3306-3307, image lue 26/12) — SMIG textile et habillement 10,91 (1/7/2011),
+[x] (relais 73, PR smig-textile-2011) Guide, tableau SMIG : décret 2.11.247 art. 3 (BO ar 5959 p. 3306-3307, image lue 26/12) — SMIG textile et habillement 10,91 (1/7/2011),
 11,17 (1/12/2011), 11,44 (1/7/2012), 11,70 (1/12/2012), 11,97 (1/7/2013), 12,24 (1/12/2013) ; à ajouter à la phrase sur le textile.
 Relectures openfisca-morocco postées le 26/12 (demande roadmap ; rien fusionné) : #211 COMMENT (pension minimale CNSS modifiée : 500 DH 2002-2008,
 1 000 DH 2011-2022 ; relock du lab), #219 REQUEST_CHANGES (référence dividendes déplacée ; dividendes à 10 % en 2007, CGI 73-II-B-2°, BO 5487 bis
 p. 36 → valeur 15 % fausse 2007-2012), #220 #221 COMMENT, #228 #230 a posteriori, #229 correctif textile demandé. Suivre les réponses du contributeur.
-[ ] Source de la hausse des dividendes à 15 % (LF 2013 ?) non vérifiée. Points des relectures non relus : voir les relectures sur GitHub.
+[x] (relais 73) Hausse des dividendes à 15 % : LF 115-12 art. 7-I (73-II-B-2° abrogé, 66-I-A passé au C-3°, BO 6113 bis p. 3025) et 7-II-10 (produits versés dès le 1/1/2013, p. 3035), lu sur image. openfisca-morocco PR #239 (dividendes) et #240 (calendrier textile, suite de #229) ouvertes DEPUIS LE FORK benjello (droits redescendus en lecture ; roadmap : droits par l'org openfisca après transfert, ~28/12). Après fusion + release de #211 et #240 : prévenir deploy ET roadmap pour le relock du lab. Points des relectures non relus : voir les relectures sur GitHub.
 Note d'options CNSS/DEPF/DGI : docs/notes/options-premiere-administration.md (reco DEPF), envoyée à roadmap.
 FAIT (relais 72, suite, PR #95 a5cc0b3) : SMIG 1992 — décret 2.92.316 du 4/5/1992 (BO ar 4151 p. 585-586, image : 6,60 DH/h, 34,18 DH/j
 payables en argent dans l'agriculture, effet 1/5/1992) ; ligne au tableau SMIG fr + ar ; édition fr non trouvée (fr 4149-4157 parcourus).
