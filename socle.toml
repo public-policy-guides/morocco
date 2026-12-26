@@ -43,7 +43,7 @@ version_minimale = [0, 23, 0]   # références datées (PR #171) ; AF depuis le 
 explorateur = "https://parameters.ma.tax-benefit.org{prefixe_langue}/parameters/{chemin}/table/"
 prefixes_langue = { ar = "/ar" }
 # Modèle publié pour le job programmé (`ppg-tables --check`) : PyPI s'arrête à 0.18.19, on suit main.
-installation = "openfisca-morocco @ git+https://github.com/MasterSwords1/openfisca-morocco@main"
+installation = "openfisca-morocco @ git+https://github.com/openfisca/openfisca-morocco@main"
 
 [format]
 monnaie = { fr = " DH" }

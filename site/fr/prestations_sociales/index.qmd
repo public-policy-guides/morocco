@@ -141,7 +141,7 @@ Pour une famille de $n$ enfants qui ouvrent droit, le montant mensuel $AF$ (en d
 
 $$AF = a_1 \cdot \min(n, 3) + a_2 \cdot \max\big(0, \min(n, 6) - 3\big)$$
 
-où $a_1$ est le montant de chacun des trois premiers enfants et $a_2$ celui de chacun des enfants suivants. Depuis le 1^er^ janvier 2023, $a_1 = 300$ DH et $a_2 = 100$ DH : une famille de cinq enfants reçoit $3 \times 300 + 2 \times 100 = 1\,100$ DH par mois. Plusieurs de ces valeurs ont changé depuis 2008 (@tbl-prestations-af ; @sec-prestations-sociales-af-reformes).
+où $a_1$ est le montant de chacun des trois premiers enfants et $a_2$ celui de chacun des enfants suivants. Depuis le 1^er^ janvier 2023, $a_1 = 300$ DH et $a_2 = 100$ DH : une famille de cinq enfants reçoit $3 \times 300 + 2 \times 100 = 1\,100$ DH par mois. Ces valeurs ont changé plusieurs fois depuis 1979 (@tbl-prestations-af ; @sec-prestations-sociales-af-reformes).
 :::
 
 ```{python}
@@ -154,9 +154,9 @@ print(vues.table("af_cnss_evolution",
                  "tbl-prestations-af", links=True, attrs=".striped"))
 ```
 
-<!-- TODO (rapporteur) : tbl-prestations-af commence en 2008 ; les montants antérieurs (16 DH en 1963 ; 24 DH en 1966 ; 36 DH en 1979 ; 54/36 en 1988 ; 80/36 en 1991 ; 100/36 en 1994 ; 150/36 en 1996) sont à verser dans le dépôt des paramètres puis à rafraîchir (ppg-tables), non à écrire à la main. -->
+<!-- TODO (rapporteur) : tbl-prestations-af commence en 1979 depuis openfisca-morocco 0.27.0 ; les montants de 1963 (16 DH) et 1966 (24 DH) sont à verser dans le dépôt des paramètres puis à rafraîchir (ppg-tables), non à écrire à la main. -->
 
-Les montants antérieurs à 2008, de 16 DH par enfant en 1963 (24 DH en 1966) à 150 DH pour chacun des trois premiers enfants en 1996, sont donnés avec leurs textes dans @tbl-prestations-af-etapes et en @sec-prestations-sociales-af-reformes.
+Les montants antérieurs à 1979, 16 DH par enfant en 1963 puis 24 DH en 1966, sont donnés avec leurs textes dans @tbl-prestations-af-etapes et en @sec-prestations-sociales-af-reformes.
 
 L'allocation familiale ne se cumule pas avec l'[aide sociale directe](#g-aide-sociale-directe) pour un même enfant, et l'aide spéciale aux enfants orphelins ou abandonnés placés en institution ne vise que l'enfant qui n'est couvert par aucun régime d'allocations familiales [@bo-7253-2023, art. 5; @bo-7468-2025, art. 1, p. 9966] (@sec-prestations-sociales-asd).
 
