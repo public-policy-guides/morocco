@@ -1,0 +1,35 @@
+# Plan « organismes » du Maroc — séries des comptes propres d'un organisme (caisse), hors comptes nationaux.
+# Forme retenue par roadmap (26/12/2026) : ces séries ne relèvent ni de plan-macro.yml (opérations des comptes
+# nationaux), ni des contrôles, ni des séries longues. Ce fichier les déclare avec leur usage ; ppg-sanity
+# (contrôle catalog-caches-plan) lit tous les plan*.yml et y cherche le nom du fichier en cache.
+# Aucun outil du socle ne lit ce fichier comme un plan macro (socle.plan ne charge que plan-macro.yml).
+
+titre: Plan organismes — Maroc
+pays: MA
+unite: millions de dirhams
+
+organismes:
+  - organisme: CMR
+    libelle: Caisse marocaine des retraites, pensions civiles et militaires
+    source: MEF, rapports sur les établissements et entreprises publics (fiches signalétiques), PLF 2019 à 2026
+    usage: site/fr/caisses/index.qmd et site/ar/caisses/index.qmd, section « Les comptes de la CMR et de la CNSS » (#sec-caisses-eep)
+    series:
+      - {id: ma.eep_cmr_cotisations, cache: ma-eep-cmr-cotisations}
+      - {id: ma.eep_cmr_prestations, cache: ma-eep-cmr-prestations}
+      - {id: ma.eep_cmr_solde, cache: ma-eep-cmr-solde}
+  - organisme: CNSS, régime général
+    libelle: CNSS, régime général (allocations familiales, court et long terme), hors AMO
+    source: MEF, rapports sur les établissements et entreprises publics (fiches signalétiques), PLF 2019 à 2026
+    usage: site/fr/caisses/index.qmd et site/ar/caisses/index.qmd (#sec-caisses-eep)
+    series:
+      - {id: ma.eep_cnss_rg_cotisations, cache: ma-eep-cnss-rg-cotisations}
+      - {id: ma.eep_cnss_rg_prestations, cache: ma-eep-cnss-rg-prestations}
+      - {id: ma.eep_cnss_rg_solde, cache: ma-eep-cnss-rg-solde}
+  - organisme: CNSS, AMO
+    libelle: CNSS, assurance maladie obligatoire
+    source: MEF, rapports sur les établissements et entreprises publics (fiches signalétiques), PLF 2019 à 2026
+    usage: site/fr/caisses/index.qmd et site/ar/caisses/index.qmd (#sec-caisses-eep)
+    series:
+      - {id: ma.eep_cnss_amo_cotisations, cache: ma-eep-cnss-amo-cotisations}
+      - {id: ma.eep_cnss_amo_prestations, cache: ma-eep-cnss-amo-prestations}
+      - {id: ma.eep_cnss_amo_solde, cache: ma-eep-cnss-amo-solde}
