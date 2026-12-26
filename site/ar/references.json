@@ -4563,5 +4563,92 @@
       ]
     },
     "title-short": "BO 4203 (1993, ar), décret 2-92-965"
+  },
+  {
+    "id": "bo-3387-1977",
+    "type": "legislation",
+    "title": "Dahir portant loi n° 1-77-185 du 5 chaoual 1397 (19 septembre 1977) relatif à la présidence des conseils d'administration des établissements publics nationaux et régionaux",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3387",
+    "issued": {
+      "date-parts": [
+        [
+          1977,
+          9,
+          28
+        ]
+      ]
+    },
+    "page": "1042",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1977/BO_3387_fr.pdf",
+    "note": "BO n° 3387 du 14 chaoual 1397 (28 septembre 1977), p. 1042 (PDF p. 4), lu sur l'image. Art. 1 : présidence dévolue au Premier ministre ou à l'autorité gouvernementale déléguée ; art. 2 : droit de vote des autorités présidentes. Édition arabe : BO 3387 ar, p. 2701 (sommaire seulement lu). Collecte locale arrêtée en 1987 : lu depuis sgg.gov.ma.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO 3387 (1977)"
+  },
+  {
+    "id": "bo-7458-2025-ar",
+    "type": "legislation",
+    "title": "Décret n° 2.25.641 du 18 joumada I 1447 (10 novembre 2025) en application de l'art. 7 du dahir portant loi n° 1-72-184 : conseil d'administration de la CNSS",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7458",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          20
+        ]
+      ]
+    },
+    "page": "8670-8671",
+    "URL": "https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7458_Ar.pdf",
+    "note": "BO ar n° 7458 du 28 joumada I 1447 (20 novembre 2025), p. 8670 (art. 1 à 6) et 8671 (art. 7 à 10) ; lu sur l'image. URL sur le motif de BO 7383, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO 7458 (2025, ar)"
+  },
+  {
+    "id": "bo-7468-2025-ar",
+    "type": "legislation",
+    "title": "Arrêté n° 2815.25 du 7 joumada II 1447 (28 novembre 2025) répartissant les sièges des représentants des salariés et des employeurs au conseil d'administration de la CNSS",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7468",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          25
+        ]
+      ]
+    },
+    "page": "9968",
+    "URL": "https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7468_Ar.pdf",
+    "note": "BO ar n° 7468 du 4 rajab 1447 (25 décembre 2025), p. 9968 (colonne de droite) ; lu sur la couche texte, image lue en partie (noms complets de deux centrales syndicales tronqués). URL sur le motif de BO 7383, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO 7468 (2025, ar)"
   }
 ]

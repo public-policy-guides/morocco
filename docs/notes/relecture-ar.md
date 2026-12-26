@@ -140,3 +140,14 @@ Termes repris des textes arabes officiels : « مؤسسة عمومية موضو�
 بالتشغيل من الآن فصاعدا الاختصاصات والصلاحيات » (décret 2.92.965, BO ar 4203 p. 791). Lus par OCR, puis contrôlés à l'image pour les
 passages cités. Forgés (à relire) : le titre de la section, « وتتمثل الوصاية في بعض الصلاحيات », la légende du tableau et l'en-tête
 « الفصول المعنية ».
+
+Ajout (26/12/2026, relais 77) — caisses, § « إدارة الصندوق الوطني للضمان الاجتماعي والوصاية عليه » (#sec-caisses-cnss-tutelle), suite 1977-2025.
+Termes repris des textes arabes officiels (note /tmp/note-cnss-art6-12.md §5, lus sur l'image) : « وصاية الدولة », « المراقبة المالية للدولة على
+المنشآت العامة » (consolidé Adala, art. 6 ; elliptique au BO ar 7383 p. 1522), « الإدارة » (loi 02.24, art. 5, BO ar 7383 p. 1527), « المنظمات الأكثر
+تمثيلا », « لجان متخصصة » (art. 8 nouveau, BO ar 7383 p. 1526), citation « يعهد للصندوق بتدبير أنظمة أخرى للحماية الاجتماعية … يصادق عليها المجلس
+الإداري » (BO ar 7383 p. 1522). Comité : la page garde « لجنة التسيير والدراسة » (BO ar 3121, 1972) ; la note écrit « لجنة التدبير والدراسات » pour la
+rédaction postérieure : laquelle retenir ? Forgés ou traduits du fr (à relire face au BO) : « منسوخة ضمنيا » (traduction de l'ACAPS fr
+« implicitement abrogé ») ; « بمقرر للإدارة » (déchéance, art. 7) ; « مع مراعاة التشريع الجاري به العمل » (art. 8) ; « مع مراعاة الفصول 7 إلى 12 » (art. 14
+de 02.24) ; « النظام الأساسي للمستخدمين », « الهيكل التنظيمي », « إعادة الجدولة » (art. 9 et 13) ; noms des fédérations de chambres (« جامعة غرف
+الفلاحة… ») traduits du fr de la note, non relus sur l'arrêté 2815.25 (BO ar 7468 p. 9968) ; sigles UMT, UGTM, CDT, CGEM laissés en latin ; titre du
+dahir-loi 1.77.185 traduit (BO ar 3387 p. 2701 non lu) ; « السلطة الحكومية المفوضة », légende du tableau, toutes les phrases de liaison.
