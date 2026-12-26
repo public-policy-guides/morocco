@@ -2,9 +2,9 @@
 
 Les caisses de sécurité sociale : leurs régimes, leurs comptes et leurs réserves.
 
-Ce volume est une ébauche. Il donne les cotisations et les prestations des régimes de retraite de base publiées par l'[autorité de contrôle](#g-acaps), puis les comptes de la [CMR](#g-cmr) et de la [CNSS](#g-cnss) tirés des fiches annexées aux projets de loi de finances.
+Ce volume est une ébauche. Il donne les cotisations et les prestations des régimes de retraite de base publiées par l'[autorité de contrôle](#g-acaps), puis les comptes de la [CMR](#g-cmr) et de la [CNSS](#g-cnss) tirés des fiches annexées aux projets de loi de finances. Il décrit enfin l'administration de la CNSS et sa tutelle, telles que les fixe le dahir de 1972, et leur changement de 1988 à 1993.
 
-<!-- TODO (documentaliste) : rapports annuels de la CNSS et de la CMR (sites injoignables le 12 décembre 2026) ; régimes complémentaires (CIMR, RCAR) et assurance maladie obligatoire, tableaux 17 et 30 à 36 du rapport ACAPS. -->
+<!-- TODO (documentaliste) : rapports annuels de la CNSS et de la CMR (sites injoignables le 12 décembre 2026) ; régimes complémentaires (CIMR, RCAR) et assurance maladie obligatoire, tableaux 17 et 30 à 36 du rapport ACAPS ; administration de la CNSS après 1993 (art. 6 à 12 dans les rédactions des lois 17-02 et 02-24 ; conseil d'administration, tutelle financière, AMO). -->
 
 {{< include _gen/overview-policies.md >}}
 
@@ -27,6 +27,7 @@ tm.riche(p, ("ma.acaps_regimes_base", "ma.hcp_s1_editions", "ma.hcp_b111_ressour
 
 - @sec-caisses-regimes-base — Les cotisations et les prestations des régimes de retraite de base de 2012 à 2023, publiées par l'Autorité de contrôle des assurances et de la prévoyance sociale ; pour la CNSS, la ligne couvre les trois branches du régime général.
 - @sec-caisses-eep — Les cotisations, les prestations et le solde technique de la CMR et de la CNSS de 2015 à 2024, d'après les fiches du rapport sur les établissements et entreprises publics annexé au projet de loi de finances. Le solde technique de la CMR, négatif chaque année, passe de −3 660 millions de dirhams en 2015 à −9 130 millions en 2024.
+- @sec-caisses-cnss-tutelle — Le conseil d'administration de la CNSS et les pouvoirs du ministre de tutelle dans le dahir de 1972 ; le passage de la tutelle au ministre de la santé publique en 1988, puis son retour au ministre chargé de l'emploi en 1993.
 
 {{< include _gen/overview-families.md >}}
 
@@ -88,3 +89,20 @@ for regime, slug, titre in [("cmr", "caisses-eep-cmr", "Caisse marocaine des ret
 
 La fiche de la CMR couvre toute la caisse, pensions civiles et militaires ; l'ACAPS ne retient que le régime des pensions civiles. Pour le régime général de la CNSS, les cotisations des fiches restent à moins de 1 milliard de dirhams de celles de l'ACAPS de 2017 à 2023 ; les prestations, elles, s'en écartent de 0,8 à 5,6 milliards, et la fiche ne les définit pas. Les deux séries se lisent côte à côte, sans s'enchaîner. Deux soldes de 2024 ne s'expliquent pas par la fiche : celui de l'AMO (2 607 millions publiés, 2 495 millions par différence) et celui de la CMR (-9 130 millions, contre -9,24 milliards à la page 44 du même rapport) [@mef-eep-plf2026]. Pour 2015 et 2016, les montants de la CNSS sont arrondis à la centaine de millions [@mef-eep-plf2019].
 :::
+
+## L'administration de la CNSS et sa tutelle {#sec-caisses-cnss-tutelle}
+
+Le dahir portant loi n° 1-72-184 du 27 juillet 1972, qui régit le régime de sécurité sociale, confie sa gestion à la [CNSS](#g-cnss), « établissement public placé sous la tutelle administrative du ministre chargé du travail » [@bo-3121-1972, art. 1, p. 1150]. Dans sa rédaction d'origine, la caisse est administrée par un conseil d'administration de vingt-quatre membres titulaires : huit représentants de l'État, huit des travailleurs et huit des employeurs, nommés pour trois ans par arrêté du ministre chargé du travail, ceux des travailleurs et des employeurs sur proposition des organisations professionnelles les plus représentatives. Le ministre désigne le président du conseil parmi les administrateurs. Entre deux réunions, un comité de gestion et d'études suit la gestion de la caisse ; présidé par le président du conseil, il comprend l'administrateur représentant le ministère des finances, deux administrateurs représentant les travailleurs et deux représentant les employeurs [@bo-3121-1972, art. 7 et 8, p. 1151].
+
+La tutelle tient en quelques pouvoirs. Les décisions du conseil sont communiquées au ministre chargé du travail dans les quinze jours. S'il les juge contraires à la loi ou de nature à compromettre l'équilibre financier du régime, il en demande le réexamen ; si le conseil maintient sa décision, il peut l'annuler, après avis conforme du ministre des finances lorsqu'il s'agit d'une mesure financière. Sans décision ministérielle dans les quinze jours, la décision du conseil prend effet [@bo-3121-1972, art. 10, p. 1151]. Le ministre approuve aussi le règlement intérieur de la caisse (art. 12) et autorise, avec le ministre des finances, ses achats d'immeubles et ses emprunts (art. 6) [@bo-3121-1972, p. 1151]. Les deux ministres proposent ensemble le décret qui règle les fonds de réserve de la caisse (art. 29) ; ils fixent chaque année le taux d'intérêt des fonds qu'elle dépose à la Caisse de dépôt et de gestion (art. 30) [@bo-3121-1972, p. 1153].
+
+De 1988 à 1993, ces attributions passent au ministre de la santé publique, puis reviennent au ministre chargé de l'emploi. Le décret de 1988 a été pris après deux décisions de la chambre constitutionnelle de 1987 (n° 221 et 222), qu'il vise ; il n'expose pas ses motifs [@bo-3940-1988, p. 152].
+
+| Date et texte | Articles visés | Ce qui change |
+|---|---|---|
+| [2 mai 1988]{.insecable}, décret n° 2-87-738 [@bo-3940-1988, art. 1 à 4, p. 152] | Art. 1, 6, 10, 12, 29 et 30 ; art. 3, 19, 20, 40, 41, 44 et 68 ; art. 7 ; art. 8, 7^e^ alinéa | Attributions du ministre du travail au titre des art. 1, 6, 10, 12, 29 et 30 → ministre de la santé publique (art. 1). Le ministre de la santé publique peut proposer, « concurremment avec le ministre des finances et le ministre chargé du travail », les mesures d'application des art. 3, 19, 20, 40, 41, 44 et 68 (art. 2). Membres du conseil d'administration nommés ou déchus par arrêté → par décret (art. 3). Comité : deux administrateurs représentant les travailleurs et deux les employeurs → trois et trois, avec les administrateurs représentant le ministre chargé du travail et le ministre chargé des finances ; présidence ouverte à « l'autorité gouvernementale déléguée » par le président du conseil (art. 4) |
+| [29 avril 1993]{.insecable}, décret n° 2-92-965 [@bo-4203-1993-cnss, art. 1, p. 191] | Art. 1 et 2 du décret n° 2-87-738 | Art. 1 et 2 du décret de 1988 abrogés ; les attributions et pouvoirs qu'ils donnaient au ministre de la santé publique sont « désormais exercés par le ministre chargé de l'emploi ». Les art. 3 et 4 du décret de 1988 ne sont pas touchés |
+
+: La tutelle de la CNSS, 1988-1993 : textes et articles {#tbl-caisses-cnss-tutelle}
+
+Ces articles ont changé depuis. D'après le texte consolidé au 3 mars 2025, la loi n° 17-02 a modifié les articles 6, 7 et 9 ; la loi n° 02-24 a modifié les articles 1, 6, 7, 9 et 12 et remplacé l'article 8 ; la loi n° 03-14 a modifié le troisième alinéa de l'article 1 [@adala-dahir-1-72-184-2025, notes des art. 1, 6, 7, 8, 9 et 12, p. 5 et 8-11]. Le guide n'a pas encore lu ces rédactions : la composition actuelle du conseil n'est pas décrite ici.

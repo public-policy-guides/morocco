@@ -4584,5 +4584,117 @@
       ]
     },
     "title-short": "BO 4151 (1992, ar)"
+  },
+  {
+    "id": "bo-3940-1988",
+    "type": "legislation",
+    "title": "Décret n° 2-87-738 du 15 ramadan 1408 (2 mai 1988) modifiant le dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3940",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1988/bo_3940_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1988,
+          5,
+          4
+        ]
+      ]
+    },
+    "note": "BO n° 3940 du 17 ramadan 1408 (4 mai 1988), p. 152 (visas, art. 1 à 5) ; PDF image, lu sur l'image (PDF p. 8). Art. 1 : attributions du ministre du travail au titre des art. 1, 6, 10, 12, 29 et 30 du dahir transférées au ministre de la santé publique ; art. 2 : pouvoir de proposer, concurremment avec le ministre des finances et le ministre chargé du travail, les mesures d'application des art. 3, 19, 20, 40, 41, 44 et 68 ; art. 3 : nomination et déchéance des membres du conseil d'administration par décret ; art. 4 : nouveau 7e alinéa de l'art. 8 (comité). Édition arabe : BO ar 3940, p. 415.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO 3940 (1988)"
+  },
+  {
+    "id": "bo-3940-1988-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.87.738 صادر في 15 من رمضان 1408 (2 ماي 1988) بتغيير الظهير الشريف رقم 1.72.184 بتاريخ 15 من جمادى الآخرة 1392 (27 يوليو 1972) المعتبر بمثابة قانون يتعلق بنظام الضمان الاجتماعي",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "3940",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1988/BO_3940_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1988,
+          5,
+          4
+        ]
+      ]
+    },
+    "note": "BO ar n° 3940 du 17 ramadan 1408 (4 mai 1988), p. 415 (art. 1 à 5) ; PDF image, lu sur l'image (PDF p. 11).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO 3940 (1988, ar)"
+  },
+  {
+    "id": "bo-4203-1993-cnss",
+    "type": "legislation",
+    "title": "Décret n° 2-92-965 du 7 kaada 1413 (29 avril 1993) abrogeant les articles 1 et 2 du décret n° 2-87-738 du 15 ramadan 1408 (2 mai 1988) modifiant le dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4203",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1993/bo_4203_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1993,
+          5,
+          19
+        ]
+      ]
+    },
+    "note": "BO n° 4203 du 27 kaada 1413 (19 mai 1993), p. 191 (visas, art. 1 et 2) ; PDF image, lu sur l'image (PDF p. 3). Art. 1 : art. 1 et 2 du décret n° 2-87-738 abrogés ; les attributions et pouvoirs qu'ils donnaient au ministre de la santé publique sont exercés par le ministre chargé de l'emploi. Édition arabe : BO ar 4203, p. 791.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO 4203 (1993), décret 2-92-965"
+  },
+  {
+    "id": "bo-4203-1993-cnss-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.92.965 صادر في 7 ذي القعدة 1413 (29 أبريل 1993) بنسخ المادتين 1 و2 من المرسوم رقم 2.87.738 الصادر في 15 من رمضان 1408 (2 ماي 1988) بتغيير الظهير الشريف رقم 1.72.184 بتاريخ 15 من جمادى الآخرة 1392 (27 يوليو 1972) المعتبر بمثابة قانون يتعلق بنظام الضمان الاجتماعي",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "4203",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1993/BO_4203_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1993,
+          5,
+          19
+        ]
+      ]
+    },
+    "note": "BO ar n° 4203 du 27 kaada 1413 (19 mai 1993), p. 791 (art. 1) ; PDF image, lu sur l'image (PDF p. 5).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO 4203 (1993, ar), décret 2-92-965"
   }
 ]
