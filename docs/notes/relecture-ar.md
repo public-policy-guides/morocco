@@ -132,3 +132,11 @@ Deux paragraphes ar traduits du fr ; vocabulaire repris du BO ar (7006, 7043 م�
 « الحد الأدنى السنوي للأجر », « الواجب التكميلي » (forme du décret 2-21-749 non relue : « الواجبات التكميلية » ailleurs dans la page).
 Ajout (même jour) : phrase ar des professions libérales (termes repris de la liste du décret 2-21-528,
 BO 7043 مكرر p. 9876 : القوابل، المروضون الطبيون، النظاراتيون، صناع رمامات الأسنان، المختصون في الحمية والتغذية…) ; loi 47-23 : forme du BO reprise.
+
+Ajout (26/12/2026, relais 75) — caisses, section « إدارة الصندوق الوطني للضمان الاجتماعي والوصاية عليه » (#sec-caisses-cnss-tutelle).
+Termes repris des textes arabes officiels : « مؤسسة عمومية موضوعة تحت الوصاية الإدارية للوزير المكلف بالشغل », « مجلس إداري »,
+« لجنة للتسيير والدراسة », « المتصرف ممثل الوزارة المكلفة بالمالية » (dahir 1-72-184, BO ar 3121 p. 2178-2180) ; « السلطة الحكومية التي
+يفوض إليها ذلك », « عضو مجلس الإدارة الذي يمثل الوزير المكلف بالمالية » (décret 2.87.738, BO ar 3940 p. 415) ; « ويمارس الوزير المكلف
+بالتشغيل من الآن فصاعدا الاختصاصات والصلاحيات » (décret 2.92.965, BO ar 4203 p. 791). Lus par OCR, puis contrôlés à l'image pour les
+passages cités. Forgés (à relire) : le titre de la section, « وتتمثل الوصاية في بعض الصلاحيات », la légende du tableau et l'en-tête
+« الفصول المعنية ».

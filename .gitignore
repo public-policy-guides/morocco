@@ -67,3 +67,4 @@ data/diagnostics/
 # rendu local de la page Contribuer (ppg-verify-all)
 site/*/contribute.html
 site/*/contribute_files/
+figures-denominateurs.csv*
