@@ -9,7 +9,11 @@ dite) pour le premier résultat ; MANIFEST : retirer collecter.py des writers (t
 FAIT (relais 74) : Q62 test_years → openfisca-morocco PR #242 (fork) : IPE = 0 avant 2014-12 (débloque cotisations et IR 2007-2014),
 ASD datée 2023-12 ; KNOWN_GAPS en cliquet (AMO < 2016, IS < 2023, retenue mensuelle < 2016, taxes locales < 2008, AF < 2008-07 fermée par
 #241). ppg-core monté + ppg-sanity (PR #100) : faux positifs à signaler (references.json vides par volume ; « ligne 2008 » ; dates d'effet
-légales). [ ] ceq-maroc branche lot1-tva-deciles (table TVA 2014, tva.py, deciles xtile, tableau 5) : PR à ouvrir, jeu figé à régénérer.
+légales). [x] ceq-maroc PR #2 fusionnée (table TVA 2014, tva.py, déciles xtile, tableau 5 : 0/63 hors tolérance), jeu figé régénéré.
+Premier calcul (NON publiable) : TVA incluse / DAM de 3,7 % (D1) à 4,4 % (D9), 4,2 % (D10) ; 22,9 MMDH ; MAIS 25,9 % de la DAM en
+rubriques « mixtes » sans taux. [ ] Lot 1 suite : répartir les 62 rubriques mixtes (nomenclature à 4 chiffres, parts à documenter) et
+trancher les 55 indécidables (produits agricoles bruts, enseignement privé, cafés) ; ensuite calage sur les recettes de TVA intérieure 2014.
+morocco PR #101 : rendu local de la page Contribuer retiré (commité par erreur dans #100 via git add -A) et ignoré.
 [ ] AMO avant 2016 dans openfisca-morocco (historique 2005-2016 à sourcer ; recherche ralentie par l'auteur).
 FAIT (relais 74) : D-AF option B → openfisca-morocco PR #241 (fork) : `salaire_minimum_mensuel` 80 DH au 1/1/1979 (2-78-622 art. 2,
 BO 3469 p. 258, art. 4 effet 1/1/1979) puis 500 DH au 21/3/2002 (2-01-2722, BO 4988 p. 159, en vigueur à publication), lus sur image ;
