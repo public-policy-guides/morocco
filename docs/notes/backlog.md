@@ -25,11 +25,7 @@ légales). [x] ceq-maroc PR #2 fusionnée (table TVA 2014, tva.py, déciles xtil
 Premier calcul (NON publiable) : TVA incluse / DAM de 3,7 % (D1) à 4,4 % (D9), 4,2 % (D10) ; 22,9 MMDH ; MAIS 25,9 % de la DAM en
 rubriques « mixtes » sans taux. [ ] Lot 1 suite : répartir les 62 rubriques mixtes (nomenclature à 4 chiffres, parts à documenter) et
 trancher les 55 indécidables (produits agricoles bruts, enseignement privé, cafés) ; ensuite calage sur les recettes de TVA intérieure 2014.
-  DÉCISION ATTENDUE (relais 75, méthode des rubriques mixtes) : A. bornes — taux minimal et taux maximal de la rubrique, résultat en
-  intervalle par décile (aucune part inventée ; intervalle large tant que 25,9 % de la DAM est mixte) ; B. prorata selon les sous-rubriques à
-  4 chiffres de l'ENCDM quand elles existent (exact là où le détail existe, travail de table) ; C. taux dominant de la rubrique (simple,
-  non sourcé). Recommandation : A pour le premier résultat, puis B rubrique par rubrique ; C écartée. Ce qui ferait changer d'avis :
-  si le détail à 4 chiffres couvre presque toute la part mixte, passer directement à B. Recherche ralentie : rien de lancé.
+  DÉCIDÉ (Mahdi, 26/12) : méthode A (bornes). FAIT (relais 76) : ceq-maroc PR #3 (main 9145e90), `tva_par_menage_bornes` ; rubriques sans taux encadrées par 0-20 % tant que `taux_min`/`taux_max` ne sont pas renseignés ; premier intervalle : TVA incluse 4,17 à 8,49 % de la DAM (22,9 à 46,6 Md DH), détail par décile dans ceq-maroc docs/tva-2014-sources.md. [ ] Suite (méthode B) : resserrer rubrique par rubrique (notes de la table, sous-rubriques à 4 chiffres) ; recherche ralentie.
 morocco PR #101 : rendu local de la page Contribuer retiré (commité par erreur dans #100 via git add -A) et ignoré.
 [ ] AMO avant 2016 dans openfisca-morocco (historique 2005-2016 à sourcer ; recherche ralentie par l'auteur).
 FAIT (relais 74) : D-AF option B → openfisca-morocco PR #241 (fork) : `salaire_minimum_mensuel` 80 DH au 1/1/1979 (2-78-622 art. 2,
@@ -47,7 +43,7 @@ transfert ~28/12) ; guide PR #97 (textile 2011-2013) ; openfisca-data-manager PR
 ColumnSpec, échantillon synthétique, point d'entrée `openfisca_data_manager.injectors`) ; note `docs/notes/encdm-2014-genealogie.md` ;
 **dépôt privé benjello/ceq-maroc** (MOD-19 étape 2) : injecteur `morocco:encdm:2014`, 383 totaux de la note technique HCP reproduits
 à 1e-6, conservation 303 rubriques = DAM à 2 DH (arrondi), jeu figé écrit sous ~/data/morocco/hcp/derive/encdm-2014 (fiche.json, CI verte).
-[ ] Signal relock : quand openfisca-morocco publie une release contenant #211 et #240 → prévenir deploy ET roadmap (deploy attend).
+[ ] Signal relock (relais 76 : toujours rien ; #239/#240 vertes, #241/#242 smoke test serve relancé ; worktrees /tmp/wt-daf et /tmp/wt-years supprimés sur consigne, commits sur les PR du fork) : quand openfisca-morocco publie une release contenant #211 et #240 → prévenir deploy ET roadmap (deploy attend).
 [x] Q60 (feu vert roadmap 26/12) : `ppg-move --apply` official-gazettes/morocco → policy-guides-sources/morocco/corpus/jo (12 734 fichiers,
 32,34 Go, mêmes inodes ; df : +1 Mo) ; `--verify` : seul provenance.csv a un lien unique (réécrit par git au pull, même SHA256) ;
 ppg-repath table : 0 missing ; chemins cités réécrits (sources-bo.md, notes documentation TNS, agents herites + ppg-agents) ; entrée
