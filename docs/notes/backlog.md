@@ -2,6 +2,16 @@
 
 ## PROCHAINES ÉTAPES (pause du 2026-12-24, main 4dab6be ; consigne de Mahdi : reprendre par les tâches courtes)
 
+FAIT (relais 75, 26/12) : #102 fusionnée ; nettoyage git : 57 branches locales et 65 branches distantes déjà fusionnées supprimées
+(morocco : il ne reste que main) ; ceq-maroc et openfisca-morocco : aucune branche locale fusionnée. ppg-sanity : 0 erreur ; les
+avertissements restants sont les faux positifs déjà signalés à roadmap (references.json vides par volume, « ligne 2008 » = ligne de barème,
+dates d'effet futures, lien sante.gov.ma refusé), sauf 9 séries EEP non tracées (ma.eep_cmr_*, ma.eep_cnss_amo_*, ma.eep_cnss_rg_* :
+cotisations, prestations, solde ; figures du volume caisses). [ ] À TRANCHER (comptable-national, pas urgent) : A. rattacher ces séries
+dans plan-macro.yml (D.61/D.62 des caisses : demande un dispositif CNSS RG, que le plan écarte aujourd'hui) ; B. les déclarer
+`controle_de` des agrégats D.61/D.62 du HCP (recoupement caisses ↔ comptes) ; C. demander au socle (roadmap) une catégorie « comptes
+propres d'un organisme » que ppg-sanity reconnaîtrait. Recommandation : B si le recoupement est fait réellement, sinon C ; A plus tard,
+quand le volume caisses aura son dispositif. openfisca-morocco : #211, #239 à #242 toujours ouvertes (MasterSwords1), pas de release ;
+worktrees /tmp/wt-daf et /tmp/wt-years conservés jusqu'à fusion de #241 et #242.
 DÉCISIONS de Mahdi du 26/12 (relais 74, recommandations suivies) : D-AF = B (paramètre de salaire minimum AF 1979-2008 + formule
 datée, plafond 6 enfants) ; ceq-maroc reste PRIVÉ sous benjello jusqu'au premier résultat ; TVA lot 2 : part_formelle = 1 (borne haute,
 dite) pour le premier résultat ; MANIFEST : retirer collecter.py des writers (transmis à roadmap, propriétaire du manifeste) ;
