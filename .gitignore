@@ -63,3 +63,7 @@ site/*/index_files/
 data/diagnostics/
 .pi/ghost-autocomplete/
 **/.render-times.json
+
+# rendu local de la page Contribuer (ppg-verify-all)
+site/*/contribute.html
+site/*/contribute_files/
