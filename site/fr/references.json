@@ -4839,5 +4839,121 @@
       ]
     },
     "title-short": "BO 3140 (1973)"
+  },
+  {
+    "id": "bo-5167-2003-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.03.194 صادر في 14 من رجب 1424 (11 سبتمبر 2003) بتنفيذ القانون رقم 65.99 المتعلق بمدونة الشغل",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "5167",
+    "issued": {
+      "date-parts": [
+        [
+          2003,
+          12,
+          8
+        ]
+      ]
+    },
+    "page": "3969-4135",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2003/BO_5167_ar.pdf",
+    "note": "BO ar n° 5167 du 13 chaoual 1424 (8 décembre 2003), p. 3969 (dahir de promulgation), 4027 (art. 184), 4071 (art. 356 à 358) et 4135 (art. 589) ; PDF image sans couche texte, lu sur l'image (page imprimée = page PDF + 3966). URL sur le motif des BO ar de 2002-2004, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 5167 (2003, ar)"
+  },
+  {
+    "id": "bo-4012-1989",
+    "type": "legislation",
+    "title": "Décret n° 2-89-447 du 5 safar 1410 (7 septembre 1989) modifiant l'arrêté du 19 ramadan 1368 (16 juillet 1949) déterminant la valeur des pourboires et des avantages en nature perçus par certaines catégories de travailleurs et entrant en ligne de compte pour le calcul du salaire minimum",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4012",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1989/bo_4012_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1989,
+          9,
+          20
+        ]
+      ]
+    },
+    "page": "251",
+    "note": "BO n° 4012 du 20 septembre 1989, p. 251 (PDF p. 3) : article unique, barème de la nourriture du personnel des hôtels, cafés et restaurants par tranche de salaire mensuel en argent (S.M.L. × 1 à × 2,5) ; pas de date d'effet propre. Visa : décret 2-89-247. PDF image, lu sur l'image ; édition arabe non lue.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 4012 (1989)"
+  },
+  {
+    "id": "bo-4084-1991-nature",
+    "type": "legislation",
+    "title": "Décret n° 2-91-32 du 17 joumada II 1411 (4 janvier 1991) modifiant l'arrêté du 19 ramadan 1368 (16 juillet 1949) déterminant la valeur des pourboires et des avantages en nature perçus par certaines catégories de travailleurs et entrant en ligne de compte pour le calcul du salaire minimum",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4084",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1991/bo_4084_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1991,
+          2,
+          6
+        ]
+      ]
+    },
+    "page": "38-39",
+    "note": "BO n° 4084 du 21 rejeb 1411 (6 février 1991), p. 38-39 (PDF p. 2-3) : article unique, barème de la nourriture du personnel des hôtels, cafés et restaurants ; pas de date d'effet propre. La signature porte « 4 janvier 1990 », le titre et le sommaire 1991 (erreur d'impression). Visa : décret 2-91-33 (même numéro, p. 39, bo-4084-1991). PDF image, lu sur l'image ; texte arabe non lu.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 4084 (1991), avantages en nature"
+  },
+  {
+    "id": "bo-4159-1992",
+    "type": "legislation",
+    "title": "Décret n° 2-92-486 du 24 hija 1412 (26 juin 1992) modifiant l'arrêté du 19 ramadan 1368 (16 juillet 1949) déterminant la valeur des pourboires et des avantages en nature perçus par certaines catégories de travailleurs et entrant en ligne de compte pour le calcul du salaire minimum",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4159",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1992/bo_4159_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1992,
+          7,
+          15
+        ]
+      ]
+    },
+    "page": "323-324",
+    "note": "BO n° 4159 du 15 juillet 1992, p. 323-324 (PDF p. 19-20) : article unique, barème de la nourriture du personnel des hôtels, cafés et restaurants ; pas de date d'effet propre. Visa : décret 2-92-316. PDF image, lu sur l'image ; édition arabe non lue.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 4159 (1992)"
   }
 ]

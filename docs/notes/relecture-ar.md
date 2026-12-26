@@ -162,3 +162,18 @@ Termes repris de la page ou de textes ar déjà lus : « المقدار الشه
 du numéro) ; « عن رئيس المجلس وبتفويض منه، من طرف المدير العام للديوان الملكي أحمد رضا كديرة » (formule de signature et graphie du nom) ;
 « الأولاد الذين يخولون الحق وحدود السن » ; « حصة للأجير » (part salariale) ; « التعويضات القصيرة الأمد / الطويلة الأمد » (repris du titre de
 section de la page) ; « السقف الشهري » ; « شرط الأجرة (أقدم نص محدد) » (cellule « Ce qui y naît ») ; « لم تُقارن حرفيًا ».
+
+Ajout (27/12/2026) — prestations sociales, salaire minimum et code du travail (#sec-prestations-sociales-smig, 3e phrase et suivantes) ; art. 40
+après 2014 (#sec-prestations-sociales-af-reformes, « سنة 2014 »). Lu sur l'image du BO ar 5167 (p. 3969, 4027, 4071, 4135) et repris mot pour
+mot : intitulé du dahir 1.03.194 ; « يسري مفعول … بعد انصرام أجل ستة أشهر من تاريخ نشره » (art. 589) ; « مدة الشغل العادية المقررة للأجراء في
+2288 ساعة في السنة أو 44 ساعة في الأسبوع » (art. 184) ; « بنص تنظيمي », « الحلوان », « مكملات الأجر مادية كانت أو عينية », « الفوائد العينية »
+(art. 356-357) ; définition de l'art. 358 (« القيمة الدنيا المستحقة للأجير… »). Forgés, à relire : « بحساب المدة من تاريخ إلى تاريخ » (fr « de date
+à date ») ; « حساب أُجري هنا » ; « حاصل ضرب الأجر عن الساعة في مدة لا تنص عليها المدونة » ; « ولم يُرصد أي تعديل لاحق للفصل » ; « فهامش النص
+المدمج … لا يذكر سوى القانون رقم 03.14 » ; « ويستند هذا الحد إلى مدونة الشغل » ; graphie « 65.99 » (BO ar) au lieu de « 65-99 » ailleurs sur la page.
+
+Ajout (27/12/2026) — prestations sociales, avantages en nature 1989-1992 (#sec-prestations-sociales-smig, paragraphe « وقبل مدونة الشغل »).
+Éditions arabes des BO 4012, 4082/4084 et 4159 non lues : paragraphe traduit du BO fr, à relire face à elles. Termes repris du BO ar 5167
+(art. 357) : « الحلوان », « مكملات الأجر … العينية », « الفوائد العينية ». Forgés, à relire : intitulé de l'arrêté de 1949 (« قرار … يحدد قيمة الحلوان
+والمزايا العينية التي تتقاضاها بعض فئات العمال والتي تدخل في حساب الحد الأدنى للأجر ») ; « تغذية مستخدمي الفنادق والمقاهي والمطاعم » ;
+« أجر أساسي » ; « شريحة الأجر الشهري النقدي » ; « باستثناء المنح والتعويضات » ; « تاريخًا خاصًا لسريان مفعوله » ; graphie des numéros (2.89.447,
+2.91.32, 2.92.486).
