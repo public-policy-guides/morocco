@@ -25,6 +25,11 @@ légales). [x] ceq-maroc PR #2 fusionnée (table TVA 2014, tva.py, déciles xtil
 Premier calcul (NON publiable) : TVA incluse / DAM de 3,7 % (D1) à 4,4 % (D9), 4,2 % (D10) ; 22,9 MMDH ; MAIS 25,9 % de la DAM en
 rubriques « mixtes » sans taux. [ ] Lot 1 suite : répartir les 62 rubriques mixtes (nomenclature à 4 chiffres, parts à documenter) et
 trancher les 55 indécidables (produits agricoles bruts, enseignement privé, cafés) ; ensuite calage sur les recettes de TVA intérieure 2014.
+  DÉCISION ATTENDUE (relais 75, méthode des rubriques mixtes) : A. bornes — taux minimal et taux maximal de la rubrique, résultat en
+  intervalle par décile (aucune part inventée ; intervalle large tant que 25,9 % de la DAM est mixte) ; B. prorata selon les sous-rubriques à
+  4 chiffres de l'ENCDM quand elles existent (exact là où le détail existe, travail de table) ; C. taux dominant de la rubrique (simple,
+  non sourcé). Recommandation : A pour le premier résultat, puis B rubrique par rubrique ; C écartée. Ce qui ferait changer d'avis :
+  si le détail à 4 chiffres couvre presque toute la part mixte, passer directement à B. Recherche ralentie : rien de lancé.
 morocco PR #101 : rendu local de la page Contribuer retiré (commité par erreur dans #100 via git add -A) et ignoré.
 [ ] AMO avant 2016 dans openfisca-morocco (historique 2005-2016 à sourcer ; recherche ralentie par l'auteur).
 FAIT (relais 74) : D-AF option B → openfisca-morocco PR #241 (fork) : `salaire_minimum_mensuel` 80 DH au 1/1/1979 (2-78-622 art. 2,
