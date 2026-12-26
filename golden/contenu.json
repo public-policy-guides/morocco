@@ -52,12 +52,12 @@
    ]
   },
   "ar/caisses/index.html": {
-   "empreinte": "b25a8e8ec0f53a43f09e5dc52e1db6eb071e02c4",
-   "empreinte_cellules": "2aa89c1cfbeeae1db09c628c9e403f2f2f14411d",
+   "empreinte": "95a0f0c92330fa9df4e396acd3c0590564d3ce93",
+   "empreinte_cellules": "ac7638c95f07ca69d5160d7ef7f35611b0b9e477",
    "empreinte_titres": "60c644828ffac7e28845e490749262d12d3e49a3",
    "figures": 6,
-   "mots_prose": 3304,
-   "n_cellules": 338,
+   "mots_prose": 4655,
+   "n_cellules": 353,
    "titres": [
     "المحتويات",
     "صناديق الضمان الاجتماعي",
@@ -553,12 +553,12 @@
    ]
   },
   "fr/caisses/index.html": {
-   "empreinte": "781a4951a4d7f026f28ad64e391a1bf3b4bbe741",
-   "empreinte_cellules": "ce2e0147629b49d1879e5af99b35bce5c497ee72",
+   "empreinte": "024d16a2e886af4c7c4d4ae4cabecf47cea5dc31",
+   "empreinte_cellules": "049342b3d16d8e302036fa6b2e90e704eb043cbf",
    "empreinte_titres": "7d7ece006095f0f95cc5737c37d491d291282df3",
    "figures": 6,
-   "mots_prose": 3449,
-   "n_cellules": 338,
+   "mots_prose": 5316,
+   "n_cellules": 353,
    "titres": [
     "Table des matières",
     "Les caisses de sécurité sociale",
