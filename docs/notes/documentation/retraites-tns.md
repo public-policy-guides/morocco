@@ -1,7 +1,7 @@
 # Note documentaire — régime de pensions des travailleurs non salariés (TNS), géré par la CNSS
 
 Passe du 2026 (documentaliste ; lecture seule, hors ce fichier). Collecte lue :
-`~/data/policy-guides-sources/official-gazettes/morocco/pdf/{fr,ar}/<année>/`. Travail OCR dans `/tmp/tns`.
+`~/data/policy-guides-sources/morocco/corpus/jo/pdf/{fr,ar}/<année>/`. Travail OCR dans `/tmp/tns`.
 Statuts : **V-img** = chiffre relu sur l'image recadrée ; **V-ocr** = texte OCR net (tesseract fra, 250 dpi), non relu à l'image ;
 **V-txt** = couche texte du PDF ; **NV** = non vérifié.
 

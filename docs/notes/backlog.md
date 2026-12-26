@@ -2,6 +2,19 @@
 
 ## PROCHAINES ÉTAPES (pause du 2026-12-24, main 4dab6be ; consigne de Mahdi : reprendre par les tâches courtes)
 
+DÉCISIONS de Mahdi du 26/12 (relais 74, recommandations suivies) : D-AF = B (paramètre de salaire minimum AF 1979-2008 + formule
+datée, plafond 6 enfants) ; ceq-maroc reste PRIVÉ sous benjello jusqu'au premier résultat ; TVA lot 2 : part_formelle = 1 (borne haute,
+dite) pour le premier résultat ; MANIFEST : retirer collecter.py des writers (transmis à roadmap, propriétaire du manifeste) ;
+2-87-738 + 2-92-965 : section gouvernance à décider par l'architecte (volume caisses).
+FAIT (relais 74) : D-AF option B → openfisca-morocco PR #241 (fork) : `salaire_minimum_mensuel` 80 DH au 1/1/1979 (2-78-622 art. 2,
+BO 3469 p. 258, art. 4 effet 1/1/1979) puis 500 DH au 21/3/2002 (2-01-2722, BO 4988 p. 159, en vigueur à publication), lus sur image ;
+formule datée ; plafond 6 enfants depuis 1979. CHOIX NOTÉS : non modélisés = 4 enfants non déclarés du régime antérieur (sous-estime les
+familles > 6 enfants avant le texte de suppression, non identifié), réserve 1961, salaire moyen des saisonniers. PR sur main (l'historique
+AF 1979-2008 y est depuis 0.25.0 ; pas d'empilement sur #211). MANIFEST collecter.py : transmis à roadmap (intercom 26/12).
+[ ] Gouvernance CNSS (2-87-738, 2-92-965) : plan rendu (docs/notes/plan-gouvernance-cnss.md). CHOIX RETENU (reco architecte) : option A,
+section courte `## L'administration de la CNSS et sa tutelle {#sec-caisses-cnss-tutelle}` à la fin de site/fr/caisses/index.qmd (+ ar),
+tableau-registre 2 lignes ; repli B (encadré) si l'antécédent n'est pas relu. Prérequis : lire BO 3121 (dahir 1-72-184 d'origine, art. 1,
+6-12, 29, 80) ; puis rédacteur + clés BO 3940 et BO 1992.
 FAIT le 2026-12-26 (relais 73) : openfisca-morocco #239 (dividendes 10 % 2007-2012 / 15 % au 1/1/2013, LF 115-12) et #240
 (calendrier SMIG textile, suite de #229) ouvertes depuis le fork benjello (droits redescendus en lecture ; droits par l'org openfisca après
 transfert ~28/12) ; guide PR #97 (textile 2011-2013) ; openfisca-data-manager PR #19 → **7.7.0 publiée** (MOD-19 étape 1 : Injector,
@@ -9,10 +22,21 @@ ColumnSpec, échantillon synthétique, point d'entrée `openfisca_data_manager.i
 **dépôt privé benjello/ceq-maroc** (MOD-19 étape 2) : injecteur `morocco:encdm:2014`, 383 totaux de la note technique HCP reproduits
 à 1e-6, conservation 303 rubriques = DAM à 2 DH (arrondi), jeu figé écrit sous ~/data/morocco/hcp/derive/encdm-2014 (fiche.json, CI verte).
 [ ] Signal relock : quand openfisca-morocco publie une release contenant #211 et #240 → prévenir deploy ET roadmap (deploy attend).
-[ ] Q60 (roadmap) : arborescence pays par cp -al pour official-gazettes/morocco — ATTENDRE fin du pilote egypt + feu vert roadmap ; aucune
-collecte à lancer d'ici là (dossier figé, dernière collecte finie le 25/12 22:09).
-[ ] MOD-19 suite (ceq-maroc) : lignage colonne par colonne (`openfisca_data_manager.lineage`) ; libellés des 303 rubriques (nomenclature
-du corpus) ; lot 1 table rubriques → TVA CGI 2014 ; lot 2 compensation ; contrôle DAMP par milieu (tableau 1) et parts par groupe (tableau 4).
+[x] Q60 (feu vert roadmap 26/12) : `ppg-move --apply` official-gazettes/morocco → policy-guides-sources/morocco/corpus/jo (12 734 fichiers,
+32,34 Go, mêmes inodes ; df : +1 Mo) ; `--verify` : seul provenance.csv a un lien unique (réécrit par git au pull, même SHA256) ;
+ppg-repath table : 0 missing ; chemins cités réécrits (sources-bo.md, notes documentation TNS, agents herites + ppg-agents) ; entrée
+MANIFEST ajoutée, ancienne entrée marquée ANCIEN CHEMIN ; dépôt de sources morocco PR #1 (corpus/** ignoré, corpus/jo/provenance.csv
+versionné). Ancien chemin GARDÉ : suppression après passe A vérifiée + accord de l'auteur. Les notes datées (backlog) gardent l'ancien chemin.
+[ ] INF-22 Maroc : migrer mena/corpus/maroc (201 fichiers non catalogués) vers le dépôt morocco (mode opératoire egypt/docs/notes/inf22/,
+provenance.csv) ; aplatir le dépôt morocco actuel (PDF à la racine) vers corpus/<producteur>/. SHA256SUMS à supprimer après conversion
+(Q83 a : ppg-catalog from-sha256sums, check propre, core#195 fusionnée ; accord par data-guard).
+[x] mena : backlog + registre non commités (118e, CST PLF 2025) → PR mena #5 fusionnée, copie à jour (signalé par jordan).
+[x] (relais 74, ceq-maroc PR #1) Lignage (lignage.py + LIGNAGE.md, check_steps/orphans en test) ; rubriques.csv (303 libellés,
+nomenclature hcp.ma/file/231077, coupures de cellule recollées) ; 59 valeurs des tableaux 1, 3, 4 de hcp.ma/file/229767 reproduites à
+l'arrondi : DAMP = Σ(DAM/taille × coef_indiv)/Σ coef_indiv ; coefficients budgétaires pondérés coef_indiv/taille sur toute la DAM, « autres »
+= groupes 8+9 et résidu à 100 de la publication. Jeu figé régénéré (+ resultats_publies.csv, lignage.json).
+[ ] MOD-19 lot 1 : table rubriques → TVA CGI 2014 (juriste en cours → ceq-maroc/docs/tva-2014-rubriques.csv + tva-2014-sources.md) ;
+lot 2 compensation (documentaliste en cours → docs/notes/compensation-2014-unitaires.md).
 [ ] Choix à confirmer (Mahdi) : ceq-maroc en dépôt PRIVÉ sous benjello (comme ceq-tunisie) — alternative : org openfisca, public (aucune
 donnée dans le dépôt) ; reco : rester privé jusqu'au premier résultat d'incidence.
 FAIT le 2026-12-25 (session relais 59) : core PR #82 (surcharge [libelles.<langue>] avec trace) ; PR #58 (barème IR ar,
@@ -701,7 +725,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
 - [ ] Nouveautés d'openfisca-morocco 0.20-0.23 à relire sur source primaire avant tout versement : #186 (CNSS court terme : IJ maladie, maternité, allocation au décès ; folios BO 4183 bis / 4088 vérifiés en #189), #193 (remboursement AMO plafonné, loi 65-00, décret 2-05-737), #187 (taxe de séjour, taxe sur les débits de boissons, loi 47-06), #185 (convergence IS 2023-2025, BO loi 17-02 et TIC), #180 (citations BO vérifiées via Legimaroc).
   - [x] 2026-12-24 (#186 versé) : § sec-prestations-sociales-court-terme fr + ar (IJ maladie et maternité, allocation au décès ; règles en vigueur d'après ACAPS 2014 et Adala 2025 ; paramètres 1972, 1992, 2004 lus sur l'image des BO fr 3121 p. 1153, 4183 bis p. 678, 5266 p. 2056 ; minimum décès 10 000 DH, BO 4088 p. 106, confirmé par le recueil CNSS 2024 p. 80) ; tbl-prestations-court-terme ; 4 clés bo-3121-1972, bo-4088-1991, bo-4183bis-1992, bo-5266-2004 ; vocabulaire-ar § « Prestations de court terme ». PR morocco#16 FUSIONNÉE.
   - [x] 2026-12-24 (#185) : trajectoire IS 2023-2026 du modèle (taux_normal_tranche_1, tranche_3, taux_eleve, taux_financier) = tbl-fiscalite-is-calendrier du guide, déjà lue au BO 7154 bis : rien à verser.
-  - [ ] Écarts du modèle relevés au BO, PR MasterSwords1/openfisca-morocco#194 (0.23.1, CI verte, NON FUSIONNÉE : laissée à la relecture du mainteneur) : délai de carence IJM (0 de 1992 à 2004, 3 depuis la loi 17-02 ; la référence de 1972 était fausse), durée de maternité 70 j (1972) et 84 j (1992). Non corrigé : taux IJM 1972 (1/2 pendant 26 semaines puis 2/3 ; un seul taux ne peut l'encoder).
+  - [ ] Écarts du modèle relevés au BO, PR MasterSwords1/openfisca-morocco#194 (FUSIONNÉE, constaté le 26/12) : délai de carence IJM (0 de 1992 à 2004, 3 depuis la loi 17-02 ; la référence de 1972 était fausse), durée de maternité 70 j (1972) et 84 j (1992). Non corrigé : taux IJM 1972 (1/2 pendant 26 semaines puis 2/3 ; un seul taux ne peut l'encoder).
   - [x] 2026-12-24 #193 : § « Le remboursement des soins » du volume santé fr + ar (loi 65-00 art. 7-12, BO fr 5058 p. 1335-1336 et ar p. 3451 ; décrets 2-05-736 CNOPS et 2-05-737 CNSS, BO fr 5344 p. 612-613 et ar p. 2315-2316, images) = paramètres du modèle (70 % / 90 %). Report : taux de la CNOPS après 2005 non recherchés.
     - [x] 2026-12-24 Taux CNOPS après 2005 : aucun décret modificatif dans le corpus sources-mena (index plein texte index.db, recherche « 2.05.736 / 2-05-736 », « modifiant le décret ») ; le rapport global AMO 2021 de l'ANAM (édité en 2023, p. 60) renvoie encore aux décrets de 2005 (70 % à 100 %). Versé fr + ar : phrase ANAM + reste à charge 34,6 % (CNSS 37,8 ; CNOPS 31,5 ; p. 13 et 60), sous-estimation (hors prestations facturées, TNR de 2006 désuète). Clé anam-rag-2021 (fr + ar). Vocabulaire-ar § « Reste à charge selon l'ANAM » (3 termes a_verifier). Indécidable en l'état : une modification postérieure à 2021 (ou non citée par l'ANAM) n'est pas exclue ; à vérifier si un décret modificatif du 2-05-736 apparaît au registre.
   - [x] 2026-12-24 #187 : décision utilisateur « on couvre la fiscalité locale » → chantier « Volume finances locales » ci-dessous.

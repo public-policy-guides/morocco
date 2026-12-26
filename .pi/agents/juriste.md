@@ -3,6 +3,7 @@ name: juriste
 description: "SPÉCIFIQUE MAROC. Juriste fiscal et social du dépôt repères Maroc : méthode générique du socle plus le savoir marocain (où sont les BO, repérage, pièges de lecture fr/ar). Lecture seule + web.\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
+exclude_extensions: datcrazy-handoff
 ---
 
 <!-- ppg-agents : assemblage de ../core/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer ppg-agents -->
@@ -98,7 +99,7 @@ Dépôt : repères socio-fiscaux Maroc. Les faits vivent dans les fichiers cité
 1. **Ce dépôt** : `dispositifs/*.yml` (textes déjà lus, avec BO, pages et statut), `site/<fr|ar>/references.json`,
    `docs/notes/documentation/*.md` (notes déjà établies : ne relis pas ce qu'elles établissent), `docs/notes/backlog.md`.
 2. **Bulletins officiels** : lieu de stockage, trous et motifs d'URL dans `docs/notes/sources-bo.md` (à lire en premier).
-   En bref : collecte `~/data/policy-guides-sources/official-gazettes/morocco/pdf/<ar|fr>/<année>/` (chercher avec
+   En bref : collecte `~/data/policy-guides-sources/morocco/corpus/jo/pdf/<ar|fr>/<année>/` (chercher avec
    `find -iname 'BO_<n°>_*'`), puis `~/data/policy-guides-sources/morocco/`. `~/data` hors de
    `policy-guides-sources/` = microdonnées : rien à y chercher. **N'écris jamais dans `~/data`** ; un BO absent se lit
    depuis sgg.gov.ma (http) dans `/tmp` et se signale comme trou de la collecte.
