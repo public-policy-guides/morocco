@@ -186,3 +186,11 @@ ligne 2008 de @tbl-prestations-af-etapes). Lu sur l'image du BO ar 5649 (p. 2234
 « وقد حُدد هذا التاريخ بعد سبع وعشرين سنة » ; « ولا يحدد المرسوم نسبة خاصة بالفلاحة » ; « ولا يستند مرسوم 2008 إلى أي نص سابق صادر لتطبيق
 الفصل السابع » ; « خضع الأجراء الفلاحيون للنظام منذ 1981 دون أن يخول لهم ذلك الحق » ; cellules du tableau (« تعويضات عائلية منصوص عليها في
 قانون 1981 دون تاريخ للعمل بها », « التعويضات العائلية للأجراء الفلاحيين »).
+
+Ajout (28/12/2026) — prestations sociales, décrets royaux 1007-65 et 1008-65 (BO fr 2778, 26/1/1966 ; édition arabe non lue) :
+ligne 1966 de @tbl-prestations-af-etapes, #sec-prestations-sociales-af-mise-en-place (paragraphe 1963-1966 et paragraphe des cotisations de 1973),
+note du tableau, « مبالغ ثابتة لفترات طويلة », paragraphe « بين 1972 و2004 ». Traduits du BO fr, forgés, à relire face à l'édition arabe :
+« المرسومان الملكيان رقم 1007.65 ورقم 1008.65 » (graphie des numéros) ; « التعويضات اليومية عن الأمومة » ; « مجموع الأجرة الشهرية الإجمالية »
+(fr « rémunération brute mensuelle totale ») ; « منحة الوفاة » (fr « allocation décès ») ; « معاشات الزمانة والشيخوخة والمتوفى عنهم » ;
+« يُحتسب على الأجرة في حدود 500 درهم في الشهر » (plafond) ; « في صيغته الناتجة عن » ; « يفرد … اشتراكًا للتعويضات العائلية وحدها ».
+« نسب المرسوم رقم 2.60.312 الصادر في 5 غشت 1960، المنسوخ » (cellule « قبل ← بعد », ligne 1966) : forgé, à relire.
