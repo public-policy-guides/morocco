@@ -15,7 +15,7 @@ traductions:
   ar: {titre: 'اشتراكات النظام العام للصندوق الوطني للضمان الاجتماعي (باستثناء التأمين الإجباري الأساسي عن المرض)'}
 etapes:
   - id: dahir-1-59-148
-    periode: depuis 1960
+    periode: depuis 1959
     date_effet: "1959-12-31"        # date de l'acte ; date d'effet non relevée
     portee: rupture
     statut: a_reconstituer

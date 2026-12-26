@@ -53,4 +53,4 @@ Reports ouverts :
 - **Dahir de 1972** : art. 19-20 lus dans la consolidation de 2014. Vérifier au consolidé Adala 2025 que les modifications ultérieures (loi 02-24 comprise) ne les touchent pas.
 - **Taxe de formation professionnelle** : BO du décret 2-86-820 non ouvert (décision d'inclusion à prendre). Pour l'IPE, 0,57 % est la part cotisation ; pas de BO fr, seulement l'ar.
 - **Traductions arabes** : non produites pour les deux fiches (amo.yml en contient).
-- **Tableau du chapitre** : dans l'état actuel du chapitre, le TODO l. 7 (« BO 4988 non ouvert ») est périmé et le chapitre ne cite pas encore le détail de 2002 à 2009.
+- **Tableau du chapitre** : dans l'état actuel du chapitre, le TODO « BO 4988 non ouvert » du chapitre est périmé et le chapitre ne cite pas encore le détail de 2002 à 2009.
