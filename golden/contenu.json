@@ -52,12 +52,12 @@
    ]
   },
   "ar/caisses/index.html": {
-   "empreinte": "b6cdc8f38efc14c5f52f873d5f501805a0b84e07",
-   "empreinte_cellules": "de5593c51c82f7143d96c1856e757d803082f0c4",
-   "empreinte_titres": "1893a913c05bc95030c63966bb9d5c0a98b10339",
+   "empreinte": "b25a8e8ec0f53a43f09e5dc52e1db6eb071e02c4",
+   "empreinte_cellules": "2aa89c1cfbeeae1db09c628c9e403f2f2f14411d",
+   "empreinte_titres": "60c644828ffac7e28845e490749262d12d3e49a3",
    "figures": 6,
-   "mots_prose": 2842,
-   "n_cellules": 329,
+   "mots_prose": 3304,
+   "n_cellules": 338,
    "titres": [
     "المحتويات",
     "صناديق الضمان الاجتماعي",
@@ -65,7 +65,8 @@
     "1.1 خطة المجلد",
     "1.2 المواضيع المجاورة",
     "1.3 الأنظمة الأساسية، 2012-2023",
-    "1.4 حسابات الصندوق المغربي للتقاعد والصندوق الوطني للضمان الاجتماعي، 2015-2024"
+    "1.4 حسابات الصندوق المغربي للتقاعد والصندوق الوطني للضمان الاجتماعي، 2015-2024",
+    "1.5 إدارة الصندوق الوطني للضمان الاجتماعي والوصاية عليه"
    ]
   },
   "ar/compensation/_glossaire.html": {
@@ -552,12 +553,12 @@
    ]
   },
   "fr/caisses/index.html": {
-   "empreinte": "f4d2618d7ab624dcb10d388246c6df74bff1c4cf",
-   "empreinte_cellules": "f40e94a125173b02334e70b7d9504e45db4ad2b0",
-   "empreinte_titres": "d7a8767bac02db5924b0c2686e2d3c7e577becd9",
+   "empreinte": "781a4951a4d7f026f28ad64e391a1bf3b4bbe741",
+   "empreinte_cellules": "ce2e0147629b49d1879e5af99b35bce5c497ee72",
+   "empreinte_titres": "7d7ece006095f0f95cc5737c37d491d291282df3",
    "figures": 6,
-   "mots_prose": 2893,
-   "n_cellules": 329,
+   "mots_prose": 3449,
+   "n_cellules": 338,
    "titres": [
     "Table des matières",
     "Les caisses de sécurité sociale",
@@ -565,7 +566,8 @@
     "1.1 Le plan du volume",
     "1.2 Les sujets limitrophes",
     "1.3 Les régimes de base, 2012-2023",
-    "1.4 Les comptes de la CMR et de la CNSS, 2015-2024"
+    "1.4 Les comptes de la CMR et de la CNSS, 2015-2024",
+    "1.5 L'administration de la CNSS et sa tutelle"
    ]
   },
   "fr/compensation/_glossaire.html": {
