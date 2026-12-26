@@ -2,6 +2,8 @@
 
 ## PROCHAINES ÉTAPES (pause du 2026-12-24, main 4dab6be ; consigne de Mahdi : reprendre par les tâches courtes)
 
+[ ] Q87 a (roadmap, 26/12, tous pays) — séries longues du PIB : (1) affichage de toutes les séries rétropolées ensemble, sans raccord, écarts sur années communes en note (modèle senegal #100), EDEN/WDI/WEO en comparaison ; (2) ratios au PIB : normalisation PAR PÉRIODE (base officielle la plus récente couvrant l'année), ruptures marquées, aucun coefficient calculé ; (3) un relevé documentaire garde le PIB du même document. À appliquer quand le PIB long marocain sera traité.
+Séries EEP : plan-organismes.yml (forme retenue par roadmap, PR #104) → 0 avertissement.
 FAIT (relais 75, 26/12) : #102 fusionnée ; nettoyage git : 57 branches locales et 65 branches distantes déjà fusionnées supprimées
 (morocco : il ne reste que main) ; ceq-maroc et openfisca-morocco : aucune branche locale fusionnée. ppg-sanity : 0 erreur ; les
 avertissements restants sont les faux positifs déjà signalés à roadmap (references.json vides par volume, « ligne 2008 » = ligne de barème,
@@ -30,7 +32,7 @@ BO 3469 p. 258, art. 4 effet 1/1/1979) puis 500 DH au 21/3/2002 (2-01-2722, BO 4
 formule datée ; plafond 6 enfants depuis 1979. CHOIX NOTÉS : non modélisés = 4 enfants non déclarés du régime antérieur (sous-estime les
 familles > 6 enfants avant le texte de suppression, non identifié), réserve 1961, salaire moyen des saisonniers. PR sur main (l'historique
 AF 1979-2008 y est depuis 0.25.0 ; pas d'empilement sur #211). MANIFEST collecter.py : transmis à roadmap (intercom 26/12).
-[ ] Gouvernance CNSS (2-87-738, 2-92-965) : plan rendu (docs/notes/plan-gouvernance-cnss.md). CHOIX RETENU (reco architecte) : option A,
+[x] FAIT (relais 75) : section #sec-caisses-cnss-tutelle versée fr + ar (art. 1, 6-12, 29-30 du dahir d'origine lus : BO 3121 p. 1150-1153 / ar p. 2178-2182 ; 2-87-738 BO 3940 p. 152 / ar p. 415 ; 2-92-965 du 29/4/1993, BO 4203 p. 191 / ar p. 791 ; clés bo-3940-1988[-ar], bo-4203-1993-cnss[-ar]). CORRECTION : 2-87-738 art. 1 vise les art. 1, 6, 10, 12, 29 et 30 (et non 80 : lu sur l'image). Reste : rédactions postérieures des art. 6-12 (lois 17-02, 02-24), non lues. Ancien point : Gouvernance CNSS (2-87-738, 2-92-965) : plan rendu (docs/notes/plan-gouvernance-cnss.md). CHOIX RETENU (reco architecte) : option A,
 section courte `## L'administration de la CNSS et sa tutelle {#sec-caisses-cnss-tutelle}` à la fin de site/fr/caisses/index.qmd (+ ar),
 tableau-registre 2 lignes ; repli B (encadré) si l'antécédent n'est pas relu. Prérequis : lire BO 3121 (dahir 1-72-184 d'origine, art. 1,
 6-12, 29, 80) ; puis rédacteur + clés BO 3940 et BO 1992.

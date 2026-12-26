@@ -14,7 +14,7 @@ Architecte, 2026-12. Aucun `.qmd` écrit. Matériau : `structure-fr.yml`, `site/
   le volume `caisses` (« Les caisses et leurs régimes »).
 - Ce qui a été lu (backlog l. 121-123, 101-102) :
   - 2-87-738 (BO 3940 p. 152, 2/5/1988) : art. 1, les attributions du ministre du travail au titre des art. 1, 6,
-    10, 12, 29 et 80 du dahir 1-72-184 passent au ministre de la santé publique ; art. 2, pouvoir de proposer
+    10, 12, 29 et 30 [CORRIGÉ le 26/12 : « 80 » était une erreur de lecture ; image du BO 3940 p. 152] du dahir 1-72-184 passent au ministre de la santé publique ; art. 2, pouvoir de proposer
     concurremment (art. 3, 19, 20, 40, 41, 44, 68) ; art. 3, membres du conseil d'administration nommés par
     décret ; art. 4, comité (art. 8, 7e al.) ;
   - 2-92-965 (fr p. 191, ar p. 791-792) : abroge les art. 1-2 du 2-87-738 ; les attributions reviennent au
@@ -73,7 +73,7 @@ cette période, que le recueil cite déjà (taux 1993, AF 1991).
 Au documentaliste. Ces pistes sont à vérifier, aucune n'est établie :
 
 1. **Dahir 1-72-184, rédaction d'origine** (BO 3121, 1972) : les art. 1 et 6 à 12 (organes, tutelle,
-   conseil d'administration, contrôle), et les art. 29 et 80 visés par 2-87-738 art. 1. C'est l'antécédent
+   conseil d'administration, contrôle), et les art. 29 et 30 visés (« 80 » corrigé) par 2-87-738 art. 1. C'est l'antécédent
    obligatoire. Lire aussi l'art. 8 et son 7e al. (le comité de 2-87-738 art. 4).
 2. **Dahir 1-59-148** (31/12/1959) : les organes de la caisse à l'origine, si le texte est trouvable. Il n'est
    connu aujourd'hui que par renvoi (`cotisations-cnss.yml`).
