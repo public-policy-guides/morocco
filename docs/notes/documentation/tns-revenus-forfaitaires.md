@@ -1,6 +1,6 @@
 # TNS (loi 99-15) : revenus forfaitaires, décret 2-19-763, lois modificatives
 
-Note documentaire du 2026-12-26. Statuts : **V** = vérifié sur page ouverte (PDF du BO de la collecte `~/data/policy-guides-sources/official-gazettes/morocco/pdf/`, image ou couche texte relue) ; **V-txt** = couche texte du PDF du BO, ordre RTL/colonnes brouillé, chiffres et mots-clés relus mais page déduite de l'ordre du texte ; **S** = source secondaire ; **NV** = non vérifié.
+Note documentaire du 2026-12-26. Statuts : **V** = vérifié sur page ouverte (PDF du BO de la collecte `~/data/policy-guides-sources/morocco/corpus/jo/pdf/`, image ou couche texte relue) ; **V-txt** = couche texte du PDF du BO, ordre RTL/colonnes brouillé, chiffres et mots-clés relus mais page déduite de l'ordre du texte ; **S** = source secondaire ; **NV** = non vérifié.
 Tous les BO ci-dessous sont l'édition générale **en arabe** (pas d'édition fr lue).
 
 ## A. Revenus forfaitaires par décret sectoriel

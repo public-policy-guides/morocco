@@ -12,7 +12,7 @@ Dépôt : repères socio-fiscaux Maroc. Les faits vivent dans les fichiers cité
 1. **Ce dépôt** : `dispositifs/*.yml` (textes déjà lus, avec BO, pages et statut), `site/<fr|ar>/references.json`,
    `docs/notes/documentation/*.md` (notes déjà établies : ne relis pas ce qu'elles établissent), `docs/notes/backlog.md`.
 2. **Bulletins officiels** : lieu de stockage, trous et motifs d'URL dans `docs/notes/sources-bo.md` (à lire en premier).
-   En bref : collecte `~/data/policy-guides-sources/official-gazettes/morocco/pdf/<ar|fr>/<année>/` (chercher avec
+   En bref : collecte `~/data/policy-guides-sources/morocco/corpus/jo/pdf/<ar|fr>/<année>/` (chercher avec
    `find -iname 'BO_<n°>_*'`), puis `~/data/policy-guides-sources/morocco/`. `~/data` hors de
    `policy-guides-sources/` = microdonnées : rien à y chercher. **N'écris jamais dans `~/data`** ; un BO absent se lit
    depuis sgg.gov.ma (http) dans `/tmp` et se signale comme trou de la collecte.
