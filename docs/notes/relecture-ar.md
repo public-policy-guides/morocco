@@ -151,3 +151,14 @@ rédaction postérieure : laquelle retenir ? Forgés ou traduits du fr (à relir
 de 02.24) ; « النظام الأساسي للمستخدمين », « الهيكل التنظيمي », « إعادة الجدولة » (art. 9 et 13) ; noms des fédérations de chambres (« جامعة غرف
 الفلاحة… ») traduits du fr de la note, non relus sur l'arrêté 2815.25 (BO ar 7468 p. 9968) ; sigles UMT, UGTM, CDT, CGEM laissés en latin ; titre du
 dahir-loi 1.77.185 traduit (BO ar 3387 p. 2701 non lu) ; « السلطة الحكومية المفوضة », légende du tableau, toutes les phrases de liaison.
+
+Ajout (26/12/2026, relais 78) — prestations sociales, AF CNSS 1963-1973 (#sec-prestations-sociales-af-mise-en-place, tableau des étapes,
+#sec-prestations-sociales-af-reformes, #sec-prestations-sociales-af-calcul). Les éditions arabes du décret 2.63.426 (BO ar 2666, 1963) et des
+décrets 2.72.541 et 2.72.543 (BO ar 3140, 1973) ne sont pas lues : tout le texte ajouté est traduit du BO fr, à relire face à ces BO ar.
+Termes repris de la page ou de textes ar déjà lus : « المقدار الشهري للتعويض العائلي », « لا يخول الحق في التعويض إلا إذا قبض المؤمن له في
+الشهر أجرة تعادل ثمانين درهمًا على الأقل », « الحقوق المكتسبة في 31 مارس 1961 » (formules du 2.78.622, BO ar 3469 p. 1202) ; « مجموع الأجرة
+الشهرية » (2.78.623) ; « القسط العيني », « الإعانة الصحية العائلية » (2.79.691) ; « كما غُيّر وتُمّم » (registre). Forgés, à relire : « بموجب
+التشريع الجاري به العمل آنذاك » (fr « en application de la législation en vigueur », 2.63.426 art. 2) ; « المرسوم الملكي رقم 1008.65 » (graphie
+du numéro) ; « عن رئيس المجلس وبتفويض منه، من طرف المدير العام للديوان الملكي أحمد رضا كديرة » (formule de signature et graphie du nom) ;
+« الأولاد الذين يخولون الحق وحدود السن » ; « حصة للأجير » (part salariale) ; « التعويضات القصيرة الأمد / الطويلة الأمد » (repris du titre de
+section de la page) ; « السقف الشهري » ; « شرط الأجرة (أقدم نص محدد) » (cellule « Ce qui y naît ») ; « لم تُقارن حرفيًا ».
