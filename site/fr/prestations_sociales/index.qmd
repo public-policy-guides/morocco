@@ -154,7 +154,7 @@ print(vues.table("af_cnss_evolution",
                  "tbl-prestations-af", links=True, attrs=".striped"))
 ```
 
-<!-- TODO (rapporteur) : tbl-prestations-af commence en 1979 depuis openfisca-morocco 0.27.0 ; les montants de 1963 (16 DH) et 1966 (24 DH) sont à verser dans le dépôt des paramètres puis à rafraîchir (ppg-tables), non à écrire à la main. -->
+<!-- TODO (rapporteur) : tbl-prestations-af commence en 1979 (paramètres du modèle, décembre 2026) ; les montants de 1963 (16 DH) et 1966 (24 DH) sont à verser dans le dépôt des paramètres puis à rafraîchir (ppg-tables), non à écrire à la main. -->
 
 Les montants antérieurs à 1979, 16 DH par enfant en 1963 puis 24 DH en 1966, sont donnés avec leurs textes dans @tbl-prestations-af-etapes et en @sec-prestations-sociales-af-reformes.
 
