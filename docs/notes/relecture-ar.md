@@ -283,3 +283,7 @@ Repris des BO ar lus sur l'image : « يظن أنها مستمرة », « عاج
 الصندوق … أو طبيب مقبول لديه » (BO 6746, loi 84.17), « الطبيب المعالج » (BO 5263, loi 17.02), décret 2.72.541 art. 13-19 (BO 3140,
 p. 72-73 : « يقدر العجز الكلي عن العمل », « وهن في الجسم قبل الأوان », « المحكمة الاجتماعية »). Forgé : « مجموعة هيئة مراقبة التأمينات »
 (recueil ACAPS de 2014) ; rendu de l'énumération de 1972 de l'art. 48 (« السل والسرطان وشلل الأطفال والمرض العقلي », lue en fr seulement).
+
+## Retraites CNSS, modificatifs du décret 2-72-541 (2026-12-27, site/ar/retraites/index.qmd, § sec-retraites-cnss-invalidite)
+Repris du recueil CNSS ar (2024, p. 80) : « الإعانة الممنوحة عن الوفاة ». Forgé : « مجموعة النصوص التي نشرها الصندوق … المحيَّنة في نونبر 2024 »
+(désignation du recueil), « دون إحالة على أي نص مغيِّر ».
