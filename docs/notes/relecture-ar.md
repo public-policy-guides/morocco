@@ -277,3 +277,9 @@ Repris des pages ar du cadre : « الضرائب على الإنتاج والو�
 « حساب التوزيع الثانوي للدخل ». Forgés : « الاقتطاعات على المدى الطويل » (titre), « سنةَ أساسٍ بسنةِ أساس » (base par base),
 « الناتج الداخلي الإجمالي حسب المقاربات الثلاث » (PIB selon les trois approches ; intitulé arabe du tableau HCP non vu),
 « مقاربة الدخل / مقاربة الإنتاج », « الاقتصاد الوطني (S.1) » (économie totale ; terme HCP arabe non vérifié).
+
+## Retraites CNSS, invalidité (2026-12-27, site/ar/retraites/index.qmd, § sec-retraites-cnss-invalidite)
+Repris des BO ar lus sur l'image : « يظن أنها مستمرة », « عاجزا عجزا تاما عن مزاولة أي عمل يدر عليه نفعا », « الطبيب المعين من قبل
+الصندوق … أو طبيب مقبول لديه » (BO 6746, loi 84.17), « الطبيب المعالج » (BO 5263, loi 17.02), décret 2.72.541 art. 13-19 (BO 3140,
+p. 72-73 : « يقدر العجز الكلي عن العمل », « وهن في الجسم قبل الأوان », « المحكمة الاجتماعية »). Forgé : « مجموعة هيئة مراقبة التأمينات »
+(recueil ACAPS de 2014) ; rendu de l'énumération de 1972 de l'art. 48 (« السل والسرطان وشلل الأطفال والمرض العقلي », lue en fr seulement).
