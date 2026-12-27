@@ -1,0 +1,16 @@
+# Instantanés OpenFisca du guide (raccord guide ↔ modèle, SOC-14 ; convention du socle
+# docs/conventions/rejeux-incrementaux.md). Lu au rendu et par ppg-agreement, SANS le modèle.
+#
+# Régénération (seulement quand openfisca-morocco change ; version publiée sur PyPI) :
+#   uv run --with openfisca-morocco ppg-snapshots \
+#       --module openfisca_morocco:CountryTaxBenefitSystem \
+#       --demandes data/instantanes_demandes.yml --depuis-dispositifs dispositifs \
+#       --sortie data/instantanes.yml
+#
+# Les paramètres des dispositifs/*.yml qui portent un `chemin:` sont capturés avec
+# --depuis-dispositifs (clés <dispositif>.<paramètre>) ; ne déclarer ici que le reste.
+
+ir_bareme_2026:
+  type: bareme
+  chemin: impot_revenu.bareme
+  date: "2026-01-01"

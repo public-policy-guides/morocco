@@ -1,0 +1,376 @@
+_metadonnees:
+  aide-sociale-directe.aide-forfaitaire:
+    reference:
+      '2023-12-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Loi n° 58-23, article 4 et Décret n° 2-23-1067, annexe, point b) (BO
+          n° 7253 du 4 décembre 2023, p. 10238) — allocation forfaitaire de 500 DH
+          par mois et par ménage
+      '2027-01-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7567_Ar.pdf#page=4
+        title: Décret n° 2-26-838, article 2 (BO n° 7567 du 7 décembre 2026, p. 8986)
+          — allocation forfaitaire portée à 600 DH ; date d'effet appliquée au 1er
+          janvier 2027 (choix de modélisation, le décret n'en fixe aucune)
+  aide-sociale-directe.aide-speciale:
+    reference:
+      '2023-12-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067 (BO n° 7253 du 4 décembre 2023, p. 10237) — point
+          de départ du régime d'aide sociale directe ; valeur nulle jusqu'au texte
+          qui crée cette aide
+      '2026-03-25':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7468_Ar.pdf#page=4
+        title: Décret n° 2-25-1064 (BO n° 7468 du 25 décembre 2025), articles 11 et
+          15 — 500 DH par mois, en vigueur trois mois après publication
+  aide-sociale-directe.complement-handicap:
+    reference:
+      '2023-12-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe, section 2 — 100 DH par enfant en situation
+          de handicap ; colonnes 300/350/400 et 136/100 de l'ANSS
+  aide-sociale-directe.complement-orphelin:
+    reference:
+      '2023-12-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe, section 2 — soutien complémentaire aux
+          orphelins de père (« دون 6 سنوات أو يتابع دراسته ») ; totaux publiés par
+          l'ANSS pour les mères-veuves
+      '2025-01-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe, section 2 — soutien complémentaire aux
+          orphelins de père (« دون 6 سنوات أو يتابع دراسته ») ; totaux publiés par
+          l'ANSS pour les mères-veuves
+      '2026-01-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe, section 2 — soutien complémentaire aux
+          orphelins de père (« دون 6 سنوات أو يتابع دراسته ») ; totaux publiés par
+          l'ANSS pour les mères-veuves
+  aide-sociale-directe.duree-prime-exceptionnelle:
+    reference:
+      '2023-12-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067 (BO n° 7253 du 4 décembre 2023, p. 10237) — point
+          de départ du régime d'aide sociale directe ; valeur nulle jusqu'au texte
+          qui crée cette aide
+      '2026-07-30':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7530_Ar.pdf#page=6
+        title: Décret n° 2-26-434 (BO n° 7530 du 30 juillet 2026, p. 4852), article
+          10 bis — douze mois, continus ou non ; entrée en vigueur à la publication
+          du texte d'application (Loi n° 41-26, BO n° 7523, article 3)
+  aide-sociale-directe.enfant-non-scolarise-1-3:
+    reference:
+      '2023-12-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe (complétée par Décret n° 2-24-706) — montants
+          des enfants non scolarisés
+      '2025-01-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe (complétée par Décret n° 2-24-706) — montants
+          des enfants non scolarisés
+      '2026-01-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe (complétée par Décret n° 2-24-706) — montants
+          des enfants non scolarisés
+  aide-sociale-directe.enfant-non-scolarise-4-6:
+    reference:
+      '2023-12-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe — 24 DH par enfant non scolarisé de rang
+          4 à 6 (montant non revalorisé)
+  aide-sociale-directe.enfant-scolarise-1-3:
+    reference:
+      '2023-12-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe (complétée par Décret n° 2-24-706) — montants
+          des enfants scolarisés ou de moins de 6 ans
+      '2025-01-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe (complétée par Décret n° 2-24-706) — montants
+          des enfants scolarisés ou de moins de 6 ans
+      '2026-01-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe (complétée par Décret n° 2-24-706) — montants
+          des enfants scolarisés ou de moins de 6 ans
+  aide-sociale-directe.enfant-scolarise-4-6:
+    reference:
+      '2023-12-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, annexe — 36 DH par enfant scolarisé de rang 4
+          à 6 (montant non revalorisé)
+  aide-sociale-directe.plancher-famille:
+    reference:
+      '2023-12-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=17
+        title: Décret n° 2-23-1067, article 2, deuxième paragraphe (BO n° 7253 du
+          4 décembre 2023, p. 10237) — « le montant accordé au chef de ménage ne peut
+          être inférieur à 500 DH par mois »
+      '2027-01-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7567_Ar.pdf#page=4
+        title: Décret n° 2-26-838, article 1 (BO n° 7567 du 7 décembre 2026, p. 8986)
+          — minimum porté à 600 DH par mois ; le décret ne fixe pas de date d'effet,
+          le modèle applique le 1er janvier 2027 annoncé par le gouvernement
+  aide-sociale-directe.seuil:
+    reference:
+      '2023-12-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf#page=18
+        title: Décret n° 2-23-1068, article 1 — BO n° 7253 du 4 décembre 2023, p.
+          10239 (seuil fixé à 9,743001, sans modification publiée)
+  allocations-familiales.af-enfants-1-3:
+    reference:
+      '1979-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/1979/bo_3469_fr.pdf#page=10
+        title: Décret n° 2-78-622 du 23 avril 1979, art. 1 (BO n° 3469 du 25 avril
+          1979, p. 258) — 36 DH par enfant au 1er janvier 1979, quel que soit son
+          rang
+      '1988-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/1988/bo_3923_fr.pdf#page=47
+        title: Décret n° 2-87-745 du 30 décembre 1987, art. 1, nouvel art. 2 du décret
+          n° 2-79-691 (BO n° 3923 du 6 janvier 1988, p. 47) — 54 DH par enfant dans
+          la limite de trois enfants, 36 DH pour chacun des suivants
+      '1991-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/1991/bo_4088_fr.pdf#page=7
+        title: Décret n° 2-91-51 du 20 février 1991, art. 1 (BO n° 4088 du 6 mars
+          1991, p. 105) — 80 DH
+      '1994-07-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/1994/bo_4268_fr.pdf#page=11
+        title: Décret n° 2-94-529 du 5 août 1994, art. 1 (BO n° 4268 du 17 août 1994,
+          p. 401-402) — 100 DH
+      '1996-07-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/1996/bo_4436_fr.pdf#page=7
+        title: Décret n° 2-96-808 du 11 novembre 1996, art. 1 (BO n° 4436 du 5 décembre
+          1996, p. 785-786) — 150 DH
+      '2008-07-01':
+      - href: https://www.sgg.gov.ma/BO/bo_ar/2008/BO_5649_ar.pdf#page=7
+        title: Décret n° 2-08-358 du 9 juillet 2008, art. 1 à 3 (BO n° 5649, p. 2235)
+      '2019-07-01':
+      - href: https://www.sgg.gov.ma/BO/bo_ar/2019/BO_6808_Ar.pdf#page=3
+        title: Décret n° 2-19-750 du 29 août 2019, art. 1 et 2 (BO n° 6808, p. 5929)
+  allocations-familiales.af-enfants-suivants:
+    reference:
+      '1979-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/1979/bo_3469_fr.pdf#page=10
+        title: Décret n° 2-78-622 du 23 avril 1979, art. 1 (BO n° 3469 du 25 avril
+          1979, p. 258) — 36 DH par enfant au 1er janvier 1979, quel que soit son
+          rang
+      '1988-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/1988/bo_3923_fr.pdf#page=47
+        title: Décret n° 2-87-745 du 30 décembre 1987, art. 1, nouvel art. 2 du décret
+          n° 2-79-691 (BO n° 3923 du 6 janvier 1988, p. 47) — 54 DH par enfant dans
+          la limite de trois enfants, 36 DH pour chacun des suivants
+      '2008-07-01':
+      - href: https://www.sgg.gov.ma/BO/bo_ar/2008/BO_5649_ar.pdf#page=7
+        title: Décret n° 2-08-358 du 9 juillet 2008, art. 1 à 3 (BO n° 5649, p. 2235)
+      '2023-01-01':
+      - href: https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7453_Ar.pdf#page=5
+        title: Décret n° 2-23-715 du 29 octobre 2025, art. 1 (BO n° 7453, p. 8357)
+  allocations-familiales.seuil-salaire:
+    reference:
+      '2008-07-01':
+      - href: https://www.sgg.gov.ma/BO/bo_ar/2008/BO_5649_ar.pdf#page=7
+        title: Décret n° 2-08-358 du 9 juillet 2008 (BO n° 5649 du 21 juillet 2008,
+          édition générale en arabe, art. 2, p. 2235) — salaire mensuel au moins égal
+          à 60 % du SMIG/SMAG
+  amo.taux-independants:
+    reference:
+      '2019-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_ar/2019/BO_6745_Ar.pdf#page=15
+        title: Décret n° 2.18.623 du 17 janvier 2019, article 1er (6,37 % du revenu
+          forfaitaire), BO n° 6745, p. 151
+  impot-revenu.bareme:
+    reference:
+      '2007-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/2007/bo_5487-bis_fr.pdf#page=36
+        title: Loi de finances n° 43-06 pour l'année budgétaire 2007 (CGI art. 73-I),
+          BO n° 5487 bis du 1er janvier 2007, p. 36 (inchangé en 2008 par la LF n°
+          38-07)
+      '2009-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/2008/bo_5695-bis_fr.pdf#page=7
+        title: Loi de finances n° 40-08 pour l'année budgétaire 2009, art. 7-I (CGI
+          art. 73-I), BO n° 5695 bis du 31 décembre 2008, p. 1695
+      '2010-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/2009/bo_5800-bis_fr.pdf#page=10
+        title: Loi de finances n° 48-09 pour l'année budgétaire 2010, BO n° 5800 bis
+          (barème 2010–2024), p. 1742
+      '2025-01-01':
+      - href: https://www.sgg.gov.ma/BO/FR/2873/2024/BO_7362_fr.pdf#page=32
+        title: Loi de finances n° 60-24 pour l'année budgétaire 2025, BO n° 7362 (barème
+          à partir de 2025), p. 2982
+  impot-revenu.charges-famille:
+    reference:
+      '2007-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/2007/bo_5487-bis_fr.pdf#page=37
+        title: Loi de finances n° 43-06 pour l'année budgétaire 2007 (CGI art. 74-I),
+          BO n° 5487 bis du 1er janvier 2007, p. 37 — 180 DH par personne à charge,
+          plafond de 1 080 DH
+      '2009-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/2008/bo_5695-bis_fr.pdf#page=7
+        title: Loi de finances n° 40-08 pour l'année budgétaire 2009, art. 7-I (CGI
+          art. 74-I), BO n° 5695 bis du 31 décembre 2008, p. 1695 — 360 DH, plafond
+          de 2 160 DH
+      '2025-01-01':
+      - href: https://www.sgg.gov.ma/BO/FR/2873/2024/BO_7362_fr.pdf#page=32
+        title: Loi de finances n° 60-24 pour l'année budgétaire 2025, BO n° 7362 (500
+          DH, plafond de 3 000 DH), p. 2982
+      '2026-01-01':
+      - href: https://www.sgg.gov.ma/BO/FR/2873/2025/BO_7465-bis_fr.pdf#page=25
+        title: Loi de finances n° 50-25 pour l'année budgétaire 2026, BO n° 7465 bis
+          (600 DH, plafond de 3 600 DH), p. 3833
+  impot-revenu.frais-pro-plafond:
+    reference:
+      '2007-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/2007/bo_5487-bis_fr.pdf#page=31
+        title: Loi de finances n° 43-06 pour l'année budgétaire 2007 (CGI art. 59-I-A),
+          BO n° 5487 bis du 1er janvier 2007, p. 31 — plafond de 24 000 DH
+      '2009-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/2008/bo_5695-bis_fr.pdf#page=7
+        title: Loi de finances n° 40-08 pour l'année budgétaire 2009, art. 7-I (CGI
+          art. 59-I-A), BO n° 5695 bis du 31 décembre 2008, p. 1695 — plafond porté
+          à 28 000 DH
+      '2010-01-01':
+      - href: https://www.sgg.gov.ma/BO/bo_fr/2009/bo_5800-bis_fr.pdf#page=9
+        title: Loi de finances n° 48-09 pour l'année budgétaire 2010, BO n° 5800 bis
+          (plafond de 30 000 DH), p. 1741
+      '2023-01-01':
+      - href: https://www.sgg.gov.ma/BO/FR/2873/2022/BO_7154-bis_Fr.pdf#page=29
+        title: Loi de finances n° 50-22 pour l'année budgétaire 2023, BO n° 7154 bis
+          (plafond de 35 000 DH), p. 2155
+  impot-revenu.frais-pro-taux:
+    reference:
+      '2023-01-01':
+      - href: https://www.sgg.gov.ma/BO/FR/2873/2022/BO_7154-bis_Fr.pdf#page=29
+        title: Loi de finances n° 50-22 pour l'année budgétaire 2023, BO n° 7154 bis
+          (taux de 35 % et seuil de 78 000 DH), p. 2155
+  impot-revenu.frais-pro-taux-au-dela:
+    reference:
+      '2023-01-01':
+      - href: https://www.sgg.gov.ma/BO/FR/2873/2022/BO_7154-bis_Fr.pdf#page=29
+        title: Loi de finances n° 50-22 pour l'année budgétaire 2023, BO n° 7154 bis
+          (taux de 25 % au-delà de 78 000 DH), p. 2155
+aide-sociale-directe.aide-forfaitaire:
+  '2023-12-01': 500.0
+  '2027-01-01': 600.0
+aide-sociale-directe.aide-speciale:
+  '2023-12-01': 0.0
+  '2026-03-25': 500.0
+aide-sociale-directe.complement-handicap:
+  '2023-12-01': 100.0
+aide-sociale-directe.complement-orphelin:
+  '2023-12-01': 150.0
+  '2025-01-01': 125.0
+  '2026-01-01': 100.0
+aide-sociale-directe.duree-prime-exceptionnelle:
+  '2023-12-01': 0
+  '2026-07-30': 12
+aide-sociale-directe.enfant-non-scolarise-1-3:
+  '2023-12-01': 150.0
+  '2025-01-01': 175.0
+  '2026-01-01': 200.0
+aide-sociale-directe.enfant-non-scolarise-4-6:
+  '2023-12-01': 24.0
+aide-sociale-directe.enfant-scolarise-1-3:
+  '2023-12-01': 200.0
+  '2025-01-01': 250.0
+  '2026-01-01': 300.0
+aide-sociale-directe.enfant-scolarise-4-6:
+  '2023-12-01': 36.0
+aide-sociale-directe.plancher-famille:
+  '2023-12-01': 500.0
+  '2027-01-01': 600.0
+aide-sociale-directe.seuil:
+  '2023-12-01': 9.743001
+allocations-familiales.af-enfants-1-3:
+  '1979-01-01': 36.0
+  '1988-01-01': 54.0
+  '1991-01-01': 80.0
+  '1994-07-01': 100.0
+  '1996-07-01': 150.0
+  '2008-07-01': 200.0
+  '2019-07-01': 300.0
+allocations-familiales.af-enfants-suivants:
+  '1979-01-01': 36.0
+  '2008-07-01': 36.0
+  '2023-01-01': 100.0
+allocations-familiales.seuil-salaire:
+  '2008-07-01': 0.6
+amo.taux-independants:
+  '2019-01-01': 0.0637
+impot-revenu.bareme:
+  '2007-01-01':
+  - - 0.0
+    - 0.0
+  - - 24000.0
+    - 0.15
+  - - 30000.0
+    - 0.25
+  - - 45000.0
+    - 0.35
+  - - 60000.0
+    - 0.4
+  - - 120000.0
+    - 0.42
+  '2009-01-01':
+  - - 0.0
+    - 0.0
+  - - 28000.0
+    - 0.12
+  - - 40000.0
+    - 0.24
+  - - 50000.0
+    - 0.34
+  - - 60000.0
+    - 0.38
+  - - 150000.0
+    - 0.4
+  '2010-01-01':
+  - - 0.0
+    - 0.0
+  - - 30000.0
+    - 0.1
+  - - 50000.0
+    - 0.2
+  - - 60000.0
+    - 0.3
+  - - 80000.0
+    - 0.34
+  - - 180000.0
+    - 0.38
+  '2025-01-01':
+  - - 0.0
+    - 0.0
+  - - 40000.0
+    - 0.1
+  - - 60000.0
+    - 0.2
+  - - 80000.0
+    - 0.3
+  - - 100000.0
+    - 0.34
+  - - 180000.0
+    - 0.37
+impot-revenu.charges-famille:
+  '2007-01-01': 180.0
+  '2009-01-01': 360.0
+  '2025-01-01': 500.0
+  '2026-01-01': 600.0
+impot-revenu.frais-pro-plafond:
+  '2007-01-01': 24000.0
+  '2009-01-01': 28000.0
+  '2010-01-01': 30000.0
+  '2023-01-01': 35000.0
+impot-revenu.frais-pro-taux:
+  '2023-01-01': 0.35
+impot-revenu.frais-pro-taux-au-dela:
+  '2023-01-01': 0.25
+ir_bareme_2026:
+- - 0.0
+  - 0.0
+- - 40000.0
+  - 0.1
+- - 60000.0
+  - 0.2
+- - 80000.0
+  - 0.3
+- - 100000.0
+  - 0.34
+- - 180000.0
+  - 0.37
