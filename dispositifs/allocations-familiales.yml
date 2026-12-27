@@ -292,6 +292,7 @@ parametres:
       "2008-07-01": 36
       "2023-01-01": 100
   - id: seuil-salaire
+    chemin: prestations_sociales.allocations_familiales.cnss.part_smig_minimale
     libelle: Salaire minimal ouvrant droit, en part du salaire minimum légal
     unite: "%"
     valeurs:

@@ -308,11 +308,13 @@ etapes:
 
 parametres:
   - id: duree-prime-exceptionnelle
+    chemin: prestations_sociales.aide_sociale_directe.prime_exceptionnelle.mois_max
     libelle: Durée de la prime exceptionnelle (mois, continus ou non)
     unite: mois
     valeurs:
       "2026-07-30": 12
   - id: aide-speciale
+    chemin: prestations_sociales.aide_sociale_directe.aide_speciale_enfant_place.montant_mensuel
     libelle: Aide spéciale aux enfants en institution
     unite: DH par mois
     valeurs:
@@ -323,6 +325,7 @@ parametres:
     valeurs:
       "2026-03-25": 10000
   - id: enfant-scolarise-1-3
+    chemin: prestations_sociales.aide_sociale_directe.montant_enfant_scolarise_ou_moins_de_6_ans
     libelle: Allocation mensuelle par enfant scolarisé, de moins de 6 ans ou handicapé, trois premiers enfants
     unite: DH par mois
     etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
@@ -331,12 +334,14 @@ parametres:
       "2025": 250
       "2026": 300
   - id: enfant-scolarise-4-6
+    chemin: prestations_sociales.aide_sociale_directe.montant_enfant_scolarise_rang_4_a_6
     libelle: Allocation mensuelle par enfant scolarisé, de moins de 6 ans ou handicapé, du 4e au 6e enfant
     unite: DH par mois
     etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
     valeurs:
       "2023-12-01": 36
   - id: enfant-non-scolarise-1-3
+    chemin: prestations_sociales.aide_sociale_directe.montant_enfant_non_scolarise_6_ans_et_plus
     libelle: Allocation mensuelle par enfant non scolarisé, trois premiers enfants
     unite: DH par mois
     etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
@@ -345,12 +350,14 @@ parametres:
       "2025": 175
       "2026": 200
   - id: enfant-non-scolarise-4-6
+    chemin: prestations_sociales.aide_sociale_directe.montant_enfant_non_scolarise_rang_4_a_6
     libelle: Allocation mensuelle par enfant non scolarisé, du 4e au 6e enfant
     unite: DH par mois
     etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
     valeurs:
       "2023-12-01": 24
   - id: complement-orphelin
+    chemin: prestations_sociales.aide_sociale_directe.montant_complement_orphelin
     libelle: Complément mensuel par orphelin de père (trois premiers enfants)
     unite: DH par mois
     etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
@@ -359,12 +366,14 @@ parametres:
       "2025": 125
       "2026": 100
   - id: complement-handicap
+    chemin: prestations_sociales.aide_sociale_directe.montant_complement_handicap
     libelle: Complément mensuel par enfant handicapé
     unite: DH par mois
     etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
     valeurs:
       "2023-12-01": 100
   - id: aide-forfaitaire
+    chemin: prestations_sociales.aide_sociale_directe.aide_forfaitaire_mensuelle
     libelle: Aide forfaitaire
     unite: DH par mois
     etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
@@ -372,6 +381,7 @@ parametres:
       "2023-12-01": 500
       "2026-12-07": 600
   - id: plancher-famille
+    chemin: prestations_sociales.aide_sociale_directe.plancher_mensuel
     libelle: Montant minimum versé au chef de famille
     unite: DH par mois
     etapes: {"2023-12-01": decrets-2023#1, "2025-01-01": decrets-2023#1, "2026-01-01": decrets-2023#1}
@@ -379,6 +389,7 @@ parametres:
       "2023-12-01": 500
       "2026-12-07": 600
   - id: seuil
+    chemin: prestations_sociales.aide_sociale_directe.seuil_score_rsu
     libelle: Seuil d'éligibilité (indice du registre social unifié)
     valeurs:
       "2023-12-01": 9.743001

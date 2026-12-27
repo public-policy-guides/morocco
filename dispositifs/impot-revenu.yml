@@ -178,6 +178,7 @@ etapes:
 
 parametres:
   - id: bareme
+    chemin: impot_revenu.bareme
     type: bareme
     datation: revenus
     libelle: Barème de l'impôt sur le revenu (art. 73-I ; 247-XXXXVII pour 2027-2030)
@@ -195,6 +196,7 @@ parametres:
       "2030-01-01": [[0, 0.0], [60000, 0.10], [150000, 0.20], [200000, 0.30]]
       "2031-01-01": [[0, 0.0], [60000, 0.10], [150000, 0.20], [500000, 0.30]]
   - id: charges-famille
+    chemin: impot_revenu.deduction_charges_famille.montant_par_personne
     datation: revenus
     libelle: Réduction d'impôt par personne à charge (art. 74-I)
     unite: DH par an
@@ -214,6 +216,7 @@ parametres:
       "2026-01-01": 3600
       "2027-01-01": 4200
   - id: frais-pro-taux
+    chemin: impot_revenu.frais_professionnels.taux_basse_remuneration
     datation: revenus
     libelle: Déduction des frais professionnels, cas général (art. 59-I)
     champ: salariés hors catégories professionnelles particulières ; jusqu'à 78 000 DH de revenu brut annuel imposable de 2023 à 2026
@@ -224,6 +227,7 @@ parametres:
       "2023-01-01": 0.35
       "2027-01-01": 0.45
   - id: frais-pro-taux-au-dela
+    chemin: impot_revenu.frais_professionnels.taux_haute_remuneration
     datation: revenus
     libelle: Déduction des frais professionnels au-delà de 78 000 DH de revenu brut annuel imposable (art. 59-I)
     unite: "%"
@@ -231,6 +235,7 @@ parametres:
       "2023-01-01": 0.25
       "2027-01-01": null
   - id: frais-pro-plafond
+    chemin: impot_revenu.frais_professionnels.plafond
     datation: revenus
     libelle: Plafond de la déduction des frais professionnels (art. 59-I)
     unite: DH par an
