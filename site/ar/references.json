@@ -6004,7 +6004,7 @@
       ]
     },
     "page": "40",
-    "note": "BO du 3 janvier 1990, p. 40 (PDF p. 40) ; PDF image, lu sur l'image le 27/12/2026 : art. 1 (limite d'âge à 60 ans ou âges équivalents des emplois dits actifs), art. 2 (mise à la retraite dans un délai de six mois au plus), art. 3, art. 4 (effet au premier jour du mois qui suit la publication ; abrogation de l'art. 34 du dahir 1-77-216). Texte arabe au BO n° 4026 du 27 décembre 1989 (page non repérée).",
+    "note": "BO du 3 janvier 1990, p. 40 (PDF p. 40) ; PDF image, lu sur l'image le 27/12/2026 : art. 1 (limite d'âge à 60 ans ou âges équivalents des emplois dits actifs), art. 2 (mise à la retraite dans un délai de six mois au plus), art. 3, art. 4 (effet au premier jour du mois qui suit la publication ; abrogation de l'art. 34 du dahir 1-77-216). Texte arabe annoncé au BO n° 4026 du 27 décembre 1989 : absent des sommaires des BO ar 4026 et 4027 (lus le 27/12/2026).",
     "accessed": {
       "date-parts": [
         [
@@ -6015,5 +6015,121 @@
       ]
     },
     "title-short": "BO 4027 (1990)"
+  },
+  {
+    "id": "bo-3403-1978",
+    "type": "legislation",
+    "title": "Rectificatif au « Bulletin officiel » n° 3389 bis du 29 chaoual 1397 (13 octobre 1977), pages 1251 et suivantes : dahir portant loi n° 1-77-216 (art. 64) et décret n° 2-77-551 (art. 8) du 20 chaoual 1397 (4 octobre 1977) relatifs au régime collectif d'allocation de retraite",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3403",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1978/BO_3403_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1978,
+          1,
+          18
+        ]
+      ]
+    },
+    "page": "150",
+    "note": "BO du 18 janvier 1978, p. 150 (PDF p. 18) ; PDF image, lu sur l'image le 27/12/2026 : art. 64 du dahir (« en tant qu'il concerne les agents titulaires des établissements publics ») et art. 8 du décret (« sans préjudice » au lieu de « nonobstant » le plafonnement de l'art. 17).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 3403 (1978)"
+  },
+  {
+    "id": "bo-3403-1978-ar",
+    "type": "legislation",
+    "title": "استدراك في الجريدة الرسمية عدد 3389 مكرر بتاريخ 29 شوال 1397 (13 أكتوبر 1977): الظهير الشريف بمثابة قانون رقم 1.77.216 (الفصل 64) والمرسوم رقم 2.77.551 (الفصل 8)",
+    "container-title": "الجريدة الرسمية",
+    "number": "3403",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1978/BO_3403_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1978,
+          1,
+          18
+        ]
+      ]
+    },
+    "page": "160",
+    "note": "الجريدة الرسمية بتاريخ 18 يناير 1978، ص. 160 (PDF ص. 20)؛ ملف PDF مصوَّر، قُرئ على الصورة.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "ج.ر. 3403 (1978)"
+  },
+  {
+    "id": "bo-5591bis-2007",
+    "type": "legislation",
+    "title": "Décret n° 2-07-1238 du 8 hija 1428 (19 décembre 2007) modifiant le décret n° 2-77-551 du 20 chaoual 1397 (4 octobre 1977) fixant les modalités d'application du Régime collectif d'allocation de retraite (régime général) ; décret n° 2-07-1239 du même jour modifiant et complétant le décret n° 2-92-927 du 13 rejeb 1413 (7 janvier 1993) (régime complémentaire)",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "5591 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/2007/BO_5591-bis_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          12,
+          31
+        ]
+      ]
+    },
+    "page": "1827",
+    "note": "BO du 31 décembre 2007, p. 1827 (PDF p. 83) ; couche texte à police décalée, lu sur l'image le 27/12/2026 : art. 67 (emploi des ressources) du décret 2-77-551 et art. 56 du décret 2-92-927.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 5591 bis (2007)"
+  },
+  {
+    "id": "bo-5591-2007-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.07.1238 صادر في 8 ذي الحجة 1428 (19 ديسمبر 2007) بتغيير وتتميم المرسوم رقم 2.77.551 (النظام العام)؛ مرسوم رقم 2.07.1239 صادر في 8 ذي الحجة 1428 (19 ديسمبر 2007) بتغيير وتتميم المرسوم رقم 2.92.927 (النظام التكميلي)",
+    "container-title": "الجريدة الرسمية",
+    "number": "5591",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2007/BO_5591_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          12,
+          31
+        ]
+      ]
+    },
+    "page": "4698",
+    "note": "الجريدة الرسمية بتاريخ 31 ديسمبر 2007، ص. 4698 (PDF ص. 96)؛ قُرئ على الصورة.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "ج.ر. 5591 (2007)"
   }
 ]
