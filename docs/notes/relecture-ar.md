@@ -228,10 +228,10 @@ Trois paragraphes ar et trois lignes du tableau ajoutés ; vocabulaire repris du
 بالمغرب », « مائة وثمانية ايام متوالية كانت أم غير متوالية أثناء مدة التسجيل التي مقدارها ستة أشهر مدنية », « الولد الفريد »,
 « لا تدفع الا للزوج وحده », « مقتضيات الجزئين الثاني والثالث ») et du BO ar 2495 (p. 2508-2509, décret 2.60.319 : « الإعانات »,
 « المنح العائلية », « لا يستحق عن الولد الفريد اية منحة », « الأولاد اليتامى فاقدو الأب والأم », « للتمهين »). Le décret 2-60-312
-n'a pas d'édition ar localisée : paragraphe traduit du fr (forgés : « سقف للأجرة الشهرية قدره 50 000 فرنك », « بصفة انتقالية »,
-« المنطقة السابقة للحماية الإسبانية »). Forgés aussi : « التعويض ابتداء من الولد الأول », « حدود سن الولد », « الاشتراك على عاتق
+: édition ar trouvée le 27/12 (BO ar 2500 p. 2802-2803, image) ; paragraphe réécrit sur ses termes (« مقادير الاشتراكات », « بصفة انتقالية »,
+« اقصى الاجور الشهرية », « على كاهل المؤاجر », « 500 درهم ») ; « المنطقة السابقة للحماية الإسبانية » est celui du BO. Forgés aussi : « التعويض ابتداء من الولد الأول », « حدود سن الولد », « الاشتراك على عاتق
 المشغل » (colonne « ce qui y naît ») ; phrases de liaison « وقد عُدِّل النظام قبل أن يدخل حيز التنفيذ », « ولا يحدد المرسوم أي مبلغ ».
 
 ## Dahir 1.61.249 et décret 2.62.221 (2026-12-27)
 Ligne de tableau et phrase ar sur le dahir 1.61.249 : citation du BO ar 2656 p. 2185 (image). Phrase sur le 2.62.221 traduite du fr
-(édition ar non cherchée ; forgé : « النسبة الانتقالية »). Titre ar de la clé bo-2656-1963-ar forgé (intitulé non relevé sur l'image).
+(édition ar non cherchée ; forgé : « النسبة الانتقالية »). Titre ar de la clé bo-2656-1963-ar : relevé sur l'image le 27/12 (BO ar 2656 p. 2184), plus forgé.

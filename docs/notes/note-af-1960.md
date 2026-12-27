@@ -26,7 +26,9 @@ plus tard le 300e jour (art. 9) ; rappel limité à six mois (art. 10, OCR) ; co
 ## Décret 2-60-312 du 5/8/1960 (BO fr 2495 du 19/8/1960, p. 1562)
 Art. 1 : 7,50 % (5 + 2,50) ; art. 2 : AF + maternité 8 % ; art. 3 : 9 % transitoire (province de Tanger, ancienne zone espagnole,
 et employeurs de la zone sud pour les salaires payés dans ces zones) ; art. 4 : plafond 50 000 francs par mois pour les art. 1 à 3 ;
-art. 5 : effet à l'entrée en vigueur du dahir. Édition ar non localisée (BO ar 2495 p. 2-6 : non trouvée).
+art. 5 : effet à l'entrée en vigueur du dahir. Édition ar : BO ar 2500 du 23/9/1960, p. 2802-2803 (PDF p. 2, page double, image ;
+repérée par OCR ara des sommaires BO ar 2490-2510) ; mêmes articles, plafond « 500 درهم », mais daté « فاتح يوليوز 1960 »
+(divergence avec le 11 safar 1380 = 5/8/1960 du fr ; date fr retenue).
 
 ## Autres textes repérés, non lus
 - Dahir 1-60-256 du 8/9/1960 (BO fr 2504, p. 1844-1845) : art. 13-14 (directeur général, statut du personnel) — sans objet AF.
@@ -45,4 +47,3 @@ art. 5 : effet à l'entrée en vigueur du dahir. Édition ar non localisée (BO 
 ## Lacunes
 - Montant de l'allocation du 1/4/1961 au décret 2-63-426 (1963) : aucun texte aux sommaires ; peut-être aucun versement avant 1963,
   ou montant fixé par une décision de la caisse : indécidable sur les BO.
-- Édition ar du décret 2-60-312.
