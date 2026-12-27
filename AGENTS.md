@@ -1,19 +1,25 @@
 # Consignes pour les agents — repères socio-fiscaux : Maroc
 
-Dépôt de rédaction du recueil « repères » (Maroc) sur le socle `socle-socio-fiscal`.
-Dépôts voisins : `${POLICY_GUIDES_SOURCES}/mena`, `../../socle-socio-fiscal`, `../tunisia`.
+Renvois seulement : le contenu vit dans le README, les notes et le socle.
 
-## Invariants
+- **Démarrer une session** : `uv run ppg-session start .` (git du dépôt et de ses voisins, relais récents, taille de
+  session ; réglages : `[session]` de `socle.toml`).
+- **Backlog** : `docs/notes/backlog.md`. Tout report y va, jamais seulement dans la conversation.
+- **Présentation** : `README.md`.
+- **Sources** : registre, statuts et corpus dans le dépôt de sources (`${POLICY_GUIDES_SOURCES}/mena` et
+  `~/data/policy-guides-sources/morocco`), pas ici ; repérage des BO : `docs/notes/sources-bo.md`.
+- **Structure** : `structure-<langue>.yml` ; `ppg-structure` en tire les `_quarto.yml` et l'accueil (ne pas les éditer).
+- **Agents** : génériques du socle + propres au dépôt (`.pi/agents/`, `herites/`), câblés par `socle.toml`
+  (`ppg-agents --configure .`) ; ne jamais éditer les fichiers générés (`.claude/agents/`, `opencode.json`,
+  `.pi/settings.json`). Convention : `../core/docs/conventions/socle-et-surcharges.md`.
+- **Données d'enquête** : aucune analyse de lot dans ce dépôt public ; notes et fiche « données » du pays dans le dépôt
+  privé roadmap, `docs/notes/donnees/morocco/` (décisions 3 b et Q134 a du 27/12), par PR que roadmap fusionne.
 
-- **Toujours `uv run`** pour Python.
-- **Aucune affirmation sans source vérifiée.** Un chiffre n'entre dans une page que si sa source
-  est vérifiée (page ou PDF ouvert) ; les sources et leurs statuts sont tenus dans le dépôt de
-  sources, pas ici.
-- **Le manifeste est la structure** : `structure-<langue>.yml` ; `ppg-structure` en tire les
-  `_quarto.yml` et l'accueil. Ne pas éditer les `_quarto.yml` à la main.
-- **Titres et vocabulaire non français** : propositions à relire par un locuteur du pays ; ne
-  rien inventer sans source (texte officiel dans la langue).
-- **Agents du socle** : déclarés dans `socle.toml`, configurés par `ppg-agents --configure .` ;
-  ne jamais éditer `.claude/agents/`, `opencode.json` ni `.pi/settings.json` à la main.
-- **Backlog** : `docs/notes/backlog.md`, à tenir à chaque point d'arrêt.
-- **Ne committe pas** sans relecture humaine, sauf consigne explicite.
+## Particularités du dépôt
+
+- Python : toujours `uv run`.
+- Deux langues, fr et ar : le texte arabe reprend le vocabulaire du BO en arabe (lu sur l'image) ; ce qui est forgé est
+  consigné dans `docs/notes/relecture-ar.md` pour relecture par un locuteur. Ne rien inventer sans texte officiel.
+- Dépôts voisins : `../core` (socle), `../tunisia`, modèle `openfisca/openfisca-morocco`, `ceq-maroc` (privé).
+- Règles générales (sources, rendre compte, autonomie, commits, décisions à l'auteur) : `~/.pi/agent/AGENTS.md` et
+  `../core/docs/conventions/rendre-compte.md`, sans copie ici.

@@ -2,6 +2,8 @@
 
 ## PROCHAINES ÉTAPES (pause du 2026-12-24, main 4dab6be ; consigne de Mahdi : reprendre par les tâches courtes)
 
+FAIT (relais 81, roadmap Q134 a et Q135 d) : fiche données du Maroc dans roadmap privé (PR roadmap #15, fusion par roadmap ; worktree /tmp/roadmap-donnees-morocco à retirer après fusion) : paysage-donnees-ma.yml, généalogie ENCDM 2014 déplacée (retirée d'ici, historique conservé) ; AGENTS.md réduit aux renvois. [ ] Fiche données, reports : clause de redistribution des microdonnées HCP (indécidable : CGU « indicateurs » vs demande de citation), généalogie ENNVM 2007 et ENPSF, loi statistique, producteurs sectoriels (BAM, ministères), cadre régional.
+
 FAIT (relais 81) : OCR des sommaires BO fr 1960-1963 terminé (/tmp/ocr-1960-61) ; dahir 1-61-249 (7/9/1963, effet 1/4/1961 : condition de salaire minimum à l'art. 39) et décret 2-62-221 (1962, fin du 9 % de Tanger) versés fr + ar ; aucun montant AF 1961-1963 trouvé (note-af-1960.md). [ ] Intitulé ar du dahir 1.61.249 (BO ar 2656 p. 2184) à relever sur l'image.
 
 FAIT (relais 81) : textes AF de 1960 lus (note docs/notes/note-af-1960.md) : dahir 1-60-104 (25/6/1960, BO 2488) — les 108 jours, la résidence au Maroc et le versement au mari datent de 1960 et non de 1972 (correction fr + ar du tableau et du § af-mise-en-place) ; décret 2-60-319 (prestations, BO fr 2493 / ar 2495) ; décret 2-60-312 (cotisation AF 8 %, 9 % Tanger/zone nord, plafond 50 000 F) ; étapes dahir-1-60-104 et decret-2-60-319 au dispositif ; clés bo-2488-1960(-ar), bo-2493-1960, bo-2495-1960(-ar). [ ] Montant AF 1961-1963 : OCR des sommaires BO fr 1961-1963 en tâche de fond (/tmp/ocr-1960-61/run.sh, fait.log) puis grep ; [ ] édition ar du 2-60-312 ; [ ] openfisca-morocco : cotisation AF 1961-1965 (8 % plafonnée à 50 000 F) et 1966-1972 (8 % sans plafond) à proposer en paramètres si utile.
@@ -62,7 +64,7 @@ AF 1979-2008 y est depuis 0.25.0 ; pas d'empilement sur #211). MANIFEST collecte
 FAIT le 2026-12-26 (relais 73) : openfisca-morocco #239 (dividendes 10 % 2007-2012 / 15 % au 1/1/2013, LF 115-12) et #240
 (calendrier SMIG textile, suite de #229) ouvertes depuis le fork benjello (droits redescendus en lecture ; droits par l'org openfisca après
 transfert ~28/12) ; guide PR #97 (textile 2011-2013) ; openfisca-data-manager PR #19 → **7.7.0 publiée** (MOD-19 étape 1 : Injector,
-ColumnSpec, échantillon synthétique, point d'entrée `openfisca_data_manager.injectors`) ; note `docs/notes/encdm-2014-genealogie.md` ;
+ColumnSpec, échantillon synthétique, point d'entrée `openfisca_data_manager.injectors`) ; note `encdm-2014-genealogie.md` (déplacée le 27/12 dans roadmap privé, docs/notes/donnees/morocco/, Q134 a) ;
 **dépôt privé benjello/ceq-maroc** (MOD-19 étape 2) : injecteur `morocco:encdm:2014`, 383 totaux de la note technique HCP reproduits
 à 1e-6, conservation 303 rubriques = DAM à 2 DH (arrondi), jeu figé écrit sous ~/data/morocco/hcp/derive/encdm-2014 (fiche.json, CI verte).
 [ ] Signal relock (relais 76 : #239 à #243 toutes vertes — l'échec de #241/#242 était ruff format, corrigé et poussé sur le fork ; fusion laissée à MasterSwords1, qui fusionne et publie lui-même ; worktrees /tmp/wt-daf et /tmp/wt-years supprimés sur consigne, commits sur les PR du fork) : quand openfisca-morocco publie une release contenant #211 et #240 → prévenir deploy ET roadmap (deploy attend).
