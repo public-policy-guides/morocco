@@ -1,0 +1,59 @@
+# Les prélèvements sur longue période {#sec-prelevements-long}
+
+Le volume montre ce que reçoivent les administrations publiques en base 2014, de 2014 à 2025
+(@fig-cadre-poids). Les comptes nationaux du Haut-Commissariat au Plan (HCP) permettent de remonter à 1998, mais
+seulement **base par base**. Chaque base mesure à la fois les prélèvements et le PIB qui sert de dénominateur, et
+les comptes ne publient pas les mêmes tableaux dans toutes les bases. Cette annexe donne donc chaque série **dans sa
+base, rapportée au PIB de la même base, sans raccord** (sur les bases, voir @sec-pib-long).
+
+## Les impôts sur la production et les importations {#sec-prelevements-long-d2}
+
+Les impôts sur la production et les importations regroupent surtout la TVA, les droits de douane et les taxes
+intérieures de consommation. Le tableau du PIB « selon les trois approches » les donne dans les trois bases : base
+1998 de 1998 à 2011 [@hcp-b98-t115], base 2007 de 2007 à 2019 [@hcp-b07-b115], base 2014 de 2014 à 2024
+[@hcp-b115-2025]. Rapportés au PIB de leur base, ils oscillent entre 12,7 % et 15,5 % du PIB en base 1998, entre
+14,0 % et 15,8 % en base 2007, entre 12,2 % et 13,6 % en base 2014. En 2007, les bases 1998 et 2007 s'accordent
+(15,0 %). En 2014, la base 2014 donne 13,1 % du PIB et la base 2007 14,8 %, soit 1,7 point d'écart : la base 2014
+relève le PIB (de 8,2 % cette année-là, @sec-pib-long) et mesure ces impôts autrement.
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+t = tm.prelevements_long(("D.2",))
+fig = tm.figure(t, ylabel="% du PIB", en_colonnes=True)
+fig.axes[0].set_ylim(0, 18)
+tm.riche(t, "ma.hcp_prelevements_long", slug="cadre-prelevements-d2", decimales=1, fig=fig,
+         caption="Impôts sur la production et les importations, bases 1998, 2007 et 2014, 1998-2024 (en % du PIB de la même base ; séries non raccordées)",
+         sources_md="HCP, produit intérieur brut selon les trois approches : base 1998, tableau T115 [@hcp-b98-t115] ; base 2007, tableau B115 [@hcp-b07-b115] ; base 2014, tableau B115 [@hcp-b115-2025].",
+         note_lecture="Parts calculées ici : impôts sur la production et les importations (D.2, approche revenu) rapportés au PIB (approche production) du même tableau. Une colonne par base ; là où deux bases se recouvrent, leur écart mesure le changement de base.")
+```
+
+## Les impôts sur le revenu et les cotisations sociales {#sec-prelevements-long-d5}
+
+Pour les impôts courants sur le revenu et le patrimoine et pour les cotisations sociales, seuls les comptes de
+l'**économie totale** sont diffusés en tableur dans deux bases : base 1998 de 1998 à 2011 [@hcp-b98-t411], base 2014
+de 2014 à 2020 [@hcp-b411]. La base 2007 n'a pas de tableau de ce type au corpus. On lit ici les ressources du compte
+de distribution secondaire du revenu de l'économie totale.
+
+Les impôts sur le revenu passent de 6,2 % du PIB en 1998 à 11,8 % en 2008, puis redescendent à 8,7 % en 2011
+(base 1998) ; en base 2014, ils restent entre 7,7 % et 8,4 % de 2014 à 2020. Les cotisations sociales montent de
+4,8 % du PIB en 1998 à 7,4 % en 2011 (base 1998), et de 6,8 % à 7,6 % de 2014 à 2020 (base 2014).
+
+```{python}
+#| output: asis
+t = tm.prelevements_long(("D.5", "D.61"))
+fig = tm.figure(t, ylabel="% du PIB", en_colonnes=True)
+fig.axes[0].set_ylim(0, 14)
+tm.riche(t, "ma.hcp_prelevements_long", slug="cadre-prelevements-d5", decimales=1, fig=fig,
+         caption="Impôts courants sur le revenu et le patrimoine et cotisations sociales reçus par l'économie totale, bases 1998 et 2014 (en % du PIB de la même base ; séries non raccordées)",
+         sources_md="HCP, comptes non financiers de l'économie totale (S.1) : base 1998, tableau T411 [@hcp-b98-t411] ; base 2014, tableau B411 [@hcp-b411]. PIB : tableaux T115 et B115 de la même base [@hcp-b98-t115; @hcp-b115-2025].",
+         note_lecture="Parts calculées ici : ressources (D.5, D.61) du compte de distribution secondaire du revenu de l'économie totale. Elles diffèrent de celles des administrations publiques de @fig-cadre-poids pour les cotisations sociales, que reçoivent aussi d'autres secteurs.")
+```
+
+En base 2014, de 2014 à 2020, les impôts sur la production et les importations et les impôts sur le revenu reçus par
+l'économie totale égalent, chaque année, ceux que reçoivent les administrations publiques [@hcp-b411; @hcp-b441].
+Les cotisations sociales de l'économie totale les dépassent d'environ 1,6 point de PIB (7,1 % contre 5,5 % en
+2014) : elles comprennent les cotisations reçues par d'autres secteurs que les administrations publiques. Les
+cotisations de la base 1998 se comparent donc à celles de l'économie totale en base 2014, et non à
+@fig-cadre-poids.

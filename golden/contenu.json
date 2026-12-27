@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 47,
+ "n_pages": 49,
  "pages": {
   "ar/cadre/_annexe_pib.html": {
    "empreinte": "bdc60609cc4530668097016d2ae54dce9c5419b1",
@@ -14,6 +14,20 @@
     "الملحق A — الناتج الداخلي الإجمالي على المدى الطويل",
     "A.1 جميع سنوات الأساس معًا",
     "A.2 الناتج الداخلي الإجمالي المعتمد في النسب"
+   ]
+  },
+  "ar/cadre/_annexe_prelevements.html": {
+   "empreinte": "6d70bb953b852f35c3ac12e81c7fd977afe51d98",
+   "empreinte_cellules": "644e8087baa2f1e228d1c841d68881a2fba4ecb1",
+   "empreinte_titres": "b382c0b15cc1fdfcfb9dc1b6179ceb9c0d89da57",
+   "figures": 2,
+   "mots_prose": 1005,
+   "n_cellules": 222,
+   "titres": [
+    "المحتويات",
+    "الملحق B — الاقتطاعات على المدى الطويل",
+    "B.1 الضرائب على الإنتاج والواردات",
+    "B.2 الضرائب على الدخل والمساهمات الاجتماعية"
    ]
   },
   "ar/cadre/_glossaire.html": {
@@ -35,7 +49,7 @@
    "empreinte_cellules": "dc4ac16359c522cf794f7e5d1bec88e4354fbf68",
    "empreinte_titres": "474c8b32aaf7bbe61a9c0bdefc6ec2f1eea5b861",
    "figures": 3,
-   "mots_prose": 1854,
+   "mots_prose": 1871,
    "n_cellules": 409,
    "titres": [
     "المحتويات",
@@ -531,6 +545,20 @@
     "A.2 Le PIB retenu pour les ratios"
    ]
   },
+  "fr/cadre/_annexe_prelevements.html": {
+   "empreinte": "52c0e049544f70aee6a57e9dc119eed24b1989c9",
+   "empreinte_cellules": "a2520d7a66b67b2e8074b8eb70839cbeb4144464",
+   "empreinte_titres": "7f759e73931ada9b54e4a66d9ba31ff76cbe87d0",
+   "figures": 2,
+   "mots_prose": 1089,
+   "n_cellules": 222,
+   "titres": [
+    "Table des matières",
+    "Annexe B — Les prélèvements sur longue période",
+    "B.1 Les impôts sur la production et les importations",
+    "B.2 Les impôts sur le revenu et les cotisations sociales"
+   ]
+  },
   "fr/cadre/_glossaire.html": {
    "empreinte": "7dcd3f3b451004dea710c7003edfdfa53cd902d2",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
@@ -550,7 +578,7 @@
    "empreinte_cellules": "9323e5b1cc926ec930216ea52dafc10a900c4653",
    "empreinte_titres": "d5cfae392001176284a666ae2254c975ccb93c65",
    "figures": 3,
-   "mots_prose": 2001,
+   "mots_prose": 2019,
    "n_cellules": 409,
    "titres": [
     "Table des matières",

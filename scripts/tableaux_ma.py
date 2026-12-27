@@ -494,6 +494,30 @@ def pib_long(wdi: bool = True) -> pd.DataFrame:
     return t.rename_axis("Année").reset_index()
 
 
+PRELEVEMENTS_LIB = {"D.2": "Impôts sur la production et les importations",
+                    "D.5": "Impôts courants sur le revenu et le patrimoine",
+                    "D.61": "Cotisations sociales"}
+
+
+def prelevements_long(codes: tuple[str, ...] = ("D.2", "D.5", "D.61"), libelles: dict | None = None,
+                      bases: dict | None = None, annee: str = "Année", sep: str = ", ") -> pd.DataFrame:
+    """Prélèvements en % du PIB de la même base, chaque base à part, sans raccord : années en
+    lignes, une colonne par (opération, base). D.2 : tableaux « PIB, les trois approches » des bases
+    1998, 2007 et 2014 ; D.5 et D.61 : ressources de l'économie totale (S.1), bases 1998 et 2014.
+    Le PIB est celui du tableau des trois approches de la même base. `libelles` (code → libellé) et
+    `bases` (« base 1998 » → libellé) traduisent les en-têtes."""
+    libelles, bases = libelles or PRELEVEMENTS_LIB, bases or {}
+    d = lire("hcp-prelevements-long.csv")
+    pib = d[d.code == "B.1"].set_index(["serie", "annee"]).valeur_mdh
+    cols = {}
+    for code in codes:
+        for serie, g in d[d.code == code].groupby("serie", sort=False):
+            v = g.set_index("annee").valeur_mdh
+            cols[f"{libelles[code]}{sep}{bases.get(serie, serie)}"] = v / pib.loc[serie].reindex(v.index) * 100
+    t = pd.DataFrame(cols).sort_index()
+    return t.rename_axis(annee).reset_index()
+
+
 def rcar_plafond() -> pd.DataFrame:
     """RCAR, salaire plafond du régime général, 1978-2025 (data.gov.ma) : années en lignes, plafond
     annuel et mensuel en DH."""

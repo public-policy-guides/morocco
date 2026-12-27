@@ -2,7 +2,7 @@
 
 La population, les comptes de la nation et leurs bases successives, les prix et les finances publiques : les grandeurs contre lesquelles se lisent les autres volumes.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que le [produit intérieur brut](#g-pib), ses emplois et le [revenu disponible](#g-revenu-disponible-brut) des ménages, en base 2014. Une annexe montre le PIB depuis 1980 dans toutes ses bases (@sec-pib-long).
+Ce volume est une ébauche. Il ne donne pour l'instant que le [produit intérieur brut](#g-pib), ses emplois et le [revenu disponible](#g-revenu-disponible-brut) des ménages, en base 2014. Une annexe montre le PIB depuis 1960 dans toutes ses bases (@sec-pib-long), une autre les impôts et les cotisations au PIB depuis 1998, base par base (@sec-prelevements-long).
 
 <!-- TODO (documentaliste) : population (recensements du HCP), prix, finances publiques. -->
 

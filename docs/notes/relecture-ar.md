@@ -260,3 +260,9 @@ Repris de la source (en-têtes bilingues du XLSX du RCAR, data.gov.ma) : « سق
 (بالدرهم) » (hamza ajoutée : « الأجرة »). Forgés : « يُبلَّغ إلى علم المعنيين بالأمر » (porté à la connaissance des intéressés,
 décret 2-20-935 art. 36 : édition arabe, BO 7014, non lue), « البوابة الوطنية للبيانات المفتوحة » (portail data.gov.ma),
 « تطور سقف الأجرة » (titre du jeu ; titre arabe du jeu non vu).
+
+## Annexe prélèvements long du cadre (2026-12-27, site/ar/cadre/_annexe_prelevements.qmd)
+Repris des pages ar du cadre : « الضرائب على الإنتاج والواردات », « الضرائب الجارية على الدخل والممتلكات », « المساهمات الاجتماعية »,
+« حساب التوزيع الثانوي للدخل ». Forgés : « الاقتطاعات على المدى الطويل » (titre), « سنةَ أساسٍ بسنةِ أساس » (base par base),
+« الناتج الداخلي الإجمالي حسب المقاربات الثلاث » (PIB selon les trois approches ; intitulé arabe du tableau HCP non vu),
+« مقاربة الدخل / مقاربة الإنتاج », « الاقتصاد الوطني (S.1) » (économie totale ; terme HCP arabe non vérifié).

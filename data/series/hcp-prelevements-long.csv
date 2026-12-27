@@ -1,0 +1,123 @@
+serie,source,code,operation,annee,valeur_mdh
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),1998,384385
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),1999,389569
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2000,393381
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2001,426402
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2002,445426
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2003,477021
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2004,505015
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2005,527679
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2006,577344
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2007,616254
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2008,688843
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2009,732449
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2010,764031
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2011,802607
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2012,827497
+base 1998,hcp-cn-b98-t115.xlsx,B.1,Produit intérieur brut (approche production),2013,872791
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,1998,54243
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,1999,56138
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2000,56020
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2001,58399
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2002,60023
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2003,60512
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2004,63916
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2005,71119
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2006,78145
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2007,92212
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2008,106747
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2009,100708
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2010,112703
+base 1998,hcp-cn-b98-t115.xlsx,D.2,+ Impôts sur la production et les importations,2011,117816
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2007,647530
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2008,716959
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2009,748483
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2010,784624
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2011,820077
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2012,847881
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2013,897923
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2014,925376
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2015,987950
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2016,1013229
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2017,1063045
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2018,1108463
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2019,1152806
+base 2007,hcp-cn-b07-b115.xlsx,B.1,Produit intérieur brut (approche production),2020,1089521
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2007,97311
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2008,113544
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2009,106660
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2010,120238
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2011,124937
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2012,131622
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2013,132485
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2014,136562
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2015,139759
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2016,143763
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2017,150406
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2018,157501
+base 2007,hcp-cn-b07-b115.xlsx,D.2,+ Impôts sur la production et les importations,2019,161912
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2014,1001454
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2015,1078119
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2016,1094249
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2017,1148895
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2018,1195237
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2019,1239836
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2020,1152477
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2021,1276563
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2022,1333539
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2023,1485635
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2024,1614569
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,B.1,Produit intérieur brut (approche production),2025,1720201
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,D.2,+ Impôts sur la production et les importations,2014,130785
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,D.2,+ Impôts sur la production et les importations,2015,133035
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,D.2,+ Impôts sur la production et les importations,2016,136313
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,D.2,+ Impôts sur la production et les importations,2017,142923
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,D.2,+ Impôts sur la production et les importations,2018,149978
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,D.2,+ Impôts sur la production et les importations,2019,153613
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,D.2,+ Impôts sur la production et les importations,2020,140425
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,D.2,+ Impôts sur la production et les importations,2021,162719
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,D.2,+ Impôts sur la production et les importations,2022,180799
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,D.2,+ Impôts sur la production et les importations,2023,191011
+base 2014,hcp-cn-b14-dcn2022-b115.xlsx,D.2,+ Impôts sur la production et les importations,2024,214499
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",1998,23960
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",1999,28143
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2000,27121
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2001,28515
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2002,30632
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2003,33693
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2004,36817
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2005,43627
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2006,50080
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2007,60084
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2008,81486
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2009,71359
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2010,64234
+base 1998,hcp-cn-b98-t411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2011,70011
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,1998,18427
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,1999,20314
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2000,21715
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2001,24365
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2002,26285
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2003,30489
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2004,32632
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2005,35169
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2006,39653
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2007,41418
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2008,44305
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2009,49132
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2010,52303
+base 1998,hcp-cn-b98-t411.xlsx,D.61,Cotisations sociales,2011,59303
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2014,79614
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2015,82915
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2016,87356
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2017,96124
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2018,97925
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2019,99928
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.5,"Impôts courants sur le revenu, le patrimoine, etc…",2020,97327
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.61,Cotisations sociales,2014,70820
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.61,Cotisations sociales,2015,73353
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.61,Cotisations sociales,2016,78593
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.61,Cotisations sociales,2017,81970
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.61,Cotisations sociales,2018,87298
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.61,Cotisations sociales,2019,93885
+base 2014,hcp-cn-economie-totale-2014-b411.xlsx,D.61,Cotisations sociales,2020,87535

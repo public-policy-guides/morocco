@@ -91,6 +91,52 @@ def lire_pib_long() -> list[dict]:
     return out
 
 
+# ── Prélèvements sur longue période : impôts et cotisations reçus, chaque base à part ─────────
+
+# (base, fichier, compte retenu, codes) : le PIB (B.1, approche production) et les impôts sur la
+# production et les importations (D.2) des tableaux « PIB : les trois approches » ; les impôts
+# courants sur le revenu et le patrimoine (D.5) et les cotisations sociales (D.61) en ressources du
+# compte de distribution secondaire du revenu de l'économie totale (S.1).
+PRELEVEMENTS_LONG = [
+    ("base 1998", "hcp-cn-b98-t115.xlsx", None, ("B.1", "D.2")),
+    ("base 2007", "hcp-cn-b07-b115.xlsx", None, ("B.1", "D.2")),
+    ("base 2014", "hcp-cn-b14-dcn2022-b115.xlsx", None, ("B.1", "D.2")),
+    ("base 1998", "hcp-cn-b98-t411.xlsx", "Compte de distribution secondaire du revenu", ("D.5", "D.61")),
+    ("base 2014", "hcp-cn-economie-totale-2014-b411.xlsx", "Compte de distribution secondaire du revenu",
+     ("D.5", "D.61")),
+]
+
+
+def lire_prelevements_long() -> list[dict]:
+    """Une ligne par (base, tableau, code, année), millions de DH, valeurs lues. Pour B.1, la
+    première ligne du tableau (approche production) ; pour D.5 et D.61, les ressources du compte
+    nommé."""
+    out = []
+    for base, fichier, compte, codes in PRELEVEMENTS_LONG:
+        vus = set()
+        for x in lire_hcp(fichier):
+            if x["code"] not in codes or (compte and (x["compte"] != compte or x["cote"] != "ressources")):
+                continue
+            if (x["code"], x["annee"]) in vus:
+                continue   # B.1 répété (approches demande et revenu) : la première est gardée
+            vus.add((x["code"], x["annee"]))
+            out.append({"serie": base, "source": fichier, "code": x["code"], "operation": x["operation"],
+                        "annee": x["annee"], "valeur_mdh": x["valeur_mdh"]})
+        manquants = set(codes) - {c for c, _ in vus}
+        if manquants:
+            raise ValueError(f"{fichier} : {sorted(manquants)} introuvable(s)")
+    return out
+
+
+def controler_prelevements_long(prel: list[dict], pib: list[dict]) -> list[str]:
+    """Le PIB des tableaux « trois approches » rejoint celui des tableaux ressources-emplois de la
+    même base (écart d'arrondi : 2 M DH)."""
+    v = {(x["serie"], x["annee"]): x["valeur_mdh"] for x in pib}
+    return [f"PIB {x['serie']} {x['annee']} : {x['source']} {x['valeur_mdh']} ≠ {v[(x['serie'], x['annee'])]}"
+            for x in prel if x["code"] == "B.1" and (x["serie"], x["annee"]) in v
+            and abs(x["valeur_mdh"] - v[(x["serie"], x["annee"])]) > 2]
+
+
 def lire_wdi_pib(fichier: str = "wb-wdi-mar-ny-gdp-mktp-cn.json") -> list[dict]:
     """PIB courant de la Banque mondiale (WDI, NY.GDP.MKTP.CN, dirhams), converti en millions de DH
     (division par 10⁶, seule opération) ; comparaison, pas source."""
@@ -1334,6 +1380,8 @@ def main() -> int:
     ecrire("hcp-pib-long.csv", pib_long)
     ecrire("wdi-pib.csv", lire_wdi_pib())
     ecrire("undata-pib-scn68.csv", lire_undata_pib())
+    prelevements = lire_prelevements_long()
+    ecrire("hcp-prelevements-long.csv", prelevements)
     ecrire("rcar-salaire-plafond.csv", lire_rcar_plafond())
 
     ecrire("hcp-s13-distribution-secondaire-pdf.csv",
@@ -1346,7 +1394,8 @@ def main() -> int:
     for l in menages:
         l.update(edition="Base 2014, tableur B451", page_pdf="", statut="")
     menages += [l for f, pg, ed in HCP_PDF_S14 for l in lire_s14_pdf(f, pg, ed)]
-    ecarts_s14 = controler_s14(menages) + controler_pib_long(pib_long)
+    ecarts_s14 = (controler_s14(menages) + controler_pib_long(pib_long)
+                  + controler_prelevements_long(prelevements, pib_long))
     s1 = [l for f, pg, ed in HCP_PDF_S1 for l in lire_s1_pdf(f, pg, ed)]
     ecarts_s14 += controler_s1(s1)
     ecrire("hcp-s1-production-exploitation-pdf.csv", s1)
