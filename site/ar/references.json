@@ -3153,7 +3153,7 @@
   {
     "id": "bo-2656-1963-ar",
     "type": "legislation",
-    "title": "ظهير شريف رقم 1.61.249 بتغيير وتتميم الظهير الشريف رقم 1.59.148 الصادر في 30 جمادى الثانية 1379 (31 دجنبر 1959) بإحداث نظام للضمان الاجتماعي",
+    "title": "ظهير شريف رقم 1.61.249 في تغيير وتتميم الظهير الشريف رقم 1.59.148 الصادر في 30 جمادى الثانية 1379 الموافق 31 دجنبر 1959 باحداث نظام للضمان الاجتماعي",
     "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
     "number": "2656",
     "URL": "http://www.sgg.gov.ma/BO/bo_ar/1963/BO_2656_ar.pdf",
@@ -3167,7 +3167,7 @@
       ]
     },
     "page": "2184-2185",
-    "note": "BO ar du 1er joumada I 1383 (20 septembre 1963), p. 2185 (PDF p. 5 : art. 3 à 5, dont art. 4 « يعمل بها ابتداء من فاتح أبريل 1961 » et art. 39 complété ; lu sur l'image le 2026-12-27) ; début du texte p. 2184 (OCR). Intitulé ar non relevé sur l'image : titre forgé d'après les autres textes, à vérifier. Divergence : l'ar renvoie au décret « مبلغ هذه التعويضات » (montant des allocations), le fr « dont le montant » (montant du salaire minimum). URL sur le motif des autres BO ar, non testée.",
+    "note": "BO ar du 1er joumada I 1383 (20 septembre 1963), p. 2185 (PDF p. 5 : art. 3 à 5, dont art. 4 « يعمل بها ابتداء من فاتح أبريل 1961 » et art. 39 complété ; lu sur l'image le 2026-12-27) ; début du texte p. 2184 (PDF p. 4) : intitulé ar relevé sur l'image le 2026-12-27, orthographe du BO (« في تغيير وتتميم », « باحداث »). Divergence : l'ar renvoie au décret « مبلغ هذه التعويضات » (montant des allocations), le fr « dont le montant » (montant du salaire minimum). URL sur le motif des autres BO ar, non testée.",
     "accessed": {
       "date-parts": [
         [
@@ -5197,5 +5197,34 @@
       ]
     },
     "title-short": "BO ar 4159 (1992)"
+  },
+  {
+    "id": "bo-2500-1960-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.60.312 بتحديد مقادير الاشتراكات المفروضة على المؤاجرين والاجراء المقرر دفعها الى الصندوق الوطني للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2500",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1960/BO_2500_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1960,
+          9,
+          23
+        ]
+      ]
+    },
+    "page": "2802-2803",
+    "note": "BO ar du 1er rabia II 1380 (23 septembre 1960), p. 2802-2803 (PDF p. 2, page double ; lu sur l'image le 2026-12-27) : visas (dahir 1.59.148, fasl 19 et 20), fasl 1 (7,50 % dont 5 % employeur, 2,50 % salarié), 2 (8 % AF et maternité), 3 (9 % à titre transitoire, province de Tanger et ancienne zone espagnole), 4 (plafond 500 dirhams par mois ; le fr dit 50 000 francs), 5 (effet à l'entrée en vigueur du dahir). Divergence de date : « وحرر بالرباط في فاتح يوليوز 1960 » ; le fr date le décret du 11 safar 1380 (5 août 1960). Renvoi « صدر النص بالفرنسية في عدد 2495 بتاريخ 60/8/19 ». URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO ar 2500 (1960)"
   }
 ]
