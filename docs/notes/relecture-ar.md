@@ -253,6 +253,10 @@ Textes absents du sommaire du BO ar 1980 (p. 1, image) : tout est traduit du fr 
 « يتيم الأب أو الأم », « الأجر الإضافي العائلي » (« sursalaire familial »), « شرائح ». Le paragraphe de 1947 emploie
 « الولد الوحيد » (forgé) : à aligner sur « الولد الفريد » du BO après relecture.
 
+## Dahir 1.57.257 (2026-12-27, TXT-17, § af-mise-en-place)
+Repris du BO ar 2361 (p. 186-188, image) : citations entre guillemets verbatim (« المتعلقان بتطبيقه » tel quel au BO). Rédigé
+(non tiré du BO) : le liant des phrases, « ولا يحدد الظهير مقدار المنح ولا نسبة الاشتراكات », « النشرة الفرنسية ».
+
 ## Annexe PIB long du cadre (2026-12-27, site/ar/cadre/_annexe_pib.qmd, data/libelles-ar.yml)
 Repris : « سنة الأساس » (ASM, pages ar du cadre) ; « نظام المحاسبة الوطنية لسنة 2008 » (communiqué du HCP relayé par la presse,
 27/12, non lu sur un document du HCP). Forgés : « محتسبة بأثر رجعي » / « أعادت احتساب الحسابات بأثر رجعي » (rétropolation ;

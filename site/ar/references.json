@@ -5315,6 +5315,35 @@
     "title-short": "BO 1980 (1950)"
   },
   {
+    "id": "bo-2361-1958-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.57.257 متعلق بصندوق الاعانة الاجتماعية",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2361",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1958/BO_2361_ar.PDF",
+    "issued": {
+      "date-parts": [
+        [
+          1958,
+          1,
+          24
+        ]
+      ]
+    },
+    "page": "186-188",
+    "note": "BO ar du 3 rejeb 1377 (24 janvier 1958), p. 186 (PDF p. 2, col. gauche : dahir n° 1.57.257, préambule, art. 1 à 3), p. 187 (PDF p. 3 : art. 4 à 11) et p. 188 (PDF p. 4, col. droite : art. 12, abrogation du dahir du 22 avril 1942 et des dahirs du 7 ramadan 1368 (4 juillet 1949) et du 23 dou al-qaada 1368 (17 septembre 1949) ; « وحرر بالرباط فى 3 جمادى الثانية 1377 الموافق 25 دجنبر 1957 », signé البكاي) ; PDF image, lu sur l'image le 2026-12-27. Le décret n° 2-57-1386 n'est pas dans ce numéro. Édition française (BO fr 2361) : introuvable sur sgg.gov.ma (404, 25/12/2026 et 27/12/2026).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO ar 2361 (1958)"
+  },
+  {
     "id": "bo-2452-1959",
     "type": "legislation",
     "title": "Dahir n° 1-59-186 du 25 hija 1378 (2 juillet 1959) relatif au régime des allocations familiales servies par la Caisse d'aide sociale ; décret n° 2-58-1243 et arrêté du ministre du travail et des questions sociales du 2 juillet 1959",
