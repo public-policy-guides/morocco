@@ -246,6 +246,13 @@ Forgés (textes de 1942 et 1947 non repérés dans les BO ar 1539 et 1811, tradu
 « ممتلكاتها فيما وراء البحار », « الكاتب العام للحماية », « في انتظار تحديد نسبة المقاصة », « إعانات » (pour « prestations »),
 « قرار الإقامة العامة ».
 
+## Caisse d'aide sociale, arrêtés du 4/10/1950 (2026-12-27, TXT-17, § af-mise-en-place)
+Textes absents du sommaire du BO ar 1980 (p. 1, image) : tout est traduit du fr (BO fr 1980, p. 1266-1268). Repris du BO ar
+2452 : « الولد الفريد », « غير الولد الفريد », « صندوق الإعانة الاجتماعية ». Forgés : « المحدد لكيفيات تطبيق », « المنح والإعانات »
+(« allocations et prestations »), « كل عامل في خدمة مشغل منخرط », « تراب الحماية », « الولد الفريد لا يخول الحق في أية منحة »,
+« يتيم الأب أو الأم », « الأجر الإضافي العائلي » (« sursalaire familial »), « شرائح ». Le paragraphe de 1947 emploie
+« الولد الوحيد » (forgé) : à aligner sur « الولد الفريد » du BO après relecture.
+
 ## Annexe PIB long du cadre (2026-12-27, site/ar/cadre/_annexe_pib.qmd, data/libelles-ar.yml)
 Repris : « سنة الأساس » (ASM, pages ar du cadre) ; « نظام المحاسبة الوطنية لسنة 2008 » (communiqué du HCP relayé par la presse,
 27/12, non lu sur un document du HCP). Forgés : « محتسبة بأثر رجعي » / « أعادت احتساب الحسابات بأثر رجعي » (rétropolation ;
