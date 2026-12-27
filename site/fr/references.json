@@ -2423,7 +2423,7 @@
     "container-title": "Bulletin officiel (édition française)",
     "number": "3121",
     "URL": "https://www.sgg.gov.ma/BO/bo_fr/1972/bo_3121_fr.pdf",
-    "note": "BO du 23 août 1972, p. 1150 (art. 1) et p. 1153-1154 (titre V, art. 32 à 46, dont art. 40 et 41 : allocations familiales) ; PDF image, lu sur l'image.",
+    "note": "BO du 23 août 1972, p. 1150 (art. 1) et p. 1153-1154 (titre V, art. 32 à 46, dont art. 40 et 41 : allocations familiales) ; PDF image, lu sur l'image ; p. 1154 (chapitre V, art. 47 à 52 : pension d'invalidité), lu sur l'image le 27/12/2026.",
     "accessed": {
       "date-parts": [
         [
@@ -2480,7 +2480,7 @@
     "container-title": "Bulletin officiel (édition française)",
     "number": "5266",
     "URL": "https://www.sgg.gov.ma/BO/bo_fr/2004/bo_5266_fr.pdf",
-    "note": "BO du 18 novembre 2004, p. 2056 (PDF p. 6) : art. 33 à 39 ; p. 2057 (PDF p. 7) : art. 40 (rédaction elliptique) et 43 ; PDF image, lu sur l'image.",
+    "note": "BO du 18 novembre 2004, p. 2056 (PDF p. 6) : art. 33 à 39 ; p. 2057 (PDF p. 7) : art. 40 (rédaction elliptique) et 43 ; PDF image, lu sur l'image ; p. 2057 : art. 47 (« médecin traitant », rédaction elliptique), lu sur l'image le 27/12/2026.",
     "accessed": {
       "date-parts": [
         [
@@ -2956,7 +2956,7 @@
     "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
     "number": "5263",
     "URL": "http://www.sgg.gov.ma/BO/bo_ar/2004/BO_5263_ar.pdf",
-    "note": "BO ar du 25 ramadan 1425 (8 novembre 2004), p. 3876-3880 ; PDF image, lu sur l'image (art. 40, p. 3878 ; art. 1 [art. 60], p. 3879 ; art. 3, p. 3880).",
+    "note": "BO ar du 25 ramadan 1425 (8 novembre 2004), p. 3876-3880 ; PDF image, lu sur l'image (art. 40, p. 3878 ; art. 1 [art. 60], p. 3879 ; art. 3, p. 3880 ; art. 1 [art. 47, « الطبيب المعالج »], p. 3879, lu le 27/12/2026).",
     "accessed": {
       "date-parts": [
         [
@@ -5001,7 +5001,7 @@
         ]
       ]
     },
-    "note": "BO du 3 janvier 1973, p. 59-60 (décret 2-72-541 : art. 5 à 10, enfants ouvrant droit, âges, assimilations ; art. 20, abrogation du décret 2-60-319 du 25 juillet 1960) et p. 60-61 (décret 2-72-543 : art. 1, cotisation AF 9,80 % de la rémunération brute mensuelle ; art. 2 et 3, court et long terme ; art. 4, plafond de 1 000 DH ; art. 5, abrogation du décret royal 1008-65 du 31 décembre 1965 ; art. 6, effet au 1er janvier 1973) ; PDF image (page imprimée = page PDF), lu sur l'image. Édition arabe (BO ar 3140) non lue.",
+    "note": "BO du 3 janvier 1973, p. 59-60 (décret 2-72-541 : art. 5 à 10, enfants ouvrant droit, âges, assimilations ; art. 20, abrogation du décret 2-60-319 du 25 juillet 1960) et p. 60-61 (décret 2-72-543 : art. 1, cotisation AF 9,80 % de la rémunération brute mensuelle ; art. 2 et 3, court et long terme ; art. 4, plafond de 1 000 DH ; art. 5, abrogation du décret royal 1008-65 du 31 décembre 1965 ; art. 6, effet au 1er janvier 1973) ; PDF image (page imprimée = page PDF), lu sur l'image. Édition arabe (BO ar 3140) non lue ; p. 60 (décret 2-72-541, chapitre IV, art. 13 à 19 : pension d'invalidité), lu sur l'image le 27/12/2026.",
     "accessed": {
       "date-parts": [
         [
@@ -5579,5 +5579,63 @@
     },
     "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
     "title-short": "HCP, tableau B411"
+  },
+  {
+    "id": "bo-6746-2019-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.18.108 صادر في 2 جمادى الأولى 1440 (9 يناير 2019) بتنفيذ القانون رقم 84.17 بتغيير وتتميم الظهير الشريف بمثابة قانون رقم 1.72.184 بتاريخ 15 من جمادى الآخرة 1392 (27 يوليو 1972) المتعلق بنظام الضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "6746",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2019/BO_6746_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          1,
+          24
+        ]
+      ]
+    },
+    "page": "208-209",
+    "note": "BO ar du 17 joumada I 1440 (24 janvier 2019), p. 208-209 (PDF p. 8-9) : loi n° 84-17, art. 1 (art. 26, 27, 47 al. 1 et 48 al. 3 du dahir 1-72-184) et art. 2 (entrée en vigueur à la publication) ; rédaction elliptique ; PDF image, lu sur l'image. URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 6746 (2019)"
+  },
+  {
+    "id": "bo-3140-1973-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.72.541 بتاريخ 23 ذي القعدة 1392 (30 دجنبر 1972) بشأن التعويضات التي يدفعها الصندوق الوطني للضمان الاجتماعي ؛ مرسوم رقم 2.72.543 بتاريخ 23 ذي القعدة 1392 (30 دجنبر 1972) بتحديد مقدار واجبات الاشتراك المفروضة على المؤجرين والمأجورين والمقرر دفعها الى الصندوق الوطني للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3140",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1973/BO_3140_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1973,
+          1,
+          3
+        ]
+      ]
+    },
+    "page": "71-73",
+    "note": "BO ar du 27 kaada 1392 (3 janvier 1973), p. 71 (2.72.541, art. 1 à 6) et p. 73 (2.72.541, art. 20 ; 2.72.543, art. 1 à 6) ; page imprimée = page PDF ; PDF image, lu sur l'image. P. 72-73 (2.72.541, chapitre IV, art. 13 à 19 : راتب الزمانة) lues sur l'image le 27/12/2026 ; art. 7 à 12 non relus. URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "title-short": "BO ar 3140 (1973)"
   }
 ]
