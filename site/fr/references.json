@@ -5128,5 +5128,121 @@
       ]
     },
     "title-short": "BO 4159 (1992)"
+  },
+  {
+    "id": "bo-1539-1942",
+    "type": "legislation",
+    "title": "Dahir du 5 rebia II 1361 (22 avril 1942) portant création d'une caisse d'aide sociale ; arrêté résidentiel du 22 avril 1942 déterminant les modalités d'application du dahir",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "1539",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1942/bo_1539_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1942,
+          4,
+          24
+        ]
+      ]
+    },
+    "page": "335-336",
+    "note": "BO du 24 avril 1942, p. 335 (PDF p. 7 : dahir, art. 1 et 2 ; arrêté, art. 1 et 2, bénéficiaires « français ou assimilés ») et p. 336 (PDF p. 8 : arrêté, art. 3, 100 francs par enfant, âges ; art. 4, « prestations » des salariés marocains ; art. 5 et 6, cotisations de 1 % et 5 % ; art. 10, région de Casablanca au 1er mai 1942) ; PDF image, lu sur l'image le 2026-12-27. Édition arabe (BO ar 1539) : texte non repéré par OCR.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 1539 (1942)"
+  },
+  {
+    "id": "bo-1811-1947",
+    "type": "legislation",
+    "title": "Arrêté résidentiel du 5 juillet 1947 modifiant l'arrêté résidentiel du 22 avril 1942 déterminant les modalités d'application du dahir du 22 avril 1942 portant création d'une caisse d'aide sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "1811",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1947/bo_1811_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1947,
+          7,
+          11
+        ]
+      ]
+    },
+    "page": "661",
+    "note": "BO du 11 juillet 1947, p. 661 (PDF p. 5, col. gauche : article unique, 700 francs par enfant au 1er juillet 1947, 350 francs pour l'enfant unique) ; PDF image, lu sur l'image le 2026-12-27. Édition arabe (BO ar 1811) : texte non repéré par OCR.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 1811 (1947)"
+  },
+  {
+    "id": "bo-2452-1959",
+    "type": "legislation",
+    "title": "Dahir n° 1-59-186 du 25 hija 1378 (2 juillet 1959) relatif au régime des allocations familiales servies par la Caisse d'aide sociale ; décret n° 2-58-1243 et arrêté du ministre du travail et des questions sociales du 2 juillet 1959",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "2452",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1959/bo_2452_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1959,
+          10,
+          23
+        ]
+      ]
+    },
+    "page": "1772-1773",
+    "note": "BO du 23 octobre 1959, p. 1772 (PDF p. 4 : dahir n° 1-59-186, article unique, effet au 1er octobre 1958 ; décret n° 2-58-1243, visas des dahir n° 1-57-257 et décret n° 2-57-1386 du 25 décembre 1957) et p. 1773 (PDF p. 5 : décret, art. 1 et 2, compléments des art. 7 et 11 ; arrêté, art. 1 à 4 : 1 600 francs par enfant autre que l'enfant unique, salaire d'au moins 8 000 francs, 780 et 150 francs pour les anciens allocataires, six enfants au plus, abrogation de l'arrêté du 4 octobre 1950) ; PDF image, lu sur l'image le 2026-12-27.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 2452 (1959)"
+  },
+  {
+    "id": "bo-2451-bis-1959",
+    "type": "legislation",
+    "title": "Dahir n° 1-59-363 du 14 rebia II 1379 (17 octobre 1959) instituant une nouvelle unité monétaire",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "2451 bis",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1959/bo_2451-bis_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1959,
+          10,
+          19
+        ]
+      ]
+    },
+    "page": "1764",
+    "note": "BO du 19 octobre 1959, p. 1764 (PDF p. 2 : art. 1, « À compter du 19 octobre 1959, l'unité monétaire du Royaume est le dirham. Le dirham est divisé en cent francs. ») ; PDF image, lu par OCR le 2026-12-27 ; même texte lu sur l'image dans l'édition arabe (BO ar 2452, p. 3090).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 2451 bis (1959)"
   }
 ]

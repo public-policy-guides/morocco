@@ -235,3 +235,13 @@ Trois paragraphes ar et trois lignes du tableau ajoutés ; vocabulaire repris du
 ## Dahir 1.61.249 et décret 2.62.221 (2026-12-27)
 Ligne de tableau et phrase ar sur le dahir 1.61.249 : citation du BO ar 2656 p. 2185 (image). Phrase sur le 2.62.221 traduite du fr
 (édition ar non cherchée ; forgé : « النسبة الانتقالية »). Titre ar de la clé bo-2656-1963-ar : relevé sur l'image le 27/12 (BO ar 2656 p. 2184), plus forgé.
+
+## Caisse d'aide sociale, 1942-1961 (2026-12-27, § af-mise-en-place, paragraphes « قبل الصندوق الوطني »)
+Repris du BO ar 2452 (p. 3090, 3097-3098, image) : « صندوق المساعدة الاجتماعية » (dahir 1.59.186, décret 2.58.1243) et
+« صندوق الاعانة الاجتماعية » (arrêté de 1959 ; aussi BO ar 2465 art. 86) — le BO emploie les deux noms ; le titre du § retient
+« صندوق الإعانة الاجتماعية ». Citations : « المنح العائلية », « المنحة المالية العائلية », « غير الولد الفريد كيفما كان مبلغ الاجور
+أو المرتبات... », « ستة اطفال على الاكثر », « وينقسم الدرهم الى مائة فرنك ».
+Forgés (textes de 1942 et 1947 non repérés dans les BO ar 1539 et 1811, traduits du fr) : « صندوقًا للإعانة الاجتماعية »,
+« مؤسسة ذات منفعة عامة », « الفرنسيين أو من في حكمهم », « الصناع التقليديين », « المنطقة الفرنسية من الإيالة الشريفة »,
+« ممتلكاتها فيما وراء البحار », « الكاتب العام للحماية », « في انتظار تحديد نسبة المقاصة », « إعانات » (pour « prestations »),
+« قرار الإقامة العامة ».
