@@ -3,12 +3,12 @@
  "n_pages": 47,
  "pages": {
   "ar/cadre/_annexe_pib.html": {
-   "empreinte": "f237bbefbf41b2a050190aa74837e543a4e4f330",
-   "empreinte_cellules": "f2b7fd6cda0272921e6564d2bcebf466b6e6e53a",
+   "empreinte": "bdc60609cc4530668097016d2ae54dce9c5419b1",
+   "empreinte_cellules": "d98c02cd22baf5b5544bbde8bb0143395a544c1a",
    "empreinte_titres": "def8fb40ea2bf2fa6e4c0fdc0ee9eb4943f1297a",
    "figures": 1,
-   "mots_prose": 972,
-   "n_cellules": 249,
+   "mots_prose": 1290,
+   "n_cellules": 298,
    "titres": [
     "المحتويات",
     "الملحق A — الناتج الداخلي الإجمالي على المدى الطويل",
@@ -518,12 +518,12 @@
    ]
   },
   "fr/cadre/_annexe_pib.html": {
-   "empreinte": "2c0af2076d156fa49996e35499002b32830738f5",
-   "empreinte_cellules": "cd9dc47334e4ca6e8d45cfa35a5005ea6f95198f",
+   "empreinte": "30fcdf0ff5ccc319bbb4c2342152f19ef57a9ebe",
+   "empreinte_cellules": "a5aa0533eeb12e52b0fb7679b85a9335c34ea664",
    "empreinte_titres": "fcc0bfa652ac0aee80ccc00605bdf7875235345a",
    "figures": 1,
-   "mots_prose": 1057,
-   "n_cellules": 249,
+   "mots_prose": 1408,
+   "n_cellules": 298,
    "titres": [
     "Table des matières",
     "Annexe A — Le produit intérieur brut sur longue période",

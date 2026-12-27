@@ -77,11 +77,14 @@ Le B111 de /DCN2022/ reprend, année par année, la dernière édition des compt
 sur 2014-2025, à l'unité). Écarts entre bases et constats WDI : annexe `site/<l>/cadre/_annexe_pib.qmd`
 (`#sec-pib-long`) et backlog (FAIT relais 84).
 
-Manque encore : comptes SCN 1968 (années 1970, base 1980) ; WEO en monnaie nationale ; UNdata 1.1 (504) non tenté ;
-RappBase98.pdf (404).
+UNdata table 1.1 (504) collecté le 27/12 (corpus/maroc/undata/, PR sources-mena #18) : séries SCN 1968 n° 10 (1960-1969) et
+n° 20 (1969-2005), lues dans `data/series/undata-pib-scn68.csv` et montrées dans l'annexe ; elles prolongent la
+normalisation (1969-1979 : série 20 ; 1960-1968 : série 10 ; ruptures +30,0 % en 1980, +13,0 % en 1969).
+
+Manque encore : WEO en monnaie nationale ; RappBase98.pdf (404) ; année de base des séries UNdata.
 
 **Conséquence** : la base 2014 et sa rétropolation couvrent 1980-2025 ; la série de normalisation par période
-n'a **aucune rupture depuis 1980**. Les figures `caisses-poids` et `sante-poids` pourraient remonter à 2012 sans
+n'a **aucune rupture depuis 1980** (avant : séries SCN 1968 des Nations unies, ruptures en 1980 et 1969). Les figures `caisses-poids` et `sante-poids` pourraient remonter à 2012 sans
 rupture.
 
 ## 5. Normalisation par période des ratios au PIB : où elle s'applique

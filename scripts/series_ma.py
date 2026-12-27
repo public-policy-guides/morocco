@@ -100,6 +100,27 @@ def lire_wdi_pib(fichier: str = "wb-wdi-mar-ny-gdp-mktp-cn.json") -> list[dict]:
             for x in sorted(lignes, key=lambda x: x["date"]) if x["value"] is not None]
 
 
+# Séries des Nations unies (comptes officiels transmis par le Maroc, table 1.1) : seules sources du PIB
+# avant 1980 ; SCN 1968, année de base non indiquée. (série UNdata, libellé)
+PIB_UNDATA = [("20", "SCN 1968, série 20 (Nations unies)"), ("10", "SCN 1968, série 10 (Nations unies)")]
+
+
+def lire_undata_pib(dossier: str = "undata") -> list[dict]:
+    """PIB (« Equals: GROSS DOMESTIC PRODUCT ») des séries SCN 1968 de UNdata, table 1.1, Maroc (504),
+    en millions de DH (dirhams / 10⁶, seule opération)."""
+    from ppg_core import undata_sna
+    out = []
+    lignes = undata_sna.tidy(CORPUS / dossier, 101, 504)
+    for serie, libelle in PIB_UNDATA:
+        b1 = sorted((x for x in lignes if str(x["series"]) == serie and x["table"] == "1.1"
+                     and str(x["item"]).upper().endswith("GROSS DOMESTIC PRODUCT")), key=lambda x: int(x["year"]))
+        if not b1:
+            raise ValueError(f"UNdata série {serie} : PIB introuvable")
+        out += [{"serie": libelle, "base": "SCN 1968", "source": f"undata-sna-g101-c504 (série {serie})",
+                 "annee": int(x["year"]), "valeur_mdh": float(x["value"]) / 1e6} for x in b1]
+    return out
+
+
 def controler_pib_long(pib: list[dict]) -> list[str]:
     """Chaque rétropolation rejoint sa base sur les années communes (écart d'arrondi : 2 M DH)."""
     v = {(x["serie"], x["annee"]): x["valeur_mdh"] for x in pib}
@@ -1296,6 +1317,7 @@ def main() -> int:
     pib_long = lire_pib_long()
     ecrire("hcp-pib-long.csv", pib_long)
     ecrire("wdi-pib.csv", lire_wdi_pib())
+    ecrire("undata-pib-scn68.csv", lire_undata_pib())
 
     ecrire("hcp-s13-distribution-secondaire-pdf.csv",
            [l for f, pg, ed in HCP_PDF_S13 for l in lire_s13_pdf(f, pg, ed)])

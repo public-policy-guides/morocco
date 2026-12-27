@@ -252,3 +252,5 @@ Repris : « سنة الأساس » (ASM, pages ar du cadre) ; « نظام الم
 terme du HCP en arabe non trouvé), « سلاسل غير مربوطة » / « دون ربط » (sans raccord), « معامل ربط » (coefficient de raccord),
 « انقطاع في سنة الأساس » (rupture de base), « خدمات الوساطة المالية المقيسة بصورة غير مباشرة » (SIFIM, forme du SCN arabe
 présumée, non vérifiée), « مؤشرات التنمية العالمية » (WDI, nom arabe usuel de la Banque mondiale, non vérifié).
+Ajout (relais 84 bis, séries SCN 1968) : forgés « نظام 1968 » (forme courte), « شعبة الإحصاء في الأمم المتحدة » (UNSD),
+« الحسابات الرسمية التي أحالها المغرب », « ربط بمعامل » (raccord par coefficient), « السلسلة 10 / 20 ».

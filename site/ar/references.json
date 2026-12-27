@@ -5522,5 +5522,23 @@
     },
     "publisher": "Banque mondiale",
     "title-short": "Banque mondiale, WDI"
+  },
+  {
+    "id": "unsd-sna-ma",
+    "type": "dataset",
+    "title": "National Accounts Official Country Data, table 1.1 : Gross domestic product by expenditures at current prices, Morocco",
+    "URL": "https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a504",
+    "note": "Comptes officiels transmis par le Maroc, séries 10 (SCN 1968, 1960-1969) et 20 (SCN 1968, 1969-2005), millions de dirhams après conversion. Consulté le 27 décembre 2026 (22 pages, corpus sources-mena).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Nations unies, Division de statistique (UNdata)",
+    "title-short": "Nations unies, UNdata, table 1.1"
   }
 ]

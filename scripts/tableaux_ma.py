@@ -477,11 +477,15 @@ def pib_composite() -> pd.Series:
 
 
 def pib_long(wdi: bool = True) -> pd.DataFrame:
-    """PIB courant, toutes les bases du HCP ensemble, sans raccord : années en lignes, une colonne
-    par série (base ou rétropolation), WDI en dernière colonne (comparaison) ; millions de DH."""
+    """PIB courant, toutes les bases ensemble, sans raccord : années en lignes, une colonne par série
+    (bases du HCP et rétropolations, puis séries SCN 1968 des Nations unies), WDI en dernière colonne
+    (comparaison) ; millions de DH."""
     p = lire("hcp-pib-long.csv")
     ordre = list(dict.fromkeys(p.serie))
     t = p.pivot(index="annee", columns="serie", values="valeur_mdh")[ordre]
+    u = lire("undata-pib-scn68.csv")
+    t = t.join(u.pivot(index="annee", columns="serie", values="valeur_mdh")[list(dict.fromkeys(u.serie))],
+               how="outer")
     if wdi:
         w = lire("wdi-pib.csv")
         t = t.join(w.set_index("annee").valeur_mdh.rename(w.serie.iloc[0]).round(), how="outer")
@@ -491,9 +495,14 @@ def pib_long(wdi: bool = True) -> pd.DataFrame:
 
 def pib_normalisation() -> pd.Series:
     """PIB retenu pour les ratios : pour chaque année, la base la plus récente qui la couvre (base
-    2014 de 2014 à 2025, sa rétropolation avant) ; ni raccord ni coefficient."""
+    2014 de 2014 à 2025, sa rétropolation de 1980 à 2013, puis les séries SCN 1968 des Nations unies :
+    série 20 de 1969 à 1979, série 10 de 1960 à 1968) ; ni raccord ni coefficient ; ruptures en 1980 et 1969."""
     t = lire("hcp-pib-long.csv").pivot(index="annee", columns="serie", values="valeur_mdh")
-    return t["base 2014"].combine_first(t["base 2014 rétropolée"])
+    u = lire("undata-pib-scn68.csv").pivot(index="annee", columns="serie", values="valeur_mdh")
+    n = t["base 2014"].combine_first(t["base 2014 rétropolée"])
+    for serie in ("SCN 1968, série 20 (Nations unies)", "SCN 1968, série 10 (Nations unies)"):
+        n = n.combine_first(u[serie])
+    return n.sort_index()
 
 
 def poids_fiscalite() -> pd.DataFrame:
