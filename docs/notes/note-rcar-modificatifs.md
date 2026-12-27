@@ -111,3 +111,11 @@ p. 2070-2072 (décret 2-92-926) ; BO ar 6156 p. 4390 (loi 12-91), 6176 p. 5720 (
 (loi 96-15). Clés versées (fr et ar) : bo-4220-1993, bo-4220-1993-ar, bo-4225-1993, bo-4225-1993-ar, bo-6156-2013-ar, bo-6176-2013-ar,
 bo-6495bis-2016-ar (les identifiants « maroc-bo-… » ci-dessus ne sont pas utilisés). Versé au § sec-retraites-rcar fr + ar (PR « RCAR 1993-2013 »).
 Restent : D1, R2, R3 (TODO dans le chapitre) ; D2 (loi 05-89) lue au BO fr 4027 p. 40 et versée (PR loi 05-89), édition ar 4026 non repérée.
+
+## Relais 91 (27/12/2026)
+- D1 (rectificatif) lu : BO fr 3403 p. 150 (PDF p. 18), BO ar 3403 p. 160 (PDF p. 20) ; corrige l'art. 64 du dahir et l'art. 8 du décret
+  (fr : « sans préjudice » au lieu de « nonobstant » ; ar : « بصرف النظر عن » au lieu de « بالرغم عن » — divergence de sens possible).
+- R2 (2-07-1238) lu : BO fr 5591 bis p. 1827 (PDF p. 83), BO ar 5591 p. 4698 (PDF p. 96) ; le 2-07-1239 (régime complémentaire, art. 56
+  du décret 2-92-927) est à la même page. Versé au chapitre.
+- D2 en ar : loi 05-89 absente des sommaires des BO ar 4026 et 4027 (p. 1-2 lues) ; arrêt de la recherche (faible enjeu).
+- Reste : R3 (2-12-359, BO ar 6126 introuvable au sommaire).

@@ -304,3 +304,11 @@ BO 6176 p. 5720. Forgé : phrases de liaison (« ويعود الحد الأدن�
 ## RCAR, loi 05-89 (2026-12-27, site/ar/retraites/index.qmd, § sec-retraites-rcar)
 Rendu de l'arabe sur l'édition fr seulement (BO fr 4027 p. 40) : le texte original (BO ar 4026, page non repérée au sommaire) n'a pas été lu ;
 « حد سن المستخدمين », « الأعمار المعترف بمعادلتها » sont forgés, à aligner sur le BO ar 4026.
+
+## RCAR, rectificatif de 1978 et placements de 2007 (2026-12-27, site/ar/retraites/index.qmd, § sec-retraites-rcar)
+Repris des BO ar lus sur l'image : BO 3403 p. 160 (« استدراك », « فيما يخص الأعوان المرسمين التابعين للمؤسسات العمومية »,
+« بصرف النظر عن المقتضيات المتعلقة بالمقدار الأقصى المنصوص عليه في الفصل 17 », ancien « بالرغم عن المقدار الأقصى المحدد في الفصل 17 ») ;
+BO 5591 p. 4698 (art. 67 : énumération reprise, « نسبة 50 في المائة من قيمتها المقدرة », « بإذن من الوزير المكلف بالمالية »,
+« صندوق الإيداع والتدبير »). Forgé : phrases de liaison. À signaler au relecteur : en fr, le rectificatif remplace « nonobstant » par
+« sans préjudice des dispositions relatives au plafonnement » ; en ar, « بصرف النظر عن » (« indépendamment de ») paraît garder le sens
+de « nonobstant » : les deux éditions semblent diverger sur le sens.
