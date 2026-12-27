@@ -24,13 +24,13 @@ fig.axes[0].set_ylim(0, 35)
 tm.riche(p, ("ma.hcp_s13_editions", "ma.hcp_s1_editions", "ma.hcp_b111_ressources_emplois"),
          slug="cadre-poids", decimales=1, fig=fig,
          caption="Ce que prélèvent les administrations publiques, 2014-2025 (en % du PIB)",
-         sources_md="Numérateurs : HCP, comptes des administrations publiques (S.13), ressources du compte d'affectation des revenus primaires (D.2) et du compte de distribution secondaire du revenu (D.5, D.61) : tableau B441 pour 2014 à 2020 [@hcp-b441], comptes des secteurs institutionnels 2022 et 2025 et comptes provisoires 2024 pour 2020 à 2025 [@hcp-secteurs-2022; @hcp-provisoires-2024; @hcp-secteurs-2025]. PIB : HCP, comptes nationaux 2014-2021 pour 2014 à 2019 [@hcp-b111], comptes des secteurs institutionnels pour 2020 à 2025 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
+         sources_md="Numérateurs : HCP, comptes des administrations publiques (S.13), ressources du compte d'affectation des revenus primaires (D.2) et du compte de distribution secondaire du revenu (D.5, D.61) : tableau B441 pour 2014 à 2020 [@hcp-b441], comptes des secteurs institutionnels 2022 et 2025 et comptes provisoires 2024 pour 2020 à 2025 [@hcp-secteurs-2022; @hcp-provisoires-2024; @hcp-secteurs-2025]. PIB : HCP, comptes nationaux 2014-2025 pour 2014 à 2019 [@hcp-b111-2025], comptes des secteurs institutionnels pour 2020 à 2025 [@hcp-secteurs-2022; @hcp-secteurs-2023; @hcp-secteurs-2024; @hcp-secteurs-2025].",
          note_lecture="Parts calculées ici, base 2014. Chaque montant est pris dans la dernière publication du HCP qui donne l'année ; les publications se révisent. Le total additionne des opérations de nature différente (impôts liés à la production, impôts sur le revenu, cotisations) ; il omet les impôts en capital. 2024 : données semi-définitives ; 2025 : données provisoires.")
 ```
 
 ## Le plan du volume {#sec-cadre-plan}
 
-- @sec-cadre-pib — Le produit intérieur brut aux prix courants en base 2014, d'après le tableau des ressources et des emplois de biens et services du Haut-Commissariat au Plan, qui s'arrête à 2021. En 2014, première année de la base, le PIB vaut 1 001 454 millions de dirhams.
+- @sec-cadre-pib — Le produit intérieur brut aux prix courants en base 2014, d'après le tableau des ressources et des emplois de biens et services du Haut-Commissariat au Plan, de 2014 à 2025. En 2014, première année de la base, le PIB vaut 1 001 454 millions de dirhams.
 - @sec-cadre-pib-editions — Le PIB de 2020 à 2025 tel que le donne chaque édition des rapports du HCP sur les secteurs institutionnels. Les éditions se révisent : le PIB de 2023 passe de 1 463 358 millions de dirhams dans l'édition 2023 à 1 485 635 millions dans l'édition 2025.
 - @sec-cadre-emplois-editions — Les emplois du PIB par édition — consommation finale, formation brute de capital fixe, variation des stocks, exportations et importations —, dont la somme redonne, chaque année et dans chaque édition, le PIB imprimé.
 - @sec-cadre-menages — Le revenu disponible brut des ménages, solde de leur compte de distribution secondaire du revenu, par édition du HCP ; il atteint 1 130 192 millions de dirhams en 2025, en première estimation.
@@ -41,7 +41,7 @@ tm.riche(p, ("ma.hcp_s13_editions", "ma.hcp_s1_editions", "ma.hcp_b111_ressource
 
 ## Le produit intérieur brut, base 2014 {#sec-cadre-pib}
 
-Le Haut-Commissariat au Plan (HCP) publie les comptes nationaux annuels en base 2014. Le tableur des ressources et emplois de biens et services s'arrête à 2021 [@hcp-b111]. Les années suivantes ne paraissent qu'en PDF (voir @sec-cadre-pib-editions) ; le même tableau, sur 2014-2025, et les bases antérieures sont donnés en annexe (@sec-pib-long). En 2014, première année de la base, le PIB est de 1 001 454 millions de dirhams aux prix courants.
+Le Haut-Commissariat au Plan (HCP) publie les comptes nationaux annuels en base 2014. Le tableur des ressources et emplois de biens et services couvre 2014 à 2025 [@hcp-b111-2025]. Une version antérieure du même tableur s'arrêtait à 2021 [@hcp-b111] ; 2020 et 2021 y ont été révisés depuis (PIB de 2021 : 1 284 154 millions de dirhams, puis 1 276 563). Les bases antérieures sont données en annexe (@sec-pib-long). En 2014, première année de la base, le PIB est de 1 001 454 millions de dirhams aux prix courants.
 
 ```{python}
 #| output: asis
@@ -50,13 +50,13 @@ import tableaux_ma as tm
 tm.riche(tm.hcp("hcp-b111-ressources-emplois.csv"), "ma.hcp_b111_ressources_emplois",
          slug="cadre-pib",
          caption="Ressources et emplois de biens et services, prix courants, base 2014 (millions de dirhams)",
-         sources_md="HCP, tableau B111 [@hcp-b111].",
+         sources_md="HCP, tableau B111, site DCN2022 [@hcp-b111-2025].",
          note_lecture="Les lignes « Total » sont celles du tableur ; ressources et emplois s'y égalent chaque année.")
 ```
 
 ## Le produit intérieur brut de 2020 à 2025 {#sec-cadre-pib-editions}
 
-Après 2021, le PIB ne paraît que dans les rapports annuels du HCP. Les comptes de l'économie totale des rapports sur les secteurs institutionnels le donnent pour trois années chacun. Les éditions se révisent : le PIB de 2023 vaut 1 463 358 millions de dirhams dans l'édition 2023 et 1 485 635 millions dans l'édition 2025 [@hcp-secteurs-2023; @hcp-secteurs-2025].
+Les comptes de l'économie totale des rapports annuels du HCP sur les secteurs institutionnels donnent le PIB pour trois années chacun. Pour chaque année de 2020 à 2025, la dernière édition qui la publie donne le même PIB que le tableur de @sec-cadre-pib. Les éditions se révisent : le PIB de 2023 vaut 1 463 358 millions de dirhams dans l'édition 2023 et 1 485 635 millions dans l'édition 2025 [@hcp-secteurs-2023; @hcp-secteurs-2025].
 
 ```{python}
 #| output: asis
