@@ -369,12 +369,12 @@
    ]
   },
   "ar/prestations_sociales/index.html": {
-   "empreinte": "352ae02723079b4555645084b2e38de4cdf1d022",
-   "empreinte_cellules": "e7f1f40a233119d53fb44136c95b8ee4637c80e8",
+   "empreinte": "3115f2a7efdf4e503eb416c0a630358b573dc41f",
+   "empreinte_cellules": "4d711fe38539de3e1fe70ee99cc9c75693dfcc94",
    "empreinte_titres": "823958bda0c4ded179adda88ee9ea2031e6193b6",
    "figures": 5,
-   "mots_prose": 12006,
-   "n_cellules": 551,
+   "mots_prose": 12098,
+   "n_cellules": 554,
    "titres": [
     "المحتويات",
     "الخدمات الاجتماعية",
@@ -871,12 +871,12 @@
    ]
   },
   "fr/prestations_sociales/index.html": {
-   "empreinte": "2f1ba9dfc07234a9ef6c26831151fc4998969605",
-   "empreinte_cellules": "c7273166e367b8bb413c5a57d4296cc93d0c5e75",
+   "empreinte": "401fefaf2110101906e101ce36a958471ec7e50f",
+   "empreinte_cellules": "502051265035c5d555f7437d64b375b824d60514",
    "empreinte_titres": "5f30a90b45419f2ddd14a6248c191a0ad9022ad1",
    "figures": 5,
-   "mots_prose": 13197,
-   "n_cellules": 575,
+   "mots_prose": 13297,
+   "n_cellules": 578,
    "titres": [
     "Table des matières",
     "Les prestations sociales",

@@ -33,6 +33,16 @@ art. 5 : effet à l'entrée en vigueur du dahir. Édition ar non localisée (BO 
 - Décret 2-60-313 (affiliation, BO 2494 p. 1547), 2-60-314 (assurance volontaire, BO 2494).
 - Arrêté 198-61 du 12/4/1961 (dates et modalités de versement des cotisations, BO 2531 p. 630).
 
+## Suite : sommaires BO fr 1961-1963 (OCR terminé, 27/12)
+- Décret 2-62-221 du 7/5/1962 (BO fr 2586 du 18/5/1962, p. 683, image) : abroge l'art. 3 du 2-60-312 (9 % transitoire). Sans date d'effet.
+- Dahir 1-61-249 du 7/9/1963 (BO fr 2656 du 20/9/1963, p. 1483-1484 ; BO ar 2656 p. 2184-2185, image) : art. 4, effet au 1/4/1961,
+  complète l'art. 39 : droit pouvant être subordonné à un salaire minimum mensuel fixé par décret (fondement de l'art. 2 du
+  2-63-426 et de la réserve du 31/3/1961). Divergence fr/ar : l'ar dit « ويحدد مبلغ هذه التعويضات بموجب مرسوم » (montant des
+  allocations). Autres articles : 1 (tutelle), 2 (art. 2, 16, 36, 79, effet 1/4/1961), 3 (art. 71, contentieux), 5 (art. 7, conseil
+  d'administration, vigueur par arrêté : arrêté 520-63 du 25/9/1963, BO 2662 p. 1704, sans objet AF), 6, 7.
+- Aucun texte fixant un montant d'allocation entre le 1/4/1961 et le 2-63-426 n'apparaît aux sommaires 1961-1963 (OCR, indice).
+
 ## Lacunes
-- Montant de l'allocation du 1/4/1961 au décret 2-63-426 (1963) : non trouvé ; OCR des sommaires 1961-1963 en cours.
+- Montant de l'allocation du 1/4/1961 au décret 2-63-426 (1963) : aucun texte aux sommaires ; peut-être aucun versement avant 1963,
+  ou montant fixé par une décision de la caisse : indécidable sur les BO.
 - Édition ar du décret 2-60-312.
