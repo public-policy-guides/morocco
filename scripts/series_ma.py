@@ -1328,7 +1328,7 @@ def ecrire(nom: str, lignes: list[dict]) -> None:
 
 
 def main() -> int:
-    ecrire("hcp-b111-ressources-emplois.csv", lire_hcp("hcp-cn-agreg-pib-2014-b111.xlsx"))
+    ecrire("hcp-b111-ressources-emplois.csv", lire_hcp("hcp-cn-b14-dcn2022-b111.xlsx"))
     ecrire("hcp-b441-administrations-publiques.csv", lire_hcp("hcp-cn-adm-publiques-2014-b441.xlsx"))
     pib_long = lire_pib_long()
     ecrire("hcp-pib-long.csv", pib_long)

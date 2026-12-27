@@ -466,7 +466,8 @@ def _derniere_edition(nom: str) -> pd.DataFrame:
 
 def pib_composite() -> pd.Series:
     """PIB courant par année : dernière édition des comptes des secteurs du HCP (S1, 2020-2025),
-    complété avant 2020 par le B111 (comptes 2014-2021), de même base 2014."""
+    complété avant 2020 par le B111 (site DCN2022, 2014-2025), de même base 2014 ; le B111
+    DCN2022 donne les mêmes valeurs sur 2020-2025."""
     p = lire("hcp-s1-production-exploitation-pdf.csv")
     p = p[(p.code == "B.1") & p.compte.str.contains("production")].copy()
     p["ed"] = p.edition.str[-4:].astype(int)
