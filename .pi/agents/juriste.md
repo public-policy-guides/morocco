@@ -1,6 +1,6 @@
 ---
 name: juriste
-description: "SPÉCIFIQUE MAROC. Juriste fiscal et social du dépôt repères Maroc : méthode générique du socle plus le savoir marocain (où sont les BO, repérage, pièges de lecture fr/ar). Lecture seule + web.\n"
+description: "Établit le droit fiscal et social marocain sur le BO (fr/ar) ; à appeler pour lire une règle. Méthode du socle plus le savoir marocain (où sont les BO, repérage, pièges de lecture fr/ar). Lecture seule + web.\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
 exclude_extensions: datcrazy-handoff

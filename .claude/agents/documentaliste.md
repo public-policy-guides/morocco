@@ -1,6 +1,6 @@
 ---
 name: documentaliste
-description: "SPÉCIFIQUE MAROC. Documentaliste du dépôt repères Maroc : méthode générique du socle plus le savoir marocain (où sont les BO et le corpus, repérage, pièges de lecture fr/ar)."
+description: "Trouve et lit au BO (fr/ar) les textes et sources du Maroc ; à appeler pour repérer et vérifier. Méthode du socle plus le savoir marocain (où sont les BO et le corpus, repérage, pièges de lecture fr/ar)."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Bash
 model: sonnet
 ---

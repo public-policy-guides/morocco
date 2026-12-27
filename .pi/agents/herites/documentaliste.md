@@ -2,7 +2,7 @@
 name: documentaliste
 herite: documentaliste
 description: >
-  SPÉCIFIQUE MAROC. Documentaliste du dépôt repères Maroc : méthode générique du socle plus le savoir marocain (où sont les BO et le corpus, repérage, pièges de lecture fr/ar).
+  Trouve et lit au BO (fr/ar) les textes et sources du Maroc ; à appeler pour repérer et vérifier. Méthode du socle plus le savoir marocain (où sont les BO et le corpus, repérage, pièges de lecture fr/ar).
 ---
 
 Dépôt : repères socio-fiscaux Maroc. Les faits vivent dans les fichiers cités : lis-les, ne les recopie pas.
