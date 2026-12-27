@@ -2,6 +2,8 @@
 
 ## PROCHAINES ÉTAPES (pause du 2026-12-24, main 4dab6be ; consigne de Mahdi : reprendre par les tâches courtes)
 
+FAIT (relais 82) : PR #126 fusionnée (main ea8ebe4) : édition ar du décret 2-60-312 trouvée (BO ar 2500 du 23/9/1960 p. 2802-2803 ; plafond 500 DH ; daté 1/7/1960 en ar, divergence notée) ; intitulé ar du dahir 1.61.249 relevé. Worktree roadmap retiré (PR roadmap #15 fusionnée). Juriste : AF de la Caisse d'aide sociale 1942-1961 (note docs/notes/note-af-1942-1961.md, NON relue sur l'image). [ ] Relire sur l'image BO 1539 (1942), 1811 (1947), 2452 (1959) ; [ ] chercher dahir 1-57-257 et décret 2-57-1386 (OCR /tmp/ocr-1958 en tâche de fond ; BO 2361 non bis absent localement → collecte) ; [ ] arrêté du 4/10/1950 ; [ ] § antécédents fr + ar + étapes du dispositif.
+
 FAIT (relais 81, roadmap Q134 a et Q135 d) : fiche données du Maroc dans roadmap privé (PR roadmap #15, fusion par roadmap ; worktree /tmp/roadmap-donnees-morocco à retirer après fusion) : paysage-donnees-ma.yml, généalogie ENCDM 2014 déplacée (retirée d'ici, historique conservé) ; AGENTS.md réduit aux renvois. [ ] Fiche données, reports : clause de redistribution des microdonnées HCP (indécidable : CGU « indicateurs » vs demande de citation), généalogie ENNVM 2007 et ENPSF, loi statistique, producteurs sectoriels (BAM, ministères), cadre régional.
 
 FAIT (relais 81) : OCR des sommaires BO fr 1960-1963 terminé (/tmp/ocr-1960-61) ; dahir 1-61-249 (7/9/1963, effet 1/4/1961 : condition de salaire minimum à l'art. 39) et décret 2-62-221 (1962, fin du 9 % de Tanger) versés fr + ar ; aucun montant AF 1961-1963 trouvé (note-af-1960.md). [x] Intitulé ar du dahir 1.61.249 relevé (BO ar 2656 p. 2184, image ; clé bo-2656-1963-ar corrigée).
