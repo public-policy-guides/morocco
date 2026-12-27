@@ -3093,6 +3093,93 @@
     "title-short": "BO 2495 (1960)"
   },
   {
+    "id": "bo-2586-1962",
+    "type": "legislation",
+    "title": "Décret n° 2-62-221 du 2 hija 1381 (7 mai 1962) abrogeant l'article 3 du décret n° 2-60-312 du 11 safar 1380 (5 août 1960) fixant les taux des cotisations patronales et ouvrières à verser à la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "2586",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1962/bo_2586_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1962,
+          5,
+          18
+        ]
+      ]
+    },
+    "page": "683",
+    "note": "BO du 18 mai 1962, p. 683 (PDF p. 7, col. gauche : intitulé, visas, article unique, signature par délégation, Ahmed Réda Guédira) ; le sommaire indique p. 684 ; PDF image, lu sur l'image le 2026-12-27. Aucune date d'effet. Édition arabe non cherchée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 2586 (1962)"
+  },
+  {
+    "id": "bo-2656-1963",
+    "type": "legislation",
+    "title": "Dahir n° 1-61-249 du 17 rebia II 1383 (7 septembre 1963) modifiant et complétant le dahir n° 1-59-148 du 30 joumada II 1379 (31 décembre 1959) instituant un régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "2656",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1963/bo_2656_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1963,
+          9,
+          20
+        ]
+      ]
+    },
+    "page": "1483-1484",
+    "note": "BO du 20 septembre 1963, p. 1483 (PDF p. 5 : intitulé, visas — dahirs 1-60-104 et 1-60-256 —, art. 1 à 3 ; art. 4 : art. 8, 19, 20 et 39 complétés avec effet au 1er avril 1961) et p. 1484 (PDF p. 6 : texte de l'art. 39 complété — salaire minimum mensuel fixé par décret —, art. 5 à 7, date) ; PDF image, lu sur l'image le 2026-12-27.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 2656 (1963)"
+  },
+  {
+    "id": "bo-2656-1963-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.61.249 بتغيير وتتميم الظهير الشريف رقم 1.59.148 الصادر في 30 جمادى الثانية 1379 (31 دجنبر 1959) بإحداث نظام للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2656",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1963/BO_2656_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1963,
+          9,
+          20
+        ]
+      ]
+    },
+    "page": "2184-2185",
+    "note": "BO ar du 1er joumada I 1383 (20 septembre 1963), p. 2185 (PDF p. 5 : art. 3 à 5, dont art. 4 « يعمل بها ابتداء من فاتح أبريل 1961 » et art. 39 complété ; lu sur l'image le 2026-12-27) ; début du texte p. 2184 (OCR). Intitulé ar non relevé sur l'image : titre forgé d'après les autres textes, à vérifier. Divergence : l'ar renvoie au décret « مبلغ هذه التعويضات » (montant des allocations), le fr « dont le montant » (montant du salaire minimum). URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO ar 2656 (1963)"
+  },
+  {
     "id": "bo-2488-1960-ar",
     "type": "legislation",
     "title": "ظهير شريف رقم 1.60.104 في تغيير وتتميم الظهير الشريف رقم 1.59.148 الصادر في 30 جمادى الثانية 1379 الموافق لـ 31 دجنبر 1959 بشأن إحداث نظام للضمان الاجتماعي",
