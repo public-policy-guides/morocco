@@ -100,6 +100,22 @@ def lire_wdi_pib(fichier: str = "wb-wdi-mar-ny-gdp-mktp-cn.json") -> list[dict]:
             for x in sorted(lignes, key=lambda x: x["date"]) if x["value"] is not None]
 
 
+def lire_rcar_plafond(fichier: str = "rcar-salaire-plafond-datagovma.xlsx") -> list[dict]:
+    """RCAR, salaire plafond du régime général (jeu data.gov.ma « Évolution du salaire plafond du
+    RCAR », feuille « RCAR - Salaire Plafond », 1978-2025), annuel et mensuel en DH ; contrôle :
+    annuel = 12 × mensuel."""
+    df = pd.read_excel(CORPUS / fichier, sheet_name=0, header=None, skiprows=1)  # feuille unique « RCAR - Salaire Plafond »
+    def nombre(v) -> int:
+        return int(re.sub(r"\s", "", str(v)))
+    out = []
+    for _, r in df.iterrows():
+        a, m = nombre(r[1]), nombre(r[2])
+        if a != 12 * m:
+            raise ValueError(f"RCAR {r[0]} : annuel {a} ≠ 12 × mensuel {m}")
+        out.append({"annee": int(r[0]), "plafond_annuel_dh": a, "plafond_mensuel_dh": m, "source": fichier})
+    return out
+
+
 # Séries des Nations unies (comptes officiels transmis par le Maroc, table 1.1) : seules sources du PIB
 # avant 1980 ; SCN 1968, année de base non indiquée. (série UNdata, libellé)
 PIB_UNDATA = [("20", "SCN 1968, série 20 (Nations unies)"), ("10", "SCN 1968, série 10 (Nations unies)")]
@@ -1318,6 +1334,7 @@ def main() -> int:
     ecrire("hcp-pib-long.csv", pib_long)
     ecrire("wdi-pib.csv", lire_wdi_pib())
     ecrire("undata-pib-scn68.csv", lire_undata_pib())
+    ecrire("rcar-salaire-plafond.csv", lire_rcar_plafond())
 
     ecrire("hcp-s13-distribution-secondaire-pdf.csv",
            [l for f, pg, ed in HCP_PDF_S13 for l in lire_s13_pdf(f, pg, ed)])

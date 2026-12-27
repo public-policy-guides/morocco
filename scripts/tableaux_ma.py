@@ -493,6 +493,14 @@ def pib_long(wdi: bool = True) -> pd.DataFrame:
     return t.rename_axis("Année").reset_index()
 
 
+def rcar_plafond() -> pd.DataFrame:
+    """RCAR, salaire plafond du régime général, 1978-2025 (data.gov.ma) : années en lignes, plafond
+    annuel et mensuel en DH."""
+    d = lire("rcar-salaire-plafond.csv")
+    return pd.DataFrame({"Année": d.annee, "Salaire annuel plafond (DH)": d.plafond_annuel_dh,
+                         "Salaire mensuel plafond (DH)": d.plafond_mensuel_dh})
+
+
 def pib_normalisation() -> pd.Series:
     """PIB retenu pour les ratios : pour chaque année, la base la plus récente qui la couvre (base
     2014 de 2014 à 2025, sa rétropolation de 1980 à 2013, puis les séries SCN 1968 des Nations unies :

@@ -254,3 +254,9 @@ terme du HCP en arabe non trouvé), « سلاسل غير مربوطة » / « د
 présumée, non vérifiée), « مؤشرات التنمية العالمية » (WDI, nom arabe usuel de la Banque mondiale, non vérifié).
 Ajout (relais 84 bis, séries SCN 1968) : forgés « نظام 1968 » (forme courte), « شعبة الإحصاء في الأمم المتحدة » (UNSD),
 « الحسابات الرسمية التي أحالها المغرب », « ربط بمعامل » (raccord par coefficient), « السلسلة 10 / 20 ».
+
+## Salaire plafond du RCAR (2026-12-27, site/ar/retraites/index.qmd § sec-retraites-rcar, data/libelles-ar.yml)
+Repris de la source (en-têtes bilingues du XLSX du RCAR, data.gov.ma) : « سقف الاجرة السنوي (بالدرهم) », « سقف الاجرة الشهري
+(بالدرهم) » (hamza ajoutée : « الأجرة »). Forgés : « يُبلَّغ إلى علم المعنيين بالأمر » (porté à la connaissance des intéressés,
+décret 2-20-935 art. 36 : édition arabe, BO 7014, non lue), « البوابة الوطنية للبيانات المفتوحة » (portail data.gov.ma),
+« تطور سقف الأجرة » (titre du jeu ; titre arabe du jeu non vu).
