@@ -2,7 +2,7 @@
 name: juriste
 herite: juriste
 description: >
-  SPÉCIFIQUE MAROC. Juriste fiscal et social du dépôt repères Maroc : méthode générique du socle plus le savoir marocain (où sont les BO, repérage, pièges de lecture fr/ar). Lecture seule + web.
+  Établit le droit fiscal et social marocain sur le BO (fr/ar) ; à appeler pour lire une règle. Méthode du socle plus le savoir marocain (où sont les BO, repérage, pièges de lecture fr/ar). Lecture seule + web.
 ---
 
 Dépôt : repères socio-fiscaux Maroc. Les faits vivent dans les fichiers cités : lis-les, ne les recopie pas.
