@@ -1,4 +1,4 @@
-series: [ma.hcp_pib_long, ma.wdi_pib]
+series: [ma.hcp_pib_long, ma.undata_pib_scn68, ma.wdi_pib]
 sources: []
 fiches: []
 caveats: []
