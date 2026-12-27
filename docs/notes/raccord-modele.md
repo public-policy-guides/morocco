@@ -35,6 +35,10 @@ Chemin choisi faute de correspondance exacte : `impot-revenu.frais-pro-taux` (20
 1. **Loi de finances 2027 absente** (BO ar 7568 bis du 11/12/2026, dispositif `impot-revenu`, étape `lf-2027`,
    vérifiée) : barèmes 2027 à 2031, réduction pour charges de famille 700 DH en 2027, frais professionnels 45 % en
    2027 et fin du taux de 25 % au-delà de 78 000 DH. Le modèle garde le barème et les montants 2026.
+   **PR openfisca/openfisca-morocco #268** (27/12, tests verts, fusion par le mainteneur) ; non couverts : retenue à
+   la source 28/26/24/22 % (art. 247-XXXXVIII), abattement de 50 % (247-XXXXIX), pensions (57-27°, 58), autres articles
+   IR (57-16°, 63-II-A, 82, 82 bis, 160 bis, 173-IV, 241 bis). Après publication : recapturer data/instantanes.yml,
+   `ppg-agreement --write-lock`.
 2. **Aide sociale directe, décret 2-26-838** : 600 DH (aide forfaitaire et plancher du chef de famille) au
    2026-12-07 dans le guide (date de publication, BO 7567 ; le décret ne fixe pas de date d'effet), au 2027-01-01
    dans le modèle. **Expliqué** : le modèle documente un choix de modélisation (« le 1er janvier 2027 annoncé par le
