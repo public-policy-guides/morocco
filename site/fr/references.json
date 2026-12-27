@@ -5869,5 +5869,34 @@
       ]
     },
     "title-short": "BO 6495 bis ar (2016)"
+  },
+  {
+    "id": "bo-4027-1990",
+    "type": "legislation",
+    "title": "Dahir n° 1-89-204 du 21 joumada I 1410 (21 décembre 1989) portant promulgation de la loi n° 05-89 fixant la limite d'âge des personnels relevant du régime collectif d'allocation de retraite",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4027",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1990/BO_4027_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1990,
+          1,
+          3
+        ]
+      ]
+    },
+    "page": "40",
+    "note": "BO du 3 janvier 1990, p. 40 (PDF p. 40) ; PDF image, lu sur l'image le 27/12/2026 : art. 1 (limite d'âge à 60 ans ou âges équivalents des emplois dits actifs), art. 2 (mise à la retraite dans un délai de six mois au plus), art. 3, art. 4 (effet au premier jour du mois qui suit la publication ; abrogation de l'art. 34 du dahir 1-77-216). Texte arabe au BO n° 4026 du 27 décembre 1989 (page non repérée).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 4027 (1990)"
   }
 ]

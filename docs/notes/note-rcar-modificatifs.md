@@ -110,4 +110,4 @@ Relus sur l'image par la session principale : BO fr 4220 p. 496-497 et ar p. 164
 p. 2070-2072 (décret 2-92-926) ; BO ar 6156 p. 4390 (loi 12-91), 6176 p. 5720 (décret 2-13-437, sans date d'effet), 6495 bis p. 6446-6447
 (loi 96-15). Clés versées (fr et ar) : bo-4220-1993, bo-4220-1993-ar, bo-4225-1993, bo-4225-1993-ar, bo-6156-2013-ar, bo-6176-2013-ar,
 bo-6495bis-2016-ar (les identifiants « maroc-bo-… » ci-dessus ne sont pas utilisés). Versé au § sec-retraites-rcar fr + ar (PR « RCAR 1993-2013 »).
-Restent : D1, D2, R2, R3 (TODO dans le chapitre).
+Restent : D1, R2, R3 (TODO dans le chapitre) ; D2 (loi 05-89) lue au BO fr 4027 p. 40 et versée (PR loi 05-89), édition ar 4026 non repérée.
