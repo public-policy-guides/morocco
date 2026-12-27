@@ -300,3 +300,7 @@ Repris des BO ar lus sur l'image : BO 4220 p. 1644-1645 (« السن التي ي
 المكرر) ; BO 4225 p. 2071-2072 (« الاستفادة المبكرة », « متوسط الأجرة السنوية المقررة في النظام », « صندوق الزمانة والوفاة », « صندوق
 التعويضات العائلية », « صندوق الموازنة ») ; BO 6156 p. 4390 (« مدة الخدمة الفعلية الصحيحة أو الممكن تصحيحها », « وضعية مزاولة النشاط ») ;
 BO 6176 p. 5720. Forgé : phrases de liaison (« ويعود الحد الأدنى لمعاش النظام إلى سنة 2013 », « يُعمل بكل منهما ابتداء من… »).
+
+## RCAR, loi 05-89 (2026-12-27, site/ar/retraites/index.qmd, § sec-retraites-rcar)
+Rendu de l'arabe sur l'édition fr seulement (BO fr 4027 p. 40) : le texte original (BO ar 4026, page non repérée au sommaire) n'a pas été lu ;
+« حد سن المستخدمين », « الأعمار المعترف بمعادلتها » sont forgés, à aligner sur le BO ar 4026.
