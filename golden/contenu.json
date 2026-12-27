@@ -442,12 +442,12 @@
    ]
   },
   "ar/retraites/index.html": {
-   "empreinte": "1e815c3038b5ed95c3e92354c4624993ae5e9cf8",
-   "empreinte_cellules": "7ef2e846e2c013c6125085d5f978862a3078e370",
+   "empreinte": "ab264b217cac2e7c76f0f46bb7a6f3c51b519169",
+   "empreinte_cellules": "d3bb4c5555c0b74ffbdc620cafd469c2bfe8d5dd",
    "empreinte_titres": "055c7631c3582b488e25af395c237ffd333a1367",
-   "figures": 1,
-   "mots_prose": 7381,
-   "n_cellules": 622,
+   "figures": 2,
+   "mots_prose": 7593,
+   "n_cellules": 769,
    "titres": [
     "المحتويات",
     "التقاعد",
@@ -958,12 +958,12 @@
    ]
   },
   "fr/retraites/index.html": {
-   "empreinte": "5e2b4f42693049bea4f4a96f7f2e08ee76a4a6ae",
-   "empreinte_cellules": "c2aa428e28b54debbdd15d56f2ddb09eefe6f1c4",
+   "empreinte": "ad5ec603e56ef6bde56710dc61b34aaa43af29bb",
+   "empreinte_cellules": "087957bc1099402b859136c4b5486a808b2d120f",
    "empreinte_titres": "449d4dccdfbcec3758f41b271a70f15ab5988957",
-   "figures": 1,
-   "mots_prose": 8273,
-   "n_cellules": 622,
+   "figures": 2,
+   "mots_prose": 8495,
+   "n_cellules": 769,
    "titres": [
     "Table des matières",
     "Les retraites",

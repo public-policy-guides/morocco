@@ -5413,5 +5413,23 @@
     },
     "publisher": "Nations unies, Division de statistique (UNdata)",
     "title-short": "Nations unies, UNdata, table 1.1"
+  },
+  {
+    "id": "rcar-salaire-plafond-datagovma-2025",
+    "type": "dataset",
+    "title": "Évolution du salaire plafond du RCAR (1978-2025)",
+    "URL": "https://data.gov.ma/data/fr/dataset/d0aad243-3466-4f6f-bdd8-ef60be0803fe",
+    "note": "Tableur XLSX, licence ODbL, salaire annuel et mensuel plafond en dirhams ; fichier lu par la capture de la Wayback Machine du 27 décembre 2026 (https://web.archive.org/web/20261227091209id_/https://data.gov.ma/data/fr/dataset/d0aad243-3466-4f6f-bdd8-ef60be0803fe/resource/8cde71f5-77e1-4cab-8270-1a1e9bae45e0/download/evolution-du-salaire-plafond-du-rcar.xlsx). Consulté le 27 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Régime collectif d'allocation de retraite (RCAR), portail national des données ouvertes data.gov.ma",
+    "title-short": "RCAR, salaire plafond"
   }
 ]

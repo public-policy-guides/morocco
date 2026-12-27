@@ -105,6 +105,20 @@ Le Régime collectif d'allocation de retraite (RCAR) a été créé par le dahir
 
 Dans sa rédaction d'origine, le dahir fixe la cotisation salariale à 6 % des émoluments fixes, hors indemnités représentatives de frais et de charges familiales. La contribution patronale comprend une part fixe égale à la cotisation salariale et une part variable fixée chaque année par le régime. L'assiette est plafonnée à quatre fois le salaire annuel moyen du régime [@bo-3389bis-1977, art. 15 à 17, p. 1247]. Le décret fixe ce salaire moyen à 9 000 DH pour la première année ; le plafond de départ est donc de 36 000 DH par an [@bo-3389bis-1977, décret n° 2-77-551, art. 35, p. 1254].
 
+Ce plafond n'est pas fixé chaque année par un texte publié au Bulletin officiel : depuis 2021, il est « porté à la connaissance des intéressés » au 1^er^ janvier de chaque année [@bo-7036-2021, art. 36 modifié, p. 2169]. Le RCAR en publie la série sur le portail national des données ouvertes [@rcar-salaire-plafond-datagovma-2025]. Le plafond reste à 36 000 DH par an de 1978 à 1981 et à 42 000 DH en 1982 et 1983. Il est ensuite relevé chaque année et atteint 257 328 DH en 2025, soit 21 444 DH par mois.
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+t = tm.rcar_plafond()
+tm.riche(t, "ma.rcar_salaire_plafond", slug="rcar-salaire-plafond",
+         fig=tm.figure(t, ylabel="Dirhams par an", en_colonnes=True, lignes=["Salaire annuel plafond (DH)"]),
+         caption="Salaire plafond du régime général du RCAR, 1978-2025 (dirhams)",
+         sources_md="RCAR, « Évolution du salaire plafond du RCAR », data.gov.ma [@rcar-salaire-plafond-datagovma-2025].",
+         note_lecture="Le plafond borne l'assiette des cotisations. La figure trace le plafond annuel ; le plafond mensuel en est le douzième.")
+```
+
 La pension se calcule sur le salaire moyen de carrière, c'est-à-dire la moyenne des salaires annuels cotisés, chacun corrigé de l'évolution du salaire moyen du régime. Le tableau ci-dessous résume les règles du dahir et du décret de 1977.
 
 | Règle | Rédaction de 1977 | Texte |
