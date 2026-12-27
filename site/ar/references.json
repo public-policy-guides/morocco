@@ -3006,6 +3006,151 @@
     "title-short": "BO ar 2465 (1960)"
   },
   {
+    "id": "bo-2488-1960",
+    "type": "legislation",
+    "title": "Dahir n° 1-60-104 du 30 hija 1379 (25 juin 1960) modifiant et complétant le dahir n° 1-59-148 du 30 joumada II 1379 (31 décembre 1959) instituant un régime de sécurité sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "2488",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1960/bo_2488_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1960,
+          7,
+          1
+        ]
+      ]
+    },
+    "page": "1279-1280",
+    "note": "BO du 1er juillet 1960, p. 1279 (PDF p. 3 : intitulé, article unique, art. 2, 4, 15, 31, 34) et p. 1280 (PDF p. 4 : art. 36, 39 — 108 jours de cotisation en six mois civils d'immatriculation, domicile et résidence au Maroc, enfant unique exclu, six enfants déclarés et quatre non déclarés, versement au mari —, art. 48 et 85 — titres II et III en vigueur le 1er juillet 1960 —, signature) ; PDF image, lu sur l'image le 2026-12-27.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 2488 (1960)"
+  },
+  {
+    "id": "bo-2493-1960",
+    "type": "legislation",
+    "title": "Décret n° 2-60-319 du 30 moharrem 1380 (25 juillet 1960) relatif aux prestations servies par la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "2493",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1960/bo_2493_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1960,
+          8,
+          5
+        ]
+      ]
+    },
+    "page": "1515-1516",
+    "note": "BO du 5 août 1960, p. 1515 (PDF p. 3 : visas, chapitre I, chapitre II « Allocations familiales », art. 4 à 9 lus sur l'image) et p. 1516 (PDF p. 4 : art. 10 et 11, OCR ; chapitres III et IV ; signature). Aucun montant d'allocation.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 2493 (1960)"
+  },
+  {
+    "id": "bo-2495-1960",
+    "type": "legislation",
+    "title": "Décret n° 2-60-312 du 11 safar 1380 (5 août 1960) fixant les taux des cotisations patronales et ouvrières à verser à la Caisse nationale de sécurité sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "2495",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1960/bo_2495_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1960,
+          8,
+          19
+        ]
+      ]
+    },
+    "page": "1562",
+    "note": "BO du 19 août 1960, p. 1562 (PDF p. 4, col. gauche : visas — dahir 1-59-148, art. 19 et 20 —, art. 1 : 7,50 % dont 5 % employeur et 2,50 % salarié ; art. 2 : 8 % AF et maternité ; art. 3 : 9 % à titre transitoire, province de Tanger et ancienne zone de protectorat espagnol ; art. 4 : plafond de 50 000 francs par mois ; art. 5 : effet à l'entrée en vigueur du dahir) ; PDF image, lu sur l'image le 2026-12-27. Édition arabe non localisée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO 2495 (1960)"
+  },
+  {
+    "id": "bo-2488-1960-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.60.104 في تغيير وتتميم الظهير الشريف رقم 1.59.148 الصادر في 30 جمادى الثانية 1379 الموافق لـ 31 دجنبر 1959 بشأن إحداث نظام للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2488",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1960/BO_2488_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1960,
+          7,
+          1
+        ]
+      ]
+    },
+    "page": "2043-2044",
+    "note": "BO ar du 6 moharrem 1380 (1er juillet 1960), p. 2043 (PDF p. 3 : intitulé, OCR) et p. 2044 (PDF p. 4 : fin de l'art. 36, art. 39, 48 et 85, date ; lu sur l'image le 2026-12-27). Intitulé ar relevé par OCR, à relire sur l'image. URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO ar 2488 (1960)"
+  },
+  {
+    "id": "bo-2495-1960-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.60.319 بشأن الإعانات التي يدفعها الصندوق الوطني للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2495",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1960/BO_2495_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1960,
+          8,
+          19
+        ]
+      ]
+    },
+    "page": "2508-2509",
+    "note": "BO ar du 25 safar 1380 (19 août 1960), p. 2508 (PDF p. 4 : intitulé et visas, lus sur l'image) et p. 2509 (PDF p. 5 : الباب الأول، الباب الثاني « المنح العائلية »، الفصول 1 إلى 9 ; lu sur l'image le 2026-12-27). Le texte fr est au BO fr 2493 (clé bo-2493-1960). URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO ar 2495 (1960)"
+  },
+  {
     "id": "bo-6919-2020",
     "type": "legislation",
     "title": "Décrets n° 2-20-658 (huissiers de justice) et n° 2-20-659 (guides touristiques) du 29 moharrem 1442 (18 septembre 2020) pris pour l'application de la loi n° 98-15 et de la loi n° 99-15",
