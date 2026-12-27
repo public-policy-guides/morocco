@@ -49,10 +49,11 @@ def riche(df: pd.DataFrame, serie: str | tuple[str, ...], *, slug: str, caption:
 
 
 def figure(df: pd.DataFrame, *, ylabel: str, lignes: list[str] | None = None,
-           en_colonnes: bool = False):
+           en_colonnes: bool = False, comparaison: tuple[str, ...] = ()):
     """Courbes d'un tableau large. Par défaut une courbe par ligne (libellé en 1re colonne,
     années en colonnes) ; `en_colonnes` : une courbe par colonne, années en 1re colonne (les
-    marques « * » des années sont ôtées). `lignes` : libellés à tracer (toutes sinon)."""
+    marques « * » des années sont ôtées). `lignes` : libellés à tracer (toutes sinon) ;
+    `comparaison` : libellés tracés en tirets fins (séries de contrôle, ex. WDI)."""
     t = df.set_index(df.columns[0])
     if not en_colonnes:
         t = t.T
@@ -63,7 +64,16 @@ def figure(df: pd.DataFrame, *, ylabel: str, lignes: list[str] | None = None,
     fig = quarto.figure_series(list(t.index),
                                {fr.fig_text(traduire(c.strip())): list(t[c]) for c in cols},
                                xlabel=fr.fig_text(traduire("Année")), ylabel=fr.fig_text(ylabel))
-    fig.axes[0].yaxis.set_major_formatter(FuncFormatter(lambda v, _p: graduation(v)))
+    ax = fig.axes[0]
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _p: graduation(v)))
+    if comparaison:
+        tirets = {fr.fig_text(traduire(c.strip())) for c in comparaison}
+        leg = ax.get_legend()
+        for ligne in ax.get_lines() + (list(leg.legend_handles) if leg else []):
+            if ligne.get_label() in tirets:
+                ligne.set_linestyle((0, (4, 2)))
+                ligne.set_linewidth(1.2)
+                ligne.set_zorder(3)
     return fig
 
 
@@ -464,6 +474,26 @@ def pib_composite() -> pd.Series:
     b111 = lire("hcp-b111-ressources-emplois.csv")
     b111 = b111[b111.code == "B.1"].set_index("annee").valeur_mdh
     return pd.concat([b111[b111.index < pib.index.min()], pib])
+
+
+def pib_long(wdi: bool = True) -> pd.DataFrame:
+    """PIB courant, toutes les bases du HCP ensemble, sans raccord : années en lignes, une colonne
+    par série (base ou rétropolation), WDI en dernière colonne (comparaison) ; millions de DH."""
+    p = lire("hcp-pib-long.csv")
+    ordre = list(dict.fromkeys(p.serie))
+    t = p.pivot(index="annee", columns="serie", values="valeur_mdh")[ordre]
+    if wdi:
+        w = lire("wdi-pib.csv")
+        t = t.join(w.set_index("annee").valeur_mdh.rename(w.serie.iloc[0]).round(), how="outer")
+    t.columns = [c[0].upper() + c[1:] for c in t.columns]
+    return t.rename_axis("Année").reset_index()
+
+
+def pib_normalisation() -> pd.Series:
+    """PIB retenu pour les ratios : pour chaque année, la base la plus récente qui la couvre (base
+    2014 de 2014 à 2025, sa rétropolation avant) ; ni raccord ni coefficient."""
+    t = lire("hcp-pib-long.csv").pivot(index="annee", columns="serie", values="valeur_mdh")
+    return t["base 2014"].combine_first(t["base 2014 rétropolée"])
 
 
 def poids_fiscalite() -> pd.DataFrame:
