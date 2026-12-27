@@ -10,10 +10,12 @@ une page web ou dans un document, fichier non récupéré) ; NON VÉRIFIÉ.
 | Base | Système | Années | Disponible localement ? | Document |
 |---|---|---|---|---|
 | 2014 | SCN 2008 | 2014-2025 | **oui** (VÉRIFIÉ) | voir § 2 |
-| 2014 rétropolée | SCN 2008 | 1980-2013 | **non** (ANNONCÉ) | annuaire statistique 2024, p. PDF 632 : « rétropolation des comptes de 1980 à 2014 […] les résultats sont aujourd'hui disponibles sur le site web du HCP » ; fichier non localisé |
+| 2014 rétropolée | SCN 2008 | 1980-2013 | **oui** depuis le 27/12 (VÉRIFIÉ, § 4) | annuaire statistique 2024, p. PDF 632 : « rétropolation des comptes de 1980 à 2014 […] les résultats sont aujourd'hui disponibles sur le site web du HCP » ; fichier non localisé |
 | 2007 | SCN 1993 (à vérifier) | NON VÉRIFIÉ | non | menu « Comptes de BASE 2007 » et page « Rétropolation – Base 2007 » de https://applications-web.hcp.ma/DCN/ (consultés le 26/12/2026 ; liens de la page rétropolation commentés dans le HTML, aucun fichier listé) |
 | 1998 | SCN 1993 | NON VÉRIFIÉ | non | même site, menu « Comptes de Base 1998 » (« compilés selon le système des comptes nationaux 1993 », page d'accueil, 26/12/2026) |
 | 1980 | SCN 1968 | NON VÉRIFIÉ | non | aucune trace lue |
+
+**Mise à jour du 27/12 : les bases 2007 et 1998 et les deux rétropolations sont au corpus (§ 4) ; le tableau ci-dessus garde l'état du 26/12.**
 
 Passage effectif à la base 2014 : publications de 2022, comptes trimestriels depuis le premier trimestre 2014
 (annuaire statistique 2024, p. PDF 632).
@@ -56,20 +58,31 @@ Millions de dirhams courants, base 2014. Valeurs lues dans `data/series/` (sourc
 \* semi-définitif. La cause de la révision 2021 (B111 → éd. 2022) n'est pas documentée dans les éditions lues.
 <!-- TODO (documentaliste) : cause de la révision du PIB 2021 entre le B111 (2022) et l'édition 2022. -->
 
-## 4. Ce qui manque (pour l'annexe « toutes les bases ensemble »)
+## 4. Collecte du 27/12/2026 et annexe (relais 83-84)
 
-1. **Rétropolation base 2014, 1980-2013** (HCP, annoncée par l'annuaire 2024 p. PDF 632) : fichier à localiser
-   sur hcp.ma puis à verser au corpus `mena/corpus/maroc/` (écriture sous `~/data` : à faire par l'humain ou un
-   documentaliste autorisé).
-2. **Comptes en base 2007 et en base 1998** (PIB nominal), et leur rétropolation (« Base 2007 ») : site DCN,
-   liens non visibles le 26/12/2026.
-3. **Comparaison internationale** : UNdata (`ppg-undata-sna`, table 1.1, Maroc = 504), WDI, WEO : rien de local.
-4. Rapport méthodologique base 2014 (`RappBase14.pdf`, 164 p.) : ampleur de la révision base 2007 → 2014 ;
-   ouvert en /tmp lors de la note du socle, non versé au corpus.
+Collectés (PR sources-mena #16 ; `~/data/policy-guides-sources/mena/corpus/maroc/`, provenance.csv) et lus par
+`scripts/series_ma.py` (`lire_pib_long`, ligne B.1 ; `data/series/hcp-pib-long.csv`, `wdi-pib.csv`) :
 
-**Conséquence** : l'annexe PIB long sur le modèle senegal #100 n'est **pas faite** : localement une seule base
-(2014), déjà montrée dans le volume `cadre` (`#sec-cadre-pib`, `#sec-cadre-pib-editions`). Une annexe à une
-seule base doublerait ces sections.
+| Série | Années | Fichier | Système |
+|---|---|---|---|
+| base 2014 | 2014-2025 | `hcp-cn-b14-dcn2022-b111.xlsx` (/DCN2022/) | SCN 2008 (RappBase14 p. 9) |
+| base 2014 rétropolée | 1980-2014 | `hcp-cn-retro14-retro1pib14.xlsx` | idem |
+| base 2007 | 2007-2020 | `hcp-cn-b07-b111.xlsx` | SCN 2008 en partie (RappBase07 p. 7, 29) |
+| base 2007 rétropolée | 1980-2012 | `hcp-cn-retro-retro1pib.xls` | idem |
+| base 1998 | 1998-2013 | `hcp-cn-b98-t111.xlsx` | SCN 1993 (RappBase07 p. 7) |
+| WDI (comparaison) | 1960-2025 | `wb-wdi-mar-ny-gdp-mktp-cn.json` | raccord Banque mondiale |
+
+Contrôle : chaque rétropolation rejoint sa base sur les années communes (2007 : 647 532 contre 647 530).
+Le B111 de /DCN2022/ reprend, année par année, la dernière édition des comptes des secteurs (= `pib_composite()`
+sur 2014-2025, à l'unité). Écarts entre bases et constats WDI : annexe `site/<l>/cadre/_annexe_pib.qmd`
+(`#sec-pib-long`) et backlog (FAIT relais 84).
+
+Manque encore : comptes SCN 1968 (années 1970, base 1980) ; WEO en monnaie nationale ; UNdata 1.1 (504) non tenté ;
+RappBase98.pdf (404).
+
+**Conséquence** : la base 2014 et sa rétropolation couvrent 1980-2025 ; la série de normalisation par période
+n'a **aucune rupture depuis 1980**. Les figures `caisses-poids` et `sante-poids` pourraient remonter à 2012 sans
+rupture.
 
 ## 5. Normalisation par période des ratios au PIB : où elle s'applique
 

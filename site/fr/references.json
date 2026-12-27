@@ -5244,5 +5244,156 @@
       ]
     },
     "title-short": "BO 2451 bis (1959)"
+  },
+  {
+    "id": "hcp-b111-2025",
+    "type": "dataset",
+    "title": "Ressources et emplois de biens et services à prix courants, base 2014 (tableau B111, site DCN2022)",
+    "URL": "https://applications-web.hcp.ma/DCN2022/ress/b14/B111.xlsx",
+    "note": "Tableur, années 2014 à 2025, millions de dirhams. Capturé le 27 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, B111 base 2014 (2014-2025)"
+  },
+  {
+    "id": "hcp-retro14-pib",
+    "type": "dataset",
+    "title": "Rétropolation des comptes nationaux en base 2014 : ressources et emplois de biens et services à prix courants, 1980-2014",
+    "URL": "https://applications-web.hcp.ma/DCN2022/ress/retro/retro1PIB14.xlsx",
+    "note": "Tableur, millions de dirhams. Capturé le 27 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, rétropolation base 2014"
+  },
+  {
+    "id": "hcp-b07-b111",
+    "type": "dataset",
+    "title": "Ressources et emplois de biens et services à prix courants, base 2007 (tableau B111)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b07/B111.xlsx",
+    "note": "Tableur, années 2007 à 2020, millions de dirhams. Capturé le 27 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, B111 base 2007"
+  },
+  {
+    "id": "hcp-retro07-pib",
+    "type": "dataset",
+    "title": "Rétropolation des comptes nationaux en base 2007 : ressources et emplois de biens et services à prix courants, 1980-2012",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/retro/retro1PIB.xls",
+    "note": "Tableur, millions de dirhams. Capturé le 27 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, rétropolation base 2007"
+  },
+  {
+    "id": "hcp-b98-t111",
+    "type": "dataset",
+    "title": "Ressources et emplois de biens et services à prix courants, base 1998 (tableau T111)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b98/T111.xlsx",
+    "note": "Tableur, années 1998 à 2013, millions de dirhams. Capturé le 27 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, T111 base 1998"
+  },
+  {
+    "id": "hcp-base2014",
+    "type": "report",
+    "title": "Comptes nationaux, base 2014, 2014-2019",
+    "URL": "https://applications-web.hcp.ma/DCN/Doc/RappBase14.pdf",
+    "note": "Rapport méthodologique, 164 p. Conformité au SCN 2008 : p. 9 ; impact du changement de base sur le PIB de 2014 : p. 29.",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, comptes nationaux base 2014"
+  },
+  {
+    "id": "hcp-base2007",
+    "type": "report",
+    "title": "Comptes nationaux 2007-2012 (base 2007)",
+    "URL": "https://applications-web.hcp.ma/DCN/Doc/RappBase07.pdf",
+    "note": "Rapport méthodologique, 176 p. ; pages imprimées = pages PDF − 2. Bases successives et systèmes de comptes : p. 7 et 29 ; impact du changement de base sur le PIB de 2007 : p. 35.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, comptes nationaux base 2007"
+  },
+  {
+    "id": "wb-wdi-pib-ma",
+    "type": "dataset",
+    "title": "World Development Indicators : GDP (current LCU), Morocco (NY.GDP.MKTP.CN)",
+    "URL": "https://api.worldbank.org/v2/country/MAR/indicator/NY.GDP.MKTP.CN?format=json&per_page=200",
+    "note": "1960-2025, dirhams courants ; mise à jour de la source le 16 décembre 2026. Consulté le 27 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Banque mondiale",
+    "title-short": "Banque mondiale, WDI"
   }
 ]

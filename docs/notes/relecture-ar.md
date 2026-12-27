@@ -245,3 +245,10 @@ Forgés (textes de 1942 et 1947 non repérés dans les BO ar 1539 et 1811, tradu
 « مؤسسة ذات منفعة عامة », « الفرنسيين أو من في حكمهم », « الصناع التقليديين », « المنطقة الفرنسية من الإيالة الشريفة »,
 « ممتلكاتها فيما وراء البحار », « الكاتب العام للحماية », « في انتظار تحديد نسبة المقاصة », « إعانات » (pour « prestations »),
 « قرار الإقامة العامة ».
+
+## Annexe PIB long du cadre (2026-12-27, site/ar/cadre/_annexe_pib.qmd, data/libelles-ar.yml)
+Repris : « سنة الأساس » (ASM, pages ar du cadre) ; « نظام المحاسبة الوطنية لسنة 2008 » (communiqué du HCP relayé par la presse,
+27/12, non lu sur un document du HCP). Forgés : « محتسبة بأثر رجعي » / « أعادت احتساب الحسابات بأثر رجعي » (rétropolation ;
+terme du HCP en arabe non trouvé), « سلاسل غير مربوطة » / « دون ربط » (sans raccord), « معامل ربط » (coefficient de raccord),
+« انقطاع في سنة الأساس » (rupture de base), « خدمات الوساطة المالية المقيسة بصورة غير مباشرة » (SIFIM, forme du SCN arabe
+présumée, non vérifiée), « مؤشرات التنمية العالمية » (WDI, nom arabe usuel de la Banque mondiale, non vérifié).

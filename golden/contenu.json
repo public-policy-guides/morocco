@@ -1,7 +1,21 @@
 {
  "format": 2,
- "n_pages": 45,
+ "n_pages": 47,
  "pages": {
+  "ar/cadre/_annexe_pib.html": {
+   "empreinte": "f237bbefbf41b2a050190aa74837e543a4e4f330",
+   "empreinte_cellules": "f2b7fd6cda0272921e6564d2bcebf466b6e6e53a",
+   "empreinte_titres": "def8fb40ea2bf2fa6e4c0fdc0ee9eb4943f1297a",
+   "figures": 1,
+   "mots_prose": 972,
+   "n_cellules": 249,
+   "titres": [
+    "المحتويات",
+    "الملحق A — الناتج الداخلي الإجمالي على المدى الطويل",
+    "A.1 جميع سنوات الأساس معًا",
+    "A.2 الناتج الداخلي الإجمالي المعتمد في النسب"
+   ]
+  },
   "ar/cadre/_glossaire.html": {
    "empreinte": "10d5d612280bea8186bb58462db5e736abbfb7aa",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
@@ -21,7 +35,7 @@
    "empreinte_cellules": "530439965ebf30bf533deafc0d1f6beae1b5e450",
    "empreinte_titres": "474c8b32aaf7bbe61a9c0bdefc6ec2f1eea5b861",
    "figures": 3,
-   "mots_prose": 1768,
+   "mots_prose": 1797,
    "n_cellules": 361,
    "titres": [
     "المحتويات",
@@ -503,6 +517,20 @@
     "1.10 من اشتراكات التأمين الإجباري الأساسي عن المرض إلى أرقام الحسابات"
    ]
   },
+  "fr/cadre/_annexe_pib.html": {
+   "empreinte": "2c0af2076d156fa49996e35499002b32830738f5",
+   "empreinte_cellules": "cd9dc47334e4ca6e8d45cfa35a5005ea6f95198f",
+   "empreinte_titres": "fcc0bfa652ac0aee80ccc00605bdf7875235345a",
+   "figures": 1,
+   "mots_prose": 1057,
+   "n_cellules": 249,
+   "titres": [
+    "Table des matières",
+    "Annexe A — Le produit intérieur brut sur longue période",
+    "A.1 Toutes les bases ensemble",
+    "A.2 Le PIB retenu pour les ratios"
+   ]
+  },
   "fr/cadre/_glossaire.html": {
    "empreinte": "7dcd3f3b451004dea710c7003edfdfa53cd902d2",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
@@ -522,7 +550,7 @@
    "empreinte_cellules": "f7bfdfb6f1f8e0f7fe3d010df296a7b2afa762d0",
    "empreinte_titres": "d5cfae392001176284a666ae2254c975ccb93c65",
    "figures": 3,
-   "mots_prose": 1913,
+   "mots_prose": 1946,
    "n_cellules": 361,
    "titres": [
     "Table des matières",

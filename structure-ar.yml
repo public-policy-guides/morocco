@@ -38,6 +38,7 @@ parties:
     chapitres:
     - index.qmd
     annexes:
+    - _annexe_pib.qmd
     - _glossaire.qmd
     adjacent_topics:
     - {topic: 'ضرائب الدولة ومداخيلها الجبائية', volume: fiscalite}

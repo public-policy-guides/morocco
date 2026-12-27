@@ -22,6 +22,7 @@ Sources (corpus de sources-mena, corpus/maroc/, registre sources/registre.yml, s
 from __future__ import annotations
 
 import csv
+import json
 import os
 import re
 import subprocess
@@ -41,6 +42,7 @@ SORTIE = RACINE / "data" / "series"
 def lire_hcp(fichier: str) -> list[dict]:
     """Tableau HCP en format long : compte, côté, code, opération, année, valeur (millions de DH)."""
     df = pd.read_excel(CORPUS / fichier, header=None)
+    df = df.replace(r"^\s*$", pd.NA, regex=True)   # cellules blanches (classeurs rétropolés)
     entete = next(i for i in range(len(df)) if str(df.iloc[i, 1]).strip() == "Code")
     annees = {j: int(float(df.iloc[entete, j])) for j in range(3, df.shape[1])
               if pd.notna(df.iloc[entete, j])}
@@ -62,6 +64,51 @@ def lire_hcp(fichier: str) -> list[dict]:
                            "code": str(code).strip() if pd.notna(code) else "", "operation": op,
                            "annee": a, "valeur_mdh": int(round(float(v)))})
     return lignes
+
+
+# ── PIB sur longue période : toutes les bases du HCP, sans raccord ────────────────
+
+# (série, base, fichier du corpus) : une série par base et par rétropolation, dans l'ordre d'affichage.
+PIB_LONG = [
+    ("base 2014", "2014", "hcp-cn-b14-dcn2022-b111.xlsx"),
+    ("base 2014 rétropolée", "2014", "hcp-cn-retro14-retro1pib14.xlsx"),
+    ("base 2007", "2007", "hcp-cn-b07-b111.xlsx"),
+    ("base 2007 rétropolée", "2007", "hcp-cn-retro-retro1pib.xls"),
+    ("base 1998", "1998", "hcp-cn-b98-t111.xlsx"),
+]
+
+
+def lire_pib_long() -> list[dict]:
+    """PIB aux prix courants (code B.1 des tableaux ressources-emplois), une ligne par série et
+    par année, millions de DH (arrondis à l'unité, comme les tableaux publiés)."""
+    out = []
+    for serie, base, fichier in PIB_LONG:
+        b1 = [x for x in lire_hcp(fichier) if x["code"] == "B.1"]
+        if not b1:
+            raise ValueError(f"{fichier} : ligne B.1 introuvable")
+        out += [{"serie": serie, "base": base, "source": fichier, "annee": x["annee"],
+                 "valeur_mdh": x["valeur_mdh"]} for x in b1]
+    return out
+
+
+def lire_wdi_pib(fichier: str = "wb-wdi-mar-ny-gdp-mktp-cn.json") -> list[dict]:
+    """PIB courant de la Banque mondiale (WDI, NY.GDP.MKTP.CN, dirhams), converti en millions de DH
+    (division par 10⁶, seule opération) ; comparaison, pas source."""
+    _meta, lignes = json.loads((CORPUS / fichier).read_text(encoding="utf-8"))
+    return [{"serie": "Banque mondiale (WDI)", "source": fichier, "annee": int(x["date"]),
+             "valeur_mdh": x["value"] / 1e6}
+            for x in sorted(lignes, key=lambda x: x["date"]) if x["value"] is not None]
+
+
+def controler_pib_long(pib: list[dict]) -> list[str]:
+    """Chaque rétropolation rejoint sa base sur les années communes (écart d'arrondi : 2 M DH)."""
+    v = {(x["serie"], x["annee"]): x["valeur_mdh"] for x in pib}
+    ecarts = []
+    for base in ("base 2014", "base 2007"):
+        for (s, a), val in v.items():
+            if s == f"{base} rétropolée" and (base, a) in v and abs(val - v[(base, a)]) > 2:
+                ecarts.append(f"PIB {base} {a} : rétropolé {val} ≠ {v[(base, a)]}")
+    return ecarts
 
 
 # ── Tableaux PDF (couche texte) ─────────────────────────────────────────────────
@@ -1246,6 +1293,9 @@ def ecrire(nom: str, lignes: list[dict]) -> None:
 def main() -> int:
     ecrire("hcp-b111-ressources-emplois.csv", lire_hcp("hcp-cn-agreg-pib-2014-b111.xlsx"))
     ecrire("hcp-b441-administrations-publiques.csv", lire_hcp("hcp-cn-adm-publiques-2014-b441.xlsx"))
+    pib_long = lire_pib_long()
+    ecrire("hcp-pib-long.csv", pib_long)
+    ecrire("wdi-pib.csv", lire_wdi_pib())
 
     ecrire("hcp-s13-distribution-secondaire-pdf.csv",
            [l for f, pg, ed in HCP_PDF_S13 for l in lire_s13_pdf(f, pg, ed)])
@@ -1257,7 +1307,7 @@ def main() -> int:
     for l in menages:
         l.update(edition="Base 2014, tableur B451", page_pdf="", statut="")
     menages += [l for f, pg, ed in HCP_PDF_S14 for l in lire_s14_pdf(f, pg, ed)]
-    ecarts_s14 = controler_s14(menages)
+    ecarts_s14 = controler_s14(menages) + controler_pib_long(pib_long)
     s1 = [l for f, pg, ed in HCP_PDF_S1 for l in lire_s1_pdf(f, pg, ed)]
     ecarts_s14 += controler_s1(s1)
     ecrire("hcp-s1-production-exploitation-pdf.csv", s1)

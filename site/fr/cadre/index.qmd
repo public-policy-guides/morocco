@@ -2,9 +2,9 @@
 
 La population, les comptes de la nation et leurs bases successives, les prix et les finances publiques : les grandeurs contre lesquelles se lisent les autres volumes.
 
-Ce volume est une ébauche. Il ne donne pour l'instant que le [produit intérieur brut](#g-pib), ses emplois et le [revenu disponible](#g-revenu-disponible-brut) des ménages, en base 2014.
+Ce volume est une ébauche. Il ne donne pour l'instant que le [produit intérieur brut](#g-pib), ses emplois et le [revenu disponible](#g-revenu-disponible-brut) des ménages, en base 2014. Une annexe montre le PIB depuis 1980 dans toutes ses bases (@sec-pib-long).
 
-<!-- TODO (documentaliste) : population (recensements du HCP), bases antérieures des comptes (1998, 2007) et rétropolation, prix, finances publiques. -->
+<!-- TODO (documentaliste) : population (recensements du HCP), prix, finances publiques. -->
 
 {{< include _gen/overview-policies.md >}}
 
@@ -41,7 +41,7 @@ tm.riche(p, ("ma.hcp_s13_editions", "ma.hcp_s1_editions", "ma.hcp_b111_ressource
 
 ## Le produit intérieur brut, base 2014 {#sec-cadre-pib}
 
-Le Haut-Commissariat au Plan (HCP) publie les comptes nationaux annuels en base 2014. Le tableur des ressources et emplois de biens et services s'arrête à 2021 [@hcp-b111]. Les années suivantes ne paraissent qu'en PDF (voir @sec-cadre-pib-editions). En 2014, première année de la base, le PIB est de 1 001 454 millions de dirhams aux prix courants.
+Le Haut-Commissariat au Plan (HCP) publie les comptes nationaux annuels en base 2014. Le tableur des ressources et emplois de biens et services s'arrête à 2021 [@hcp-b111]. Les années suivantes ne paraissent qu'en PDF (voir @sec-cadre-pib-editions) ; le même tableau, sur 2014-2025, et les bases antérieures sont donnés en annexe (@sec-pib-long). En 2014, première année de la base, le PIB est de 1 001 454 millions de dirhams aux prix courants.
 
 ```{python}
 #| output: asis

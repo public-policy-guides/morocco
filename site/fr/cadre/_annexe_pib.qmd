@@ -1,0 +1,63 @@
+# Le produit intérieur brut sur longue période {#sec-pib-long}
+
+Le Haut-Commissariat au Plan (HCP) établit les comptes nationaux du Maroc dans une **année de base**, qu'il
+change périodiquement pour suivre les normes internationales et intégrer de nouvelles sources. Les comptes
+établis depuis les années 1970 et ceux de la base 1980 suivaient le système de comptabilité nationale des
+Nations unies de 1968 (SCN 1968) ; la base 1998 a adopté le SCN 1993, la base 2007 a intégré une partie
+des innovations du SCN 2008 [@hcp-base2007, p. 7 et 29], et la base 2014 est établie en conformité avec
+le SCN 2008 [@hcp-base2014, p. 9]. Le HCP diffuse en tableur
+trois bases : 1998, 2007 et 2014. Pour les deux dernières, il a **rétropolé** les comptes jusqu'en 1980,
+c'est-à-dire recalculé les années antérieures selon les concepts et les méthodes de la base. Cette annexe
+montre toutes ces séries ensemble, **chacune dans sa base, sans raccord**.
+
+## Toutes les bases ensemble {#sec-pib-long-bases}
+
+Cinq séries du HCP couvrent la période 1980-2025 : la base 2014 de 2014 à 2025 [@hcp-b111-2025] et sa
+rétropolation de 1980 à 2014 [@hcp-retro14-pib] ; la base 2007 de 2007 à 2020 [@hcp-b07-b111] et sa
+rétropolation de 1980 à 2012 [@hcp-retro07-pib] ; la base 1998 de 1998 à 2013 [@hcp-b98-t111]. Chaque
+rétropolation rejoint sa base sur leurs années communes. La série de la Banque mondiale figure en
+comparaison [@wb-wdi-pib-ma].
+
+```{python}
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import tableaux_ma as tm
+t = tm.pib_long()
+tm.riche(t, ("ma.hcp_pib_long", "ma.wdi_pib"), slug="cadre-pib-long",
+         fig=tm.figure(t, ylabel="PIB (millions de dirhams)", en_colonnes=True, comparaison=("Banque mondiale (WDI)",)),
+         caption="Produit intérieur brut aux prix courants, toutes les bases du HCP et série de la Banque mondiale, 1960-2025 (millions de dirhams ; séries non raccordées)",
+         sources_md="HCP : base 2014 [@hcp-b111-2025], rétropolée [@hcp-retro14-pib] ; base 2007 [@hcp-b07-b111], rétropolée [@hcp-retro07-pib] ; base 1998 [@hcp-b98-t111]. Comparaison : Banque mondiale, WDI [@wb-wdi-pib-ma].",
+         note_lecture="Une colonne (une courbe) par série ; chaque série reste dans sa base. Là où deux séries se recouvrent, leur écart mesure le changement de base, pas une croissance.")
+```
+
+Les écarts entre bases, sur les années où elles se recouvrent, ne sont pas constants :
+
+- la base 2014 dépasse la base 2007 de **8,2 % en 2014** [@hcp-base2014, p. 29], de 5,8 % (2020) à
+  9,1 % (2015) sur 2014-2020 ; leurs rétropolations, de 8,9 % (2010) à 12,9 % (1981) sur 1980-2012 ;
+- la base 2007 dépasse la base 1998 de **5,1 % en 2007** [@hcp-base2007, p. 35], de 2,2 % (2011) à
+  5,1 % (2007) sur 2007-2013.
+
+Le HCP attribue la révision de 2007 au nouveau traitement des services d'intermédiation financière
+indirectement mesurés, à l'élargissement des actifs produits (recherche et développement, matériel
+militaire) et à de nouvelles sources [@hcp-base2007, p. 35] ; celle de 2014, surtout à la valeur ajoutée
+des services, réévaluée de 14,8 % [@hcp-base2014, p. 29]. Un niveau de PIB ne vaut que dans sa base :
+aucune série n'est prolongée par une autre.
+
+::: {.callout-note title="La série de la Banque mondiale"}
+La série des indicateurs du développement dans le monde remonte à 1960. De 1980 à 1997, elle reproduit à
+l'arrondi près la base 2007 rétropolée du HCP ; de 1998 à 2013, elle reste à 1,3 % au plus en dessous de la
+base 2014 rétropolée, dont elle semble reprendre un millésime antérieur ; de 2014 à 2025, elle reproduit la
+base 2014. Avant 1980, son origine n'est pas documentée et elle saute de 38 % entre 1979 et 1980
+[@wb-wdi-pib-ma]. Elle n'est donc ni une base ni un raccord : elle sert de contrôle.
+:::
+
+## Le PIB retenu pour les ratios {#sec-pib-long-normalisation}
+
+Pour rapporter une grandeur au PIB, le guide retient pour chaque année **la base officielle la plus récente
+qui la couvre**, sans coefficient de raccord. Au Maroc, la base 2014 et sa rétropolation couvrent toute la
+période 1980-2025 : le dénominateur est la base 2014 de 2014 à 2025 [@hcp-b111-2025] et sa rétropolation
+de 1980 à 2013 [@hcp-retro14-pib]. Il ne comporte **aucune rupture de base** depuis 1980. Pour 2014 à 2025,
+il reprend, année par année, la dernière édition des comptes du HCP, celle qu'utilisent déjà les ratios au
+PIB des autres volumes (@sec-cadre-pib-editions). Avant 1980, aucune série du HCP n'est diffusée en tableur ;
+le guide ne calcule pas de ratio au PIB pour ces années. Seule exception : un chiffre tiré d'un document qui
+donne aussi son PIB garde le PIB de ce document.
