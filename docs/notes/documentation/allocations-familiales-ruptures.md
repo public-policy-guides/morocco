@@ -173,7 +173,7 @@ minimum (r. 11b), seulement la condition d'ouverture.
 
 ## 5. Trous qui empêchent de classer, et où chercher
 
-1. **Dahir n° 1-59-148 (1959)** : contenu, présence ou absence d'allocations familiales, entrée en
+1. [LEVÉ, 25-27/12 : BO 2465 lu, art. 1, 20, 39-41, 85-86 ; allocations prévues ; vigueur au 1/4/1961 ; voir le chapitre] **Dahir n° 1-59-148 (1959)** : contenu, présence ou absence d'allocations familiales, entrée en
    vigueur. Où chercher : BO fr et ar de janvier-février 1960 sur sgg (les numéros 2462-2464 ont été
    ouverts sans succès : poursuivre au-delà) ; les notes des consolidés ACAPS et Adala ; le recueil de
    la CNSS 2024. C'est lui qui tranche Q1.

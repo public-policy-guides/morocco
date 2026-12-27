@@ -121,7 +121,7 @@ et 2ᵉ phrases) ; titre de l'encadré replié et ses deux phrases sur les conso
 (« يُعدّ الحد الأدنى القانوني للأجر مرجعًا… »). Plan du volume : les deux puces af et smig. Titres forgés : « نظرة عامة »,
 « الإرساء، 1959-1972 », « الشروط والمبلغ الجاري بهما العمل », « الإصلاحات، من 1972 إلى 2023 ».
 Dispositif `allocations-familiales.yml` : traductions ar des étapes dahir-1-59-148 et dahir-1-72-184-redaction-1972 (période,
-nature) ; **titre ar du dahir de 1959 forgé** (« بإحداث نظام للضمان الاجتماعي »), non lu au BO ar.
+nature) ; **titre ar du dahir de 1959 forgé** (« بإحداث نظام للضمان الاجتماعي »), non lu au BO ar. **Résolu le 2026-12-27** : intitulé officiel lu au BO ar 2465 p. 262 (image) : « ظهير شريف رقم 1.59.148 في احداث نظام للضمان الاجتماعي » ; l'art. 1 nomme l'allocation « منح عائلية » (et non « التعويضات العائلية », terme des textes de 1972 et suivants) ; titre de la clé `bo-2465-1960-ar` aligné. Traduction ar de l'étape dahir-1-59-148 alignée (`dispositifs/allocations-familiales.yml`).
 Coquilles corrigées dans des phrases reprises : « ويُُموَّل » → « ويُموَّل » ; « لـلـ صندوق » → « للصندوق ».
 
 ## Revenus forfaitaires des travailleurs non salariés (2026-12-25, relais 62, § sec-retraites-tns-forfaits)
@@ -214,3 +214,10 @@ Citations de l'édition arabe ajoutées (clés bo-2666-1963-ar, bo-3140-1973-ar,
 Restent forgés, à relire : « الأولاد الذين يخولون الحق وحدود السن » (cellule) ; « شرط الأجرة (أقدم نص محدد) » ; « لم تُقارن حرفيًا » ; l'art. 7 de
 2.72.541 (bint/okht) et les art. 8-10 (BO ar 3140 p. 72 non lue) ; tout le bloc 1007-65/1008-65 (BO ar 2778 non lu) sauf la graphie 1008.65 ;
 graphies 2.89.447 et 2.91.32 (BO ar 4012, 4084 non lus). Mention ar « صدر النص بالفرنسية في عدد 2665 » (BO ar 2666) non vérifiée.
+
+## Dahir 1-59-148, art. 1, 20, 85, 86 (2026-12-27, § af-mise-en-place)
+
+Phrase ar ajoutée après les art. 39 à 41, vocabulaire repris du BO ar 2465 lu sur l'image (p. 265 et 271) : citation de l'art. 20
+« المتعلق بالمنح العائلية والتعويضات اليومية الممنوحة في حالة الأمومة » ; « ثلثين يتحملهما المشغلون وثلث يتحمله الأجراء » (texte :
+« بنسبة ثلثين (2/3) يتحملها المشغلون وثلث (1/3) يتحمله الاجراء ») ; citation de l'art. 85 ; « صندوق الإعانة الاجتماعية » (art. 86).
+Forgés, à relire : « فيسري إذن ابتداء من فاتح أبريل 1961 », « هو اليوم السابق لدخوله حيز التنفيذ », « تحت اسم «منح عائلية» ».
