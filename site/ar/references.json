@@ -2965,7 +2965,7 @@
     "container-title": "Bulletin officiel (édition française)",
     "number": "2465",
     "URL": "https://www.sgg.gov.ma/BO/bo_fr/1960/bo_2465_fr.pdf",
-    "note": "BO du 22 janvier 1960, p. 170 (PDF p. 4 : art. 1) et p. 172-173 (PDF p. 6-7 : titre V, chapitre III, art. 39 à 41, allocations familiales) ; PDF image (fr/es), lu sur l'image le 2026-12-25.",
+    "note": "BO du 22 janvier 1960, p. 170 (PDF p. 4 : art. 1), p. 171-172 (PDF p. 5-6 : art. 20, partage des cotisations), p. 172-173 (PDF p. 6-7 : titre V, chapitre III, art. 39 à 41, allocations familiales) et p. 175 (PDF p. 9 : art. 85, entrée en vigueur ; art. 86, abrogation du dahir n° 1-57-257 du 25 décembre 1957) ; PDF image (fr/es), lu sur l'image le 2026-12-25 (art. 1, 39-41) et le 2026-12-27 (art. 20, 85, 86).",
     "accessed": {
       "date-parts": [
         [
@@ -2976,6 +2976,34 @@
       ]
     },
     "title-short": "BO 2465 (1960)"
+  },
+  {
+    "id": "bo-2465-1960-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.59.148 في إحداث نظام للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2465",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1960/BO_2465_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1960,
+          1,
+          22
+        ]
+      ]
+    },
+    "note": "BO ar du 23 rajab 1379 (22 janvier 1960), p. 262 (PDF p. 2 : intitulé « ظهير شريف رقم 1.59.148 في احداث نظام للضمان الاجتماعي », art. 1, dont « منح عائلية »), p. 265 (PDF p. 5 : art. 18-30, dont art. 20, partage des cotisations) et p. 271 (PDF p. 11 : art. 83-86, signature) ; PDF image, lu sur l'image le 2026-12-27. Date hégirienne du dahir abrogé : « 11 جمادى الثانية 1377 » en ar, « 2 joumada II 1377 » en fr (même date grégorienne, 25/12/1957). URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO ar 2465 (1960)"
   },
   {
     "id": "bo-6919-2020",
