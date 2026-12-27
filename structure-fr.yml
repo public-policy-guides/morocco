@@ -39,6 +39,7 @@ parties:
     - index.qmd
     annexes:
     - _annexe_pib.qmd
+    - _annexe_prelevements.qmd
     - _glossaire.qmd
     adjacent_topics:
     - {topic: "Les impôts de l'État et leurs recettes", volume: fiscalite}

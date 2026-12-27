@@ -974,3 +974,33 @@
     - "Instantané data/series/hcp-secteurs-comptes-pdf.csv (filtre secteur = S.2 ; scripts/series_ma_secteurs.py). Séquence : production, exploitation, revenus primaires, distribution secondaire, redistribution en nature, utilisation du revenu disponible (ajusté), capital ; colonne code = code imprimé, code_scn = code SCN 2008 (B.1g, B.5g, D.61, B.6g…). Libellés : data/series/hcp-secteurs-libelles.csv."
     - "Contrôles data/series/hcp-secteurs-controles.csv : équilibre de chaque compte (solde = Σ ressources − Σ emplois), sous-postes D.4, PIB de S.1, Σ S.11 à S.15 = S.1, à l'arrondi (0,5 MDH par valeur) ; écarts restants classés dans la publication (voir note sources-comptes-nationaux/morocco.md, § Récupération)."
     - "Une colonne par édition, jamais raccordées. Années à étoiles : * semi-définitif, ** provisoire (statut). Le titre de chaque PDF porte l'année du dernier exercice ; dates de création des fichiers : déc. 2023, 2024, 2025, 2026."
+
+- id: ma.hcp_prelevements_long
+  titre: Impôts sur la production et les importations, impôts courants sur le revenu et cotisations sociales, avec le PIB de la même base (bases 1998, 2007, 2014)
+  unite: millions de dirhams
+  perimetre: Maroc, économie totale (S.1)
+  titre_ar: الضرائب على الإنتاج والواردات والضرائب الجارية على الدخل والمساهمات الاجتماعية، مع الناتج الداخلي الإجمالي لسنة الأساس نفسها (سنوات الأساس 1998 و2007 و2014)
+  unite_ar: مليون درهم
+  perimetre_ar: المغرب، الاقتصاد الوطني (S.1)
+  frequence: A
+  base: "segments (colonne serie) : base 1998, base 2007, base 2014 ; sans raccord"
+  sources:
+    - nom: HCP — PIB selon les trois approches, base 1998 (T115)
+      url: https://applications-web.hcp.ma/DCN/ress/b98/T115.xlsx
+      consulte_le: 2026-12-27
+    - nom: HCP — PIB selon les trois approches, base 2007 (B115)
+      url: https://applications-web.hcp.ma/DCN/ress/b07/B115.xlsx
+      consulte_le: 2026-12-27
+    - nom: HCP — PIB selon les trois approches, base 2014 (B115, site DCN2022)
+      url: https://applications-web.hcp.ma/DCN2022/ress/b14/B115.xlsx
+      consulte_le: 2026-12-27
+    - nom: HCP — comptes non financiers de l'économie totale, base 1998 (T411)
+      url: https://applications-web.hcp.ma/DCN/ress/b98/T411.xlsx
+      consulte_le: 2026-12-27
+    - nom: HCP — comptes non financiers de l'économie totale, base 2014 (B411)
+      url: https://applications-web.hcp.ma/DCN/ress/b14/B411.xlsx
+      consulte_le: 2026-12-08
+  caveats:
+    - Instantané data/series/hcp-prelevements-long.csv, écrit par scripts/series_ma.py (lire_prelevements_long).
+    - B.1 = première ligne PIB du tableau T115/B115 (approche production) ; contrôlé contre le B111/T111 de la même base (2 M DH).
+    - D.5 et D.61 = ressources du compte de distribution secondaire du revenu de l'économie totale ; D.61 y dépasse celui des administrations publiques.

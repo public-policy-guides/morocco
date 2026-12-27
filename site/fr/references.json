@@ -5431,5 +5431,95 @@
     },
     "publisher": "Régime collectif d'allocation de retraite (RCAR), portail national des données ouvertes data.gov.ma",
     "title-short": "RCAR, salaire plafond"
+  },
+  {
+    "id": "hcp-b98-t115",
+    "type": "dataset",
+    "title": "Produit intérieur brut : les trois approches à prix courants, base 1998 (tableau T115)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b98/T115.xlsx",
+    "note": "Tableur, années 1998 à 2013 (impôts sur la production jusqu'en 2011), millions de dirhams. Capturé le 27 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, T115 base 1998"
+  },
+  {
+    "id": "hcp-b07-b115",
+    "type": "dataset",
+    "title": "Produit intérieur brut : les trois approches à prix courants, base 2007 (tableau B115)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b07/B115.xlsx",
+    "note": "Tableur, années 2007 à 2020 (impôts sur la production jusqu'en 2019), millions de dirhams. Capturé le 27 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, B115 base 2007"
+  },
+  {
+    "id": "hcp-b115-2025",
+    "type": "dataset",
+    "title": "Produit intérieur brut : les trois approches à prix courants, base 2014 (tableau B115, site DCN2022)",
+    "URL": "https://applications-web.hcp.ma/DCN2022/ress/b14/B115.xlsx",
+    "note": "Tableur, années 2014 à 2025 (impôts sur la production jusqu'en 2024), millions de dirhams. Capturé le 27 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, B115 base 2014"
+  },
+  {
+    "id": "hcp-b98-t411",
+    "type": "dataset",
+    "title": "Comptes non financiers de l'économie totale, base 1998 (tableau T411)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b98/T411.xlsx",
+    "note": "Tableur, années 1998 à 2011, millions de dirhams. Capturé le 27 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, T411 base 1998"
+  },
+  {
+    "id": "hcp-b411",
+    "type": "dataset",
+    "title": "Comptes non financiers de l'économie totale, base 2014 (tableau B411)",
+    "URL": "https://applications-web.hcp.ma/DCN/ress/b14/B411.xlsx",
+    "note": "Tableur, années 2014 à 2020, millions de dirhams. Capturé le 8 décembre 2026.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "publisher": "Haut-Commissariat au Plan (HCP), Direction de la comptabilité nationale",
+    "title-short": "HCP, tableau B411"
   }
 ]

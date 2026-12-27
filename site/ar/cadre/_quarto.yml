@@ -16,6 +16,7 @@ book:
   - index.qmd
   appendices:
   - _annexe_pib.qmd
+  - _annexe_prelevements.qmd
   - _glossaire.qmd
 bibliography:
 - references.json
