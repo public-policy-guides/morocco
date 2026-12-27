@@ -37,8 +37,12 @@ Chemin choisi faute de correspondance exacte : `impot-revenu.frais-pro-taux` (20
    2027 et fin du taux de 25 % au-delà de 78 000 DH. Le modèle garde le barème et les montants 2026.
 2. **Aide sociale directe, décret 2-26-838** : 600 DH (aide forfaitaire et plancher du chef de famille) au
    2026-12-07 dans le guide (date de publication, BO 7567 ; le décret ne fixe pas de date d'effet), au 2027-01-01
-   dans le modèle. À trancher dans le modèle : source de la date du 1/1/2027 ?
+   dans le modèle. **Expliqué** : le modèle documente un choix de modélisation (« le 1er janvier 2027 annoncé par le
+   gouvernement », métadonnées de `plancher_mensuel` et `aide_forfaitaire_mensuelle`). Écart conservé, pas de PR :
+   le guide suit la règle de l'entrée en vigueur à la publication, le modèle le calendrier de versement annoncé.
 3. **AMO des non-salariés** : 6,37 % au 2019-01-21 dans le guide (BO 6745), au 2019-01-01 dans le modèle.
+   **Expliqué** : la variable du modèle est annuelle ; l'en-tête de `cotisations/independants.yaml` date les valeurs
+   du 1er janvier 2019 (« premier exercice modélisé ») en citant la publication du 21 janvier. Pas de PR.
 4. **Valeurs 0 avant l'entrée en vigueur** : `prime_exceptionnelle.mois_max` et
    `aide_speciale_enfant_place.montant_mensuel` valent 0 dès 2023-12-01 ; le guide n'a pas de valeur avant 2026.
    Pratique du modèle (formule commune à toute la période), écart de forme seulement.
