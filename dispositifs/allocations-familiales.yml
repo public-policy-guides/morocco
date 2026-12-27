@@ -22,7 +22,7 @@ etapes:
   # Classement tranché par Mahdi le 2026-12-25 (Q1 de docs/notes/documentation/allocations-familiales-ruptures.md) :
   # le dahir de 1959 est la loi fondatrice (rupture), la rédaction de 1972 une étape.
   - id: dahir-1-59-148
-    periode: du 1er avril 1961 à 1972 (dahir du 31 décembre 1959)
+    periode: dahir du 31 décembre 1959, en vigueur du 1er avril 1961 à 1972 dans la rédaction de 1960 (dahir-1-60-104)
     date_effet: "1961-04-01"        # art. 85 : premier jour du trimestre suivant un an après la publication (BO du 22/1/1960) ; date calculée
     portee: rupture
     statut: verifie
@@ -37,7 +37,7 @@ etapes:
     # Lu sur l'image du BO 2465 (fr), 2026-12-25 ; traductions arabes : travail de la session (à relire, docs/notes/relecture-ar.md).
     traductions:
       ar:
-        periode: "من فاتح أبريل 1961 إلى 1972 (ظهير 31 دجنبر 1959)"
+        periode: "ظهير 31 دجنبر 1959، الساري من فاتح أبريل 1961 إلى 1972 في صيغة 1960 (ظهير 1.60.104)"
         nature: "يُحدث الصندوق الوطني للضمان الاجتماعي ويكلّفه بأداء التعويضات العائلية (الفصل الأول). يُستحق التعويض عن كل ولد متكفل به غير الولد الوحيد، في حدود ستة أولاد مصرح بهم في الحالة المدنية وأربعة أولاد غير مصرح بهم؛ ومقداره موحد يحدد بمرسوم كيفما كانت الأجرة (الفصول 39 إلى 41). ولا يتحمل الاشتراك المتعلق بالمنح العائلية والتعويضات اليومية في حالة الأمومة إلا المشغل (الفصل 20). ويدخل حيز التنفيذ في فاتح أبريل 1961 (الفصل 85)."
     textes:
       - titre: Dahir n° 1-59-148 du 30 joumada II 1379 (31 décembre 1959) instituant un régime de sécurité sociale
@@ -50,6 +50,63 @@ etapes:
             titre: "ظهير شريف رقم 1.59.148 في إحداث نظام للضمان الاجتماعي (30 جمادى الثانية 1379، 31 دجنبر 1959)"
             article: "الفصل الأول، ص. 170؛ الفصل 20، ص. 171-172؛ الفصول 39 إلى 41، ص. 172-173؛ الفصل 85، ص. 175"
 
+  - id: dahir-1-60-104
+    periode: du 1er avril 1961 à 1972 (dahir du 25 juin 1960, antérieur à l'entrée en vigueur du régime)
+    date_effet: "1961-04-01"        # art. 39 récrit avant l'entrée en vigueur des prestations (art. 85, alinéa 1 inchangé) ; date calculée
+    portee: etape
+    statut: verifie
+    population: >
+      assurés domiciliés au Maroc justifiant de 108 jours de cotisation pendant six mois civils
+      d'immatriculation ; chaque enfant à charge résidant au Maroc, autre que l'enfant unique
+    nature: >
+      Récrit l'art. 39 du dahir de 1959 avant son entrée en vigueur : 108 jours de cotisation en six
+      mois civils d'immatriculation au lieu de six mois d'assurance ; domicile de l'assuré et
+      résidence de l'enfant au Maroc (dérogation par décret) ; enfant unique toujours exclu ; six
+      enfants déclarés et quatre non déclarés au plus ; versement au mari quand les deux conjoints
+      sont assurés. Titres II et III (caisse, affiliation) en vigueur au 1er juillet 1960 (art. 85).
+    traductions:
+      ar:
+        periode: "من فاتح أبريل 1961 إلى 1972 (ظهير 25 يونيو 1960، السابق لدخول النظام حيز التنفيذ)"
+        nature: "يغير الفصل 39 من ظهير 1959 قبل دخوله حيز التنفيذ: مائة وثمانية أيام من الاشتراك أثناء مدة تسجيل مقدارها ستة أشهر مدنية بدلًا من ستة أشهر من التأمين؛ المؤمن عليه قاطن بالمغرب والولد مقيم بالمغرب (مع إمكان المخالفة بمرسوم)؛ الولد الفريد يبقى مستثنى؛ ستة أولاد مصرح بهم وأربعة غير مصرح بهم على الأكثر؛ دفع المنح للزوج وحده إذا كان الزوجان كلاهما مؤمنًا عليهما. ويدخل الجزءان الثاني والثالث حيز التنفيذ في فاتح يوليوز 1960 (الفصل 85)."
+    textes:
+      - titre: Dahir n° 1-60-104 du 30 hija 1379 (25 juin 1960) modifiant et complétant le dahir n° 1-59-148 instituant un régime de sécurité sociale
+        article: article unique (art. 39 et 85 du dahir de 1959), p. 1279-1280
+        jo: BO (édition française) n° 2488 du 1er juillet 1960
+        lecture: image, PDF p. 3-4, lu le 2026-12-27 ; édition arabe BO 2488, p. 2043-2044, lue sur l'image
+        cle: bo-2488-1960
+        traductions:
+          ar:
+            titre: "ظهير شريف رقم 1.60.104 بتاريخ 30 ذي الحجة 1379 (25 يونيو 1960) في تغيير وتتميم الظهير الشريف رقم 1.59.148 بشأن إحداث نظام للضمان الاجتماعي"
+            article: "فصل فريد (الفصلان 39 و85 من ظهير 1959)، ص. 2043-2044 من النشرة العربية"
+
+  - id: decret-2-60-319
+    periode: du 1er avril 1961 au 31 décembre 1972 (remplacé par le décret n° 2-72-541)
+    date_effet: "1961-04-01"        # aucune date d'effet dans le décret ; prestations applicables à l'entrée en vigueur du dahir (date calculée)
+    portee: etape
+    statut: verifie
+    population: >
+      enfants résidant au Maroc : légitimes, adoptés, naturels reconnus, orphelins recueillis ;
+      jusqu'à 12 ans, 18 ans (apprentissage), 21 ans (études, infirmité) ; enfant unique exclu sauf
+      orphelin né avant le 1er octobre 1950
+    nature: >
+      Premier décret d'application des prestations : enfants ouvrant droit, âges limites, versement
+      à un tiers, droit maintenu pour les enfants des pensionnés d'invalidité, des titulaires d'une
+      rente d'accident du travail d'au moins 70 % et du travailleur décédé (art. 4 à 11). Aucun montant.
+    traductions:
+      ar:
+        periode: "من فاتح أبريل 1961 إلى 31 دجنبر 1972 (عُوِّض بالمرسوم رقم 2.72.541)"
+        nature: "أول مرسوم لتطبيق الإعانات: الأولاد الذين يخولون الحق، وحدود السن، والدفع لشخص آخر، وإبقاء الحق لأولاد المنتفع براتب الزمانة أو براتب عن عجز لا يقل عن 70 % ناتج عن حادثة شغل، ولأولاد الشغال المتوفى (الفصول 4 إلى 11). ولا يحدد أي مبلغ."
+    textes:
+      - titre: Décret n° 2-60-319 du 30 moharrem 1380 (25 juillet 1960) relatif aux prestations servies par la Caisse nationale de sécurité sociale
+        article: art. 4 à 11, p. 1515-1516
+        jo: BO (édition française) n° 2493 du 5 août 1960
+        lecture: image (art. 4 à 9), PDF p. 3, lu le 2026-12-27 ; édition arabe BO 2495, p. 2508-2509, lue sur l'image
+        cle: bo-2493-1960
+        traductions:
+          ar:
+            titre: "مرسوم رقم 2.60.319 بتاريخ 30 محرم 1380 (25 يوليوز 1960) بشأن الإعانات التي يدفعها الصندوق الوطني للضمان الاجتماعي"
+            article: "الفصول 4 إلى 11، ص. 2508-2509 من النشرة العربية"
+
   - id: dahir-1-72-184-redaction-1972
     periode: de 1972 à 2004 (rédaction d'origine ; date d'effet non relevée)
     date_effet: "1972-07-27"        # date de l'acte ; date d'effet non relevée
@@ -59,14 +116,14 @@ etapes:
       assurés domiciliés au Maroc justifiant de 108 jours de cotisation pendant six mois civils
       d'immatriculation ; chaque enfant à charge résidant au Maroc
     nature: >
-      Refond le régime institué en 1959 (art. 1). Les six mois d'assurance deviennent 108 jours de
-      cotisation pendant six mois civils d'immatriculation ; la résidence au Maroc est ajoutée ;
-      l'exclusion de l'enfant unique n'est pas reprise. Six enfants déclarés à l'état civil et
+      Refond le régime institué en 1959 (art. 1). L'exclusion de l'enfant unique n'est pas reprise ;
+      les conditions de 1960 (108 jours de cotisation en six mois civils d'immatriculation,
+      résidence au Maroc, versement au mari) le sont. Six enfants déclarés à l'état civil et
       quatre non déclarés au plus ; taux unique fixé par décret (art. 40 et 41).
     traductions:
       ar:
         periode: "من 1972 إلى 2004 (الصيغة الأصلية؛ تاريخ السريان غير مرصود)"
-        nature: "يعيد تنظيم النظام المحدث سنة 1959 (الفصل الأول). وتُستبدل بالأشهر الستة من التأمين مائة وثمانية أيام من الاشتراك خلال ستة أشهر مدنية من التسجيل، ويُضاف شرط الإقامة في المغرب، ولا يُحتفظ باستثناء الولد الوحيد. ستة أولاد مصرح بهم في الحالة المدنية وأربعة غير مصرح بهم على الأكثر؛ ومقدار موحد يحدد بمرسوم (الفصلان 40 و41)."
+        nature: "يعيد تنظيم النظام المحدث سنة 1959 (الفصل الأول). ولا يُحتفظ باستثناء الولد الوحيد، ويُحتفظ بشروط 1960 (مائة وثمانية أيام من الاشتراك خلال ستة أشهر مدنية من التسجيل، والإقامة في المغرب، والأداء للزوج). ستة أولاد مصرح بهم في الحالة المدنية وأربعة غير مصرح بهم على الأكثر؛ ومقدار موحد يحدد بمرسوم (الفصلان 40 و41)."
     textes:
       - titre: Dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale, rédaction d'origine
         article: art. 1, p. 1150 ; art. 40 et 41, p. 1153-1154
