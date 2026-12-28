@@ -327,3 +327,6 @@ Repris du BO ar 2390 (p. 1882, image) : « المرسوم الصادر في 2 ج
 « سفن معدة لصيد السردين واخرى مجهزة باحبال طافية بها صنانير » (arrêté du 22/5/1958). L'arrêté du 9/7/1958 (employeurs, 8 %,
 plafond 50 000 F) est absent du sommaire du BO ar 2390 : sa phrase est traduite du fr (BO fr 2390 p. 1280). Forgés : « نسبة
 الاشتراك الواجب على المشغلين دفعه », « سقف للأجور الشهرية المعتمدة في حساب الاشتراكات », « القراران المحددان للنسب ».
+Suite (même jour, cotisation 1950-1957) : arrêtés de 1953, 1954, 1955 et décret 2-57-1307 lus au BO fr seulement (2120, 2170,
+2175, 2228, 2341) ; éditions ar non cherchées. Forgés : « اشتراك المشغلين », « الكاتب العام للحماية », « بعد استشارة المجلس
+الإداري للصندوق », « أُبقي عليها », « فصل فريد » (repris du BO ar 2390 pour « article unique »).
