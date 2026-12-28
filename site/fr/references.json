@@ -592,17 +592,27 @@
     "container-title": "Bulletin officiel (édition générale, en arabe)",
     "number": "7383",
     "URL": "https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7383_Ar.pdf",
-    "note": "Article 53 nouveau : 1 320 jours d'assurance au moins.",
+    "note": "BO ar n° 7383 du 2 ramadan 1446 (3 mars 2025), pp. 1522-1529 (PDF p. 6-13 ; p. imprimée = p. PDF + 1516 ; couche texte, en-tête lu sur l'image le 28/12/2026). Art. 1 (p. 1522-1525) : modifie les art. 1, 6, 7, 9, 12, 13, 16, 17, 19, 26, 27, 53, 55, 56, 57 et 77 bis du dahir portant loi 1-72-184 (art. 6 : établissement public, tutelle et contrôle financier de l'État ; art. 7 : nomination renvoyée à un texte réglementaire ; art. 53 nouveau : 1 320 jours d'assurance au moins). Art. 2 (p. 1524-1526) : ajoute les art. 16 bis à 16 sexies (commissions régionales et nationale de recours des employeurs) et 69 bis. Art. 3 (p. 1526-1527) : remplace les art. 8, 18 et 28. Art. 4 et 5 (p. 1527) : intitulé du titre II ; « l'Administration » remplace les ministres chargés de l'emploi et des finances. Art. 6 (p. 1528) : abroge les art. 14 et 76. Art. 7 à 12 (p. 1528-1529) : dispositions transitoires (pensions des assurés retraités depuis le 1/1/2023). Art. 14 (p. 1529) : vigueur au premier jour du mois suivant la publication (1/4/2025), ou de la publication des textes réglementaires requis.",
     "accessed": {
       "date-parts": [
         [
           2026,
           12,
-          12
+          28
         ]
       ]
     },
-    "title-short": "BO 7383 (2025)"
+    "title-short": "BO 7383 (2025)",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          3
+        ]
+      ]
+    },
+    "page": "1522-1529"
   },
   {
     "id": "bo-7399-2025",
