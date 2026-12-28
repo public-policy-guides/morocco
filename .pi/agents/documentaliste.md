@@ -3,6 +3,7 @@ name: documentaliste
 description: "Trouve et lit au BO (fr/ar) les textes et sources du Maroc ; à appeler pour repérer et vérifier. Méthode du socle plus le savoir marocain (où sont les BO et le corpus, repérage, pièges de lecture fr/ar).\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
 exclude_extensions: datcrazy-handoff
 ---
 
