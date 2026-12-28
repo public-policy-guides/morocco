@@ -251,7 +251,8 @@ Textes absents du sommaire du BO ar 1980 (p. 1, image) : tout est traduit du fr 
 2452 : « الولد الفريد », « غير الولد الفريد », « صندوق الإعانة الاجتماعية ». Forgés : « المحدد لكيفيات تطبيق », « المنح والإعانات »
 (« allocations et prestations »), « كل عامل في خدمة مشغل منخرط », « تراب الحماية », « الولد الفريد لا يخول الحق في أية منحة »,
 « يتيم الأب أو الأم », « الأجر الإضافي العائلي » (« sursalaire familial »), « شرائح ». Le paragraphe de 1947 emploie
-« الولد الوحيد » (forgé) : à aligner sur « الولد الفريد » du BO après relecture.
+« الولد الوحيد » (forgé) : aligné sur « الولد الفريد » du BO (BO ar 2452, 2465) le 2026-12-28, dans toute la page ar des
+prestations et le dispositif (allocations-familiales.yml).
 
 ## Dahir 1.57.257 (2026-12-27, TXT-17, § af-mise-en-place)
 Repris du BO ar 2361 (p. 186-188, image) : citations entre guillemets verbatim (« المتعلقان بتطبيقه » tel quel au BO). Rédigé
@@ -318,3 +319,11 @@ revalorisation CNSS 1979-1993. Repris des textes : titres des décrets 2.72.541 
 الصندوق الوطني للضمان الاجتماعي », BO ar 3670), « التعويضات العائلية », « منحة الوفاة » (termes déjà employés au volume
 prestations sociales). Forgé : « مرسوم ... بالزيادة في رواتب » pour « décret de revalorisation des pensions » (le titre ar du
 2.78.624 n'a pas été relu sur l'image), phrase de liaison.
+
+## Caisse d'aide sociale, taux de cotisation 1958 (2026-12-28, § af-mise-en-place)
+
+Repris du BO ar 2390 (p. 1882, image) : « المرسوم الصادر في 2 جمادى الثانية 1377 الموافق لـ 25 دجنبر 1957 بشأن تحديد كيفيات
+تطبيق الظهير الشريف », « مقدار الاشتراك الواجب دفعه الى صندوق الاعانة الاجتماعية من لدن البحارة الصيادين بالحصة », « القوارب »,
+« سفن معدة لصيد السردين واخرى مجهزة باحبال طافية بها صنانير » (arrêté du 22/5/1958). L'arrêté du 9/7/1958 (employeurs, 8 %,
+plafond 50 000 F) est absent du sommaire du BO ar 2390 : sa phrase est traduite du fr (BO fr 2390 p. 1280). Forgés : « نسبة
+الاشتراك الواجب على المشغلين دفعه », « سقف للأجور الشهرية المعتمدة في حساب الاشتراكات », « القراران المحددان للنسب ».
