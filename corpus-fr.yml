@@ -1,0 +1,21 @@
+# Manifeste du corpus du Bulletin officiel (édition française) pour `ppg-corpus` (TXT-10, Q277 a, Q273 a).
+# Fascicules déjà collectés (ppg-collect, provenance.csv de official-gazettes) : on les inscrit par
+# `ppg-corpus adopt`, jamais par probe/download. L'URL réelle de chaque fascicule vient de provenance.csv ;
+# `schema_url` n'est qu'indicatif (le site a changé de motif : /BO/FR/<rubrique>/<année>/ puis /Portals/0/BO/<année>/),
+# ne pas lancer `probe` ni `download` avec ce manifeste.
+# Clé `morocco-fr` : le cache est partagé avec l'édition arabe (corpus-ar.yml à venir, clé `morocco-ar`),
+# les deux éditions ayant les mêmes numéros.
+# Limite : les numéros « bis » (BO_<n>-bis_Fr.pdf) ont le numéro du fascicule ordinaire ; `adopt` ne sait pas
+# encore les ranger à part (report core) : ils ne sont pas inscrits.
+pays: morocco-fr
+source:
+  nom: Secrétariat général du Gouvernement du Maroc (Bulletin officiel)
+  url: https://www.sgg.gov.ma
+schema_url: https://www.sgg.gov.ma/Portals/0/BO/{annee}/BO_{numero}_Fr.pdf
+couverture:
+  annee_debut: 2000
+  annee_fin: 2026
+cadence_max_par_an: 120
+delai_s: 3
+destination: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes
+langue_ocr: fra
