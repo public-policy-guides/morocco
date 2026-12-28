@@ -32,7 +32,7 @@ Pages « BO ar » : pagination continue de l'année (édition générale) ; « B
 Non retenus comme modificatifs, mais voisins : dahir 1-93-29 du 10/09/1993 (coordination des régimes de prévoyance sociale, BO 4220 p. 497 s., cité par l'art. 35 bis), loi 06-89 (dahir 1-89-205, validation des services du RCAR dans le régime des pensions civiles).
 
 **Erreur du consolidé BDJ ar à signaler** : il date le dahir 2016 « BO 6495 p. 6447 » ; l'image montre que l'édition est le **BO 6495 bis** (30/08/2016), le dahir commençant p. 6446 et la loi p. 6447 (le BO 6495 ordinaire s'arrête p. 6439).
-**Erreur du BO** : le BO 6156 imprime « dahir n° 1.03.52 » ; l'erratum (BO 6161, p. 4650) rétablit « 1.13.52 ».
+**Erreur du BO** : le BO 6156 imprime « dahir n° 1.03.52 » ; l'erratum (BO ar 6161, p. 4650, PDF p. 20, lu sur l'image le 28/12/2026, « استدراك خطأ ») rétablit « 1.13.52 » (p. 4390) et « 1.13.53 » (sommaire et p. 4362).
 
 ### 2.2 Décret n° 2-77-551 du 4 octobre 1977 (BO 3389 bis, pp. 1246-1255)
 

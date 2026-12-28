@@ -5917,7 +5917,7 @@
       ]
     },
     "page": "4390",
-    "note": "BO ar n° 6156 du 30 mai 2013, p. 4390 (PDF p. 32), lu sur l'image le 27/12/2026 : art. 1 (titre IV, art. 35 bis : minimum de pension à compter du 1er juillet 2012, fixé par texte réglementaire, cinq ans de services), art. 2 (art. 50). Le BO imprime « 1.03.52 » ; numéro du dahir rectifié en 1.13.52 par l'erratum du BO 6161 (p. 4650, non relu).",
+    "note": "BO ar n° 6156 du 30 mai 2013, p. 4390 (PDF p. 32), lu sur l'image le 27/12/2026 : art. 1 (titre IV, art. 35 bis : minimum de pension à compter du 1er juillet 2012, fixé par texte réglementaire, cinq ans de services), art. 2 (art. 50). Le BO imprime « 1.03.52 » ; numéro du dahir rectifié en 1.13.52 par l'erratum du BO ar 6161 du 17 juin 2013 (p. 4650, PDF p. 20, lu sur l'image le 28/12/2026), qui rectifie aussi 1.03.53 en 1.13.53 (sommaire et p. 4362).",
     "accessed": {
       "date-parts": [
         [
@@ -6131,5 +6131,63 @@
       ]
     },
     "title-short": "ج.ر. 5591 (2007)"
+  },
+  {
+    "id": "bo-2390-1958",
+    "type": "legislation",
+    "title": "Arrêtés du ministre du travail et des questions sociales du 22 mai 1958 fixant le taux de la cotisation due à la caisse d'aide sociale par les marins pêcheurs à la part, et du 9 juillet 1958 fixant le taux de la cotisation à verser par les employeurs à la caisse d'aide sociale",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "2390",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1958/bo_2390_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1958,
+          8,
+          15
+        ]
+      ]
+    },
+    "page": "1280",
+    "note": "BO du 15 août 1958, p. 1280 (PDF p. 24, col. gauche) : arrêté du 22 mai 1958, visas du dahir et du décret du 2 joumada II 1377 (25 décembre 1957, art. 17), article unique (1,50 % du produit brut de la vente du poisson pêché sur les chalutiers, 2,50 % sur les sardiniers et palangriers) ; arrêté du 9 juillet 1958, visas du dahir, du décret du 25 décembre 1957 (art. 17 et 18) et du décret du 3 safar 1377 (30 août 1957) fixant le taux de la cotisation, art. 1 (8 %), 2 (plafond de 50 000 francs par mois), 3 (abrogation du décret du 30 août 1957), signé Bachir ben Abbès ; PDF image, lu sur l'image le 2026-12-28. L'arrêté du 9 juillet 1958 n'est pas au sommaire du BO ar 2390.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "title-short": "BO 2390 (1958)"
+  },
+  {
+    "id": "bo-2390-1958-ar",
+    "type": "legislation",
+    "title": "قرار من وزير الشغل والشؤون الاجتماعية بشأن تحديد مقدار الاشتراك الواجب دفعه الى صندوق الاعانة الاجتماعية من لدن البحارة الصيادين بالحصة",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2390",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1958/BO_2390_ar.PDF",
+    "issued": {
+      "date-parts": [
+        [
+          1958,
+          8,
+          15
+        ]
+      ]
+    },
+    "page": "1882",
+    "note": "BO ar du 28 moharrem 1378 (15 août 1958), p. 1882 (PDF p. 2, col. gauche) : arrêté du 22 mai 1958, visas du dahir et du décret du 2 joumada II 1377 (25 décembre 1957) « ولاسيما الفصل 17 منه », فصل فريد (1,50 et 2,50 %), signé البشير بن العباس ; PDF image, lu sur l'image le 2026-12-28. L'arrêté du 9 juillet 1958 (cotisation des employeurs) ne figure pas au sommaire (p. 1).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "title-short": "BO ar 2390 (1958)"
   }
 ]
