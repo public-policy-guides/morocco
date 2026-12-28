@@ -32,7 +32,7 @@ rapport EEP (couche texte à reprendre par OCR : pdftotext rend mal les ligature
 Formes imprimées par le HCP, appliquées dans `data/libelles-ar.yml` (tableaux et figures) et
 `site/ar/cadre/index.qmd`. Documents ouverts : Annuaire statistique du Maroc 2024, bilingue
 (https://www.hcp.ma/file/247383/, tableaux 22-2, 22-3, 22-12, p. PDF 634-651, 692 ; copie au
-corpus de sources-mena : corpus/maroc/hcp-annuaire-statistique-2024.pdf, capturée le 2026-12-13) ; note arabe
+corpus ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/hcp-annuaire-statistique-2024.pdf, capturée le 2026-12-13) ; note arabe
 des comptes des secteurs institutionnels 2023 (https://www.hcp.ma/attachment/2675851/) ; note arabe
 des comptes provisoires 2023 (https://www.hcp.ma/attachment/2602354/) ; note arabe 2025
 (https://www.hcp.ma/attachment/2936980/).
@@ -60,7 +60,7 @@ des comptes provisoires 2023 (https://www.hcp.ma/attachment/2602354/) ; note ara
 Appliqué dans `data/libelles-ar.yml`, `catalog.yml` (`*_ar`) et `site/ar/compensation/index.qmd`.
 Document ouvert : « تقرير حول المقاصة », PLF 2027, version arabe, 73 p.
 (https://web.archive.org/web/20261024011749id_/https://www.finances.gov.ma/Publication/db/2027/Rapport-Compensation_Ar.pdf,
-copie sources-mena `corpus/maroc/mef-rapport-compensation-plf2027-ar.pdf`). Versions arabes 2024 et 2026
+copie `${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/mef-rapport-compensation-plf2027-ar.pdf`). Versions arabes 2024 et 2026
 dans l'archive (non ouvertes). Aucune édition arabe de la SCRT trouvée (site ni archive).
 
 | Français | Retenu | Source / remarque | Statut |
@@ -86,7 +86,7 @@ dans l'archive (non ouvertes). Aucune édition arabe de la SCRT trouvée (site n
 Appliqué dans `data/libelles-ar.yml`, `catalog.yml` (`*_ar` de ma.acaps_regimes_base et des 9 relevés
 EEP) et `site/ar/caisses/index.qmd`. Documents ouverts : ACAPS, rapport annuel 2023 arabe, p. PDF 58
 (imprimée 70), lue sur l'image (https://www.acaps.ma/sites/default/files/2024-12/acaps_ra2023_ar-compressed_0.pdf,
-copie sources-mena `corpus/maroc/acaps-ra2023-ar.pdf`) ; rapport EEP PLF 2026 arabe, fiches CMR et CNSS
+copie `${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/acaps-ra2023-ar.pdf`) ; rapport EEP PLF 2026 arabe, fiches CMR et CNSS
 p. PDF 166-167. Aucun rapport arabe « prévoyance sociale » de l'ACAPS trouvé.
 
 | Français | Retenu | Source / remarque | Statut |
@@ -155,7 +155,7 @@ Hors comptes nationaux (textes CNSS, ACAPS, titre du volume), « الاشترا�
 ## Santé et retraites (pages arabes, relevé du 2026-12-14)
 
 Appliqué dans `site/ar/sante/`, `site/ar/retraites/` et `data/libelles-ar.yml` (section Santé).
-Documents ouverts (couche texte, corpus sources-mena `corpus/maroc/`) : BO arabes 7147 bis (loi 27-22,
+Documents ouverts (couche texte, corpus `${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/`) : BO arabes 7147 bis (loi 27-22,
 décrets 2-22-797 et 2-22-910), 7204 (loi 60-22), 7258 (décret 2-23-690), 7383 (loi 02-24), 7399
 (décret 2-25-265) ; ACAPS RA 2023 arabe ; recueil AMO de la CNSS 2024 (arabe).
 

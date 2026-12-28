@@ -1,7 +1,7 @@
 # Dispositif « assurance maladie obligatoire de base (AMO) » (Maroc).
 # Chapitre : site/fr/sante/index.qmd (taux repris par site/fr/cotisations_sociales/index.qmd).
 # Sources : registre sources-mena, entrée « Assurance maladie obligatoire (AMO) — lois 65-00,
-# 98-15, 09-21, 60-22, 27-22 » (statut verifie, 2026-12-14) ; corpus sources-mena/corpus/maroc.
+# 98-15, 09-21, 60-22, 27-22 » (statut verifie, 2026-12-14) ; corpus ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources.
 # Valeurs relues sur l'image par la session Maroc le 2026-12-14 : BO fr 5344 p. 610-611 (PDF
 # p. 6-7) ; BO ar 6310 p. 8008 (PDF p. 12) ; BO ar 6745 p. 151 (PDF p. 15) ; BO ar 7147 bis
 # p. 7679 et 7681 (PDF p. 9 et 11) ; BO ar 7258 p. 11291 (PDF p. 9) ; recueil AMO de la CNSS

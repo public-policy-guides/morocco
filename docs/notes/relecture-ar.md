@@ -4,7 +4,7 @@ Objet : ce qu'un locuteur arabe (de préférence marocain, familier du vocabulai
 relire en priorité. Chaque point dit **où** (fichier, section), **quoi**, **ce qui est déjà sourcé** et **la question**.
 Les pages se lisent sur le site rendu (édition ar) ou dans `site/ar/<volume>/index.qmd`. Référence de vocabulaire :
 `docs/notes/vocabulaire-ar.md`. Source ar principale : CGI 2025 ar (`dgi-cgi-2025-ar`, corpus sources-mena
-`corpus/maroc/dgi-cgi-2025-ar.pdf` ; page imprimée = page PDF + 1).
+`morocco/corpus/national-sources/dgi-cgi-2025-ar.pdf` ; page imprimée = page PDF + 1).
 
 ## 1. Barème de l'IR (tableaux engendrés par le socle) — décision de forme
 

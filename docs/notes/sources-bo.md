@@ -8,7 +8,7 @@ accord de Mahdi, et par la collecte, pas par copie à la main.
 |---|---|---|
 | `~/data/policy-guides-sources/morocco/corpus/jo/pdf/<ar\|fr>/<année>/BO_<n°>_<Ar\|Fr\|ar\|fr>.pdf` | **Collecte des BO** (≈ 12 740 PDF au 2026-12-26 : fr de 2026 à 1912, ar de 2026 à 1913). `provenance.csv` (url, chemin, taille, date, sha256), `collecte.log`, `mesures.csv`. Casse variable (`BO_7036_Ar.pdf`, `bo_4432_fr.pdf`, `.PDF`) : chercher avec `find -iname`. | **Premier lieu de lecture** d'un BO. |
 | `~/data/policy-guides-sources/morocco/` | BO isolés (`BO_*.pdf`), éditions du CGI, textes coordonnés de la loi 47-06, bulletins TGR des finances locales ; `SHA256SUMS`, notes de capture. | Pièces capturées avant la collecte. |
-| `~/data/policy-guides-sources/mena/corpus/maroc/` | Corpus de sources-mena (rapports, consolidés ACAPS/Adala, quelques BO) ; registre `mena/sources/registre.yml` (statuts). | Sources non législatives et statuts. |
+| `~/data/policy-guides-sources/morocco/corpus/national-sources/` | Corpus de sources-mena (rapports, consolidés ACAPS/Adala, quelques BO) ; registre `mena/sources/registre.yml` (statuts). | Sources non législatives et statuts. |
 
 Trous connus (mis à jour 2026-12-26) : la collecte, arrêtée un temps en 1987, remonte désormais à 1912 (fr) et 1913 (ar) ; BO 2666 (1963), 3121 (1972), 3140 (1973) et 3389 bis (1977) sont lisibles localement. Les BO anciens n'ont souvent pas de couche texte (lecture sur l'image). Restent au catalogue des échecs (404, non-pdf) : à reprendre par la collecte (dépôt de sources), pas à la main.
 

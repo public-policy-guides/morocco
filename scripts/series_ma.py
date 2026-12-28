@@ -1,4 +1,4 @@
-"""Séries du Maroc, figées dans data/series/ depuis le corpus de sources-mena.
+"""Séries du Maroc, figées dans data/series/ depuis le corpus de sources du Maroc (morocco/corpus/national-sources).
 
 Valeurs LUES dans les documents, jamais calculées ; les sommes ne servent qu'aux contrôles
 (écart toléré : l'arrondi de la publication, 1 à 2 millions de DH par terme).
@@ -6,7 +6,7 @@ Valeurs LUES dans les documents, jamais calculées ; les sommes ne servent qu'au
     uv run python scripts/series_ma.py            # écrit data/series/*.csv, affiche les contrôles
     CORPUS_MAROC=/chemin uv run python scripts/series_ma.py
 
-Sources (corpus de sources-mena, corpus/maroc/, registre sources/registre.yml, statut « verifie ») :
+Sources (corpus ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/, registre sources/registre.yml, statut « verifie ») :
 - HCP, comptes nationaux base 2014 (xlsx) : B111 ressources et emplois de biens et services,
   B441 comptes non financiers des administrations publiques (S.13) ;
 - TGR, Bulletin mensuel de statistiques des finances publiques (BMSFP), décembre 2025, p. 3 :
@@ -33,7 +33,7 @@ import pandas as pd
 
 RACINE = Path(__file__).resolve().parent.parent
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
-CORPUS = Path(os.environ.get("CORPUS_MAROC", SOURCES / "mena" / "corpus" / "maroc"))
+CORPUS = Path(os.environ.get("CORPUS_MAROC", SOURCES / "morocco" / "corpus" / "national-sources"))
 SORTIE = RACINE / "data" / "series"
 
 

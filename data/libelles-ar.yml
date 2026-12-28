@@ -59,7 +59,7 @@ Autres subventions sur la production: إعانات أخرى على الإنتا�
 # Caisses (site/ar/caisses). ACAPS, rapport annuel 2023, version arabe, p. PDF 58 (imprimée 70),
 # lue sur l'image (https://www.acaps.ma/sites/default/files/2024-12/acaps_ra2023_ar-compressed_0.pdf) ;
 # fiches signalétiques CMR et CNSS du rapport EEP, PLF 2026, version arabe, p. PDF 166-167
-# (sources-mena corpus/maroc/mef-rapport-eep-plf2026-ar.pdf). Vérifiés le 2026-12-13.
+# (${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/mef-rapport-eep-plf2026-ar.pdf). Vérifiés le 2026-12-13.
 Régime: النظام
 CNSS: الصندوق الوطني للضمان الاجتماعي
 CMR-RPC: الصندوق المغربي للتقاعد – نظام المعاشات المدنية

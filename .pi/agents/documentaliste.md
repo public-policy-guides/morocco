@@ -7,7 +7,7 @@ disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_
 exclude_extensions: datcrazy-handoff
 ---
 
-<!-- ppg-agents : assemblage de ../core/.pi/agents/documentaliste.md (générique) et de .pi/agents/herites/documentaliste.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../../home/benjello/projets/public-policy-guides/core/.pi/agents/documentaliste.md (générique) et de .pi/agents/herites/documentaliste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es documentaliste pour un dépôt socio-fiscal pays bâti sur le cœur `socle`. Ta mission :
 rassembler et **sourcer** la matière d'une section donnée, sans rédiger le site. Le particulier
@@ -130,7 +130,7 @@ Dépôt : repères socio-fiscaux Maroc. Les faits vivent dans les fichiers cité
    `find -iname 'BO_<n°>_*'`), puis `~/data/policy-guides-sources/morocco/`. `~/data` hors de
    `policy-guides-sources/` = microdonnées : rien à y chercher. **N'écris jamais dans `~/data`** ; un BO absent se lit
    depuis sgg.gov.ma (http) dans `/tmp` et se signale comme trou de la collecte.
-3. **Corpus et registre de sources-mena** : `~/data/policy-guides-sources/mena/corpus/maroc/` (consolidés ACAPS/Adala,
+3. **Corpus et registre de sources-mena** : `~/data/policy-guides-sources/morocco/corpus/national-sources/` (consolidés ACAPS/Adala,
    CGI, rapports), `mena/sources/registre.yml` (statuts).
 4. **Repérage seulement** (jamais cité) : API du journal openmoroccangovernment, CSV des références d'openfisca-morocco
    (`docs/notes/revue-openfisca/`), Legimaroc au navigateur.
