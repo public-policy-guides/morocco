@@ -99,8 +99,7 @@ tm.riche(tm.cns("2.2"), "ma.ms_cns_2022", slug="sante-financeurs", decimales=1,
 
 Les ménages paient directement 31,0 milliards de dirhams, soit 38,0 % de la dépense totale, et versent 12,2 milliards de cotisations : avec 43,2 milliards, ils restent le premier financeur de la santé [@ms-cns-2022, p. 51 du PDF]. La part des paiements directs était de 45,6 % en 2018. Le ministère la rapproche de la norme de moins de 25 % que préconise l'Organisation mondiale de la santé [@ms-cns-2022, p. 50 du PDF].
 
-::: {.callout-warning}
-## Deux dénominateurs
+::: {.callout-warning title="Deux dénominateurs"}
 
 Les paiements directs des ménages font 38,0 % de la dépense totale de santé (tableau 2.2) mais 40,5 % de la dépense courante (tableau 2.3), qui exclut l'investissement [@ms-cns-2022, p. 51 et 54 du PDF]. Les deux parts ne se comparent pas entre elles.
 :::
@@ -117,8 +116,7 @@ tm.riche(tm.cns("4.1"), "ma.ms_cns_2022", slug="sante-beneficiaires", decimales=
          caption="Bénéficiaires de l'assurance maladie par organisme, 2022", sources_md=SRC41)
 ```
 
-::: {.callout-note}
-## Ce que le tableau ne dit pas
+::: {.callout-note title="Ce que le tableau ne dit pas"}
 
 Le total des ayants droit (17 520 508) dépasse d'une personne la somme de ses lignes ; l'écart est imprimé dans le document. La ligne « CNSS (droit fermé) » n'est pas définie dans le rapport. Le texte de la même page écrit que le régime solidaire « permet de couvrir 51,2 % de la population » : c'est la part de l'ensemble des bénéficiaires de la CNSS, régime solidaire compris (18,8 millions) ; le tableau donne 26,51 % pour le seul régime solidaire [@ms-cns-2022, p. 71 du PDF].
 :::

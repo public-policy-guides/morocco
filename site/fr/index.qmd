@@ -14,25 +14,17 @@ format:
 
 ::: {.sommaire-parties}
 
-### I. Le cadre {#partie-1}
+### I. [Le cadre](./cadre/) {#partie-1}
 
 [Le cadre]{.etiquette-compte}
 
-Les grandeurs contre lesquelles se lisent tous les volumes : la population, les comptes de la nation, les finances publiques.
+La population, les comptes de la nation et leurs bases successives, les prix et les finances publiques : les grandeurs contre lesquelles se lisent les autres volumes.
 
-- [Le cadre](./cadre/)
-
-  La population, les comptes de la nation et leurs bases successives, les prix et les finances publiques : les grandeurs contre lesquelles se lisent les autres volumes.
-
-### III. Les revenus du travail et de l'activité {#partie-2}
+### III. [La compensation](./compensation/) {#partie-2}
 
 [Formation et affectation primaire des revenus]{.etiquette-compte}
 
-Les salaires et les rémunérations publiques, le revenu des entreprises individuelles, les subventions sur les produits et les revenus de la propriété.
-
-- [La compensation](./compensation/)
-
-  Les subventions sur les produits de base et l'énergie : leur caisse, leurs montants et leurs réformes.
+Les subventions sur les produits de base et l'énergie : leur caisse, leurs montants et leurs réformes.
 
 ### IV. Impôts, cotisations et prestations {#partie-3}
 
@@ -64,25 +56,17 @@ Ce que l'État, les collectivités et les caisses prélèvent sur les revenus et
 
   Les prestations en espèces : allocations familiales, aides sociales et transferts monétaires.
 
-### V. Santé et éducation {#partie-4}
+### V. [La santé](./sante/) {#partie-4}
 
 [Redistribution du revenu en nature]{.etiquette-compte}
 
-Les transferts sociaux en nature : les soins et l'enseignement que l'État fournit ou rembourse.
+L'assurance maladie et la dépense de santé : régimes, couverture et financement.
 
-- [La santé](./sante/)
-
-  L'assurance maladie et la dépense de santé : régimes, couverture et financement.
-
-### VI. Consommer et épargner {#partie-5}
+### VI. [La consommation et le niveau de vie](./consommation/) {#partie-5}
 
 [Utilisation du revenu]{.etiquette-compte}
 
-Ce que les ménages consomment et épargnent.
-
-- [La consommation et le niveau de vie](./consommation/)
-
-  Les enquêtes sur la consommation et les niveaux de vie des ménages, la pauvreté et les inégalités.
+Les enquêtes sur la consommation et les niveaux de vie des ménages, la pauvreté et les inégalités.
 
 :::
 
