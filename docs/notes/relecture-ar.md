@@ -254,6 +254,13 @@ Textes absents du sommaire du BO ar 1980 (p. 1, image) : tout est traduit du fr 
 « الولد الوحيد » (forgé) : aligné sur « الولد الفريد » du BO (BO ar 2452, 2465) le 2026-12-28, dans toute la page ar des
 prestations et le dispositif (allocations-familiales.yml).
 
+## Caisse d'aide sociale, arrêtés de 1947-1949 (2026-12-28, TXT-17, § af-mise-en-place)
+Textes lus au BO fr seulement (1812, 1835, 1862, 1903, 1908, 1913) ; éditions arabes non cherchées : tout est traduit du fr. Forgés :
+« أجر إضافي عائلي » (déjà employé pour « sursalaire familial »), « تعويضات عائلية » (« prestations familiales », intitulé des
+sections), « أعماله ذات النفع الجماعي » (« œuvres d'intérêt collectif »), « مدير الشغل والشؤون الاجتماعية » (« directeur du
+travail et des questions sociales »), « يتكفلون به وحدهم تكفلًا فعليًا » (« à leur charge exclusive et effective »),
+« اشتراك إضافي » (« cotisation supplémentaire »), « الاشتراك العام » (« cotisation générale »).
+
 ## Dahir 1.57.257 (2026-12-27, TXT-17, § af-mise-en-place)
 Repris du BO ar 2361 (p. 186-188, image) : citations entre guillemets verbatim (« المتعلقان بتطبيقه » tel quel au BO). Rédigé
 (non tiré du BO) : le liant des phrases, « ولا يحدد الظهير مقدار المنح ولا نسبة الاشتراكات », « النشرة الفرنسية ».
