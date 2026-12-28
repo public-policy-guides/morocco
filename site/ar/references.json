@@ -5349,7 +5349,7 @@
       ]
     },
     "page": "1332-1334",
-    "note": "BO du 26 décembre 1947, p. 1332-1334 (PDF p. 10-12 : sursalaire familial des salariés marocains au 1er janvier 1948, art. 16 nouveau et art. 3 ; 10 francs par journée de travail et par enfant ; cotisations supplémentaires de 4 % pour le personnel européen et pour le personnel marocain) ; PDF image, lu sur l'image le 2026-12-28. Rectificatif au BO 1842 (p. 1332) non lu. Édition arabe non cherchée."
+    "note": "BO du 26 décembre 1947, p. 1332-1334 (PDF p. 10-12 : sursalaire familial des salariés marocains au 1er janvier 1948, art. 16 nouveau et art. 3 ; 10 francs par journée de travail et par enfant ; cotisations supplémentaires de 4 % pour le personnel européen et pour le personnel marocain) ; PDF image, lu sur l'image le 2026-12-28. Rectificatif au BO 1842 du 13 février 1948 (PDF p. 5, lu par OCR à 250 dpi le 2026-12-28) : la liste des articles modifiés par l'article premier ne comprend plus les art. 35 et 36 ; art. 16, 17 et 19 inchangés. Édition arabe non cherchée."
   },
   {
     "id": "bo-1862-1948",
@@ -5462,6 +5462,62 @@
     },
     "page": "771-772",
     "note": "BO du 24 juin 1949, p. 771-772 (PDF p. 11, bas de col. droite ; PDF p. 12, haut de col. gauche : 20 francs par journée de travail et par enfant au 1er juillet 1949, 15 francs pour l'enfant unique ; signé du ministre plénipotentiaire délégué à la Résidence générale, chargé temporairement du secrétariat général du Protectorat) ; PDF image, lu sur l'image le 2026-12-28. Édition arabe non cherchée."
+  },
+  {
+    "id": "bo-1919-1949",
+    "type": "legislation",
+    "container-title": "Bulletin officiel (édition française)",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "title": "Dahir du 4 juillet 1949 (7 ramadan 1368) relatif à l'application du dahir du 22 avril 1942 portant création d'une caisse d'aide sociale",
+    "number": "1919",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1949/bo_1919_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1949,
+          8,
+          5
+        ]
+      ]
+    },
+    "page": "965-966",
+    "note": "BO du 5 août 1949, p. 965-966 (PDF p. 6, haut de col. droite : article unique ; contributions des employeurs et travailleurs indépendants non exigibles du 1er avril 1945 au 30 septembre 1949, allocations familiales à leurs enfants non servies du 1er janvier 1946 au 30 septembre 1949) ; PDF image, lu sur l'image le 2026-12-28. Édition arabe non cherchée."
+  },
+  {
+    "id": "bo-1927-1949",
+    "type": "legislation",
+    "container-title": "Bulletin officiel (édition française)",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "title": "Dahir du 17 septembre 1949 (23 kaada 1368) prorogeant le dahir du 4 juillet 1949 relatif à l'application du dahir du 22 avril 1942 portant création d'une caisse d'aide sociale",
+    "number": "1927",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1949/bo_1927_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1949,
+          9,
+          30
+        ]
+      ]
+    },
+    "page": "1247",
+    "note": "BO du 30 septembre 1949, p. 1247 (PDF p. 5, bas de col. gauche et haut de col. droite : article unique, effet du dahir du 4 juillet 1949 prorogé au-delà du 30 septembre 1949, sans terme) ; PDF image, lu sur l'image le 2026-12-28. Édition arabe non cherchée."
   },
   {
     "id": "bo-1980-1950",

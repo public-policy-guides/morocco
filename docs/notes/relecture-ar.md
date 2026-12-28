@@ -259,7 +259,8 @@ Textes lus au BO fr seulement (1812, 1835, 1862, 1903, 1908, 1913) ; éditions a
 « أجر إضافي عائلي » (déjà employé pour « sursalaire familial »), « تعويضات عائلية » (« prestations familiales », intitulé des
 sections), « أعماله ذات النفع الجماعي » (« œuvres d'intérêt collectif »), « مدير الشغل والشؤون الاجتماعية » (« directeur du
 travail et des questions sociales »), « يتكفلون به وحدهم تكفلًا فعليًا » (« à leur charge exclusive et effective »),
-« اشتراك إضافي » (« cotisation supplémentaire »), « الاشتراك العام » (« cotisation générale »).
+« اشتراك إضافي » (« cotisation supplémentaire »), « الاشتراك العام » (« cotisation générale »), « بصرف النظر عن جميع
+المقتضيات المخالفة » (« nonobstant toutes dispositions contraires », dahir du 4/7/1949 ; « بصرف النظر عن » repris du BO ar 3403).
 
 ## Dahir 1.57.257 (2026-12-27, TXT-17, § af-mise-en-place)
 Repris du BO ar 2361 (p. 186-188, image) : citations entre guillemets verbatim (« المتعلقان بتطبيقه » tel quel au BO). Rédigé
