@@ -345,3 +345,13 @@ Textes lus au BO fr seulement (2006, 2019, 2081, 2086) ; éditions ar non cherch
 (allocation aux femmes en couches), « الأجر المدفوع للعامل خلال الشهر من طرف كل واحد من مشغليه », « المنطقة الفرنسية للحماية »,
 « لدى مشغل واحد أو أكثر من المشغلين المنخرطين أو المعفيين من الانخراط », « يجعل استخلاص الاشتراكات شهريًا », « فهارس الجريدة الرسمية »
 (sommaires). Repris des paragraphes voisins : « الولد الفريد », « الكاتب العام للحماية », « المجلس الإداري للصندوق ».
+
+## Éditions arabes des dahirs de 1949 et 1952 (2026-12-28, § af-mise-en-place)
+
+Lus sur l'image : BO ar 1919 p. 1384 (dahir du 4/7/1949), BO ar 1927 p. 1813 (dahir du 17/9/1949), BO ar 2086 p. 6346-6347
+(dahir du 18/8/1952). Repris : titres ar des trois dahirs ; « يحكم بغرامة يتراوح قدرها بين 2000 فرنك الى 12.000 على كل عامل ادلى
+عمدا بتصريحات غير صحيحة تتعلق بحالته العائلية » ; « يمكن الزام المواجرين المنخرطين بان يدفعوا المنح العائلية الى مستاجريهم
+المنتفعين بهذه المنح ويكون دفعهم هذا لحساب الصندوق ». Le BO de 1952 dit « المواجرين » / « المستاجرين » (employeurs /
+salariés) là où le texte du guide emploie « المشغلين » / « المستخدمين » : à harmoniser par un relecteur. Dahir du 4/7/1949 : la
+fin du فصل فريد (« وذلك من غير الاولاد الذين هم تحت نفقة … ») est d'une lecture incertaine, non citée. Arrêtés résidentiels et du
+SG de 1950-1952 : non cherchés en ar (absents du sommaire ar en 1950).
