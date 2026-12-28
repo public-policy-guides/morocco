@@ -195,11 +195,11 @@
    ]
   },
   "ar/cotisations_sociales/index.html": {
-   "empreinte": "e657191356fc36468097b89134f6221f3abea2e4",
+   "empreinte": "184363ce69b824216e31491c96a64aaedb550400",
    "empreinte_cellules": "4672609ec718d6122a6b71f6a8ae624c0474a53b",
-   "empreinte_titres": "15687bbbdae2dd539ff1a9c40bb546037d438abe",
+   "empreinte_titres": "d5bfd29fbe9cb4ebf2f3701662fb15500d7b0730",
    "figures": 3,
-   "mots_prose": 2647,
+   "mots_prose": 2729,
    "n_cellules": 191,
    "titres": [
     "المحتويات",
@@ -209,10 +209,10 @@
     "1.2 خطة المجلد",
     "1.3 المواضيع المجاورة",
     "1.4 نسب الاشتراك في النظام العام للصندوق الوطني للضمان الاجتماعي",
-    "1.4.1 النسب المحددة سنة 1993",
-    "1.5 تحصيل الاشتراكات: التقادم والإعفاءات، 1985-1990",
-    "1.6 المساهمات التي تتلقّاها الإدارات العمومية",
-    "1.7 المساهمات التي تؤدّيها الأسر"
+    "1.5 النسب المحددة سنة 1993",
+    "1.6 تحصيل الاشتراكات: التقادم والإعفاءات، 1985-1990",
+    "1.7 المساهمات التي تتلقّاها الإدارات العمومية",
+    "1.8 المساهمات التي تؤدّيها الأسر"
    ]
   },
   "ar/finances_locales/_glossaire.html": {
@@ -249,9 +249,9 @@
    ]
   },
   "ar/finances_locales/index.html": {
-   "empreinte": "818d64febf94cdd0c269abb4203f103739e30b0d",
+   "empreinte": "c706d686b8916690a5658908d484bd1b26b1bdbe",
    "empreinte_cellules": "6a4f6108a8a4141512dcd4317b34f435033eda27",
-   "empreinte_titres": "ad81ea78d7991c6c576e743aeb5f92d1cc324035",
+   "empreinte_titres": "7a79cf235b78dafb4c114a93c2b48804b99c064e",
    "figures": 1,
    "mots_prose": 6838,
    "n_cellules": 362,
@@ -263,26 +263,26 @@
     "1.2 خطة المجلد",
     "1.3 المواضيع المجاورة",
     "1.4 السوابق والقانون رقم 47.06 لسنة 2007",
-    "1.4.1 سبعة عشر رسمًا لثلاثة مستويات من الجماعات",
-    "1.5 الرسم المهني",
-    "1.5.1 الأساس: القيمة الكرائية",
-    "1.5.2 الأسعار والحد الأدنى للرسم والإبراء",
-    "1.5.3 الإعفاءات والتخفيضات",
-    "1.6 رسم السكن",
-    "1.6.1 القيمة الكرائية والتخفيض والجدول",
-    "1.6.2 الإحصاء",
-    "1.7 رسم الخدمات الجماعية",
-    "1.8 الرسوم التي تدبّرها الجماعات",
-    "1.8.1 الرسم على الأراضي الحضرية غير المبنية",
-    "1.8.2 الرسوم الجماعية الأخرى",
-    "1.8.3 رسوم العمالات والأقاليم والجهات",
-    "1.9 إصلاحات 2010 و2020 و2025",
-    "1.9.1 نظرة عامة",
-    "1.9.2 القانون رقم 05.10 لسنة 2010: السكن الاجتماعي",
-    "1.9.3 القانون رقم 07.20 لسنة 2020: جماعات «ترابية»",
-    "1.9.4 القانون رقم 14.25 لسنة 2025: الأراضي غير المبنية والقباض الجماعيون",
-    "1.10 التحصيل والتدبير",
-    "1.11 المردودية من 2019 إلى 2024"
+    "1.5 سبعة عشر رسمًا لثلاثة مستويات من الجماعات",
+    "1.6 الرسم المهني",
+    "1.6.1 الأساس: القيمة الكرائية",
+    "1.6.2 الأسعار والحد الأدنى للرسم والإبراء",
+    "1.6.3 الإعفاءات والتخفيضات",
+    "1.7 رسم السكن",
+    "1.7.1 القيمة الكرائية والتخفيض والجدول",
+    "1.7.2 الإحصاء",
+    "1.8 رسم الخدمات الجماعية",
+    "1.9 الرسوم التي تدبّرها الجماعات",
+    "1.9.1 الرسم على الأراضي الحضرية غير المبنية",
+    "1.9.2 الرسوم الجماعية الأخرى",
+    "1.9.3 رسوم العمالات والأقاليم والجهات",
+    "1.10 إصلاحات 2010 و2020 و2025",
+    "1.10.1 نظرة عامة",
+    "1.10.2 القانون رقم 05.10 لسنة 2010: السكن الاجتماعي",
+    "1.10.3 القانون رقم 07.20 لسنة 2020: جماعات «ترابية»",
+    "1.10.4 القانون رقم 14.25 لسنة 2025: الأراضي غير المبنية والقباض الجماعيون",
+    "1.11 التحصيل والتدبير",
+    "1.12 المردودية من 2019 إلى 2024"
    ]
   },
   "ar/fiscalite/_glossaire.html": {
@@ -363,20 +363,20 @@
    ]
   },
   "ar/index.html": {
-   "empreinte": "932943b20310403a30c7e227ff9197ddd30f57e0",
+   "empreinte": "f66d29727a0136904d0b21310cdb32ed09e36541",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "7919bc3688348267785ad1543730c4ce8cbc204d",
+   "empreinte_titres": "1d63ebe37fbfe2f4e4c6a9c5b5618224bec84b1c",
    "figures": 0,
-   "mots_prose": 70,
+   "mots_prose": 36,
    "n_cellules": 0,
    "titres": [
     "دليل السياسات العمومية — المغرب",
     "الأقسام",
     "I. الإطار",
-    "III. مداخيل العمل والنشاط",
+    "III. المقاصة",
     "IV. الضرائب والاشتراكات والخدمات الاجتماعية",
-    "V. الصحة والتربية",
-    "VI. الاستهلاك والادّخار"
+    "V. الصحة",
+    "VI. الاستهلاك ومستوى المعيشة"
    ]
   },
   "ar/prestations_sociales/_glossaire.html": {
@@ -397,11 +397,11 @@
    ]
   },
   "ar/prestations_sociales/index.html": {
-   "empreinte": "c29bacfcd0406d15cc81b1408c9fac25f8a41dc1",
+   "empreinte": "d3a976ccd8da1c6be3da2766c0c1ca77349f7565",
    "empreinte_cellules": "1aebe4b822731e3613126a526f437b4755ecd22d",
-   "empreinte_titres": "823958bda0c4ded179adda88ee9ea2031e6193b6",
+   "empreinte_titres": "132dab97d04867b8bd535a01bac513045d4e9efb",
    "figures": 5,
-   "mots_prose": 14835,
+   "mots_prose": 14864,
    "n_cellules": 554,
    "titres": [
     "المحتويات",
@@ -413,7 +413,13 @@
     "1.4 الدعم الاجتماعي المباشر",
     "1.5 التعويضات العائلية للصندوق الوطني للضمان الاجتماعي",
     "1.5.1 نظرة عامة",
-    "1.5.2 الإرساء، 1959-1972",
+    "1.5.2 الإرساء، 1942-1972",
+    "1.5.2.1 صندوق الإعانة الاجتماعية، 1942-1958",
+    "1.5.2.2 اشتراك المشغلين، 1950-1958",
+    "1.5.2.3 آخر نصوص صندوق الإعانة الاجتماعية، 1959",
+    "1.5.2.4 نظام 1959 وتعديلاته، 1959-1962",
+    "1.5.2.5 مبلغ التعويض، 1963-1979",
+    "1.5.2.6 ظهير 1972",
     "1.5.3 الشروط والمبلغ الجاري بهما العمل",
     "1.5.4 الإصلاحات، من 1972 إلى 2023",
     "1.6 الحد الأدنى القانوني للأجر",
@@ -724,11 +730,11 @@
    ]
   },
   "fr/cotisations_sociales/index.html": {
-   "empreinte": "5e9c8b44d878b78a381a55762d2a4ec1f141556c",
+   "empreinte": "90dc4cd80921de81cba49764ec5b4220d04a13c9",
    "empreinte_cellules": "f4f37f0ae50106164321696cb5c02fd85726b3d9",
-   "empreinte_titres": "6e549f5fa6c425e398e363d63a9a739f512e681f",
+   "empreinte_titres": "f7855936cb0b5a1c5585a5c2acd52e342dd5a3d1",
    "figures": 3,
-   "mots_prose": 2938,
+   "mots_prose": 3011,
    "n_cellules": 191,
    "titres": [
     "Table des matières",
@@ -738,10 +744,10 @@
     "1.2 Le plan du volume",
     "1.3 Les sujets limitrophes",
     "1.4 Les taux du régime général de la CNSS",
-    "1.4.1 Les taux fixés en 1993",
-    "1.5 Le recouvrement des cotisations : prescription et remises, 1985-1990",
-    "1.6 Les cotisations reçues par les administrations publiques",
-    "1.7 Les cotisations versées par les ménages"
+    "1.5 Les taux fixés en 1993",
+    "1.6 Le recouvrement des cotisations : prescription et remises, 1985-1990",
+    "1.7 Les cotisations reçues par les administrations publiques",
+    "1.8 Les cotisations versées par les ménages"
    ]
   },
   "fr/finances_locales/_glossaire.html": {
@@ -778,9 +784,9 @@
    ]
   },
   "fr/finances_locales/index.html": {
-   "empreinte": "4e892174b852cf658766b25c83a853326705d5dd",
+   "empreinte": "8e070b63d49291b816221f5a44eee1e61705fd4f",
    "empreinte_cellules": "e1c83f0b46f02ef9863c028d977a07e27e661786",
-   "empreinte_titres": "3b5e9b2eda8ba1db2c5fc7b82b79e0673d30d401",
+   "empreinte_titres": "b028aa4f4bc0286afdee522a03ef48e149505383",
    "figures": 1,
    "mots_prose": 8385,
    "n_cellules": 362,
@@ -792,26 +798,26 @@
     "1.2 Le plan du volume",
     "1.3 Les sujets limitrophes",
     "1.4 Les antécédents et la loi n° 47-06 de 2007",
-    "1.4.1 Dix-sept taxes pour trois niveaux de collectivités",
-    "1.5 La taxe professionnelle",
-    "1.5.1 La base : la valeur locative",
-    "1.5.2 Les taux, le droit minimum et la franchise",
-    "1.5.3 Exonérations et réductions",
-    "1.6 La taxe d'habitation",
-    "1.6.1 Valeur locative, abattement et barème",
-    "1.6.2 Le recensement",
-    "1.7 La taxe de services communaux",
-    "1.8 Les taxes gérées par les collectivités",
-    "1.8.1 La taxe sur les terrains urbains non bâtis",
-    "1.8.2 Les autres taxes communales",
-    "1.8.3 Les taxes des préfectures, des provinces et des régions",
-    "1.9 Les réformes de 2010, 2020 et 2025",
-    "1.9.1 Vue d'ensemble",
-    "1.9.2 La loi n° 05-10 de 2010 : le logement social",
-    "1.9.3 La loi n° 07-20 de 2020 : des collectivités « territoriales »",
-    "1.9.4 La loi n° 14-25 de 2025 : terrains non bâtis et percepteurs communaux",
-    "1.10 Le recouvrement et la gestion",
-    "1.11 Le rendement de 2019 à 2024"
+    "1.5 Dix-sept taxes pour trois niveaux de collectivités",
+    "1.6 La taxe professionnelle",
+    "1.6.1 La base : la valeur locative",
+    "1.6.2 Les taux, le droit minimum et la franchise",
+    "1.6.3 Exonérations et réductions",
+    "1.7 La taxe d'habitation",
+    "1.7.1 Valeur locative, abattement et barème",
+    "1.7.2 Le recensement",
+    "1.8 La taxe de services communaux",
+    "1.9 Les taxes gérées par les collectivités",
+    "1.9.1 La taxe sur les terrains urbains non bâtis",
+    "1.9.2 Les autres taxes communales",
+    "1.9.3 Les taxes des préfectures, des provinces et des régions",
+    "1.10 Les réformes de 2010, 2020 et 2025",
+    "1.10.1 Vue d'ensemble",
+    "1.10.2 La loi n° 05-10 de 2010 : le logement social",
+    "1.10.3 La loi n° 07-20 de 2020 : des collectivités « territoriales »",
+    "1.10.4 La loi n° 14-25 de 2025 : terrains non bâtis et percepteurs communaux",
+    "1.11 Le recouvrement et la gestion",
+    "1.12 Le rendement de 2019 à 2024"
    ]
   },
   "fr/fiscalite/_glossaire.html": {
@@ -892,20 +898,20 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "11ac20e1308e335e38ada37e75163f70cd348773",
+   "empreinte": "6950855127e40ae8d3eae4c327daeb4442567328",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "3cfaaf1e4eb3756e42a07b82c9f5ce85deffdd05",
+   "empreinte_titres": "6675b3f069311c589d2df614ad4dfccc03195808",
    "figures": 0,
-   "mots_prose": 317,
+   "mots_prose": 240,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Maroc",
     "Les parties",
     "I. Le cadre",
-    "III. Les revenus du travail et de l'activité",
+    "III. La compensation",
     "IV. Impôts, cotisations et prestations",
-    "V. Santé et éducation",
-    "VI. Consommer et épargner",
+    "V. La santé",
+    "VI. La consommation et le niveau de vie",
     "Autres pages"
    ]
   },
@@ -927,11 +933,11 @@
    ]
   },
   "fr/prestations_sociales/index.html": {
-   "empreinte": "401fefaf2110101906e101ce36a958471ec7e50f",
+   "empreinte": "b29204688acb61f5b4828ae09a100391fee2a28e",
    "empreinte_cellules": "502051265035c5d555f7437d64b375b824d60514",
-   "empreinte_titres": "5f30a90b45419f2ddd14a6248c191a0ad9022ad1",
+   "empreinte_titres": "746a2dc55a3c8a1dc219bc3cbb5fa74409611571",
    "figures": 5,
-   "mots_prose": 16288,
+   "mots_prose": 16325,
    "n_cellules": 578,
    "titres": [
     "Table des matières",
@@ -943,7 +949,13 @@
     "1.4 L'aide sociale directe",
     "1.5 Les allocations familiales de la CNSS",
     "1.5.1 Vue d'ensemble",
-    "1.5.2 La mise en place, 1959-1972",
+    "1.5.2 La mise en place, 1942-1972",
+    "1.5.2.1 La Caisse d'aide sociale, 1942-1958",
+    "1.5.2.2 La cotisation des employeurs, 1950-1958",
+    "1.5.2.3 Les derniers textes de la Caisse d'aide sociale, 1959",
+    "1.5.2.4 Le régime de 1959 et ses retouches, 1959-1962",
+    "1.5.2.5 Le montant de l'allocation, 1963-1979",
+    "1.5.2.6 Le dahir de 1972",
     "1.5.3 Les conditions et le montant en vigueur",
     "1.5.4 Les réformes, de 1972 à 2023",
     "1.6 Le salaire minimum légal",

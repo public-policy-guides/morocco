@@ -45,8 +45,7 @@ tm.riche(p, ("ma.tgr_bmsfp_recettes_brutes", "ma.mef_scrt_recettes_nettes", "ma.
 
 {{< include _gen/overview-families.md >}}
 
-::: {.callout-note}
-## Comment les dates sont lues dans ce volume
+::: {.callout-note title="Comment les dates sont lues dans ce volume"}
 
 Chaque impôt a sa propre date d'effet. Un taux de l'impôt sur les sociétés vaut pour les « exercices ouverts » à compter d'une date : un exercice ouvert le 1^er^ juillet 2025 relève des taux de 2025 jusqu'à sa clôture en 2026. Un taux de TVA vaut pour les opérations réalisées à compter d'une date. Un barème de l'impôt sur le revenu vaut pour les revenus « acquis » à compter d'une date. Une loi de finances est désignée par l'année budgétaire qu'elle régit (la loi de finances 2023 est publiée en décembre 2022).
 :::

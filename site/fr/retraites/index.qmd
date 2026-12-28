@@ -171,8 +171,7 @@ Avant la limite d'âge, le droit à pension est acquis, dans les conditions de l
 
 Les lois n° 95-15 et 96-15 portent à 1 500 DH par mois, à compter du 1^er^ janvier 2018, la [pension minimale](#g-pension-minimale) des pensions militaires et celle du RCAR. Pour le RCAR, la loi prévoit les mêmes paliers transitoires (1 200 DH puis 1 350 DH) et le même minimum de 1 000 DH de 5 à moins de 10 ans de service [@bo-6496-2016, p. 1384].
 
-::: {.callout-note}
-## La fiche de l'ACAPS et le texte de la loi
+::: {.callout-note title="La fiche de l'ACAPS et le texte de la loi"}
 
 La fiche synthétique de la CMR publiée par l'autorité de contrôle donne 26 années de service pour le départ anticipé des hommes. La loi n° 71-14 publiée au Bulletin officiel en donne 24 (art. 4, p. 1380). Cette page suit la loi.
 :::
@@ -208,8 +207,7 @@ La pension prend effet le premier jour du mois civil qui suit la cessation d'act
 
 Le salaire de référence a changé de période. En 1972, il est égal au trente-sixième ou au soixantième des salaires soumis à cotisation pendant les trois ou les cinq dernières années, au choix de l'assuré [@bo-3121-1972-ar, art. 55, p. 2185]. Dans la rédaction en vigueur en 2014 comme en 2025, il est égal au quatre-vingt-seizième des salaires soumis à cotisation pendant les 96 mois déclarés qui précèdent le dernier mois civil d'assurance avant l'âge de la pension [@acaps-dahir-1-72-184, art. 55, p. 16; @adala-dahir-1-72-184-2025, art. 55, p. 35]. La période passe donc de trois ou cinq ans à huit ans.
 
-::: {.callout-note}
-## Formule de la pension de vieillesse de la CNSS à partir de 3 240 jours
+::: {.callout-note title="Formule de la pension de vieillesse de la CNSS à partir de 3 240 jours"}
 
 Soit $S$ le salaire de référence : la moyenne mensuelle des salaires soumis à cotisation pendant les 96 derniers mois déclarés. Soit $J$ le nombre de jours d'assurance, au moins égal à 3 240, et $n$ le nombre de tranches de 216 jours que compte $J$ au-delà de 3 240. La pension mensuelle $P$ vaut :
 

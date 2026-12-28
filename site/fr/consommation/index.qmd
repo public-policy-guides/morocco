@@ -61,8 +61,7 @@ tm.riche(tm.ennvm("SD 12", "DAMP", "National"), "ma.hcp_ennvm_structure", slug="
 
 La part de l'alimentation baisse de 46,0 % dans le premier quintile à 26,7 % dans le dernier ; celle du transport monte de 3,1 % à 8,9 % [@hcp-ennvm-2022-tabulations, tableau SD 12].
 
-::: {.callout-note}
-## Le groupe 14 n'est pas l'impôt payé
+::: {.callout-note title="Le groupe 14 n'est pas l'impôt payé"}
 
 Le groupe 14, « paiements fiscaux, transferts et remboursement des prêts (non liés à l'exercice d'activité professionnelle) », mêle des impôts, des transferts et des remboursements d'emprunts. Les tableaux publiés ne donnent pas les impôts ni les cotisations payés par quintile.
 :::
