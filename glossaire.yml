@@ -832,7 +832,7 @@ entries:
     synonymes: []
 
 # Barème de l'impôt sur le revenu (2026-12-15). Termes arabes lus dans la المدونة العامة للضرائب
-# 2025 en arabe (art. 59-I, 73-I, 74 ; sources-mena corpus/maroc/dgi-cgi-2025-ar.pdf, sans clé
+# 2025 en arabe (art. 59-I, 73-I, 74 ; ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/dgi-cgi-2025-ar.pdf, sans clé
 # bibliographique au dépôt) et dans le rapport de la Cour des comptes 2025-2026 (BO 7567 bis en
 # arabe, p. 9190-9191).
 

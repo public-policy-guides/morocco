@@ -63,7 +63,7 @@ Le site assemblé est dans `local_site/`.
 
 ### Séries
 
-Les séries des pages sont lues dans le corpus de `${POLICY_GUIDES_SOURCES}/mena/corpus/maroc/` (non versionné)
+Les séries des pages sont lues dans le corpus de `${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/` (non versionné)
 et figées dans `data/series/` :
 
 ```bash

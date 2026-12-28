@@ -22,7 +22,7 @@ Passage effectif à la base 2014 : publications de 2022, comptes trimestriels de
 
 ## 2. Documents sources locaux (base 2014)
 
-Tous sous `~/data/policy-guides-sources/mena/corpus/maroc/` (journal `capture.txt`).
+Tous sous `~/data/policy-guides-sources/morocco/corpus/national-sources/` (journal `capture.txt`).
 
 | Fichier | Contenu PIB | Années | Lu par le dépôt |
 |---|---|---|---|
@@ -39,7 +39,7 @@ Tous sous `~/data/policy-guides-sources/mena/corpus/maroc/` (journal `capture.tx
 
 Recherche faite (26/12/2026) : `ppg-pdf-grep` sur « base (19|20)xx », « rétropol », « année de base » dans
 l'annuaire 2024, les comptes provisoires 2024, le rapport complet secteurs 2025 et le bulletin BAM ; inventaire
-des 204 fichiers du corpus `mena/corpus/maroc/`, de `~/data/policy-guides-sources/morocco/` (BO, CGI) et de
+des 204 fichiers du corpus `morocco/corpus/national-sources/`, de `~/data/policy-guides-sources/morocco/` (BO, CGI) et de
 `~/data/morocco/` (microdonnées) : **aucun PIB en base 2007, 1998 ou rétropolé 1980-2013, aucune série UNdata
 (pas de fichier `c504`), WDI, WEO ou FMI pour le Maroc**.
 
@@ -60,7 +60,7 @@ Millions de dirhams courants, base 2014. Valeurs lues dans `data/series/` (sourc
 
 ## 4. Collecte du 27/12/2026 et annexe (relais 83-84)
 
-Collectés (PR sources-mena #16 ; `~/data/policy-guides-sources/mena/corpus/maroc/`, provenance.csv) et lus par
+Collectés (PR sources-mena #16 ; `~/data/policy-guides-sources/morocco/corpus/national-sources/`, provenance.csv) et lus par
 `scripts/series_ma.py` (`lire_pib_long`, ligne B.1 ; `data/series/hcp-pib-long.csv`, `wdi-pib.csv`) :
 
 | Série | Années | Fichier | Système |
@@ -77,7 +77,7 @@ Le B111 de /DCN2022/ reprend, année par année, la dernière édition des compt
 sur 2014-2025, à l'unité). Écarts entre bases et constats WDI : annexe `site/<l>/cadre/_annexe_pib.qmd`
 (`#sec-pib-long`) et backlog (FAIT relais 84).
 
-UNdata table 1.1 (504) collecté le 27/12 (corpus/maroc/undata/, PR sources-mena #18) : séries SCN 1968 n° 10 (1960-1969) et
+UNdata table 1.1 (504) collecté le 27/12 (morocco/corpus/national-sources/undata/, PR sources-mena #18) : séries SCN 1968 n° 10 (1960-1969) et
 n° 20 (1969-2005), lues dans `data/series/undata-pib-scn68.csv` et montrées dans l'annexe ; elles prolongent la
 normalisation (1969-1979 : série 20 ; 1960-1968 : série 10 ; ruptures +30,0 % en 1980, +13,0 % en 1969).
 

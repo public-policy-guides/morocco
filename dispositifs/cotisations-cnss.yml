@@ -1,7 +1,7 @@
 # Dispositif « cotisations du régime général de la CNSS, hors AMO » (Maroc, salariés du secteur privé).
 # Chapitre : site/fr/cotisations_sociales/index.qmd (§ sec-cotisations-sociales-taux-cnss). Opération des comptes : D.61.
 # Sources : registre sources-mena, entrée « CNSS et CMR » (statut verifie, 2026-12-12 à 2026-12-15) ;
-# corpus sources-mena/corpus/maroc. Le TODO « BO 4988 non ouvert » du chapitre est PÉRIMÉ : BO fr et ar
+# corpus ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources. Le TODO « BO 4988 non ouvert » du chapitre est PÉRIMÉ : BO fr et ar
 # 4988 capturés le 2026-12-15 (bo-4988-fr-2002.pdf, bo-4988-ar-2002.pdf), lus sur l'image par sources-mena
 # (art. 1-6 recontrôlés). Autres valeurs relues sur l'image par sources-mena : BO 5542 p. 2306-2307,
 # BO 5649 p. 2235-2236, BO 6290 p. 6810-6812, BO 6317 p. 8410. Lu par moi (couche texte, 2026-12-15) :

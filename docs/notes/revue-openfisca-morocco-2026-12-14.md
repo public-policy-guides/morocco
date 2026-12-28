@@ -10,7 +10,7 @@ Paramètres comparés à nos dispositifs (`dispositifs/*.yml`, relus au BO) et a
    `docs/aide-sociale-directe-notes/amendments.md` le disent « non publié » et ne l'appliquent pas.
    Il est au BO arabe n° 7567 du 7 décembre 2026, p. 8986 : art. 1 (art. 2, al. 2, du décret 2-23-1067 :
    minimum 600 DH par mois), art. 2 (annexe, point b : aide forfaitaire 600 DH). Relu à la couche
-   texte le 2026-12-14 (sources-mena/corpus/maroc/bo-7567-ar-2026.pdf, p. 4).
+   texte le 2026-12-14 (${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/bo-7567-ar-2026.pdf, p. 4).
    **Date d'effet** : le décret n'en fixe aucune (art. 3 : exécution et publication seulement). Le
    « 1er janvier 2027 » vient de la presse et du communiqué du Conseil de gouvernement (12/11/2026),
    pas du texte. Nous retenons la publication (7/12/2026) ; à eux de choisir, en le disant.

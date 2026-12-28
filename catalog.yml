@@ -66,7 +66,7 @@
       url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a504
       consulte_le: 2026-12-27
   caveats:
-    - 'Instantané data/series/undata-pib-scn68.csv (dirhams / 10⁶), écrit par scripts/series_ma.py depuis les 22 pages de corpus/maroc/undata/ (ppg_core.undata_sna). Valeurs arrondies à la dizaine de millions.'
+    - 'Instantané data/series/undata-pib-scn68.csv (dirhams / 10⁶), écrit par scripts/series_ma.py depuis les 22 pages de morocco/corpus/national-sources/undata/ (ppg_core.undata_sna). Valeurs arrondies à la dizaine de millions.'
     - 'Changements de base : série 20 = série 10 + 13,0 % en 1969 ; base 2014 rétropolée = série 20 + 28 à 34 % (1980-2005). Ni croissance ni ratio à travers deux séries.'
 
 - id: ma.wdi_pib
@@ -100,7 +100,7 @@
       url: https://data.gov.ma/data/fr/dataset/d0aad243-3466-4f6f-bdd8-ef60be0803fe
       consulte_le: 2026-12-27
   caveats:
-    - 'Instantané data/series/rcar-salaire-plafond.csv, écrit par scripts/series_ma.py depuis le XLSX du corpus sources-mena (corpus/maroc/rcar-salaire-plafond-datagovma.xlsx, SHA256 325df9a8…a024d754, 10 847 octets ; Last-Modified d''origine 29/09/2026). 1978-2025 ; contrôle annuel = 12 × mensuel sur les 48 années. Identique à openfisca-morocco (salaire_plafond_annuel et _mensuel, main du 27/12/2026) sur les 48 années.'
+    - 'Instantané data/series/rcar-salaire-plafond.csv, écrit par scripts/series_ma.py depuis le XLSX du corpus (${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/rcar-salaire-plafond-datagovma.xlsx, SHA256 325df9a8…a024d754, 10 847 octets ; Last-Modified d''origine 29/09/2026). 1978-2025 ; contrôle annuel = 12 × mensuel sur les 48 années. Identique à openfisca-morocco (salaire_plafond_annuel et _mensuel, main du 27/12/2026) sur les 48 années.'
     - 'Pas de texte annuel au BO : le plafond est « porté à la connaissance des intéressés » chaque 1er janvier (décret 2-20-935, art. 36 modifié, BO 7036).'
 
 - id: ma.hcp_b441_administrations_publiques

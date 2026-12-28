@@ -2,7 +2,7 @@
 # du secteur privé, dahir portant loi 1-72-184).
 # Chapitre : site/fr/prestations_sociales/index.qmd (§ sec-prestations-sociales-af).
 # Sources : registre sources-mena, entrée « CNSS et CMR » (montants vérifiés au BO arabe, 2026-12-12).
-# Corpus : sources-mena/corpus/maroc/bo-5649-ar-2008-decret-2-08-359-cnss-af.pdf (PDF p. 7),
+# Corpus : ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/bo-5649-ar-2008-decret-2-08-359-cnss-af.pdf (PDF p. 7),
 # bo-6808-ar-2019-decret-2-19-750-cnss-af.pdf (PDF p. 3), bo-7453-ar-2025-decret-2-23-715-cnss-af.pdf
 # (PDF p. 5). Valeurs relues sur l'image par la session Maroc le 2026-12-14. Le BO est en arabe ;
 # les intitulés français sont des traductions de travail. La limite de six enfants n'est pas dans
@@ -157,7 +157,7 @@ etapes:
       - titre: Décret n° 2-72-541 du 30 décembre 1972 relatif aux prestations servies par la CNSS, art. 6 modifié par le décret n° 2-96-319 du 9 septembre 1996
         article: art. 6, p. 79
         jo: BO n° 3140 du 3 janvier 1973 (texte initial) ; recueil consolidé de la CNSS (2024) ; BO du décret 2-96-319 non ouvert
-        lecture: couche texte du recueil (sources-mena/corpus/maroc/cnss-recueil-textes-securite-sociale-2024-11-ar.pdf, PDF p. 79), relue le 2026-12-14
+        lecture: couche texte du recueil (${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/cnss-recueil-textes-securite-sociale-2024-11-ar.pdf, PDF p. 79), relue le 2026-12-14
         cle: cnss-recueil-ss-2024
         traductions:
           ar:

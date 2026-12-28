@@ -1,4 +1,4 @@
-<!-- Note documentaire (agent documentaliste, 2026-12-15). Corpus : ${POLICY_GUIDES_SOURCES}/mena/corpus/maroc/ (lecture seule) et ${POLICY_GUIDES_SOURCES}/morocco/. Matière à rédiger pour le volume « fiscalité » (site/fr/fiscalite/index.qmd), pas une page publiée. Rien tiré de la loi de finances 2027 ni du PLF 2027. -->
+<!-- Note documentaire (agent documentaliste, 2026-12-15). Corpus : ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/ (lecture seule) et ${POLICY_GUIDES_SOURCES}/morocco/. Matière à rédiger pour le volume « fiscalité » (site/fr/fiscalite/index.qmd), pas une page publiée. Rien tiré de la loi de finances 2027 ni du PLF 2027. -->
 
 # Note documentaire : « La fiscalité » (impôts sur les sociétés, sur le revenu, sur la consommation), Maroc
 
@@ -20,7 +20,7 @@ Je n'ai modifié aucun fichier sous `site/`. Seul fichier écrit : cette note.
 
 **Fichiers du corpus.**
 
-| Clé ou nom | Fichier (corpus/maroc/ sauf mention) | Contenu |
+| Clé ou nom | Fichier (morocco/corpus/national-sources/ sauf mention) | Contenu |
 |---|---|---|
 | `bo-7154bis-2022` | `sgg-bo-7154bis-lf2023-fr.pdf` | LF 2023 (loi 50-22), édition de traduction |
 | *candidate* `bo-7259bis-2023` | `sgg-bo-7259bis-lf2024-fr.pdf` | LF 2024 (loi 55-23) : trouvée en local |

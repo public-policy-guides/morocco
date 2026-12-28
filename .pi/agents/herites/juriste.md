@@ -16,7 +16,7 @@ Dépôt : repères socio-fiscaux Maroc. Les faits vivent dans les fichiers cité
    `find -iname 'BO_<n°>_*'`), puis `~/data/policy-guides-sources/morocco/`. `~/data` hors de
    `policy-guides-sources/` = microdonnées : rien à y chercher. **N'écris jamais dans `~/data`** ; un BO absent se lit
    depuis sgg.gov.ma (http) dans `/tmp` et se signale comme trou de la collecte.
-3. **Corpus et registre de sources-mena** : `~/data/policy-guides-sources/mena/corpus/maroc/` (consolidés ACAPS/Adala,
+3. **Corpus et registre de sources-mena** : `~/data/policy-guides-sources/morocco/corpus/national-sources/` (consolidés ACAPS/Adala,
    CGI, rapports), `mena/sources/registre.yml` (statuts).
 4. **Repérage seulement** (jamais cité) : API du journal openmoroccangovernment, CSV des références d'openfisca-morocco
    (`docs/notes/revue-openfisca/`), Legimaroc au navigateur.

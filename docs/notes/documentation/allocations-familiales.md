@@ -6,8 +6,8 @@ Section : site/fr/prestations_sociales/index.qmd, § sec-prestations-sociales-af
 
 Dahir portant loi n° 1-72-184 du 27 juillet 1972 relatif au régime de sécurité sociale, version
 consolidée publiée par l'ACAPS (PDF créé le 23 octobre 2014), à jour des modifications jusqu'à la loi
-n° 17-02 (dahir n° 1-04-127 du 4 novembre 2004). Corpus : `sources-mena/corpus/maroc/acaps-dahir-1-72-184-securite-sociale-fr.pdf`
-(capture du 2026-12-14, `corpus/maroc/capture.txt`, l. 130), PDF p. 8-9 (pages imprimées 13-14),
+n° 17-02 (dahir n° 1-04-127 du 4 novembre 2004). Corpus : `${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/acaps-dahir-1-72-184-securite-sociale-fr.pdf`
+(capture du 2026-12-14, `morocco/corpus/national-sources/capture.txt`, l. 130), PDF p. 8-9 (pages imprimées 13-14),
 couche texte nette, relue par la session Maroc le 2026-12-14. Signalée par sources-mena (registre,
 entrée « CNSS et CMR »).
 
