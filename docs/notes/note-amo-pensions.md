@@ -24,7 +24,7 @@ Statuts : **LU** = lu au BO (n°, page imprimée) ; **SITE** = lu sur site offic
 - La date d'effet de 2-05-734/735 est la publication (aucune autre date) : 2005-08-18 (convention déjà retenue au guide).
 
 ## Reports et lacunes
-- Édition fr de 2-14-707 (BO fr 6314 cité par le modèle) : PDF sans couche texte, page non lue.
+- Édition fr de 2-14-707 : BO fr 6314 du 4/12/2014, p. 4770-4771 (PDF p. 18-19), lue sur l'image le 28/12/2026 : art. 1 (art. 3, premier alinéa : « Le taux de cotisation due par les titulaires de pensions est fixé à 4,52 % sur le montant global des pensions de base », suite sans modification), art. 2 (vigueur au 1er janvier 2016) ; conforme à l'édition ar (BO 6310). Même décret : salariés du privé 4,52 % (+ 1,85 %), marins pêcheurs à la part 1,36 % / 1,70 %, assurance volontaire 4,52 %.
 - Art. 19 de la loi 54-23 (entrée en vigueur) et divergence 1.25.68 / 1.26.01 : non relus.
 - BO fr 7478 absent de la collecte (trou) ; seule l'édition ar est lue.
 - Seuils 910/1 289 DH : dispositions postérieures à 2005 non cherchées (décrets des seuils, éventuelle revalorisation).
