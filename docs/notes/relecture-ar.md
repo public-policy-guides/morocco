@@ -338,3 +338,10 @@ plafond 50 000 F) est absent du sommaire du BO ar 2390 : sa phrase est traduite 
 Suite (même jour, cotisation 1950-1957) : arrêtés de 1953, 1954, 1955 et décret 2-57-1307 lus au BO fr seulement (2120, 2170,
 2175, 2228, 2341) ; éditions ar non cherchées. Forgés : « اشتراك المشغلين », « الكاتب العام للحماية », « بعد استشارة المجلس
 الإداري للصندوق », « أُبقي عليها », « فصل فريد » (repris du BO ar 2390 pour « article unique »).
+
+## Caisse d'aide sociale, textes de 1951-1952 (2026-12-28, § af-mise-en-place)
+
+Textes lus au BO fr seulement (2006, 2019, 2081, 2086) ; éditions ar non cherchées. Forgés : « منحة للنساء النفساوات »
+(allocation aux femmes en couches), « الأجر المدفوع للعامل خلال الشهر من طرف كل واحد من مشغليه », « المنطقة الفرنسية للحماية »,
+« لدى مشغل واحد أو أكثر من المشغلين المنخرطين أو المعفيين من الانخراط », « يجعل استخلاص الاشتراكات شهريًا », « فهارس الجريدة الرسمية »
+(sommaires). Repris des paragraphes voisins : « الولد الفريد », « الكاتب العام للحماية », « المجلس الإداري للصندوق ».
