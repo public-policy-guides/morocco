@@ -312,3 +312,9 @@ BO 5591 p. 4698 (art. 67 : énumération reprise, « نسبة 50 في المائ
 « صندوق الإيداع والتدبير »). Forgé : phrases de liaison. À signaler au relecteur : en fr, le rectificatif remplace « nonobstant » par
 « sans préjudice des dispositions relatives au plafonnement » ; en ar, « بصرف النظر عن » (« indépendamment de ») paraît garder le sens
 de « nonobstant » : les deux éditions semblent diverger sur le sens.
+
+- 2026-12-28, retraites, § sec-retraites-cnss-revalorisation (paragraphe « وبين هذين المرسومين ») : constat d'absence de
+revalorisation CNSS 1979-1993. Repris des textes : titres des décrets 2.72.541 et 2.82.667 (« بشأن التعويضات التي يدفعها
+الصندوق الوطني للضمان الاجتماعي », BO ar 3670), « التعويضات العائلية », « منحة الوفاة » (termes déjà employés au volume
+prestations sociales). Forgé : « مرسوم ... بالزيادة في رواتب » pour « décret de revalorisation des pensions » (le titre ar du
+2.78.624 n'a pas été relu sur l'image), phrase de liaison.
