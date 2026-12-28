@@ -6567,5 +6567,92 @@
       ]
     },
     "title-short": "BO 2086 (1952)"
+  },
+  {
+    "id": "bo-1919-1949-ar",
+    "type": "legislation",
+    "title": "ظهير شريف يتعلق بتطبيق الظهير الشريف الصادر في 5 ربيع الثاني 1361 الموافق 22 ابريل سنة 1942 باحداث صندوق الاعانة الاجتماعية",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "1919",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1949/BO_1919_ar.PDF",
+    "issued": {
+      "date-parts": [
+        [
+          1949,
+          8,
+          5
+        ]
+      ]
+    },
+    "page": "1384",
+    "note": "BO ar du 10 chaoual 1368 (5 août 1949), p. 1384 (PDF p. 4, col. droite) : dahir du 7 ramadan 1368 (4 juillet 1949), فصل فريد (« تسقط المطالبة بدفع الوجيبات التي يساهم بها المواجرون والاجراء المستقلون » du 1er avril 1945 au 30 septembre 1949 ; arrêt des allocations familiales du 1er janvier 1946 au 30 septembre 1949), promulgué le 27 juillet 1949, A. Juin ; PDF image, lu sur l'image le 2026-12-28.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "title-short": "BO ar 1919 (1949)"
+  },
+  {
+    "id": "bo-1927-1949-ar",
+    "type": "legislation",
+    "title": "ظهير شريف في مد اجل اجراء العمل بالظهير الشريف الصادر في 7 رمضان 1368 الموافق 4 يوليو 1949 والمتعلق بتطبيق الظهير الشريف الصادر في 5 ربيع الثاني 1361 الموافق 22 ابريل سنة 1942 باحداث صندوق للاعانة الاجتماعية",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "1927",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1949/BO_1927_ar.PDF",
+    "issued": {
+      "date-parts": [
+        [
+          1949,
+          9,
+          30
+        ]
+      ]
+    },
+    "page": "1813",
+    "note": "BO ar du 7 hija 1368 (30 septembre 1949), p. 1813 (PDF p. 5) : dahir du 23 kaada 1368 (17 septembre 1949), فصل فريد (« يمد الى ما بعد ثلاثين شتنبر سنة 1949 اجل اجراء العمل »), promulgué le 19 septembre 1949, A. Juin ; PDF image, lu sur l'image le 2026-12-28.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "title-short": "BO ar 1927 (1949)"
+  },
+  {
+    "id": "bo-2086-1952-ar",
+    "type": "legislation",
+    "title": "ظهير شريف في تغيير وتتميم الظهير الشريف الصادر في 5 ربيع الثاني عام 1361 الموافق 22 ابريل سنة 1942 بشان احداث صندوق للاعانة الاجتماعية",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2086",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1952/BO_2086_ar.PDF",
+    "issued": {
+      "date-parts": [
+        [
+          1952,
+          10,
+          17
+        ]
+      ]
+    },
+    "page": "6346-6347",
+    "note": "BO ar du 26 moharrem 1372 (17 octobre 1952), p. 6346 (PDF p. 2 : الفصل الاول, art. 3 et 7 ; الفصل الثاني, art. 4 et 5, amende de 2000 à 12.000 francs) et p. 6347 (PDF p. 3 : art. 6, ristourne ; الفصل الثالث, art. 2 مكرر et 3 مكرر) ; PDF image, lu sur l'image le 2026-12-28.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "title-short": "BO ar 2086 (1952)"
   }
 ]
