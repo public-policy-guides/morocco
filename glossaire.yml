@@ -1698,3 +1698,51 @@ entries:
       شخص غير أجير يزاول نشاطًا خاصًا في إطار القانون رقم 114.13، ويندرج ضمن الأشخاص غير الأجراء
       المنخرطين في نظام المعاشات. ويبلغ اشتراكه في التقاعد 1,57 مرة اشتراكه في التأمين عن المرض.
     synonymes: [المقاولون الذاتيون]
+
+- id: kafala
+  acronyme: null
+  statut: valide
+  source_definition: {ref: bo-5036-2002, locator: "loi n° 15-01, art. 2, p. 915"}
+  source_traduction: {ref: bo-5031-2002-ar, locator: "القانون رقم 15.01، المادة 2، ص. 2362"}
+  references:
+  - dgi-cgi-2026
+  fr:
+    terme: Kafala
+    definition: >-
+      Prise en charge d'un enfant abandonné : l'engagement de prendre en charge sa protection, son
+      éducation et son entretien « au même titre que le ferait un père pour son enfant », selon
+      l'article 2 de la loi n° 15-01 (2002). La kafala ne donne droit ni à la filiation ni à la
+      succession.
+    synonymes: [Prise en charge des enfants abandonnés]
+  ar:
+    terme: الكفالة
+    definition: >-
+      كفالة طفل مهمل، وهي بمفهوم المادة 2 من القانون رقم 15.01 (2002) «الالتزام برعاية طفل مهمل
+      وتربيته وحمايته والنفقة عليه كما يفعل الأب مع ولده». ولا يترتب عن الكفالة حق في النسب ولا
+      في الإرث.
+    synonymes: [كفالة الأطفال المهملين]
+
+- id: indemnite-licenciement
+  acronyme: null
+  statut: valide
+  source_definition: {ref: bo-5210-2004, locator: "code du travail, art. 52 et 53, p. 609"}
+  source_traduction: {ref: bo-5167-2003-ar, locator: "مدونة الشغل، المادتان 52 و53، ص. 3992"}
+  references:
+  - dgi-cgi-2026
+  fr:
+    terme: Indemnité de licenciement
+    definition: >-
+      Indemnité due par l'employeur au salarié lié par un contrat de travail à durée indéterminée
+      qu'il licencie après six mois de travail dans la même entreprise (code du travail, article 52).
+      Pour chaque année ou fraction d'année de travail effectif, elle vaut 96 heures de salaire pour
+      les cinq premières années d'ancienneté, 144 heures de la sixième à la dixième, 192 heures de la
+      onzième à la quinzième et 240 heures au-delà (article 53).
+  ar:
+    terme: التعويض عن الفصل
+    definition: >-
+      تعويض يستحقه الأجير المرتبط بعقد شغل غير محدد المدة عند فصله بعد قضائه ستة أشهر من الشغل
+      داخل نفس المقاولة (مدونة الشغل، المادة 52). ويعادل، عن كل سنة أو جزء من السنة من الشغل
+      الفعلي، 96 ساعة من الأجرة في ما يخص الخمس سنوات الأولى من الأقدمية، و144 ساعة بين السنة
+      السادسة والعاشرة، و192 ساعة بين السنة الحادية عشرة والخامسة عشرة، و240 ساعة في ما يفوق السنة
+      الخامسة عشرة (المادة 53).
+    synonymes: [التعويض عن الفصل عن العمل]

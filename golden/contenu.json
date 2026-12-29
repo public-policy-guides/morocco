@@ -303,15 +303,16 @@
    ]
   },
   "ar/fiscalite/_glossaire.html": {
-   "empreinte": "b9e4394b2e60119f625963f9a070b35ebc07156b",
+   "empreinte": "d86600ee2f7469c54ad26b8804a72f7cf55a3f50",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "815fa7da8c99b8a7fed5e1140387a757351df234",
+   "empreinte_titres": "c8b573bdcb5c149cc632a4afc0392fc82e914e4a",
    "figures": 0,
-   "mots_prose": 1575,
+   "mots_prose": 1765,
    "n_cellules": 0,
    "titres": [
     "المحتويات",
     "المعجم",
+    "التعويض عن الفصل",
     "الجدول التصاعدي",
     "الحجز في المنبع",
     "الحد الأدنى للضريبة",
@@ -325,6 +326,7 @@
     "الضريبة على الدخل (IR)",
     "الضريبة على الشركات (IS)",
     "الضريبة على القيمة المضافة (TVA)",
+    "الكفالة",
     "المداخيل الجبائية",
     "النفقة الجبائية",
     "واجبات التسجيل",
@@ -857,11 +859,11 @@
    ]
   },
   "fr/fiscalite/_glossaire.html": {
-   "empreinte": "19a21751116eb04f1bc3ec476f9aa59eb5edf8bc",
+   "empreinte": "3e4452f4f999045af88789187868df481d8b162d",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "2394a2e9a9566e8de8d4e4623c5a316bd7e13231",
+   "empreinte_titres": "360d5268b0c89fd38130e54f2bbff9f4a58d14ca",
    "figures": 0,
-   "mots_prose": 1807,
+   "mots_prose": 2023,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -876,6 +878,8 @@
     "Droits de timbre",
     "Impôt sur le revenu (IR)",
     "Impôt sur les sociétés (IS)",
+    "Indemnité de licenciement",
+    "Kafala",
     "Recettes fiscales brutes et nettes",
     "Réduction pour charges de famille",
     "Retenue à la source",
@@ -891,7 +895,7 @@
    "empreinte_cellules": "d83286e7650406eb73246b650a68b5b1769e9623",
    "empreinte_titres": "50b4ea9847788248ead987b70700f82492c6f798",
    "figures": 2,
-   "mots_prose": 11314,
+   "mots_prose": 11316,
    "n_cellules": 650,
    "titres": [
     "Table des matières",
