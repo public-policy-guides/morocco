@@ -6148,7 +6148,7 @@
   {
     "id": "bo-5542-2007",
     "type": "legislation",
-    "title": "Décret n° 2-07-234 du 28 juin 2007 modifiant le décret n° 2-01-2723 fixant le montant des cotisations dues à la CNSS ; décret n° 2-07-235 du 28 juin 2007 relatif à la hausse des pensions servies par la CNSS",
+    "title": "Décret n° 2-07-234 du 28 juin 2007 modifiant le décret n° 2-01-2723 fixant le montant des cotisations dues à la CNSS ; décret n° 2-07-235 du 28 juin 2007 relatif à la hausse des pensions servies par la CNSS ; décret n° 2-07-233 du 28 juin 2007 modifiant le décret n° 2-05-734 (AMO)",
     "container-title": "Bulletin officiel (édition générale, en arabe)",
     "number": "5542",
     "URL": "https://www.sgg.gov.ma/BO/bo_ar/2007/BO_5542_Ar.pdf",
@@ -6161,7 +6161,7 @@
         ]
       ]
     },
-    "note": "BO ar du 26 joumada II 1428 (12 juillet 2007), p. 2306-2307 : décret 2-07-234 (allocations familiales, 6 %) ; p. 2307 (PDF p. 9) : décret 2-07-235 (pensions +4 % au 1er janvier 2006, art. 1 et 2) ; PDF image, lu sur l'image le 27/12/2026.",
+    "note": "BO ar du 26 joumada II 1428 (12 juillet 2007), p. 2306-2307 : décret 2-07-234 (allocations familiales, 6 %) ; p. 2307 (PDF p. 9) : décret 2-07-235 (pensions +4 % au 1er janvier 2006, art. 1 et 2) ; PDF image, lu sur l'image le 27/12/2026. P. 2308 (PDF p. 10, col. droite) : décret 2.07.233, art. 1 (« تضاف … نسبة 1,5% من مجموع الأجر الشهري » ; art. 3 : pensionnés 4 %, « شريطة أن يساوي هذا المبلغ أو يفوق 500 درهم في الشهر »), art. 2 (« ابتداء من اليوم الأول من الشهر الموالي لتاريخ نشره », soit le 1er août 2007), lu sur l'image le 2026-12-30.",
     "title-short": "BO 5542 (2007)"
   },
   {
@@ -7439,5 +7439,34 @@
       ]
     },
     "title-short": "BO 7464 (2025)"
+  },
+  {
+    "id": "bo-5548-2007",
+    "type": "legislation",
+    "title": "Décret n° 2-07-233 du 12 joumada II 1428 (28 juin 2007) modifiant le décret n° 2-05-734 du 11 joumada II 1426 (18 juillet 2005) fixant le taux de cotisation due à la Caisse nationale de sécurité sociale au titre du régime de l'assurance maladie obligatoire de base",
+    "container-title": "Bulletin officiel (édition française)",
+    "number": "5548",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2007/bo_5548_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          8,
+          2
+        ]
+      ]
+    },
+    "page": "985-986",
+    "note": "BO fr n° 5548 du 2 août 2007, p. 985 (PDF p. 7, col. droite) : art. 1 (art. 1er, 2e alinéa du 2-05-734 : majoration de 1,5 % de l'ensemble de la rémunération mensuelle ; art. 3 : pensionnés 4 % du montant global des pensions de base servies, à condition que ce montant soit égal ou supérieur à 500 DH par mois) ; p. 986 (PDF p. 8) : art. 2 (exécution, « qui sera publié au Bulletin officiel », sans la clause d'entrée en vigueur de l'édition arabe). Même page : décrets 2-07-234 et 2-07-235. Édition arabe : BO ar 5542 du 12 juillet 2007, p. 2308 (clé bo-5542-2007). PDF lu sur l'image le 2026-12-30.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "title-short": "BO 5548 (2007)"
   }
 ]
