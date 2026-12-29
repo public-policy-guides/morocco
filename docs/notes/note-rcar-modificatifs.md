@@ -40,7 +40,7 @@ Non retenus comme modificatifs, mais voisins : dahir 1-93-29 du 10/09/1993 (coor
 |---|---|---|---|---|---|---|---|
 | R1 | **Décret n° 2-92-926** du 6 rebia II 1414 | 23/09/1993 | **BO 4225, 20/10/1993, pp. 584-585** (PDF p. 32-33) | BO 4225, 20/10/1993 (p. ?) | 7 (al. 1), 13 bis (ajouté), 33, 36 (remplacés), 41 (dernier al.), 46, 53 (abrogé), 54, 60, 61 ; art. 10 « limite d'âge » | **anticipation** : 0,4 %/mois, plafond de réduction 24 % ; **revalorisation** : indexation sur le salaire annuel moyen du régime ; **répartition des taux** (art. 54) 12 % + 1 % + 0,65 % + péréquation ; validation gratuite de services (art. 13 bis) | **V-img fr** |
 | R2 | Décret n° 2-07-1238 du 8 hija 1428 | 19/12/2007 | BO 5591 bis, 31/12/2007 (p. ?) | BO 5591, 31/12/2007 (p. ?) | 67 (remplacé) | placement des ressources du régime | **C** ; BO au corpus, texte non localisé |
-| R3 | Décret n° 2-12-359 du 9 rabii I 1434 | 21/01/2013 | non publié en fr (BDJ fr : « publié uniquement en langue arabe ») | BO 6126, 14/02/2013, page non relevée | 7 (remplacé), 20 (remplacé) ; l'art. 37 bis est attribué à ce décret dans le BDJ fr mais à 2-13-437 dans le BDJ ar | validation des services antérieurs ; délai d'assurance volontaire porté à 60 mois | **C** ; **non retrouvé au sommaire** du BO ar 6126 (pp. 1-3 lues) : numéro de BO à revérifier |
+| R3 | Décret n° 2-12-359 du 9 rabii I 1434 | 21/01/2013 | non publié en fr (BDJ fr : « publié uniquement en langue arabe ») | BO ar 6126, 14/02/2013, p. 1721 (sommaire p. 1648, 4e page) | 7 (remplacé), 20 (remplacé) ; l'art. 37 bis est attribué à ce décret dans le BDJ fr mais à 2-13-437 dans le BDJ ar | validation des services antérieurs ; délai d'assurance volontaire porté de 3 à **12 mois** (les 60 mois viennent du 2-20-935, 2021) | **A** ; lu sur l'image le 29/12/2026 (relais 97), versé au chapitre fr + ar |
 | R4 | **Décret n° 2-13-437** du 22 chaabane 1434 | 01/07/2013 | non trouvé | **BO 6176, 08/08/2013, p. 5720** (PDF p. 38) | 37 bis (ajouté) | **pension minimale** : 1 000 DH par mois (art. 35 bis du dahir) | **V-img ar** |
 | R5 | **Décret n° 2-20-935** du 16 hija 1442 | 27/07/2021 | BO 7036, pp. 2169-2170 | BO 7014, 19/08/2021, pp. 6284-6286 | cf. chapitre | revalorisation, anticipation 0,5 %, plafond publié chaque année… | déjà lu (hors périmètre de cette note) |
 
@@ -70,7 +70,7 @@ Non retenus comme modificatifs, mais voisins : dahir 1-93-29 du 10/09/1993 (coor
 
 ### 3.4 Dispositions lues dans le consolidé seulement (voir statut)
 - Loi 05-89 (limite d'âge à 60 ans), texte CARFM p. 23-24 ; BO fr 4027 (03/01/1990) et ar 4026 (27/12/1989) au corpus : **à lire** pour page.
-- Décret 2-12-359 : art. 20 modifié, voir BDJ ar : « خلال الستين (60) شهرا الموالية للتاريخ الذي ينتهي فيه انتماء المنخرط » (assurance volontaire, 60 mois contre 3 mois en 1977).
+- Décret 2-12-359 : art. 20 remplacé ; le BDJ ar consolidé donne « خلال الستين (60) شهرا … » mais c'est la rédaction du 2-20-935 (BO ar 7014 p. 6284, image) ; le 2-12-359 dit « خلال الإثنتي عشرة شهرا (12) الموالية » (BO ar 6126 p. 1721, image) ; 1977 : 3 mois (BO fr 3389 bis p. 1253, art. 20 ; BO ar 3389 bis p. 3018, image).
 
 ## 4. Questions soulevées pour le chapitre
 
@@ -81,7 +81,7 @@ Non retenus comme modificatifs, mais voisins : dahir 1-93-29 du 10/09/1993 (coor
 ## 5. Recherches infructueuses et fiches à ouvrir
 
 - **RCAR-modif-01** — Texte attendu : édition **française** de la loi 91-12 (dahir 1-13-52) et du décret 2-13-437. Où : BO fr 2013 (`corpus/jo/pdf/fr/2013/`), à chercher aux numéros suivant les BO ar 6156 (30/05/2013) et 6176 (08/08/2013). Requêtes lancées : `find -iname 'BO_6156*' 'BO_6176*'` (seuls les ar sont au corpus). Passe du jour, couverture : aucun BO fr 2013 lu.
-- **RCAR-modif-02** — Décret 2-12-359 : BO annoncé 6126 (14/02/2013) par BDJ ; sommaire p. 1-3 du BO ar 6126 sans trace. Pistes : BO 6127-6130 (sommaire p. 1 lus : non), sgg.gov.ma, recherche plein texte du corps du BO 6126 (OCR ar, lourde).
+- **RCAR-modif-02** — CLOS (relais 97, 29/12/2026) : le sommaire du BO ar 6126 a quatre pages ; le décret est à la 4e (p. 1648, rubrique « نظام موظفي الإدارات العامة »), texte p. 1721. Ancienne piste : Pistes : BO 6127-6130 (sommaire p. 1 lus : non), sgg.gov.ma, recherche plein texte du corps du BO 6126 (OCR ar, lourde).
 - **RCAR-modif-03** — Pages BO des D1, D2, R2 : BO 3403 fr/ar, 4026 ar, 4027 fr, 5591 ar / 5591 bis fr : au corpus, **non lus** ; BO 5591 : pas de couche texte exploitable pour le décret 2-07-1238.
 - **RCAR-modif-04** — Dahir 1-93-272 et décret 2-92-926 : éditions ar (BO 4220, 4225) au corpus, non lues (le BDJ donne p. 1644 pour 4220 ar).
 - Possibles modificatifs absents des consolidés : décret fixant le salaire plafond / « salaire annuel moyen » (non pertinent : porté à la connaissance, cf. art. 36) ; décrets pris pour l'application de la loi 96-15 (aucun trouvé) ; **piste non suivie** : sgg.gov.ma recherche par n° de texte, Adala.
@@ -118,4 +118,4 @@ Restent : D1, R2, R3 (TODO dans le chapitre) ; D2 (loi 05-89) lue au BO fr 4027 
 - R2 (2-07-1238) lu : BO fr 5591 bis p. 1827 (PDF p. 83), BO ar 5591 p. 4698 (PDF p. 96) ; le 2-07-1239 (régime complémentaire, art. 56
   du décret 2-92-927) est à la même page. Versé au chapitre.
 - D2 en ar : loi 05-89 absente des sommaires des BO ar 4026 et 4027 (p. 1-2 lues) ; arrêt de la recherche (faible enjeu).
-- Reste : R3 (2-12-359, BO ar 6126 introuvable au sommaire).
+- Reste : R3 (2-12-359, BO ar 6126 introuvable au sommaire). CLOS au relais 97 : p. 1721, versé.
