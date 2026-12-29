@@ -1,7 +1,22 @@
 {
  "format": 2,
- "n_pages": 49,
+ "n_pages": 51,
  "pages": {
+  "ar/a-propos.html": {
+   "empreinte": "3c9f44186ac5a6cd94de5e84d857458e8aca9989",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "b428f822ac6a709b356513c8ac2e773e72f44a3b",
+   "figures": 0,
+   "mots_prose": 296,
+   "n_cellules": 0,
+   "titres": [
+    "حول هذا الدليل",
+    "ما هو هذا الدليل",
+    "كيفية المساهمة",
+    "التحرير والذكاء الاصطناعي",
+    "الترخيص والاستشهاد"
+   ]
+  },
   "ar/cadre/_annexe_pib.html": {
    "empreinte": "bdc60609cc4530668097016d2ae54dce9c5419b1",
    "empreinte_cellules": "d98c02cd22baf5b5544bbde8bb0143395a544c1a",
@@ -536,6 +551,21 @@
     "1.8 التغطية سنتي 2024 و2025 حسب المجلس الأعلى للحسابات",
     "1.9 في الحسابات",
     "1.10 من اشتراكات التأمين الإجباري الأساسي عن المرض إلى أرقام الحسابات"
+   ]
+  },
+  "fr/a-propos.html": {
+   "empreinte": "e3f764e49ed561260fc940e79ef3edec378c67eb",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "cf4152fd6242b05e1680155b2c9a598b1eddcdf6",
+   "figures": 0,
+   "mots_prose": 403,
+   "n_cellules": 0,
+   "titres": [
+    "À propos de ce guide",
+    "Ce qu'est ce guide",
+    "Comment contribuer",
+    "Rédaction et intelligence artificielle",
+    "Licence et citation"
    ]
   },
   "fr/cadre/_annexe_pib.html": {

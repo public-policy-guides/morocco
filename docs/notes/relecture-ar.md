@@ -355,3 +355,7 @@ Lus sur l'image : BO ar 1919 p. 1384 (dahir du 4/7/1949), BO ar 1927 p. 1813 (da
 salariés) là où le texte du guide emploie « المشغلين » / « المستخدمين » : à harmoniser par un relecteur. Dahir du 4/7/1949 : la
 fin du فصل فريد (« وذلك من غير الاولاد الذين هم تحت نفقة … ») est d'une lecture incertaine, non citée. Arrêtés résidentiels et du
 SG de 1950-1952 : non cherchés en ar (absents du sommaire ar en 1950).
+
+## Page « À propos » (relais 96, 29/12/2026)
+
+site/ar/a-propos.qmd : texte commun repris du gabarit du socle (premier jet, Q308 a) ; prose propre au Maroc forgée (objet du guide : « منذ عهد الحماية »، « الجريدة الرسمية » ; langues de contribution) : à relire.

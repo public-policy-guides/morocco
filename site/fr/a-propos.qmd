@@ -1,0 +1,52 @@
+---
+title: "À propos de ce guide"
+subtitle: "Ce qu'il est, comment le citer, comment y contribuer"
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+## Ce qu'est ce guide
+
+*Guide des politiques publiques — Maroc* retrace l'évolution de la législation fiscale et sociale marocaine depuis le Protectorat : qui est couvert, à quel taux, sur quelle assiette, depuis quand, et en vertu de quel texte, avec un renvoi au *Bulletin officiel* pour chaque règle. Il se lit en ligne, en français et en arabe.
+
+C'est un travail en cours : certains volumes sont complets, d'autres encore des ébauches. Aucune
+valeur ni aucune date n'y est retenue sans source vérifiée, et une case laissée vide signale ce qui
+reste à établir.
+
+## Comment contribuer
+
+Ce guide s'améliore par ceux qui connaissent le terrain. **Aucune compétence technique n'est
+nécessaire.** Les remarques se déposent sous forme de tickets sur la
+[page de suivi](https://github.com/public-policy-guides/morocco/issues) du dépôt : il faut un compte
+gratuit sur GitHub, le site qui héberge le projet.
+
+- **Signaler une erreur** : une valeur, une date, un texte mal cité ou mal daté, une règle
+  inexacte. Indiquer la page concernée et, si possible, le texte qui fait foi.
+- **Proposer un document** : tout document publié qui contient des données ou éclaire l'histoire
+  d'un dispositif, et qui ne se trouve pas au journal officiel — annuaires et bulletins
+  statistiques, rapports d'activité et états financiers, circulaires et instructions, études,
+  rapports, thèses et mémoires. Il suffit de dire qu'il existe et où il se trouve.
+
+Toutes les remarques déjà déposées se consultent sur la même
+[page de suivi](https://github.com/public-policy-guides/morocco/issues).
+
+On peut écrire en français ou en arabe. Les textes officiels se citent par leur numéro et leur date au *Bulletin officiel*.
+
+## Rédaction et intelligence artificielle
+
+Ce guide est rédigé et programmé avec l'aide d'agents d'intelligence artificielle, sous la direction de son auteur.
+Les chiffres et les références juridiques renvoient à des sources conservées. Les textes qui n'ont pas encore été
+relus par un humain sont signalés comme premiers jets. Voir la [politique d'usage de l'IA](https://github.com/public-policy-guides/core/blob/main/docs/conventions/politique-ia.md).
+
+## Licence et citation
+
+Le texte, les tableaux et les figures de ce guide sont mis à disposition selon les termes de la
+licence [Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)
+(CC BY-SA 4.0) : vous pouvez les reproduire, les diffuser et les adapter, à condition d'en citer
+l'auteur et de diffuser vos adaptations sous la même licence. Les textes officiels cités restent
+soumis à leur propre régime.
+
+Pour citer ce guide :
+
+> Mahdi Ben Jelloul, *Guide des politiques publiques — Maroc*, <https://public-policy-guides.github.io/morocco/>, consulté le [date].

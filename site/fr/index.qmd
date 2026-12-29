@@ -74,6 +74,7 @@ Les enquêtes sur la consommation et les niveaux de vie des ménages, la pauvret
 
 ::: {.pages-generales}
 
+- [À propos de ce guide](a-propos.html)
 - [Contribuer](contribute.html)
 
 :::

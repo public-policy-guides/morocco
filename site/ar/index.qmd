@@ -50,6 +50,7 @@ format:
 
 ::: {.pages-generales}
 
+- [حول هذا الدليل](a-propos.html)
 - [المساهمة](contribute.html)
 
 :::
