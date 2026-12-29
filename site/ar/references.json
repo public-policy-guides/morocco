@@ -2975,7 +2975,7 @@
     "container-title": "Bulletin officiel (édition française)",
     "number": "2465",
     "URL": "https://www.sgg.gov.ma/BO/bo_fr/1960/bo_2465_fr.pdf",
-    "note": "BO du 22 janvier 1960, p. 170 (PDF p. 4 : art. 1), p. 171-172 (PDF p. 5-6 : art. 20, partage des cotisations), p. 172-173 (PDF p. 6-7 : titre V, chapitre III, art. 39 à 41, allocations familiales) et p. 175 (PDF p. 9 : art. 85, entrée en vigueur ; art. 86, abrogation du dahir n° 1-57-257 du 25 décembre 1957) ; PDF image (fr/es), lu sur l'image le 2026-12-25 (art. 1, 39-41) et le 2026-12-27 (art. 20, 85, 86).",
+    "note": "BO du 22 janvier 1960, p. 170 (PDF p. 4 : art. 1), p. 171-172 (PDF p. 5-6 : art. 20, partage des cotisations), p. 172-173 (PDF p. 6-7 : titre V, chapitre III, art. 39 à 41, allocations familiales) et p. 175 (PDF p. 9 : art. 85, entrée en vigueur ; art. 86, abrogation du dahir n° 1-57-257 du 25 décembre 1957) ; PDF image (fr/es), lu sur l'image le 2026-12-25 (art. 1, 39-41) et le 2026-12-27 (art. 20, 85, 86). P. 177 (PDF p. 11, col. droite) : décret n° 2-59-2034 du 14 janvier 1960 (Tanger et ancienne zone espagnole, art. 1 et 2), lu sur l'image le 2026-12-29.",
     "accessed": {
       "date-parts": [
         [
@@ -3003,7 +3003,7 @@
         ]
       ]
     },
-    "note": "BO ar du 23 rajab 1379 (22 janvier 1960), p. 262 (PDF p. 2 : intitulé « ظهير شريف رقم 1.59.148 في احداث نظام للضمان الاجتماعي », art. 1, dont « منح عائلية »), p. 265 (PDF p. 5 : art. 18-30, dont art. 20, partage des cotisations) et p. 271 (PDF p. 11 : art. 83-86, signature) ; PDF image, lu sur l'image le 2026-12-27. Date hégirienne du dahir abrogé : « 11 جمادى الثانية 1377 » en ar, « 2 joumada II 1377 » en fr (même date grégorienne, 25/12/1957). URL sur le motif des autres BO ar, non testée.",
+    "note": "BO ar du 23 rajab 1379 (22 janvier 1960), p. 262 (PDF p. 2 : intitulé « ظهير شريف رقم 1.59.148 في احداث نظام للضمان الاجتماعي », art. 1, dont « منح عائلية »), p. 265 (PDF p. 5 : art. 18-30, dont art. 20, partage des cotisations) et p. 271 (PDF p. 11 : art. 83-86, signature) ; PDF image, lu sur l'image le 2026-12-27. Date hégirienne du dahir abrogé : « 11 جمادى الثانية 1377 » en ar, « 2 joumada II 1377 » en fr (même date grégorienne, 25/12/1957). URL sur le motif des autres BO ar, non testée. ص. 273 (PDF p. 13, col. droite) : مرسوم رقم 2.59.234 [sic ; 2.59.2034 au sommaire et au BO fr] « بشأن صندوق التعاون الاجتماعي », الفصلان الأول والثاني, lu sur l'image le 2026-12-29.",
     "accessed": {
       "date-parts": [
         [
@@ -3014,6 +3014,35 @@
       ]
     },
     "title-short": "BO ar 2465 (1960)"
+  },
+  {
+    "id": "bo-2467-1960",
+    "type": "legislation",
+    "title": "Arrêté du ministre du travail et des questions sociales du 15 janvier 1960 fixant le taux de la cotisation à verser à la Caisse d'aide sociale par les employeurs de la province de Tanger et de l'ancienne zone de protectorat espagnol",
+    "container-title": "Bulletin officiel du Royaume du Maroc",
+    "number": "2467",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1960/bo_2467_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1960,
+          2,
+          5
+        ]
+      ]
+    },
+    "page": "292",
+    "note": "BO fr du 5 février 1960, p. 292 (PDF p. 22, col. droite) : visas du dahir 1-57-257, du décret 2-57-1386 (art. 18, complété par le 2-58-1243) et du décret 2-59-2034 ; art. 1 (9 %, aussi pour les salaires payés dans ces territoires par les employeurs de la zone sud), art. 2 (plafond mensuel 50 000 francs), art. 3 (en vigueur le 1er janvier 1960) ; signé Maati Bouabid. PDF image, lu sur l'image le 2026-12-29 ; repéré par LegiMaroc. Édition arabe non lue.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "title-short": "BO 2467 (1960)"
   },
   {
     "id": "bo-2488-1960",
@@ -5565,7 +5594,7 @@
       ]
     },
     "page": "186-188",
-    "note": "BO ar du 3 rejeb 1377 (24 janvier 1958), p. 186 (PDF p. 2, col. gauche : dahir n° 1.57.257, préambule, art. 1 à 3), p. 187 (PDF p. 3 : art. 4 à 11) et p. 188 (PDF p. 4, col. droite : art. 12, abrogation du dahir du 22 avril 1942 et des dahirs du 7 ramadan 1368 (4 juillet 1949) et du 23 dou al-qaada 1368 (17 septembre 1949) ; « وحرر بالرباط فى 3 جمادى الثانية 1377 الموافق 25 دجنبر 1957 », signé البكاي) ; PDF image, lu sur l'image le 2026-12-27. Le décret n° 2-57-1386 n'est pas dans ce numéro. Édition française (BO fr 2361) : introuvable sur sgg.gov.ma (404, 25/12/2026 et 27/12/2026).",
+    "note": "BO ar du 3 rejeb 1377 (24 janvier 1958), p. 186 (PDF p. 2, col. gauche : dahir n° 1.57.257, préambule, art. 1 à 3), p. 187 (PDF p. 3 : art. 4 à 11) et p. 188 (PDF p. 4, col. droite : art. 12, abrogation du dahir du 22 avril 1942 et des dahirs du 7 ramadan 1368 (4 juillet 1949) et du 23 dou al-qaada 1368 (17 septembre 1949) ; « وحرر بالرباط فى 3 جمادى الثانية 1377 الموافق 25 دجنبر 1957 », signé البكاي) ; PDF image, lu sur l'image le 2026-12-27. Le décret n° 2-57-1386 n'est pas dans ce numéro (il paraît au BO ar 2365). Édition française (BO fr 2361) : introuvable sur sgg.gov.ma (404, 25/12/2026 et 27/12/2026).",
     "accessed": {
       "date-parts": [
         [
@@ -5576,6 +5605,35 @@
       ]
     },
     "title-short": "BO ar 2361 (1958)"
+  },
+  {
+    "id": "bo-2365-1958-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.57.1386 تعين بموجبه كيفيات تطبيق الظهير الشريف الصادر في 2 جمادى الثانية 1377 الموافق 25 دجنبر 1957 بشأن احداث صندوق الاعانة الاجتماعية",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2365",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/1958/BO_2365_ar.PDF",
+    "issued": {
+      "date-parts": [
+        [
+          1958,
+          2,
+          21
+        ]
+      ]
+    },
+    "page": "426-430",
+    "note": "BO ar du 2 chaabane 1377 (21 février 1958), p. 426-430 (PDF p. 6-10 ; page imprimée = PDF + 420), décret n° 2.57.1386 du 2 joumada II 1377 (25 décembre 1957), art. 1 à 32, signé البكاي ; note finale : « صدر النص بالفرنسية في عدد 2361 المؤرخ في 24-1-58 ». PDF image, lu sur l'image le 2026-12-29 ; repéré par LegiMaroc (scripts/legimaroc.py). Édition française (BO fr 2361 du 24/1/1958, p. 1 et 10 de l'index LegiMaroc) : 404 sur sgg.gov.ma (29/12/2026).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "title-short": "BO ar 2365 (1958)"
   },
   {
     "id": "bo-2452-1959",

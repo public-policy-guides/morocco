@@ -53,11 +53,11 @@ class LegiMaroc:
         while len(items) < limite:
             d = self._get("liste", q=q, offset=offset, limit=50)
             items += d.get("items", [])
-            total = d.get("total", len(items))
+            total = d.get("total") or total
             if not d.get("more") or not d.get("items"):
                 break
             offset += 50
-        return items[:limite], total
+        return items[:limite], total or len(items)
 
     def pages(self, q: str, lang: str | None = None, bo: str | None = None) -> dict:
         return self._get("fulltext", q=q, lang=lang, bo=bo)
@@ -74,6 +74,7 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("q")
     t.add_argument("--lang", choices=["fr", "ar"])
     t.add_argument("--titre", action="store_true", help="afficher le titre (tronqué à 100 car.)")
+    t.add_argument("--largeur", type=int, default=100, help="longueur du titre affiché")
     t.add_argument("--limite", type=int, default=200)
     t.add_argument("--csv", help="écrire tous les champs dans ce CSV")
     g = sub.add_parser("pages", help="pages de BO où q paraît (plein texte)")
@@ -97,7 +98,7 @@ def main(argv: list[str] | None = None) -> int:
         for i in sorted(items, key=lambda i: (i.get("date_bo") or "", i.get("lang"))):
             ligne = f"{i['lang']}  BO {_bo(i):>9}  {i.get('date_bo')}  {i.get('cat') or '':8} {i.get('numero') or '':12} {i.get('url')}"
             if a.titre:
-                ligne += f"\n      {(i.get('title') or '')[:100]}"
+                ligne += f"\n      {(i.get('title') or '')[: a.largeur]}"
             print(ligne)
         print(f"== {len(items)} texte(s) affiché(s) sur {total} pour « {a.q} »")
     else:
