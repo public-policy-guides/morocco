@@ -1,10 +1,10 @@
-# Engendré par `ppg-tables` (socle.tables_modele) ; ne pas modifier à la main.
+# Engendré par `ppg-tables` (ppg_core.model_tables) ; ne pas modifier à la main.
 modele:
   distribution: openfisca-morocco
   version: 0.27.0
-  commit: null
-  modifie: null
-  arbre: 1add5d6fe368e0fa
+  commit: bc11ff3ef7189fa0c67ecb929bcf5e95d4cf49d9
+  modifie: true
+  arbre: cef603ab4d507312
 generateurs:
   prestations_sociales:
     script: tables/prestations_sociales.yml
@@ -13,8 +13,8 @@ generateurs:
       site/fr/prestations_sociales/tables/af_cnss_etat.liens.yml: 674597a24813fb87
       site/fr/prestations_sociales/tables/af_cnss_etat.md: 5f9f9d5b86bd8ffa
       site/fr/prestations_sociales/tables/af_cnss_evolution.liens.yml: a2d5dbf43a6cd3e9
-      site/fr/prestations_sociales/tables/af_cnss_evolution.md: d91fac3f40b2913a
+      site/fr/prestations_sociales/tables/af_cnss_evolution.md: af6358d8e2c4fac6
     historiques:
       source: modele
       nombre: 3
-      empreinte: 2059dcb59dbcf786
+      empreinte: e43dad093f12d26c

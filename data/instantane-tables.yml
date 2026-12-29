@@ -1,4 +1,6 @@
 prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3:
+  '1963-11-29': 16.0
+  '1966-01-01': 24.0
   '1979-01-01': 36.0
   '1988-01-01': 54.0
   '1991-01-01': 80.0
@@ -7,6 +9,8 @@ prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3:
   '2008-07-01': 200.0
   '2019-07-01': 300.0
 prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6:
+  '1963-11-29': 16.0
+  '1966-01-01': 24.0
   '1979-01-01': 36.0
   '2008-07-01': 36.0
   '2023-01-01': 100.0
@@ -15,6 +19,10 @@ prestations_sociales.allocations_familiales.cnss.plafond_enfants:
 _metadonnees:
   prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3:
     reference:
+      '1963-11-29':
+      - $ref: r1922ae4393
+      '1966-01-01':
+      - $ref: rc2f5148b88
       '1979-01-01':
       - $ref: r72fd1f5d88
       '1988-01-01':
@@ -36,6 +44,10 @@ _metadonnees:
         href: https://www.sgg.gov.ma/BO/bo_ar/2019/BO_6808_Ar.pdf#page=3
   prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6:
     reference:
+      '1963-11-29':
+      - $ref: r1922ae4393
+      '1966-01-01':
+      - $ref: rc2f5148b88
       '1979-01-01':
       - $ref: r72fd1f5d88
       '2008-07-01':
@@ -46,17 +58,23 @@ _metadonnees:
   prestations_sociales.allocations_familiales.cnss.plafond_enfants:
     reference:
       '1979-01-01':
-      - title: Dahir portant loi n° 1-72-184 du 27 juillet 1972, art. 40 (BO n° 3121 du 23 août 1972, p. 1153) — plafond de six enfants, appliqué depuis le début de la série (1979) ; les quatre enfants non déclarés à l'état civil du régime antérieur ne sont pas modélisés
+      - title: Dahir portant loi n° 1-72-184 du 27 juillet 1972, art. 40 (BO n° 3121 du 23 août 1972, p. 1153, PDF p. 5) — plafond de six enfants déclarés à l'état civil, appliqué depuis le début de la série (1979) ; le plafond antérieur (six déclarés plus quatre non déclarés) n'est pas modélisé
         href: https://www.sgg.gov.ma/BO/bo_fr/1972/bo_3121_fr.pdf#page=5
 _capture:
   distribution: openfisca-morocco
   version: 0.27.0
-  commit: null
-  modifie: null
+  commit: bc11ff3ef7189fa0c67ecb929bcf5e95d4cf49d9
+  modifie: true
 _references:
+  r1922ae4393:
+    title: 'Décret n° 2-63-426 du 11 novembre 1963, art. 1 (BO n° 2666 du 29 novembre 1963, p. 1849) — seize dirhams par enfant, quel que soit son rang ; le décret ne fixe pas de date d''effet : choix de modélisation, daté de sa publication'
+    href: https://www.sgg.gov.ma/BO/bo_fr/1963/bo_2666_fr.pdf#page=13
   r6bc22ac5d2:
     title: Décret n° 2-08-358 du 9 juillet 2008, art. 1 à 3 (BO n° 5649, p. 2235)
     href: https://www.sgg.gov.ma/BO/bo_ar/2008/BO_5649_ar.pdf#page=7
   r72fd1f5d88:
     title: Décret n° 2-78-622 du 23 avril 1979, art. 1 (BO n° 3469 du 25 avril 1979, p. 258) — 36 DH par enfant au 1er janvier 1979, quel que soit son rang
     href: https://www.sgg.gov.ma/BO/bo_fr/1979/bo_3469_fr.pdf#page=10
+  rc2f5148b88:
+    title: Décret royal n° 1007-65 du 31 décembre 1965, art. 1 et 2 (BO n° 2778 du 26 janvier 1966, p. 112) — 24 DH par enfant au 1er janvier 1966
+    href: https://www.sgg.gov.ma/BO/bo_fr/1966/bo_2778_fr.pdf#page=2

@@ -970,12 +970,12 @@
    ]
   },
   "fr/prestations_sociales/index.html": {
-   "empreinte": "43e005eb91fdc9702d01a9db4e2c753c1985ecb9",
-   "empreinte_cellules": "062c7759762e052c6f1d51aeeece7685a9e54d69",
+   "empreinte": "5572e19dd159bfe764a1ad3ebe9abb831552c721",
+   "empreinte_cellules": "2ee2f21418e6a2d0cd76d4a03f0a831b4e5cde56",
    "empreinte_titres": "6d7845f5431359c30901c053e06e2710b77097e2",
    "figures": 5,
-   "mots_prose": 17726,
-   "n_cellules": 623,
+   "mots_prose": 17729,
+   "n_cellules": 631,
    "titres": [
     "Table des matières",
     "Les prestations sociales",
