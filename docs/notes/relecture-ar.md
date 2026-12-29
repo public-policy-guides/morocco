@@ -401,3 +401,9 @@ payé », « indemnités pour travaux supplémentaires », annexe IV « Imposabl
 sec-fiscalite-ir-indemnites ar) : « مذكرتها الدورية رقم 717 » (intitulé ar officiel de la note non lu), « التعويضات «عن
 العطلة المؤدى عنها» و«عن الأشغال الإضافية» », « خاضعًا للضريبة … وقابلًا للخصم », « وهذا التفسير الإداري ليس نصًا منشورًا
 في الجريدة الرسمية ».
+
+## Prestations, assiette de la Caisse d'aide sociale (arrêté du 14/11/1949, relais 103, 29/12/2026)
+
+Arrêté directorial du Protectorat, sans édition arabe (BO fr 1937 p. 1515). Repris du BO ar (titre du décret 2.88.144,
+BO ar 3933 p. 263) : « الوهبات والمنافع العينية », « تقدير الأجرة الدنيا ». Forgé, à relire : « قرار مدير الشغل »,
+« المرشدات في قاعات السينما » (ouvreuses), « الصنف أ … ج », « المنطقة الأولى … الرابعة », « وعاء الاشتراك ».

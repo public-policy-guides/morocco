@@ -168,6 +168,8 @@ Aucune allocation n'est due pour l'enfant unique. Le texte arabe excepte l'enfan
 
 L'arrêté du 4 octobre 1950 fixait la cotisation des employeurs à 5 % (ci-dessus). Les textes de 1951 et 1952 repérés laissent ce taux inchangé. L'arrêté du 13 juin 1952 rend l'appel des cotisations mensuel et en fixe le minimum à 300 francs par mois, au lieu de 100 francs par trimestre [@bo-2081-1952, arrêté résidentiel du 13 juin 1952, art. 1 (art. 19 nouveau), p. 1266]. Le taux est ensuite relevé par des arrêtés du secrétaire général du Protectorat, pris après avis du conseil d'administration de la caisse, pour des périodes d'un an courant du 1^er^ juillet au 30 juin, puis, après l'indépendance, par décret et par arrêté ministériel (@tbl-prestations-cas-cotisation).
 
+L'assiette comprend les pourboires et les avantages en nature. Un arrêté du directeur du travail du 14 novembre 1949 en fixe la valeur, pour le calcul des cotisations, à celle que retient l'arrêté du 16 juillet 1949 pour le salaire minimum (présenté plus bas). Il donne en outre aux ouvreuses des cinémas un barème propre de taux journaliers : de 416 francs (catégorie A, 1^re^ zone) à 251 francs (catégorie C, 4^e^ zone). Il abroge un arrêté du 20 janvier 1948 qui réglait déjà ce point [@bo-1937-1949, arrêté du 14 novembre 1949, art. 1 à 3, p. 1515]. <!-- Modificatifs non lus : 1952, 25/1 et 30/3/1960 (backlog). -->
+
 | Période | Taux | Texte |
 |---|---|---|
 | [1^er^ octobre 1950]{.insecable} – [30 juin 1953]{.insecable} | 5 % | Arrêté du 4 octobre 1950, art. 2 [@bo-1980-1950, p. 1268] |
