@@ -393,3 +393,11 @@ Citations du BO ar 5981 p. 4731 (image, décret 2.11.464) : « يساوي أو �
 الشيخوخة الذي يصرفه الصندوق الوطني للضمان الاجتماعي », « نفس نسبة الاشتراك على المعاشات المؤداة لذوي الحقوق »,
 « كيفما كان مبلغ المعاش ». Forgé, à relire (édition ar de 2005, BO 5344 ar, non lue) : « 910 دراهم في الشهر في قطاع
 الفلاحة و1 289 درهمًا في القطاعات الأخرى », « دون تاريخ نفاذ خاص به », « ويبقى شرط 2011 قائمًا ».
+
+## Fiscalité, doctrine DGI sur les heures supplémentaires et les congés payés (relais 102, 29/12/2026)
+
+Source en français seulement (note circulaire DGI n° 717, tome I, avril 2011, p. 352 et 493 : « indemnités … de congé
+payé », « indemnités pour travaux supplémentaires », annexe IV « Imposable / Déductible »). Forgé, à relire (§
+sec-fiscalite-ir-indemnites ar) : « مذكرتها الدورية رقم 717 » (intitulé ar officiel de la note non lu), « التعويضات «عن
+العطلة المؤدى عنها» و«عن الأشغال الإضافية» », « خاضعًا للضريبة … وقابلًا للخصم », « وهذا التفسير الإداري ليس نصًا منشورًا
+في الجريدة الرسمية ».
