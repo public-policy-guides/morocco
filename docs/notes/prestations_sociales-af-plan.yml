@@ -2,25 +2,28 @@
 # (ppg_core.squelette : en_bref, mise_en_place, calcul, reformes, comptes). Plan de l'architecte : 2026-12-25
 # (1959 loi fondatrice, 1972 étape). La prose est écrite à la main dans site/fr/prestations_sociales/index.qmd,
 # qui suit cette ossature ; ppg-generate n'en tire que les blocs _gen/ (noms de fichiers inchangés par les id de bloc).
+# Aligné le 2026-12-29 (relais 97) sur les scissions C6 du relais 96 (PR #177) : dans le .qmd, les sections sont des `##`,
+# sœurs du titre du chapitre (le schéma Plan ne sait pas le dire : ppg-scaffold les rendrait en `##` sous un `#`) ;
+# la vue d'ensemble est l'introduction du chapitre (ancre sec-prestations-sociales-af-vue retirée).
 chapitre: {titre: "Les allocations familiales de la CNSS", ancre: sec-prestations-sociales-af, prefixe: af}
 dispositif: dispositifs/allocations-familiales.yml
 qmd: site/fr/prestations_sociales/index.qmd
 date_etat: "2026-12-15"
 sections:
-  - id: vue
-    type: en_bref
-    titre: "Vue d'ensemble"
-    ancre: sec-prestations-sociales-af-vue
-    etablit: "ce que verse la CNSS, à qui, sous quelles conditions ; les étapes de 1959 à 2023 (tableau des étapes fait main)"
   - id: mise-en-place
     type: mise_en_place
-    titre: "La mise en place, 1959-1972"
+    titre: "La mise en place : la Caisse d'aide sociale, 1942-1961"
     ancre: sec-prestations-sociales-af-mise-en-place
-    etablit: "le dahir 1-59-148 du 31 décembre 1959 institue le régime ; la refonte de 1972 (dahir 1-72-184)"
+    etablit: "l'antécédent : la Caisse d'aide sociale (1942-1961), ses arrêtés, sa cotisation et ses montants"
+  - id: regime-1959
+    type: autre
+    titre: "Le régime de sécurité sociale, du dahir de 1959 à celui de 1972"
+    ancre: sec-prestations-sociales-af-regime-1959
+    etablit: "le dahir 1-59-148 du 31 décembre 1959 institue le régime ; le montant 1963-1979 ; la refonte de 1972 (dahir 1-72-184)"
     todo: ["(documentaliste) antécédent avant 1959 (plan architecte § 5)", "(documentaliste) décrets 2-72-541 et 2-72-543 dans leur rédaction de 1972"]
   - id: calcul
     type: calcul
-    titre: "Les conditions et le montant en vigueur"
+    titre: "Les allocations familiales aujourd'hui : conditions et montant"
     ancre: sec-prestations-sociales-af-calcul
     etablit: "la liquidation en cinq étapes (art. 40 du dahir de 1972, rédaction des lois 17-02 et 03-14) et le montant par rang"
     blocs:
@@ -28,7 +31,7 @@ sections:
     todo: []  # F1 faite le 2026-12-25 (fig. prestations-af-montants)
   - id: reformes
     type: reformes
-    titre: "Les réformes, de 1972 à 2023"
+    titre: "Les réformes des allocations familiales, de 1972 à 2023"
     ancre: sec-prestations-sociales-af-reformes
     blocs:
       - {id: textes-registre, type: registre, titre: "Allocations familiales de la CNSS : textes date par date, 1959-2025"}
