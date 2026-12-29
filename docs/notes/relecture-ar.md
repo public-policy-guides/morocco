@@ -443,3 +443,9 @@ Repris du BO ar 5058 p. 3463-3464 et 3467 (lus sur l'image) : citations entre gu
 « في انتظار تنصيب الوكالة الوطنية للتأمين الصحي ». Forgé, à relire : phrases de liaison (« يحدد القانون الوعاء في قسم خاص »,
 « وتستند مراسيم نسب الاشتراك الصادرة سنة 2005 إلى المواد … », « وهو أجل لا يرد في النسخة الفرنسية »).
 Divergence fr/ar signalée dans le texte : art. 147 al. 2, délai de 12 mois présent en ar (p. 3467), absent en fr (p. 1350).
+
+## Santé, loi 60-22 (art. 3-16) et loi 21-24 (relais 107, 29/12/2026)
+
+Repris du BO ar 7204 p. 5157-5158 et du BO ar 7328 p. 5364-5365 (lus sur l'image) : citations entre guillemets ; « منظومة
+استهداف المستفيدين من برامج الدعم الاجتماعي », « مستويات التنقيط », « مدة تدريب », « مادة 14 مكررة », « في وضعية سليمة ».
+Forgé, à relire : phrases de liaison et paraphrases hors guillemets (art. 4, 9, 11 de la loi 60-22 ; art. 3 et 4 de la loi 21-24).

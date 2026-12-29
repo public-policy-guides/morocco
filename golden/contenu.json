@@ -534,11 +534,11 @@
    ]
   },
   "ar/sante/index.html": {
-   "empreinte": "d66c153a678cf4cdb83e7d5b396b1fb57312f02e",
-   "empreinte_cellules": "e97b5f2f32914a6fcc9ae4d9784dd12ad1635f8d",
+   "empreinte": "e21cbfbe64309ef34695e2466ce379421df91219",
+   "empreinte_cellules": "e57344e8da15c760f32d46d63116dd759ee6e759",
    "empreinte_titres": "162dc018d0bb14fb57dd1020d1597f6bb8d0a78a",
    "figures": 4,
-   "mots_prose": 6211,
+   "mots_prose": 6578,
    "n_cellules": 893,
    "titres": [
     "المحتويات",
@@ -1096,11 +1096,11 @@
    ]
   },
   "fr/sante/index.html": {
-   "empreinte": "ccca00e0ba29de2036cf4eaec222f0e00e6c4d2b",
-   "empreinte_cellules": "cc18adf7b48fc024ec07c14c2c3b5ddbea757d37",
+   "empreinte": "ea02a22fe7c023efb934ef02e0434d5fcf9cd5bb",
+   "empreinte_cellules": "422a49ca179f7acf192aa96681e9739ee384ff5d",
    "empreinte_titres": "198a8143ae1231c402c7d4d2684bce9ca8a17ee6",
    "figures": 4,
-   "mots_prose": 6634,
+   "mots_prose": 6969,
    "n_cellules": 893,
    "titres": [
     "Table des matières",

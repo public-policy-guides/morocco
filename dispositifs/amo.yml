@@ -7,8 +7,10 @@
 # p. 7679 et 7681 (PDF p. 9 et 11) ; BO ar 7258 p. 11291 (PDF p. 9) ; recueil AMO de la CNSS
 # (19 nov. 2024) p. 79 et 81. Les étapes « revenus forfaitaires » et « lois de 2017 » reprennent
 # des lectures sur l'image faites par sources-mena (95e-96e sessions), non refaites ici.
-# Valeurs NON reprises car lues seulement par OCR ou couche texte : articles de la loi 65-00
-# (assiette, art. 46-48, 107, 148) ; loi 60-22 (stage, art. 7) ; décrets du BO 7043 bis.
+# Relus sur l'image depuis (session Maroc) : loi 65-00 art. 45-48, 106-113, 147-148 (BO fr 5058
+# p. 1339-1340, 1346-1347, 1350 ; ar p. 3455, 3463-3464, 3467) ; loi 60-22 entière (BO ar 7204
+# p. 5156-5158, 29/12/2026) ; loi 21-24 (BO ar 7328 p. 5364-5365) ; décrets du BO 7043 bis (juriste,
+# relais 106). Versés au chapitre (site/*/sante/index.qmd), pas en étapes ici sauf la loi 21-24.
 
 id: amo
 titre: Assurance maladie obligatoire de base
@@ -347,12 +349,14 @@ etapes:
         nature: "يُحدث القانون رقم 60.22 التأمين الإجباري الأساسي عن المرض الخاص بالأشخاص القادرين على تحمل واجبات الاشتراك الذين لا يزاولون أي نشاط، ويتولى تدبيره الصندوق الوطني للضمان الاجتماعي. ويحدد المرسوم رقم 2.23.690 اشتراكًا شهريًا حسب مؤشر السجل الاجتماعي الموحد: 144 درهمًا فوق 9,3264284 وإلى غاية 9,5124369، ثم 176 و224 و287 و355 و454 و611 درهمًا، و1 164 درهمًا فوق 11,013068. ويدخل القانون حيز التنفيذ في اليوم الأول من الشهر الموالي لنشر النصوص التطبيقية (المادة 17، ص. 5158)؛ وليس للمرسوم رقم 2.23.690 (الجريدة الرسمية عدد 7258 بتاريخ 21 دجنبر 2023) تاريخ خاص به: السريان في فاتح يناير 2024، تاريخ مستنتَج."
     textes:
       - titre: Loi n° 60-22 relative au régime de l'AMO des personnes capables de s'acquitter des cotisations qui n'exercent aucune activité, promulguée par le dahir n° 1-23-41 du 25 mai 2023
+        article: art. 3-17, p. 5157-5158
         jo: BO (en arabe) n° 7204 du 15 juin 2023
-        lecture: couche texte
+        lecture: image, p. 4-6 du PDF (29/12/2026)
         cle: bo-7204-2023
         traductions:
           ar:
             titre: "القانون رقم 60.22 المتعلق بنظام التأمين الإجباري الأساسي عن المرض الخاص بالأشخاص القادرين على تحمل واجبات الاشتراك الذين لا يزاولون أي نشاط مأجور أو غير مأجور، الصادر بتنفيذه الظهير الشريف رقم 1.23.41 بتاريخ 5 ذي القعدة 1444 (25 ماي 2023)"
+            article: "المواد 3-17، ص. 5157-5158"
       - titre: Décret n° 2-23-690 du 15 décembre 2023 pris pour l'application de la loi n° 60-22
         article: art. 6, p. 11290-11291
         jo: BO (en arabe) n° 7258 du 21 décembre 2023
@@ -362,6 +366,15 @@ etapes:
           ar:
             titre: "المرسوم رقم 2.23.690 الصادر في فاتح جمادى الآخرة 1445 (15 دجنبر 2023) بتطبيق القانون رقم 60.22 المتعلق بنظام التأمين الإجباري الأساسي عن المرض الخاص بالأشخاص القادرين على تحمل واجبات الاشتراك الذين لا يزاولون أي نشاط مأجور أو غير مأجور"
             article: "المادة 6، ص. 11290-11291"
+      - titre: Loi n° 21-24 fixant des dispositions particulières relatives au régime de l'AMO des personnes capables de s'acquitter des cotisations qui n'exercent aucune activité, promulguée par le dahir n° 1-24-34 du 24 juillet 2024
+        article: art. 1-4, p. 5365
+        jo: BO (en arabe) n° 7328 du 22 août 2024
+        lecture: image, p. 40-41 du PDF (29/12/2026)
+        cle: bo-7328-2024
+        traductions:
+          ar:
+            titre: "القانون رقم 21.24 بسن أحكام خاصة تتعلق بنظام التأمين الإجباري الأساسي عن المرض الخاص بالأشخاص القادرين على تحمل واجبات الاشتراك الذين لا يزاولون أي نشاط مأجور أو غير مأجور، الصادر بتنفيذه الظهير الشريف رقم 1.24.34 بتاريخ 18 من محرم 1446 (24 يوليو 2024)"
+            article: "المواد 1-4، ص. 5365"
 
   - id: couverture-cnss
     periode: texte consolidé, état au 19 novembre 2024
