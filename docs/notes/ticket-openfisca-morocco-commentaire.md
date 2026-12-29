@@ -1,3 +1,5 @@
+<!-- Depuis le 29/12/2026 (décision de l'auteur), le dépôt de travail est openfisca/openfisca-morocco
+     (https://github.com/openfisca/openfisca-morocco) ; les liens MasterSwords1/… ci-dessous sont l'historique daté (GitHub redirige). -->
 <!-- Commentaire PUBLIÉ le 2026-12-15 : https://github.com/MasterSwords1/openfisca-morocco/issues/131#issuecomment-7725182898 -->
 
 Follow-up: we went through **all** parameter files (tax, labour code, social), looking for the legal text that sets each dated value and reading the value in the Bulletin officiel. Full per-parameter tables (text, article, BO number, date, page, URL, reading mode) are available on request (CSV).
