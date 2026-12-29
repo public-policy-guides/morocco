@@ -19,7 +19,7 @@ Statuts : **LU** = lu au BO (n°, page imprimée) ; **SITE** = lu sur site offic
 - Art. 106 (3°) : pour les pensionnés des deux secteurs, l'assiette est le montant global des pensions de retraite servies, quel que soit l'âge de départ. Art. 46 : assiette = montant global de toutes les pensions (retraite, vieillesse, invalidité, ayants droit), **hors retraite complémentaire**. Art. 107 : le pensionné supporte sa cotisation ; le taux est fixé par décret. Art. 112 : si plusieurs régimes, chacun verse à l'organisme la cotisation correspondant à sa pension. Lu dans la version consolidée Adala (29/01/2026) du corpus sources-mena : **source non BO** ; l'art. 106 et 107 d'origine sont au BO 5058 (2002), non relu.
 
 ## Pour le modèle
-- Privé : 4 % (2005-08-18), 4,52 % (2016-01-01), seuil 1 289 DH/mois (910 agriculture) : à traiter comme condition d'application, non revalorisé depuis 2005 d'après les textes lus (NV pour toute révision plus tardive).
+- Privé : 4 % (2005-08-18), 4,52 % (2016-01-01), seuil 1 289 DH/mois (910 agriculture) jusqu'au 2011-09-25, puis minimum mensuel des pensions CNSS (2-11-464), réversion sans seuil : condition d'application.
 - Public : 2,5 % avec min 70 / max 400 DH par mois : aucune révision trouvée. L'historique 2005-2026 se réduit à une étape.
 - La date d'effet de 2-05-734/735 est la publication (aucune autre date) : 2005-08-18 (convention déjà retenue au guide).
 
@@ -27,6 +27,6 @@ Statuts : **LU** = lu au BO (n°, page imprimée) ; **SITE** = lu sur site offic
 - Édition fr de 2-14-707 : BO fr 6314 du 4/12/2014, p. 4770-4771 (PDF p. 18-19), lue sur l'image le 28/12/2026 : art. 1 (art. 3, premier alinéa : « Le taux de cotisation due par les titulaires de pensions est fixé à 4,52 % sur le montant global des pensions de base », suite sans modification), art. 2 (vigueur au 1er janvier 2016) ; conforme à l'édition ar (BO 6310). Même décret : salariés du privé 4,52 % (+ 1,85 %), marins pêcheurs à la part 1,36 % / 1,70 %, assurance volontaire 4,52 %.
 - Art. 19 de la loi 54-23 (entrée en vigueur) et divergence 1.25.68 / 1.26.01 : non relus.
 - BO fr 7478 absent de la collecte (trou) ; seule l'édition ar est lue.
-- Seuils 910/1 289 DH : dispositions postérieures à 2005 non cherchées (décrets des seuils, éventuelle revalorisation).
+- Seuils 910/1 289 DH : RÉSOLU (relais 101, lu sur l'image) : le décret 2-11-464 du 6/9/2011 (BO ar 5981 du 26/9/2011 p. 4731 ; BO fr 5984 du 6/10/2011 p. 2207-2208 ; sans date d'effet, donc 2011-09-26) récrit l'art. 3 : seuil = « montant minimum mensuel des pensions d'invalidité ou de vieillesse servies par la CNSS » (décret 2-96-318 modifié par 2-08-360) ; pensions de réversion soumises « quel que soit le montant ». Le 2-14-707 ne récrit que le taux du premier alinéa (« …… », « La suite sans modification »). Pour le modèle : seuil 910/1 289 du 2005-08-18 au 2011-09-25, puis minimum des pensions CNSS ; réversion sans seuil dès 2011-09-26.
 - Quatre décrets AMO 2022-2024 (2-22-190, 2-23-690, 2-24-770 pour « Amo Chamil ») non examinés quant aux pensionnés ; décrets 2-22-797 / 2-23-866 (Tadamon) non pertinents a priori.
 - Pages CNOPS/CNSS : extraits de recherche seulement (le fetch a échoué).
