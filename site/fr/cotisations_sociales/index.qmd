@@ -54,6 +54,20 @@ Au total, l'employeur paie 19,49 % jusqu'au [plafond](#g-plafond-cotisation) et 
 
 L'assiette elle-même est définie par l'article 19 du dahir portant loi n° 1-72-184. La loi n° 20-02, promulguée par le dahir du 13 juin 2002, en récrit une partie : les sommes perçues directement ou par l'entremise d'un tiers à titre de pourboire entrent dans l'assiette, à l'exclusion des pourboires versés au personnel des établissements hôteliers et des résidences touristiques classés [@bo-5030-2002, article unique, p. 822; @bo-5029-2002-ar, p. 2266]. L'édition arabe du Bulletin officiel, dont l'édition française est la traduction officielle, exclut le pourboire de l'assiette « pour les établissements hôteliers et les résidences touristiques classés », sans mentionner leur personnel. Le Bulletin officiel ne publie que l'extrait modifié de l'article ; la loi ne fixe pas de date d'effet propre.
 
+La loi n° 02-24, promulguée par le dahir n° 1-25-02 du [20 février 2025]{.insecable}, récrit à nouveau l'article 19 [@bo-7383-2025, art. 1 (art. 19 du dahir), p. 1524]. Elle exclut de l'assiette certains éléments de salaire, les indemnités et sommes que l'employeur verse pour couvrir des frais justifiés engagés dans l'exercice du travail, ainsi que les indemnités de rupture de la relation de travail ; un texte réglementaire en fixe la liste, les conditions et les plafonds d'exonération. Elle limite aussi les jours de cotisation à 26 par mois, sans que le salaire déclaré par jour soit inférieur au salaire minimum légal d'une journée. Le décret n° 2-25-266 du 24 avril 2025 confie ces précisions à un arrêté de l'autorité de tutelle de la CNSS [@bo-7399-2025, décret n° 2-25-266, art. 3, p. 2390].
+
+L'arrêté n° 1314-25 de la ministre de l'économie et des finances du 19 mai 2025, publié le 29 septembre 2025, dresse cette liste en 44 rubriques [@bo-7443-2025, arrêté n° 1314.25, annexe, p. 7324-7332]. Par exemple :
+
+- l'indemnité de transport vers le lieu de travail, exonérée dans la limite de 500 DH par mois (750 DH hors du périmètre urbain) si le domicile est à 2 km au moins ;
+- l'indemnité de représentation, dans la limite de 10 % du salaire de base ;
+- les indemnités de licenciement et de dommages-intérêts fixées par conciliation devant l'inspection du travail, jugement ou sentence arbitrale, dans la limite de 1 000 000 DH ;
+- les indemnités de départ volontaire ou de mise à la retraite, dans la limite de 2 080 fois le salaire minimum horaire (260 fois le salaire minimum journalier en agriculture) ;
+- la prime de panier, dans la limite de deux fois le salaire minimum horaire par jour de travail ;
+- les primes de naissance, de mariage, de rentrée scolaire ou du mouton de l'Aïd et les dons, dans la limite de 5 000 DH par an et par salarié ;
+- l'indemnité de stage d'insertion, comprise entre 1 600 et 6 000 DH par mois.
+
+Un arrêté n° 1315-25 du même jour règle le calcul des jours de cotisation et la redistribution des revenus des marins pêcheurs à la part [@bo-7443-2025, arrêté n° 1315.25, art. 2 à 7, p. 7332-7333]. Un rectificatif corrige la rédaction de deux rubriques de l'arrêté n° 1314-25 sans en changer les chiffres [@bo-7464-2025, p. 9245]. Ni la loi ni les arrêtés ne fixent de date d'effet propre, et aucune édition française n'a été repérée au 30 décembre 2026. Aucun texte publié antérieur à 2025 fixant ces exclusions n'a été trouvé.
+
 La CNSS perçoit en outre, pour le compte de l'Office de la formation professionnelle et de la promotion du travail, la taxe de formation professionnelle : 1,6 % de la masse salariale, à la charge des seuls employeurs, assise sur l'ensemble des rémunérations brutes, avantages en nature compris (décret n° 2-73-633 du 22 mai 1974, art. 3 à 6 ; taux fixé par le décret n° 2-86-820 du 31 décembre 1986) [@cnss-recueil-ss-2024, p. 74].
 
 ## Les taux fixés en 1993 {#sec-cotisations-sociales-taux-1993}
