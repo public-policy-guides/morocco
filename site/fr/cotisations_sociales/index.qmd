@@ -130,7 +130,7 @@ tm.riche(t, "ma.hcp_s13_editions", slug="cotisations-d61",
 
 Les éditions se révisent. Pour 2022, les cotisations passent de 82 449 millions de dirhams (comptes des secteurs 2022) à 89 830 millions (comptes provisoires 2024). Pour 2023, elles passent de 99 266 à 100 068 millions.
 
-La révision de 2022 se retrouve dans les cotisations sociales à la charge des employeurs. Pour l'ensemble de l'économie, elles passent de 60 812 à 68 361 millions de dirhams entre les comptes des secteurs 2022 et 2023 [@hcp-secteurs-2022; @hcp-secteurs-2023]. Les salaires bruts, eux, ne bougent que de −2 713 millions. Le HCP n'écrit pas le motif de cette révision.
+La révision de 2022 se retrouve dans les cotisations sociales à la charge des employeurs. Pour l'ensemble de l'économie, elles passent de 60 812 à 68 361 millions de dirhams entre les comptes des secteurs 2022 et 2023 [@hcp-secteurs-2022; @hcp-secteurs-2023]. Les salaires bruts, eux, ne bougent que de −2 713 millions. Par employeur, la hausse vient surtout des sociétés non financières, dont les cotisations passent de 30 450 à 35 553 millions de dirhams. Suivent les administrations publiques employeurs (de 25 331 à 27 288 millions) et les ménages employeurs (de 944 à 1 432 millions) [@hcp-secteurs-2022; @hcp-secteurs-2023]. L'année 2021 est révisée dans le même sens, plus faiblement : les cotisations reçues par les administrations publiques passent de 76 536 à 80 159 millions. Le HCP n'écrit pas le motif de cette révision.
 
 ```{python}
 #| output: asis
