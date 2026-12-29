@@ -3032,7 +3032,7 @@
       ]
     },
     "page": "292",
-    "note": "BO fr du 5 février 1960, p. 292 (PDF p. 22, col. droite) : visas du dahir 1-57-257, du décret 2-57-1386 (art. 18, complété par le 2-58-1243) et du décret 2-59-2034 ; art. 1 (9 %, aussi pour les salaires payés dans ces territoires par les employeurs de la zone sud), art. 2 (plafond mensuel 50 000 francs), art. 3 (en vigueur le 1er janvier 1960) ; signé Maati Bouabid. PDF image, lu sur l'image le 2026-12-29 ; repéré par LegiMaroc. Édition arabe non lue.",
+    "note": "BO fr du 5 février 1960, p. 292 (PDF p. 22, col. droite) : visas du dahir 1-57-257, du décret 2-57-1386 (art. 18, complété par le 2-58-1243) et du décret 2-59-2034 ; art. 1 (9 %, aussi pour les salaires payés dans ces territoires par les employeurs de la zone sud), art. 2 (plafond mensuel 50 000 francs), art. 3 (en vigueur le 1er janvier 1960) ; signé Maati Bouabid. PDF image, lu sur l'image le 2026-12-29 ; repéré par LegiMaroc. Édition arabe : BO ar 2471 du 4 mars 1960, p. 778 (clé bo-2471-1960-ar).",
     "accessed": {
       "date-parts": [
         [
@@ -6945,5 +6945,34 @@
       ]
     },
     "title-short": "BO ar 2539 (1961)"
+  },
+  {
+    "id": "bo-2471-1960-ar",
+    "type": "legislation",
+    "title": "قرار لوزير الشغل والشؤون الاجتماعية فى تحديد مقدار واجب الانخراط الذى يدفعه الى صندوق الاعانة الاجتماعية المشغلون باقليم طنجة والمنطقة السابقة للحماية الاسبانية",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2471",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/1960/BO_2471_ar.PDF",
+    "issued": {
+      "date-parts": [
+        [
+          1960,
+          3,
+          4
+        ]
+      ]
+    },
+    "page": "778",
+    "note": "BO ar du 6 ramadan 1379 (4 mars 1960), ص. 778 (PDF p. 10 : col. droite, intitulé, visas du dahir 1.57.257, du décret 2.57.1386 complété par le 2.58.1243 (« ولا سيما الفصل 18 منه ») et du décret 2.59.2034, الفصل الأول (9 %, aussi pour les salaires versés dans ces territoires par les employeurs de la zone sud), الفصل الثاني (plafond mensuel 50.000 francs) ; col. gauche en haut : الفصل الثالث (en vigueur au 1er janvier 1960), « وحرر بالرباط فى 15 يناير 1960 », signé « المعطى بوعبيد », « صدر النص بالفرنسية في عدد 2467 بتاريخ (5-2-60) »). La cotisation y est nommée « واجب الانخراط ». PDF image, lu sur l'image le 2026-12-29 ; repéré par LegiMaroc (sommaire ar).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "title-short": "BO ar 2471 (1960)"
   }
 ]
