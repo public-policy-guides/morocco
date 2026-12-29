@@ -6251,6 +6251,35 @@
     "title-short": "BO 6495 bis ar (2016)"
   },
   {
+    "id": "bo-4026-1989-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.89.204 صادر في 21 من جمادى الأولى 1410 (21 ديسمبر 1989) بتنفيذ القانون رقم 05.89 المحددة بموجبه السن التي يحال إلى التقاعد عند بلوغها المستخدمون المنخرطون في النظام الجماعي لمنح رواتب التقاعد",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "4026",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/1989/BO_4026_ar.PDF",
+    "issued": {
+      "date-parts": [
+        [
+          1989,
+          12,
+          27
+        ]
+      ]
+    },
+    "page": "1775",
+    "note": "BO ar n° 4026 du 27 décembre 1989, p. 1775 (PDF p. 33) ; PDF image, lu sur l'image le 29/12/2026 : art. 1 (سن الستين أو السن التي يحق لهم عند بلوغها الحصول على راتب تقاعد بمقتضى الفصل 19), art. 2 (أجل أقصاه 6 أشهر ; report faute d'années de service), art. 3, art. 4 (effet au premier jour du mois qui suit la publication ; abrogation de l'art. 34 du dahir 1.77.216). Texte original, rubrique « نظام موظفي الإدارات العمومية » ; repéré par LegiMaroc (sgg.gov.ma/legimaroc), absent du sommaire lu le 27/12. L'édition de traduction officielle est le BO 4027 (fr), p. 40.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "title-short": "BO 4026 ar (1989)"
+  },
+  {
     "id": "bo-4027-1990",
     "type": "legislation",
     "title": "Dahir n° 1-89-204 du 21 joumada I 1410 (21 décembre 1989) portant promulgation de la loi n° 05-89 fixant la limite d'âge des personnels relevant du régime collectif d'allocation de retraite",
@@ -6267,7 +6296,7 @@
       ]
     },
     "page": "40",
-    "note": "BO du 3 janvier 1990, p. 40 (PDF p. 40) ; PDF image, lu sur l'image le 27/12/2026 : art. 1 (limite d'âge à 60 ans ou âges équivalents des emplois dits actifs), art. 2 (mise à la retraite dans un délai de six mois au plus), art. 3, art. 4 (effet au premier jour du mois qui suit la publication ; abrogation de l'art. 34 du dahir 1-77-216). Texte arabe annoncé au BO n° 4026 du 27 décembre 1989 : absent des sommaires des BO ar 4026 et 4027 (lus le 27/12/2026).",
+    "note": "BO du 3 janvier 1990, p. 40 (PDF p. 40) ; PDF image, lu sur l'image le 27/12/2026 : art. 1 (limite d'âge à 60 ans ou âges équivalents des emplois dits actifs), art. 2 (mise à la retraite dans un délai de six mois au plus), art. 3, art. 4 (effet au premier jour du mois qui suit la publication ; abrogation de l'art. 34 du dahir 1-77-216). Texte arabe : BO ar n° 4026 du 27 décembre 1989, p. 1775 (bo-4026-1989-ar), repéré par LegiMaroc le 29/12/2026. Art. 2, 2e alinéa : report de la mise à la retraite des personnels ne justifiant pas des années de services valables nécessaires.",
     "accessed": {
       "date-parts": [
         [

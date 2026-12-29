@@ -313,6 +313,11 @@ BO 6176 p. 5720. Forgé : phrases de liaison (« ويعود الحد الأدن�
 ## RCAR, loi 05-89 (2026-12-27, site/ar/retraites/index.qmd, § sec-retraites-rcar)
 Rendu de l'arabe sur l'édition fr seulement (BO fr 4027 p. 40) : le texte original (BO ar 4026, page non repérée au sommaire) n'a pas été lu ;
 « حد سن المستخدمين », « الأعمار المعترف بمعادلتها » sont forgés, à aligner sur le BO ar 4026.
+RÉSOLU (2026-12-29) : texte original lu sur l'image au BO ar 4026 p. 1775 (repéré par LegiMaroc) ; phrase réécrite sur ses
+termes (« يحال إلى التقاعد ... عند بلوغهم سن الستين أو السن التي يحق لهم عند بلوغها الحصول على راتب تقاعد بمقتضى الفصل 19 »,
+« عند انقضاء أجل أقصاه 6 أشهر », « ترجأ إحالتهم », « فاتح الشهر التالي لتاريخ نشره », « تنسخ أحكام الفصل 34 ») ; termes forgés
+retirés. Forgé restant : liaisons (« ويقضي ... بأن »). Remarque : l'ar dit « l'âge ouvrant droit à pension en vertu du
+fasl 19 » là où le fr dit « âges reconnus équivalents pour les emplois dits actifs » ; chaque édition suit son texte.
 
 ## RCAR, rectificatif de 1978 et placements de 2007 (2026-12-27, site/ar/retraites/index.qmd, § sec-retraites-rcar)
 Repris des BO ar lus sur l'image : BO 3403 p. 160 (« استدراك », « فيما يخص الأعوان المرسمين التابعين للمؤسسات العمومية »,
