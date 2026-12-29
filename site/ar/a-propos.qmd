@@ -35,7 +35,7 @@ format:
 <!-- Premier jet, à faire relire par un arabophone (Q308 a). -->
 
 أُعِدَّ هذا الدليل وبُرمِج بمساعدة وكلاء ذكاء اصطناعي، تحت إشراف مؤلفه. تحيل الأرقام والمراجع القانونية إلى مصادر
-محفوظة. وتُبيَّن النصوص التي لم يراجعها إنسان بعدُ على أنها مسودات أولى. انظر [سياسة استخدام الذكاء الاصطناعي](https://github.com/public-policy-guides/core/blob/main/docs/conventions/politique-ia.md).
+محفوظة. وتُبيَّن النصوص التي لم يراجعها إنسان بعدُ على أنها مسودات أولى. انظر [سياسة استخدام الذكاء الاصطناعي](https://public-policy-guides.github.io/ai-policy.fr.html).
 
 ## الترخيص والاستشهاد
 
