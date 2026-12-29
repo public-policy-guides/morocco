@@ -659,7 +659,7 @@ limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (
       RAMED → Tadamon d'office au 1/12/2022, 2-08-177 abrogé) versés à amo.yml et sante (fr) ;
       AMO Chamil : effet 1/1/2024 écrit comme DÉDUIT (loi 60-22 art. 17) ; taux 70/90 % datés
       de 2005 (2-09-299 et 2-14-706 ne touchent que l'art. 1). Reste : BO 5542 (2-07-233), humain.
-- [ ] Suites AMO / ASD : loi 65-00 (art. 46-48, 107,
+- [ ] Suites AMO / ASD : loi 65-00 ([x] art. 45-48 lus sur l'image fr p. 1339-1340 et ar p. 3455, versés au volume santé fr + ar relais 106, clé bo-5058-2002-ar ; reste art. 107,
       148) et loi 60-22 en OCR/couche texte seulement, non reprises ; [x] revenus forfaitaires du
       BO 7043 bis : CLOS relais 106 (30/12) — déjà versés au volume retraites (§ sec-retraites-tns-forfaits, clé
       bo-7043bis-2021, lus sur l'image) ; relus sur l'image par le juriste (/tmp/bo7043/note.md, mêmes multiples) ;

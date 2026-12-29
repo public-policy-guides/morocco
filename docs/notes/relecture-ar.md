@@ -430,3 +430,8 @@ Repris du BO ar 6944 bis p. 8390 (LF 2021, art. 15, lu sur l'image) : « حسا�
 Phrase de renvoi au volume des retraites (§ sec-retraites-tns-forfaits), forgée, à relire : « أما المضاعفات المحددة فئةً فئةً
 منذ سنة 2020 … فمفصلة في مجلد التقاعد », « للاشتراك … الأساس نفسه ». Termes repris du BO ar 7043 bis (« المساهمة المهنية
 الموحدة », « المقاولين الذاتيين »).
+
+## Santé, loi 65-00 art. 46-48 (assiette et taux, relais 106, 30/12/2026)
+
+Repris du BO ar 5058 p. 3455 (lu sur l'image) : citations entre guillemets ; « وعاء », « معاش التقاعد التكميلي », « الاحتياطي
+الأمني », « الفرقاء الاجتماعيين ». Forgé, à relire : « ويضع القانون كذلك قواعد الاشتراكات ».

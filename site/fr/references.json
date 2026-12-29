@@ -7490,5 +7490,34 @@
       ]
     },
     "title-short": "Rapport CST, PLF 2026"
+  },
+  {
+    "id": "bo-5058-2002-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.02.296 صادر في 25 من رجب 1423 (3 أكتوبر 2002) بتنفيذ القانون رقم 65.00 بمثابة مدونة التغطية الصحية الأساسية",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "5058",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/2002/BO_5058_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2002,
+          11,
+          21
+        ]
+      ]
+    },
+    "page": "3449-3468",
+    "note": "BO ar du 16 ramadan 1423 (21 novembre 2002), loi p. 3449-3468 (sommaire) ; ص. 3455 (PDF p. 9) : المواد 45 إلى 51 (ressources, assiette, taux), lues sur l'image le 2026-12-30. Copie : corpus morocco, jo/pdf/ar/2002/BO_5058_ar.pdf.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "title-short": "BO ar 5058 (2002)"
   }
 ]
