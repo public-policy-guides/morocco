@@ -7381,5 +7381,63 @@
       ]
     },
     "title-short": "BO 7485 (2026)"
+  },
+  {
+    "id": "bo-7443-2025",
+    "type": "legislation",
+    "title": "قرار لوزيرة الاقتصاد والمالية رقم 1314.25 صادر في 19 ماي 2025 بتحديد عناصر الأجر والتعويضات والمبالغ التي يؤديها المشغل للأجير لتغطية النفقات المثبتة … وكذا شروط وسقف إعفائها من وعاء الاشتراك ؛ قرار رقم 1315.25 بتحديد معايير وكيفيات احتساب أيام الاشتراك برسم نظام الضمان الاجتماعي وكيفيات إعادة توزيع المداخيل الإجمالية للبحارة الصيادين بالمحاصة",
+    "container-title": "الجريدة الرسمية",
+    "number": "7443",
+    "URL": "https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7443_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          29
+        ]
+      ]
+    },
+    "page": "7324-7333",
+    "note": "BO ar n° 7443 du 29 septembre 2025 (pas d'édition fr repérée au 30/12/2026) : arrêté 1314.25 (visa décret 2.25.266, art. 3, 1er tiret), annexe de 44 rubriques en 7 chapitres, p. 7324-7332 (transport 500/750 DH, ≥ 2 km, p. 7326 ; représentation 10 %, licenciement 1 000 000 DH, départ 2 080 × SMIG/h ou 260 × SMIG/j, panier 2 × SMIG/h, p. 7327 ; prestations sociales 5 000 DH/an, p. 7328 ; stage 1 600-6 000 DH, p. 7329) ; arrêté 1315.25 (jours de cotisation, 26 par mois ; redistribution des revenus des marins à la part), p. 7332-7333. Aucune date d'effet ni abrogation. Signés Nadia Fettah. Lu sur l'image (p. 7326-7329) le 2026-12-30 ; repéré par LegiMaroc.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "title-short": "BO 7443 (2025)"
+  },
+  {
+    "id": "bo-7464-2025",
+    "type": "legislation",
+    "title": "استدراك خطإ وقع بالجريدة الرسمية عدد 7443 بتاريخ 29 سبتمبر 2025، الصفحتان 7329 و7330 (قرار لوزيرة الاقتصاد والمالية رقم 1314.25)",
+    "container-title": "الجريدة الرسمية",
+    "number": "7464",
+    "URL": "https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7464_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          11
+        ]
+      ]
+    },
+    "page": "9245",
+    "note": "BO ar n° 7464 du 11 décembre 2025, p. 9245 (PDF p. 11) : rectifie la rédaction des rubriques 24 (stage d'insertion : « للباكلوريا » → « الباكلوريا ») et 28 (téléphone : suppression de « أساسا ») de l'annexe de l'arrêté 1314.25 ; aucun chiffre changé. Lu sur l'image le 2026-12-30.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "title-short": "BO 7464 (2025)"
   }
 ]
