@@ -285,9 +285,7 @@ print(vues.table("af_cnss_evolution",
                  "tbl-prestations-af", links=True, attrs=".striped"))
 ```
 
-<!-- TODO (rapporteur) : tbl-prestations-af commence en 1979 (paramètres du modèle, décembre 2026) ; les montants de 1963 (16 DH) et 1966 (24 DH) sont à verser dans le dépôt des paramètres puis à rafraîchir (ppg-tables), non à écrire à la main. -->
-
-Les montants antérieurs à 1979, 16 DH par enfant en 1963 puis 24 DH en 1966, sont donnés avec leurs textes dans @tbl-prestations-af-etapes et en @sec-prestations-sociales-af-reformes.
+Les montants de 1963 (16 DH par enfant) et de 1966 (24 DH) sont replacés parmi les autres conditions du régime, avec leurs textes, dans @tbl-prestations-af-etapes et en @sec-prestations-sociales-af-reformes.
 
 L'allocation familiale ne se cumule pas avec l'[aide sociale directe](#g-aide-sociale-directe) pour un même enfant, et l'aide spéciale aux enfants orphelins ou abandonnés placés en institution ne vise que l'enfant qui n'est couvert par aucun régime d'allocations familiales [@bo-7253-2023, art. 5; @bo-7468-2025, art. 1, p. 9966] (@sec-prestations-sociales-asd).
 

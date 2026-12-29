@@ -1,5 +1,7 @@
 | Effet | Rangs 1 à 3 (par enfant et par mois) | Rangs 4 à 6 (par enfant et par mois) | Texte |
 |---|---|---|---|
+| 29 novembre 1963 | 16 DH | 16 DH | [Décret n° 2-63-426 du 11 novembre 1963, art. 1 (BO n° 2666 du 29 novembre 1963, p. 1849) — seize dirhams par enfant, quel que soit son rang ; le décret ne fixe pas de date d'effet : choix de modélisation, daté de sa publication](https://www.sgg.gov.ma/BO/bo_fr/1963/bo_2666_fr.pdf#page=13) |
+| 1^er^ janvier 1966 | 24 DH | 24 DH | [Décret royal n° 1007-65 du 31 décembre 1965, art. 1 et 2 (BO n° 2778 du 26 janvier 1966, p. 112) — 24 DH par enfant au 1er janvier 1966](https://www.sgg.gov.ma/BO/bo_fr/1966/bo_2778_fr.pdf#page=2) |
 | 1^er^ janvier 1979 | 36 DH | 36 DH | [Décret n° 2-78-622 du 23 avril 1979, art. 1 (BO n° 3469 du 25 avril 1979, p. 258) — 36 DH par enfant au 1er janvier 1979, quel que soit son rang](https://www.sgg.gov.ma/BO/bo_fr/1979/bo_3469_fr.pdf#page=10) |
 | 1^er^ janvier 1988 | 54 DH | 36 DH | [Décret n° 2-87-745 du 30 décembre 1987, art. 1, nouvel art. 2 du décret n° 2-79-691 (BO n° 3923 du 6 janvier 1988, p. 47) — 54 DH par enfant dans la limite de trois enfants, 36 DH pour chacun des suivants](https://www.sgg.gov.ma/BO/bo_fr/1988/bo_3923_fr.pdf#page=47) |
 | 1^er^ janvier 1991 | 80 DH | 36 DH | [Décret n° 2-91-51 du 20 février 1991, art. 1 (BO n° 4088 du 6 mars 1991, p. 105) — 80 DH](https://www.sgg.gov.ma/BO/bo_fr/1991/bo_4088_fr.pdf#page=7) |
