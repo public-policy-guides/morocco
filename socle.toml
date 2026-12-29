@@ -21,6 +21,9 @@ source = "fr"
 cible = "ar"
 modele = "gemini-2.5-flash"
 terminologie = ["glossaire.yml"]
+# G3 (Q281 a, Q283 a) : ppg-verify-all échoue sur les divergences de parité nouvelles par rapport à la base
+# (les 76 héritées restent tolérées).
+blocking = "new"
 
 # Besoins documentaires (lu par `ppg-needs`) : index du corpus du dépôt de sources.
 [besoins]
