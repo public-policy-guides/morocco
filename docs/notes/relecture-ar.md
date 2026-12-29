@@ -449,3 +449,11 @@ Divergence fr/ar signalée dans le texte : art. 147 al. 2, délai de 12 mois pr�
 Repris du BO ar 7204 p. 5157-5158 et du BO ar 7328 p. 5364-5365 (lus sur l'image) : citations entre guillemets ; « منظومة
 استهداف المستفيدين من برامج الدعم الاجتماعي », « مستويات التنقيط », « مدة تدريب », « مادة 14 مكررة », « في وضعية سليمة ».
 Forgé, à relire : phrases de liaison et paraphrases hors guillemets (art. 4, 9, 11 de la loi 60-22 ; art. 3 et 4 de la loi 21-24).
+
+## Compensation et FAPSCS, exécution de la LF 2024 (relais 108, 29/12/2026)
+
+Repris du rapport ar de la Cour des comptes (cdc-relf-2024, p. 40 et tableau 72 p. 81, lus sur l'image) : « دعم أثمنة
+الاستهلاك والإجراءات المواكبة », « فصل التكاليف المشتركة للتسيير », « الاعتمادات النهائية / المفتوحة », intitulés des
+dotations par produit et des mesures d'accompagnement, « الالتزامات بالنفقات », « النفقات المأمور بصرفها المؤشر عليها ».
+Forgé, à relire : « المكتب الوطني المهني للحبوب والقطاني » (nom de l'ONICL, repris de l'usage, absent des pages lues ;
+la synthèse citée est en français), phrases de comparaison avec la SCRT et le rapport sur la compensation.

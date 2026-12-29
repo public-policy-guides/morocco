@@ -7547,5 +7547,57 @@
         ]
       ]
     }
+  },
+  {
+    "id": "cdc-relf-2024",
+    "type": "report",
+    "title": "تقرير حول تنفيذ قانون المالية برسم سنة 2024 (Rapport sur l'exécution de la loi de finances pour l'année 2024, rapport détaillé, en arabe)",
+    "URL": "https://www.courdescomptes.ma/publication/rapport-sur-lexecution-de-la-loi-de-finances-au-titre-de-lannee-2024/",
+    "publisher": "Cour des comptes",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "note": "Rapport daté de juin 2026, 167 p. ; corpus sources-morocco, national-sources/cdc-relf-2024-ar.pdf. Page imprimée = page du PDF − 26. § 123-125 (p. 40) et tableau 72 (p. 81) lus sur l'image le 2026-12-29.",
+    "title-short": "Cour des comptes, exécution de la LF 2024"
+  },
+  {
+    "id": "cdc-relf-2024-synthese",
+    "type": "report",
+    "title": "Rapport sur l'exécution de la loi de finances pour l'année 2024 : principales conclusions et recommandations",
+    "URL": "https://www.courdescomptes.ma/publication/rapport-sur-lexecution-de-la-loi-de-finances-au-titre-de-lannee-2024/",
+    "publisher": "Cour des comptes",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "note": "Synthèse en français, juin 2026, 16 p. ; corpus sources-morocco, national-sources/cdc-relf-2024-synthese-fr.pdf (couche texte). Pages imprimées 8-9.",
+    "title-short": "Cour des comptes, exécution de la LF 2024, synthèse"
   }
 ]
