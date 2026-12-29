@@ -128,13 +128,25 @@ Les taux en vigueur au 31 décembre 2022 « seront progressivement majorés ou m
 
 Source : [@bo-7154bis-2022, pp. 2164-2165], recoupé avec [@dgi-cgi-2026, pp. 475-477]. Note de lecture : une colonne par année d'ouverture de l'exercice ; « DH » : dirhams ; « M DH » : millions de dirhams ; « CDG » : Caisse de dépôt et de gestion. La retenue sur les dividendes relève des articles 19 et 73-II-C-3°.
 
-Trois règles encadrent ce calendrier. Le taux de 20 % reste applicable, pendant toute la période, aux sociétés dont le bénéfice net est compris entre 300 001 et 1 000 000 de dirhams. Les sociétés qui s'engagent à investir au moins 1,5 milliard de dirhams restent à 20 % de 2023 à 2026. Une société dont le bénéfice net a atteint 100 millions de dirhams ne bénéficie d'aucun taux inférieur, même si son bénéfice redescend sous ce seuil au cours de la période [@bo-7154bis-2022, p. 2165]. Les acomptes provisionnels se calculent aux taux de l'exercice (article 247-XXXVII-B) [@bo-7154bis-2022, p. 2165].
+Trois règles encadrent ce calendrier :
+
+- le taux de 20 % reste applicable, pendant toute la période, aux sociétés dont le bénéfice net est compris entre 300 001 et 1 000 000 de dirhams ;
+- les sociétés qui s'engagent à investir au moins 1,5 milliard de dirhams restent à 20 % de 2023 à 2026 ;
+- une société dont le bénéfice net a atteint 100 millions de dirhams ne bénéficie d'aucun taux inférieur, même si son bénéfice redescend sous ce seuil au cours de la période [@bo-7154bis-2022, p. 2165].
+
+Les acomptes provisionnels se calculent aux taux de l'exercice (article 247-XXXVII-B) [@bo-7154bis-2022, p. 2165].
 
 Le régime transitoire couvre les exercices ouverts jusqu'au 31 décembre 2026 ; la loi de finances 2023 renvoie elle-même au taux de l'article 19-I « à compter du 1^er^ janvier 2027 » [@bo-7154bis-2022, p. 2170]. Le taux de 10 % de retenue sur les dividendes fait partie de la norme de référence retenue par le rapport sur les dépenses fiscales de 2026, avec les taux de 20 %, 35 % et 40 % [@mef-depenses-fiscales-plf2026, p. 3].
 
 ### La cotisation minimale {#sec-fiscalite-is-cotisation}
 
-La [cotisation minimale](#g-cotisation-minimale) (article 144 du code général des impôts) est un minimum d'impôt calculé en proportion du chiffre d'affaires, dû par les sociétés comme par les contribuables à l'impôt sur le revenu imposés sur leur résultat net. La loi de finances 2023 en fixe le taux à 0,25 % ; 0,15 % pour les ventes des entreprises commerciales qui portent sur certains produits ; 4 % pour les professions définies aux articles 89-I-12° et 91-VI-1° [@bo-7154bis-2022, p. 2158]. Ces taux valent pour les exercices ouverts à compter du 1^er^ janvier 2023 [@bo-7154bis-2022, p. 2170]. Selon la Cour des comptes, le taux de droit commun était auparavant de 0,50 % du chiffre d'affaires [@cdc-rapport-2025-2026, p. 9190]. Le code de 2007 fixe en effet la cotisation à 0,50 %, à 0,25 % pour les ventes de produits pétroliers, de gaz, de beurre, d'huile, de sucre, de farine, d'eau et d'électricité, et à 6 % pour les professions libérales, avec un minimum de 1 500 dirhams pour les sociétés [@bo-5487bis-2007, p. 69]. Le taux de droit commun est de 0,75 % dans l'édition du code du 1^er^ janvier 2019 [@dgi-cgi-2019, p. 241], de 0,50 % dans l'édition 2021, porté à 0,60 % pour les entreprises dont le résultat courant hors amortissements est déficitaire deux exercices consécutifs après la période d'exonération [@dgi-cgi-2021, p. 250], et l'édition 2022 ajoute un taux de 0,40 % pour les entreprises dont ce résultat est positif [@dgi-cgi-2022, p. 252].
+La [cotisation minimale](#g-cotisation-minimale) (article 144 du code général des impôts) est un minimum d'impôt calculé en proportion du chiffre d'affaires, dû par les sociétés comme par les contribuables à l'impôt sur le revenu imposés sur leur résultat net. La loi de finances 2023 en fixe le taux à :
+
+- 0,25 % ;
+- 0,15 % pour les ventes des entreprises commerciales qui portent sur certains produits ;
+- 4 % pour les professions définies aux articles 89-I-12° et 91-VI-1° [@bo-7154bis-2022, p. 2158].
+
+Ces taux valent pour les exercices ouverts à compter du 1^er^ janvier 2023 [@bo-7154bis-2022, p. 2170]. Selon la Cour des comptes, le taux de droit commun était auparavant de 0,50 % du chiffre d'affaires [@cdc-rapport-2025-2026, p. 9190]. Le code de 2007 fixe en effet la cotisation à 0,50 %, à 0,25 % pour les ventes de produits pétroliers, de gaz, de beurre, d'huile, de sucre, de farine, d'eau et d'électricité, et à 6 % pour les professions libérales, avec un minimum de 1 500 dirhams pour les sociétés [@bo-5487bis-2007, p. 69]. Le taux de droit commun est de 0,75 % dans l'édition du code du 1^er^ janvier 2019 [@dgi-cgi-2019, p. 241], de 0,50 % dans l'édition 2021, porté à 0,60 % pour les entreprises dont le résultat courant hors amortissements est déficitaire deux exercices consécutifs après la période d'exonération [@dgi-cgi-2021, p. 250], et l'édition 2022 ajoute un taux de 0,40 % pour les entreprises dont ce résultat est positif [@dgi-cgi-2022, p. 252].
 
 En 2026, le taux de 0,15 % s'applique aux ventes de produits pétroliers, de gaz, de beurre, d'huile, de sucre, de farine, d'eau, d'électricité et de médicaments. La cotisation ne peut être inférieure à 3 000 dirhams pour les sociétés et à 1 500 dirhams pour les contribuables à l'impôt sur le revenu imposés selon le régime du résultat net réel ou simplifié [@dgi-cgi-2026, pp. 268-270].
 
