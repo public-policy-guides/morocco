@@ -23,6 +23,10 @@ Statuts : **LU** = lu au BO (n°, page imprimée) ; **SITE** = lu sur site offic
 - Public : 2,5 % avec min 70 / max 400 DH par mois : aucune révision trouvée. L'historique 2005-2026 se réduit à une étape.
 - La date d'effet de 2-05-734/735 est la publication (aucune autre date) : 2005-08-18 (convention déjà retenue au guide).
 
+## Relais 104 (30/12/2026) : décret 2-07-233 lu
+
+Décret 2-07-233 du 28/6/2007 (BO fr 5548 p. 985-986 ; BO ar 5542 p. 2308, images) : majoration patronale 1,5 % (et non 1,85 %, qui vient du 2-14-707 en 2016) ; art. 3 : pensionnés 4 % si le montant global des pensions de base ≥ 500 DH/mois, sans distinction de secteur ; vigueur au 1/8/2007 (édition ar seulement). Le tableau ci-dessus est donc incomplet : seuils 910/1 289 du 18/8/2005 au 31/7/2007, 500 DH du 1/8/2007 au 25/9/2011, puis minimum des pensions CNSS. openfisca-morocco (amo.yaml, nœud pensions) le modélisait déjà (dates : 1/1/2006, 1/8/2007, 1/10/2011) : pas de PR modèle AMO des pensions à ouvrir.
+
 ## Reports et lacunes
 - Édition fr de 2-14-707 : BO fr 6314 du 4/12/2014, p. 4770-4771 (PDF p. 18-19), lue sur l'image le 28/12/2026 : art. 1 (art. 3, premier alinéa : « Le taux de cotisation due par les titulaires de pensions est fixé à 4,52 % sur le montant global des pensions de base », suite sans modification), art. 2 (vigueur au 1er janvier 2016) ; conforme à l'édition ar (BO 6310). Même décret : salariés du privé 4,52 % (+ 1,85 %), marins pêcheurs à la part 1,36 % / 1,70 %, assurance volontaire 4,52 %.
 - Art. 19 de la loi 54-23 et divergence 1.25.68 / 1.26.01 : RÉSOLU (relais 102, lu sur l'image, BO ar 7478 p. 865, PDF p. 83) : « يدخل هذا القانون حيز التنفيذ بعد انقضاء اثني عشر شهرا، تحتسب ابتداء من فاتح الشهر الموالي للشهر الذي تم فيه نشر هذا القانون بالجريدة الرسمية » ; publication 29/01/2026, donc 1er février 2027 (déduit). Le dahir 1.25.68 (31/12/2025) est celui de la loi 52.23 (traducteurs assermentés, BO 7478 PDF p. 35), cité juste avant au sommaire : la loi 54-23 est bien promulguée par le dahir 1.26.01 ; guide et références déjà conformes.
