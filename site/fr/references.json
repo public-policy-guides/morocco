@@ -3121,6 +3121,34 @@
     "title-short": "BO 2465 (1960)"
   },
   {
+    "id": "bo-2465-1960-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.59.148 في إحداث نظام للضمان الاجتماعي",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "2465",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1960/BO_2465_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1960,
+          1,
+          22
+        ]
+      ]
+    },
+    "note": "BO ar du 23 rajab 1379 (22 janvier 1960), p. 262 (PDF p. 2 : intitulé « ظهير شريف رقم 1.59.148 في احداث نظام للضمان الاجتماعي », art. 1, dont « منح عائلية »), p. 265 (PDF p. 5 : art. 18-30, dont art. 20, partage des cotisations) et p. 271 (PDF p. 11 : art. 83-86, signature) ; PDF image, lu sur l'image le 2026-12-27. Date hégirienne du dahir abrogé : « 11 جمادى الثانية 1377 » en ar, « 2 joumada II 1377 » en fr (même date grégorienne, 25/12/1957). URL sur le motif des autres BO ar, non testée. ص. 273 (PDF p. 13, col. droite) : مرسوم رقم 2.59.234 [sic ; 2.59.2034 au sommaire et au BO fr] « بشأن صندوق التعاون الاجتماعي », الفصلان الأول والثاني, lu sur l'image le 2026-12-29.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "title-short": "BO ar 2465 (1960)"
+  },
+  {
     "id": "bo-2467-1960",
     "type": "legislation",
     "title": "Arrêté du ministre du travail et des questions sociales du 15 janvier 1960 fixant le taux de la cotisation à verser à la Caisse d'aide sociale par les employeurs de la province de Tanger et de l'ancienne zone de protectorat espagnol",
