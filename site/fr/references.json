@@ -7234,5 +7234,63 @@
       ]
     },
     "title-short": "BO 2493 (1960)"
+  },
+  {
+    "id": "bo-3230bis-1974",
+    "type": "legislation",
+    "title": "Dahir portant loi n° 1-74-447 du 11 ramadan 1394 (28 septembre 1974) approuvant le texte du code de procédure civile",
+    "container-title": "Bulletin officiel du Royaume du Maroc",
+    "number": "3230 bis",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1974/bo_3230bis_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1974,
+          9,
+          30
+        ]
+      ]
+    },
+    "page": "1320",
+    "note": "BO fr n° 3230 bis du 30 septembre 1974, p. 1320 (PDF p. 16, col. droite) : section IX « De l'inventaire », art. 241 (deux adoul désignés par le juge, d'office ou à la requête de toute partie intéressée ; l'inventaire comporte la date, l'indication de ceux qui y ont procédé, du lieu et des parties qui l'ont demandé, la désignation et l'estimation des biens immobiliers, effets, meubles, valeurs et numéraires). Édition arabe : BO ar 3230 bis p. 2764 (« الفرع التاسع — الإحصاء », الفصل 241). Code abrogé par la loi n° 58-25 (art. 644 ; BO ar 7485). PDF image, lu sur l'image le 2026-12-30 ; repéré par LegiMaroc.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "title-short": "BO 3230 bis (1974)"
+  },
+  {
+    "id": "bo-7485-2026-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.26.07 صادر في 22 من شعبان 1447 (11 فبراير 2026) بتنفيذ القانون رقم 58.25 المتعلق بالمسطرة المدنية",
+    "container-title": "الجريدة الرسمية",
+    "number": "7485",
+    "URL": "https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7485_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          23
+        ]
+      ]
+    },
+    "page": "1262-1263",
+    "note": "الجريدة الرسمية عدد 7485 (23 فبراير 2026)، ص. 1262-1263 (PDF p. 44-45) : « الفرع الثامن — إحصاء التركة », art. 300 (inventaire, s'il y a motif, dans l'année du décès, par deux adoul que désigne « القاضي المكلف بالتوثيق » d'office ou à la demande de tout intéressé ; contenu : date, auteurs, lieu, parties, estimation des immeubles, titres, meubles, valeurs et numéraire) et art. 301 (contestations, juge des référés) ; art. 643 (vigueur six mois après la publication) et 644 (abrogation du dahir 1-74-447), p. 1308. Pas d'édition française officielle repérée au 30/12/2026. Corpus : corpus/jo/pdf/ar/2026/BO_7485_Ar.pdf ; lu sur l'image le 2026-12-30.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "title-short": "BO 7485 (2026)"
   }
 ]

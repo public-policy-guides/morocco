@@ -272,7 +272,7 @@ La donation est taxée sur la valeur des biens que les parties déclarent, « sa
 | Donation en ligne directe, entre époux, frères et sœurs, ou dans le cadre de la [kafala](#g-kafala) | 1,5 % | 133-I-C-4° |
 | Donation hors de ce cercle | 3 % (meubles), 5 % (terrains nus), 6 % (fonds de commerce) | 133-I-B, G et A |
 | Partage entre copropriétaires, cohéritiers et coassociés (actif net) | 1,5 % | 133-I-C-6° |
-| Inventaire après décès (actif brut, hors habitation principale du défunt) | 1 % | 133-I-D-9° ; 131-17° |
+| [Inventaire après décès](#g-inventaire-deces) (actif brut, hors habitation principale du défunt) | 1 % | 133-I-D-9° ; 131-17° |
 | Délivrance de legs | 1 % | 133-I-D-4° |
 | Testament | droit fixe de 200 dirhams | 135-II-2° |
 
