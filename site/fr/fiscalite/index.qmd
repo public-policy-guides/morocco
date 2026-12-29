@@ -373,6 +373,8 @@ La Situation des charges et ressources du Trésor (SCRT), publiée par la Direct
 
 Les deux séries ne s'enchaînent donc pas. En 2024, la TVA à l'intérieur vaut 43 669 millions de dirhams dans le bulletin de la TGR et 29 877 millions dans la SCRT.
 
+La Cour des comptes, dans son rapport sur l'exécution de la loi de finances 2024, part du projet de loi de règlement et retient des montants proches de ceux du bulletin de la TGR : 314 332,6 millions de dirhams de recettes fiscales, 73 474,1 millions d'impôt sur les sociétés, 60 117,9 millions d'impôt sur le revenu et 102 140,9 millions de TVA, dont 43 677,2 millions à l'intérieur [@cdc-relf-2024, tab. 11, p. 19; @cdc-relf-2024-synthese, p. 5]. Le bulletin de la TGR donne 314 478, 73 474, 60 117 et 102 141 millions ; la SCRT, 300 147, 70 339, 60 144 et 89 287 millions [@tgr-bmsfp-2025-12; @mef-scrt-2024-12].
+
 ## Les recettes brutes, 2024 et 2025 {#sec-fiscalite-bmsfp}
 
 ```{python}
