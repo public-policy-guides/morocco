@@ -4,7 +4,7 @@ La santé : financement des soins, [assurance maladie obligatoire](#g-amo) et d�
 
 Ce volume est une ébauche. Il présente les régimes de l'assurance maladie obligatoire (AMO) et leurs cotisations d'après le Bulletin officiel, la dépense de santé de 2022 et ses financeurs d'après les comptes nationaux de la santé, puis la population couverte et les dépenses des organismes.
 
-<!-- TODO : comptes de la santé après 2022 (non publiés au 13 décembre 2026) ; rapports annuels globaux de l'AMO (ANAM) ; articles de la loi 65-00 (assiette, art. 46-48) et de la loi 60-22 lus par OCR ou couche texte seulement ; effectifs AMO par régime (ACAPS 2023, tableaux 26 à 29) et réserves (tableaux 41 à 44) non repris. Dispositif : dispositifs/amo.yml. -->
+<!-- TODO : comptes de la santé après 2022 (non publiés au 13 décembre 2026) ; rapports annuels globaux de l'AMO (ANAM) ; articles de la loi 60-22 lus par OCR ou couche texte seulement ; effectifs AMO par régime (ACAPS 2023, tableaux 26 à 29) et réserves (tableaux 41 à 44) non repris. Dispositif : dispositifs/amo.yml. -->
 
 {{< include _gen/overview-policies.md >}}
 
@@ -40,6 +40,8 @@ tm.riche(p, ("ma.acaps_amo_regimes", "ma.hcp_s1_editions", "ma.hcp_b111_ressourc
 ## Les régimes de l'AMO et leurs cotisations {#sec-sante-regimes}
 
 La loi n° 65-00 portant code de la couverture médicale de base, promulguée le 3 octobre 2002, institue l'AMO. Elle la confie à la Caisse nationale de sécurité sociale (CNSS) pour les salariés du secteur privé et à la Caisse nationale des organismes de prévoyance sociale (CNOPS) pour le secteur public ; les taux de cotisation sont fixés par décret [@bo-5058-2002; @bo-5344-2005]. Les premiers décrets de taux paraissent en 2005. L'AMO s'étend ensuite aux [travailleurs non salariés](#g-amo-tns) (loi n° 98-15 de 2017) [@bo-6586-2017], puis, après la loi-cadre n° 09-21 de 2021 sur la protection sociale [@bo-7132-2022], aux personnes qui ne peuvent pas cotiser, à la place du régime d'assistance médicale (RAMED), en décembre 2022, et aux personnes sans activité capables de cotiser, en décembre 2023. La loi n° 37.25 (dahir n° 1.25.53 du 4 août 2025) remplace le premier alinéa de l'article 6 de la loi n° 65-00 : lorsque les deux conjoints sont assurés chacun de leur côté, les enfants sont déclarés auprès de l'organisme assureur du père ou de celui de la mère, après accord des conjoints [@bo-7433-2025, p. 6756].
+
+La loi pose aussi les règles des cotisations. Chaque régime définit l'assiette selon le statut de rémunération du salarié ou la nature du revenu du non-salarié. Pour les titulaires de pensions, les cotisations sont assises sur le montant global des pensions de retraite, de vieillesse, d'invalidité ou d'ayants cause, à l'exception de la pension de retraite complémentaire. La cotisation des étudiants est un forfait fixé par voie réglementaire (art. 46). Le taux doit assurer l'équilibre financier de chaque régime, compte tenu des prestations, des coûts de gestion, du prélèvement au profit de l'Agence nationale de l'assurance maladie et de la réserve de sécurité (art. 47). Il est fixé par décret pour chaque régime et chaque catégorie d'assurés, sur proposition de l'Agence. En cas de déséquilibre, il est réajusté dans les mêmes conditions, après consultation des partenaires sociaux (art. 48) [@bo-5058-2002, p. 1339-1340; @bo-5058-2002-ar, p. 3455].
 
 | Régime | Cotisation | Texte |
 |---|---|---|
