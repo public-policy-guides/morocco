@@ -369,3 +369,20 @@ site/ar/a-propos.qmd : texte commun repris du gabarit du socle (premier jet, Q30
 
 Titres ar forgés (proposés par l'architecte, à relire) : prestations « الإرساء: صندوق الإعانة الاجتماعية، 1942-1961 », « نظام الضمان الاجتماعي، من ظهير 1959 إلى ظهير 1972 », « التعويضات العائلية اليوم: الشروط والمبلغ », « إصلاحات التعويضات العائلية، من 1972 إلى 2023 » ; fiscalité « الضريبة على الدخل للأجراء والمتقاعدين », « قانون المالية لسنة 2027 والضريبة على الدخل » ; caisses « إدارة الصندوق الوطني للضمان الاجتماعي والوصاية عليه، 1972-1993 », « المجلس الإداري للصندوق الوطني للضمان الاجتماعي في القانون رقم 17.02، 2004-2025 », « إدارة الصندوق الوطني للضمان الاجتماعي في القانون رقم 02.24، 2025 ». Usage de « الإرساء » et graphie « 17.02 / 02.24 » à confirmer.
 Phrases forgées : annonce de § af-regime-1959 (« يتولى الصندوق الوطني للضمان الاجتماعي، المُحدَث بظهير 1959، أداء المنح العائلية ابتداء من فاتح أبريل 1961 بدلًا من صندوق الإعانة الاجتماعية… », reprise de l'ouverture de § af-mise-en-place) ; annonce de § fiscalite-ir-salaires (« يخضع دخل الأجراء والمتقاعدين لقواعد خاصة به… »، « ضريبة هؤلاء الملزمين ») ; « وتسير الأقسام الموالية وفق الترتيب التالي » (§ af) ; « ويتعلق التعديلان الكبيران لظهير 1972 » (§ caisses-cnss-2004) ; phrases ajoutées aux puces du plan des volumes prestations, fiscalité et caisses (« وتفصّل ذلك أربعة أقسام… »، « وللقواعد الخاصة بالأجراء والمتقاعدين قسمها… »، « … قسم خاص بكل منهما »).
+
+## Décret 2.57.1386 (BO ar 2365), prestations, § af-mise-en-place (2026-12-29)
+
+Citations recopiées de l'image (p. 426-430). Phrases de liaison forgées, à relire : « وكان نصه بالفرنسية قد صدر في العدد
+2361 … وهذه النشرة غير متاحة » ; « ولا يتبين من النص هل هما شرطان مجتمعان أم استثناءان » (art. 11, enfant unique) ;
+« ويحيل المرسوم، كما يحيل الظهير، على قرارات وزير الشغل والشؤون الاجتماعية في تقدير الاعانات وفي أقصى مبلغ الأجرة
+المعتمد وفي مقدار الاشتراكات » ; « الصيادون بالمساهمة » (BO : « الصيادين بالمساهمة ») ; « الولد المزاول لدروس الصناعة »
+(BO : « الولد المزاول لدروس الصناعة طبق الشروط المقررة … »). Question : la clause « enfant unique » de l'art. 11 se
+lit-elle en arabe comme deux conditions cumulées ou comme deux exceptions ?
+
+## Décret 2.59.2034 et arrêté du 15/1/1960 (Tanger, ancienne zone espagnole), § af-mise-en-place (2026-12-29)
+
+Citations du BO ar 2465 p. 273 (image). Forgé, à relire : « ولم يكن النظام يشمل آنذاك إلا المنطقة الفرنسية السابقة » ;
+« ويسمي النص العربي لهذا المرسوم الصندوقَ «صندوق التعاون الاجتماعي»… » ; phrase sur l'arrêté du 15/1/1960 (édition ar non
+lue : « سقف شهري », « هذين الإقليمين », « يفوق بنقطة واحدة »). Question : le BO ar nomme la caisse « صندوق التعاون
+الاجتماعي » dans le 2.59.2034 et « صندوق الاعانة الاجتماعية » ailleurs ; le guide garde la seconde hors citation.
+
