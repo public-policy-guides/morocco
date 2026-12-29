@@ -28,6 +28,7 @@ site:
   parties_mono_volume: aplatir
   pages_generales:
   - index
+  - {id: a-propos, menu: true}
   - {id: contribute, menu: true}
 parties:
 - titre: I. الإطار
