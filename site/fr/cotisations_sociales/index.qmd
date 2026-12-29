@@ -64,9 +64,23 @@ L'arrêté n° 1314-25 de la ministre de l'économie et des finances du 19 mai 2
 - les indemnités de départ volontaire ou de mise à la retraite, dans la limite de 2 080 fois le salaire minimum horaire (260 fois le salaire minimum journalier en agriculture) ;
 - la prime de panier, dans la limite de deux fois le salaire minimum horaire par jour de travail ;
 - les primes de naissance, de mariage, de rentrée scolaire ou du mouton de l'Aïd et les dons, dans la limite de 5 000 DH par an et par salarié ;
-- l'indemnité de stage d'insertion, comprise entre 1 600 et 6 000 DH par mois.
+- l'indemnité de stage d'insertion, comprise entre 1 600 et 6 000 DH par mois ;
+- le pourboire versé au personnel des hôtels et des résidences classés, à condition que le salaire déclaré ne soit pas inférieur au salaire minimum légal pour 26 jours de travail [@bo-7443-2025, arrêté n° 1314.25, annexe, rubrique 31, p. 7330] ;
+- les sommes versées à des prestataires de services non inscrits à la taxe professionnelle ni au registre du commerce et sans identifiant commun de l'entreprise, dans la limite de 5 000 DH par an ; les commissions des agents des établissements d'assurance et de crédit et des intermédiaires non inscrits à la taxe professionnelle et les sommes versées à des retraités du secteur public, dans la limite du tiers [@bo-7443-2025, arrêté n° 1314.25, annexe, rubriques 36, 37, 39 et 40, p. 7331].
 
-Un arrêté n° 1315-25 du même jour règle le calcul des jours de cotisation et la redistribution des revenus des marins pêcheurs à la part [@bo-7443-2025, arrêté n° 1315.25, art. 2 à 7, p. 7332-7333]. Un rectificatif corrige la rédaction de deux rubriques de l'arrêté n° 1314-25 sans en changer les chiffres [@bo-7464-2025, p. 9245]. Ni la loi ni les arrêtés ne fixent de date d'effet propre, et aucune édition française n'a été repérée au 30 décembre 2026. Aucun texte publié antérieur à 2025 fixant ces exclusions n'a été trouvé.
+À l'inverse, les sommes versées aux agents bénéficiaires d'un contrat d'assistance technique ne sont pas exonérées, quelle que soit leur nature [@bo-7443-2025, arrêté n° 1314.25, annexe, rubrique 42, p. 7332].
+
+Un arrêté n° 1315-25 du même jour règle le calcul des jours de cotisation et la redistribution des revenus des marins pêcheurs à la part [@bo-7443-2025, arrêté n° 1315.25, art. 2 à 7, p. 7332-7333].
+
+Chaque mois déclaré donne au plus 26 jours de cotisation. Après chaque mois, la CNSS répartit les revenus déclarés par chaque marin depuis le début de l'année sur les mois écoulés. Le coefficient de répartition est N~G~ = ΣG~i~ / (S × H), où G~i~ désigne les revenus déclarés au titre de chaque mois, S le salaire minimum horaire légal des activités non agricoles et H le nombre d'heures de travail d'un mois. Ce coefficient est comparé au nombre N~1~ de mois déclarés ou déjà répartis et au nombre N~2~ de mois écoulés dans l'année :
+
+- si N~G~ est inférieur à N~1~, rien n'est réparti ;
+- s'il est égal à N~1~, la répartition se fait à parts égales sur ces N~1~ mois ; s'il atteint ou dépasse N~2~, sur les N~2~ mois ;
+- entre les deux, elle porte sur un nombre de mois égal à la partie entière de N~G~, les mois déjà déclarés ou répartis passant en premier.
+
+Chaque mois retenu reçoit au moins S × H, soit le salaire minimum d'un mois [@bo-7443-2025, arrêté n° 1315.25, art. 2 à 4, p. 7332-7333]. Les déclarations reçues après la fin du mois de mars de l'année suivante ne sont pas réparties, et la répartition cesse au mois de l'attribution d'une pension d'invalidité ou de vieillesse ou du décès [@bo-7443-2025, arrêté n° 1315.25, art. 6 et 7, p. 7333].
+
+Un rectificatif corrige la rédaction de deux rubriques de l'arrêté n° 1314-25 sans en changer les chiffres [@bo-7464-2025, p. 9245]. Ni la loi ni les arrêtés ne fixent de date d'effet propre, et aucune édition française n'a été repérée au 30 décembre 2026. Aucun texte publié antérieur à 2025 fixant ces exclusions n'a été trouvé.
 
 La CNSS perçoit en outre, pour le compte de l'Office de la formation professionnelle et de la promotion du travail, la taxe de formation professionnelle : 1,6 % de la masse salariale, à la charge des seuls employeurs, assise sur l'ensemble des rémunérations brutes, avantages en nature compris (décret n° 2-73-633 du 22 mai 1974, art. 3 à 6 ; taux fixé par le décret n° 2-86-820 du 31 décembre 1986) [@cnss-recueil-ss-2024, p. 74].
 
