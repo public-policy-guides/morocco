@@ -7089,5 +7089,34 @@
       ]
     },
     "title-short": "BO ar 3933 (1988)"
+  },
+  {
+    "id": "bo-1937-1949",
+    "type": "legislation",
+    "title": "Arrêté du directeur du travail et des questions sociales du 14 novembre 1949 déterminant, pour le calcul des cotisations à la caisse d'aide sociale, la valeur des pourboires et des avantages en nature perçus par certaines catégories de travailleurs",
+    "container-title": "Bulletin officiel (Protectorat)",
+    "number": "1937",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1949/bo_1937_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1949,
+          12,
+          9
+        ]
+      ]
+    },
+    "page": "1515",
+    "note": "BO n° 1937 du 9 décembre 1949, p. 1515 (PDF p. 15) : art. 1 (valeur fixée par l'arrêté du secrétaire général du Protectorat du 16 juillet 1949, celui du salaire minimum), art. 2 (ouvreuses des établissements cinématographiques : taux journaliers par catégorie A-C et zone 1-4, de 416 à 251 francs), art. 3 (abroge l'arrêté du 20 janvier 1948). Pas d'édition arabe (arrêté directorial, Protectorat). PDF image, lu sur l'image.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "title-short": "BO 1937 (1949)"
   }
 ]
