@@ -415,11 +415,11 @@
    ]
   },
   "ar/prestations_sociales/index.html": {
-   "empreinte": "553a5f99e92ae25e98e51a5c289495c6533e3304",
+   "empreinte": "cbe8670ed2fce0bc235576c439d534c1876b7a0f",
    "empreinte_cellules": "9c93376be6f405623ebe323bd04ac8d0300fbde7",
-   "empreinte_titres": "4a8a4c8ac9f9dd0ee99e066da0d6b468583baa82",
+   "empreinte_titres": "609a02ff129be62ba10932fd54b1cf20d52efc58",
    "figures": 5,
-   "mots_prose": 15939,
+   "mots_prose": 16059,
    "n_cellules": 599,
    "titres": [
     "المحتويات",
@@ -434,7 +434,7 @@
     "1.6.1 صندوق الإعانة الاجتماعية، 1942-1950",
     "1.6.2 تعديلات 1951-1952 وظهير 1957",
     "1.6.3 اشتراك المشغلين، 1950-1958",
-    "1.6.4 آخر نصوص صندوق الإعانة الاجتماعية، 1959-1960",
+    "1.6.4 آخر نصوص صندوق الإعانة الاجتماعية، 1959-1961",
     "1.7 نظام الضمان الاجتماعي، من ظهير 1959 إلى ظهير 1972",
     "1.7.1 نظام 1959 وتعديلاته، 1959-1962",
     "1.7.2 مبلغ التعويض، 1963-1979",
@@ -970,11 +970,11 @@
    ]
   },
   "fr/prestations_sociales/index.html": {
-   "empreinte": "f130d8e7c04cf5a8daeb7729e3dba651c2ac55c2",
+   "empreinte": "43e005eb91fdc9702d01a9db4e2c753c1985ecb9",
    "empreinte_cellules": "062c7759762e052c6f1d51aeeece7685a9e54d69",
-   "empreinte_titres": "8e5440b742c9bf95e7755da680b1076e79158643",
+   "empreinte_titres": "6d7845f5431359c30901c053e06e2710b77097e2",
    "figures": 5,
-   "mots_prose": 17574,
+   "mots_prose": 17726,
    "n_cellules": 623,
    "titres": [
     "Table des matières",
@@ -989,7 +989,7 @@
     "1.6.1 La Caisse d'aide sociale, 1942-1950",
     "1.6.2 Les retouches de 1951-1952 et le dahir de 1957",
     "1.6.3 La cotisation des employeurs, 1950-1958",
-    "1.6.4 Les derniers textes de la Caisse d'aide sociale, 1959-1960",
+    "1.6.4 Les derniers textes de la Caisse d'aide sociale, 1959-1961",
     "1.7 Le régime de sécurité sociale, du dahir de 1959 à celui de 1972",
     "1.7.1 Le régime de 1959 et ses retouches, 1959-1962",
     "1.7.2 Le montant de l'allocation, 1963-1979",
