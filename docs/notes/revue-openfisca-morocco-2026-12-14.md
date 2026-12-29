@@ -1,3 +1,5 @@
+<!-- Depuis le 29/12/2026 (décision de l'auteur), le dépôt de travail est openfisca/openfisca-morocco
+     (https://github.com/openfisca/openfisca-morocco) ; les liens MasterSwords1/… ci-dessous sont l'historique daté (GitHub redirige). -->
 # Revue de MasterSwords1/openfisca-morocco (2026-12-14)
 
 Dépôt lu : https://github.com/MasterSwords1/openfisca-morocco, commit 9adcd14 (15/12/2026, publication PyPI).
