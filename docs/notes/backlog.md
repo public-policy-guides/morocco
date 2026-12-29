@@ -659,8 +659,8 @@ limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (
       RAMED → Tadamon d'office au 1/12/2022, 2-08-177 abrogé) versés à amo.yml et sante (fr) ;
       AMO Chamil : effet 1/1/2024 écrit comme DÉDUIT (loi 60-22 art. 17) ; taux 70/90 % datés
       de 2005 (2-09-299 et 2-14-706 ne touchent que l'art. 1). Reste : BO 5542 (2-07-233), humain.
-- [ ] Suites AMO / ASD : loi 65-00 ([x] art. 45-48 lus sur l'image fr p. 1339-1340 et ar p. 3455, versés au volume santé fr + ar relais 106, clé bo-5058-2002-ar ; reste art. 107,
-      148) et loi 60-22 en OCR/couche texte seulement, non reprises ; [x] revenus forfaitaires du
+- [ ] Suites AMO / ASD : loi 65-00 ([x] art. 45-48 lus sur l'image fr p. 1339-1340 et ar p. 3455, versés au volume santé fr + ar relais 106, clé bo-5058-2002-ar ; [x] art. 106-113, 147-148 lus sur l'image fr p. 1346-1347, 1350 et ar p. 3463-3464, 3467, versés au volume santé fr + ar relais 107 (29/12) ; visa des décrets de 2005 (art. 46-48, 106, 107, 148) relu sur l'image BO 5344 p. 610 ; divergence art. 147 al. 2 (délai de 12 mois en ar seulement) dite dans le texte)
+      et loi 60-22 en OCR/couche texte seulement, non reprises ; [x] revenus forfaitaires du
       BO 7043 bis : CLOS relais 106 (30/12) — déjà versés au volume retraites (§ sec-retraites-tns-forfaits, clé
       bo-7043bis-2021, lus sur l'image) ; relus sur l'image par le juriste (/tmp/bo7043/note.md, mêmes multiples) ;
       renvoi ajouté au volume santé fr + ar (même assiette AMO et retraite) ; image du BO 4988 (taux CNSS) ;

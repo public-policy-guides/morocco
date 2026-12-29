@@ -435,3 +435,11 @@ Phrase de renvoi au volume des retraites (§ sec-retraites-tns-forfaits), forgé
 
 Repris du BO ar 5058 p. 3455 (lu sur l'image) : citations entre guillemets ; « وعاء », « معاش التقاعد التكميلي », « الاحتياطي
 الأمني », « الفرقاء الاجتماعيين ». Forgé, à relire : « ويضع القانون كذلك قواعد الاشتراكات ».
+
+## Santé, loi 65-00 art. 106-113, 147-148 (financement, régime transitoire, entrée en vigueur ; relais 107, 29/12/2026)
+
+Repris du BO ar 5058 p. 3463-3464 et 3467 (lus sur l'image) : citations entre guillemets ; « طرائق التمويل », « رجال التأطير
+والصف بالقوات المساعدة », « النظام الجماعي لمنح رواتب التقاعد », « واجب الاشتراك », « من المنبع », « مساهمة أرباب العمل »,
+« في انتظار تنصيب الوكالة الوطنية للتأمين الصحي ». Forgé, à relire : phrases de liaison (« يحدد القانون الوعاء في قسم خاص »,
+« وتستند مراسيم نسب الاشتراك الصادرة سنة 2005 إلى المواد … », « وهو أجل لا يرد في النسخة الفرنسية »).
+Divergence fr/ar signalée dans le texte : art. 147 al. 2, délai de 12 mois présent en ar (p. 3467), absent en fr (p. 1350).
