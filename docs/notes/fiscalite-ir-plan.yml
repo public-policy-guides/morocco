@@ -1,5 +1,8 @@
 # Plan des blocs engendrés (ppg-generate) du dispositif impot-revenu, édition française.
 # La prose du chapitre est écrite à la main dans site/fr/fiscalite/index.qmd ; ce plan ne sert qu'aux blocs _gen/.
+# Depuis les scissions C6 (relais 96, PR #177), la prose tient en trois `##` : sec-fiscalite-ir (barème, famille),
+# sec-fiscalite-ir-salaires (frais, pensions, indemnités), sec-fiscalite-ir-2027 ; ce plan ne range que les blocs,
+# ses id de section restent inchangés (noms des fichiers _gen/).
 chapitre: {titre: "Le barème de l'impôt sur le revenu", ancre: sec-fiscalite-ir, prefixe: ir}
 dispositif: dispositifs/impot-revenu.yml
 qmd: site/fr/fiscalite/index.qmd
