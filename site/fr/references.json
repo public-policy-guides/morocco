@@ -7031,5 +7031,63 @@
       ]
     },
     "title-short": "BO ar 5981 (2011)"
+  },
+  {
+    "id": "bo-3933-1988",
+    "type": "legislation",
+    "title": "Décret n° 2-88-144 du 25 rejeb 1408 (14 mars 1988) modifiant l'arrêté du 19 ramadan 1368 (16 juillet 1949) déterminant la valeur des pourboires et des avantages en nature perçus par certaines catégories de travailleurs et entrant en ligne de compte pour le calcul du salaire minimum",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3933",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1988/bo_3933_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1988,
+          3,
+          16
+        ]
+      ]
+    },
+    "page": "110",
+    "note": "BO n° 3933 du 16 mars 1988, p. 110 (PDF p. 2) : art. 1, barème de la nourriture du personnel des hôtels, cafés et restaurants (S.M.L. × 1 jusqu'à 898,99 DH ; × 1,5 de 899 à 1 470,99 ; × 2 de 1 471 à 2 116,99 ; × 2,5 à partir de 2 117 DH) ; art. 2 : en vigueur le premier jour du mois suivant la publication. Visa : décret 2-87-764. PDF image, lu sur l'image.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "title-short": "BO 3933 (1988)"
+  },
+  {
+    "id": "bo-3933-1988-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.88.144 صادر في 25 من رجب 1408 (14 مارس 1988) بتغيير القرار الصادر في 19 من رمضان 1368 (16 يوليو 1949) بتحديد قيمة الوهبات والمنافع العينية الممنوحة لبعض فئات الشغالين والداخلة في تقدير الأجرة الدنيا",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3933",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1988/BO_3933_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1988,
+          3,
+          16
+        ]
+      ]
+    },
+    "page": "263",
+    "note": "BO ar du 27 rejeb 1408 (16 mars 1988), p. 263 (PDF p. 3) : art. 1 (barème de la nourriture, mêmes tranches que l'édition fr) et art. 2 (« يعمل به ابتداء من اليوم الأول من الشهر التالي لنشره ») ; PDF image, lu sur l'image. URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "title-short": "BO ar 3933 (1988)"
   }
 ]

@@ -269,8 +269,8 @@ verify-all --tout vert. Reprise du dépouillement : décret 2-85-853 (BO 3885, s
 FAIT (relais 67, PR #85) : BO 3923 (6/1/1988, fr p. 46-47) / BO ar 3922 (30/12/1987, p. 1340), images : décret 2-87-745 récrit l'art. 2
 du 2-79-691 : AU 1/1/1988, 54 DH par enfant dans la limite de trois enfants, 36 DH pour les suivants → le montant par rang date de 1988,
 non de 2008 (corrigé fr + ar : tableau des étapes, § 1972-2004, § 2008, note, sources de la figure). Sommaire fr : « 2-87-145 » (coquille).
-Repérés (sommaires 1987-1988) : [x] 2-85-853 (relais 69), 2-87-764 et 2-87-702 (relais 70) versés ; [ ] 2-88-144 (BO 3933, 14/3/1988, pourboires et
-avantages en nature, non versé, voir 2-92-486) ; BO 3910 : convention bilatérale (hors champ). [x] Sommaires 1993-2008 relevés (relais 71).
+Repérés (sommaires 1987-1988) : [x] 2-85-853 (relais 69), 2-87-764 et 2-87-702 (relais 70) versés ; [x] 2-88-144 (BO 3933, 14/3/1988, pourboires et
+avantages en nature ; FAIT relais 103 : BO fr p. 110 / ar p. 263, images, barème nourriture 898,99 … 2 117 DH, vigueur 1/4/1988 ; clés bo-3933-1988, bo-3933-1988-ar ; versé fr + ar) ; BO 3910 : convention bilatérale (hors champ). [x] Sommaires 1993-2008 relevés (relais 71).
 FAIT le 2026-12-25 (relais 64) : [x] suite du 2-20-659 après juillet 2022 — recherche négative (pdftotext de la collecte ar BO 7053-7469,
 sauf 7410 ; aucun texte modificatif ; note tns-forfaits § Reports). [x] montants en DH : durée 2 288 h (Code du travail art. 184, BO 5210
 p. 621, image) × SMIG horaire du volume prestations → valeur de référence 33 885,28 DH (2020) à 41 000,96 DH (2026), fr + ar ; réf.
