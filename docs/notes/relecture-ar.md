@@ -359,3 +359,8 @@ SG de 1950-1952 : non cherchés en ar (absents du sommaire ar en 1950).
 ## Page « À propos » (relais 96, 29/12/2026)
 
 site/ar/a-propos.qmd : texte commun repris du gabarit du socle (premier jet, Q308 a) ; prose propre au Maroc forgée (objet du guide : « منذ عهد الحماية »، « الجريدة الرسمية » ; langues de contribution) : à relire.
+
+## Scission des sections C6 (lisibilité, branche lisibilite/c6-scissions)
+
+Titres ar forgés (proposés par l'architecte, à relire) : prestations « الإرساء: صندوق الإعانة الاجتماعية، 1942-1961 », « نظام الضمان الاجتماعي، من ظهير 1959 إلى ظهير 1972 », « التعويضات العائلية اليوم: الشروط والمبلغ », « إصلاحات التعويضات العائلية، من 1972 إلى 2023 » ; fiscalité « الضريبة على الدخل للأجراء والمتقاعدين », « قانون المالية لسنة 2027 والضريبة على الدخل » ; caisses « إدارة الصندوق الوطني للضمان الاجتماعي والوصاية عليه، 1972-1993 », « المجلس الإداري للصندوق الوطني للضمان الاجتماعي في القانون رقم 17.02، 2004-2025 », « إدارة الصندوق الوطني للضمان الاجتماعي في القانون رقم 02.24، 2025 ». Usage de « الإرساء » et graphie « 17.02 / 02.24 » à confirmer.
+Phrases forgées : annonce de § af-regime-1959 (« يتولى الصندوق الوطني للضمان الاجتماعي، المُحدَث بظهير 1959، أداء المنح العائلية ابتداء من فاتح أبريل 1961 بدلًا من صندوق الإعانة الاجتماعية… », reprise de l'ouverture de § af-mise-en-place) ; annonce de § fiscalite-ir-salaires (« يخضع دخل الأجراء والمتقاعدين لقواعد خاصة به… »، « ضريبة هؤلاء الملزمين ») ; « وتسير الأقسام الموالية وفق الترتيب التالي » (§ af) ; « ويتعلق التعديلان الكبيران لظهير 1972 » (§ caisses-cnss-2004) ; phrases ajoutées aux puces du plan des volumes prestations, fiscalité et caisses (« وتفصّل ذلك أربعة أقسام… »، « وللقواعد الخاصة بالأجراء والمتقاعدين قسمها… »، « … قسم خاص بكل منهما »).
