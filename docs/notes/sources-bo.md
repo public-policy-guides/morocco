@@ -23,4 +23,6 @@ pour les numéros bis) ; BO récents : `https://www.sgg.gov.ma/BO/FR/2873/<anné
 
 Pièges de lecture : BO ar anciens sans couche texte → `pdftoppm -r 110 -f N -l N -png` et lire l'image ; page imprimée ≠
 page PDF (noter les deux) ; l'édition fr (traduction officielle) paraît parfois après l'édition ar, sous un autre numéro
-(décret 2-20-935 : BO ar 7014, BO fr 7036).
+(décret 2-20-935 : BO ar 7014, BO fr 7036). Sous le Protectorat (vérifié 1947-1955, relais 101), l'édition ar ne
+reprend que les dahirs, arrêtés viziriels et avis : les arrêtés résidentiels et ceux du secrétaire général du
+Protectorat (Caisse d'aide sociale, BO 1835 à 2228) n'y paraissent pas ; ne pas y chercher d'édition ar.
