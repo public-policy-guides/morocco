@@ -1746,3 +1746,35 @@ entries:
       السادسة والعاشرة، و192 ساعة بين السنة الحادية عشرة والخامسة عشرة، و240 ساعة في ما يفوق السنة
       الخامسة عشرة (المادة 53).
     synonymes: [التعويض عن الفصل عن العمل]
+
+- id: inventaire-deces
+  acronyme: null
+  # Terme arabe attesté (« إحصاء التركة », loi 58-25, BO ar 7485 p. 1262). Pas d'édition française
+  # officielle de la loi 58-25 repérée (30/12/2026) : la définition française suit le texte arabe et
+  # l'art. 241 du code de 1974 (BO fr 3230 bis), qu'il reprend ; d'où « provisoire ».
+  statut: provisoire
+  source_definition: {ref: bo-7485-2026-ar, locator: "القانون رقم 58.25 المتعلق بالمسطرة المدنية، المادتان 300 و301، ص. 1262-1263"}
+  source_traduction: {ref: bo-3230bis-1974, locator: "code de procédure civile de 1974, art. 241 (« De l'inventaire »), p. 1320"}
+  references:
+  - dgi-cgi-2026
+  voir_aussi:
+  - droits-enregistrement
+  fr:
+    terme: Inventaire après décès
+    definition: >-
+      Recensement et estimation des biens d'une succession par deux adoul que désigne le juge, d'office
+      ou à la demande de tout intéressé, en présence des parties : l'acte indique sa date, ses auteurs,
+      son lieu et les parties qui l'ont demandé, et estime les immeubles, titres, meubles, valeurs et
+      numéraire. Il a lieu, s'il y a motif, dans l'année du décès (loi n° 58-25 relative à la procédure
+      civile, 2026, article 300 ; avant elle, code de procédure civile de 1974, article 241). Le code
+      général des impôts le soumet au droit d'enregistrement de 1 %.
+    synonymes: [Inventaire de la succession]
+  ar:
+    terme: إحصاء التركة
+    definition: >-
+      إحصاء أموال التركة وتقويمها بواسطة عدلين يعينهما القاضي المكلف بالتوثيق تلقائيا أو بناء على طلب
+      كل من له مصلحة، بحضور الأطراف؛ ويشمل بيان تاريخ إجرائه ومن قام به ومكانه والأطراف الذين طلبوه،
+      وتقويم الأموال العقارية والسندات والمنقولات والقيم والنقود. ويتم إذا كان له ما يبرره داخل أجل
+      سنة من تاريخ الوفاة (القانون رقم 58.25 المتعلق بالمسطرة المدنية، 2026، المادة 300؛ وقبله قانون
+      المسطرة المدنية لسنة 1974، الفصل 241). وتُخضعه المدونة العامة للضرائب لواجب التسجيل بسعر 1 %.
+    synonymes: [الإحصاء]

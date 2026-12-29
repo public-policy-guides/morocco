@@ -303,15 +303,16 @@
    ]
   },
   "ar/fiscalite/_glossaire.html": {
-   "empreinte": "d86600ee2f7469c54ad26b8804a72f7cf55a3f50",
+   "empreinte": "8a60b9b317f799654a9fc859466e823d142b9fb6",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "c8b573bdcb5c149cc632a4afc0392fc82e914e4a",
+   "empreinte_titres": "0dbdeccfce8b32c48d3d7620221fb6fddbe5a4b7",
    "figures": 0,
-   "mots_prose": 1765,
+   "mots_prose": 1900,
    "n_cellules": 0,
    "titres": [
     "المحتويات",
     "المعجم",
+    "إحصاء التركة",
     "التعويض عن الفصل",
     "الجدول التصاعدي",
     "الحجز في المنبع",
@@ -859,11 +860,11 @@
    ]
   },
   "fr/fiscalite/_glossaire.html": {
-   "empreinte": "3e4452f4f999045af88789187868df481d8b162d",
+   "empreinte": "7ab82561609d8a1a41f8b4cb2df6b23ed072dccc",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "360d5268b0c89fd38130e54f2bbff9f4a58d14ca",
+   "empreinte_titres": "d27e85e5489394bdd5d2f65139e2ffc3377d9baf",
    "figures": 0,
-   "mots_prose": 2023,
+   "mots_prose": 2178,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -879,6 +880,7 @@
     "Impôt sur le revenu (IR)",
     "Impôt sur les sociétés (IS)",
     "Indemnité de licenciement",
+    "Inventaire après décès",
     "Kafala",
     "Recettes fiscales brutes et nettes",
     "Réduction pour charges de famille",
