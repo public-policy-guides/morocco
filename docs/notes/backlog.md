@@ -457,7 +457,9 @@ limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (
   backlog.
 - [x] Champ de la ligne CNSS du tableau 10 ACAPS : trois branches du régime général (Rapport PS
   2023, p. 5, note 5) ; CNSS-LT = branche long terme. Encadré de `caisses` réécrit le 2026-12-12.
-- [ ] Révision de D.61 2022 (82 449 → 89 830 entre secteurs 2022 et provisoires 2024) : cause.
+- [x] Révision de D.61 2022 (82 449 → 89 830 entre secteurs 2022 et provisoires 2024) : cause. CLOS relais 109 : le rapport
+      secteurs 2023 ne donne aucun motif (texte relu) ; localisée au § sec-cotisations-sociales-d61 fr + ar (D.12 par employeur :
+      S.11 30 450 → 35 553, S.13 25 331 → 27 288, S.14 944 → 1 432 ; 2021 : D.61 S.13 76 536 → 80 159). Cause = question au HCP (humain).
 - [x] Comptes 2022-2025 de B111 (PIB) en PDF seulement : 2026-12-13, comptes de production et
       d'exploitation de S.1, éditions secteurs 2022-2025 (`hcp-s1-production-exploitation-pdf.csv`,
       `ma.hcp_s1_editions`, 6 identités contrôlées, écart 0) → cadre (PIB par édition), cotisations

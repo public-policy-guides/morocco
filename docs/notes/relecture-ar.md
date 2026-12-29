@@ -457,3 +457,6 @@ Repris du rapport ar de la Cour des comptes (cdc-relf-2024, p. 40 et tableau 72 
 dotations par produit et des mesures d'accompagnement, « الالتزامات بالنفقات », « النفقات المأمور بصرفها المؤشر عليها » ; tableau 11 p. 19 (fiscalité) : « المداخيل الجبائية », « مشروع قانون التصفية ».
 Forgé, à relire : « المكتب الوطني المهني للحبوب والقطاني » (nom de l'ONICL, repris de l'usage, absent des pages lues ;
 la synthèse citée est en français), phrases de comparaison avec la SCRT et le rapport sur la compensation.
+
+Relais 109 (cotisations, § sec-cotisations-sociales-d61) : forgé, à relire : « الإدارات العمومية بصفتها مشغّلة », « الأسر بصفتها
+مشغّلة » (administrations publiques et ménages en tant qu'employeurs, D.12 par secteur), phrase sur la révision de 2021.
