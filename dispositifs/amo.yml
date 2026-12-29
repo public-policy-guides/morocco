@@ -61,7 +61,7 @@ etapes:
       égales, chaque part étant comprise entre 70 et 400 DH par mois ; 2,5 % des pensions de base,
       dans les mêmes bornes ; 5 % pour les assurés volontaires du RCAR. Les décrets ne fixant pas
       d'autre date, la date d'effet retenue est celle de la publication.
-    # Traductions arabes : titre du décret 2.05.734 lu dans le recueil des textes de l'AMO de la CNSS (cnss-recueil-textes-amo-2024-11-ar.pdf, couche texte, 2026-12-15), p. 80-81 ; décret 2.05.735 (CNOPS) absent du corpus arabe : titre traduit du français.
+    # Traductions arabes : titres des décrets 2.05.734 et 2.05.735 lus sur l'image du BO ar 5344, p. 2313-2314 (29/12/2026) ; mois harmonisé sur la forme actuelle du BO (يوليوز ; l'image porte يوليو).
     traductions:
       ar:
         periode: "منذ غشت 2005"
@@ -83,7 +83,7 @@ etapes:
         cle: bo-5344-2005
         traductions:
           ar:
-            titre: "المرسوم رقم 2.05.735 بتاريخ 18 يوليوز 2005 بتحديد نسبة الاشتراك الواجب أداؤه للصندوق الوطني لمنظمات الاحتياط الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض"
+            titre: "المرسوم رقم 2.05.735 الصادر في 11 من جمادى الآخرة 1426 (18 يوليوز 2005) بتحديد نسبة الاشتراك الواجب أداؤه للصندوق الوطني لمنظمات الاحتياط الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض"
             article: "المواد 1 إلى 3، ص. 611"
 
   - id: majoration-2007
@@ -94,7 +94,7 @@ etapes:
     nature: >
       La majoration à la charge exclusive des employeurs passe de 1 % à 1,85 % de la rémunération
       brute mensuelle. Date d'effet : publication (aucune autre date relevée).
-    # Traductions arabes : date du décret 2.07.233 lue dans le recueil des textes de l'AMO de la CNSS (cnss-recueil-textes-amo-2024-11-ar.pdf, couche texte, 2026-12-15), p. 81 (renvoi en note) ; « بتغيير المرسوم رقم 2.05.734 » traduit du français.
+    # Traductions arabes : titre du décret 2.07.233 lu sur l'image du BO ar 5542, p. 2307 (29/12/2026) ; mois harmonisé (يوليوز ; l'image porte يوليو).
     traductions:
       ar:
         periode: "منذ يوليوز 2007"
@@ -107,7 +107,7 @@ etapes:
         cle: cnss-recueil-amo-2024
         traductions:
           ar:
-            titre: "المرسوم رقم 2.07.233 بتاريخ 12 جمادى الآخرة 1428 (28 يونيو 2007) بتغيير المرسوم رقم 2.05.734"
+            titre: "المرسوم رقم 2.07.233 الصادر في 12 من جمادى الآخرة 1428 (28 يونيو 2007) بتغيير المرسوم رقم 2.05.734 بتاريخ 11 من جمادى الآخرة 1426 (18 يوليوز 2005) بتحديد نسبة الاشتراك الواجب أداؤها للصندوق الوطني للضمان الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض"
             article: "المادة 1، الفقرة 2 الجديدة من المرسوم رقم 2.05.734"
 
   - id: taux-2016
@@ -262,7 +262,7 @@ etapes:
     nature: >
       La loi-cadre 09-21 relative à la protection sociale fixe l'objectif de généraliser
       l'assurance maladie obligatoire de base.
-    # Traductions arabes : titre lu dans le recueil des textes des professionnels de la CNSS (cnss-recueil-textes-professionnels-tns-2024-11-ar.pdf, couche texte, 2026-12-15), p. 19 (BO arabe 6975 absent du corpus).
+    # Traductions arabes : titre lu dans le recueil des textes des professionnels de la CNSS (cnss-recueil-textes-professionnels-tns-2024-11-ar.pdf, couche texte, 2026-12-15), p. 19 ; confirmé sur l'image du BO ar 6975, p. 2178 (29/12/2026 : « القانون - الإطار »).
     traductions:
       ar:
         periode: "منذ 2021"
@@ -274,7 +274,7 @@ etapes:
         cle: bo-7132-2022
         traductions:
           ar:
-            titre: "القانون الإطار رقم 09.21 المتعلق بالحماية الاجتماعية، الصادر بتنفيذه الظهير الشريف رقم 1.21.30 بتاريخ 9 شعبان 1442 (23 مارس 2021)"
+            titre: "القانون - الإطار رقم 09.21 المتعلق بالحماية الاجتماعية، الصادر بتنفيذه الظهير الشريف رقم 1.21.30 بتاريخ 9 شعبان 1442 (23 مارس 2021)"
             article: "ص. 1505"
 
   - id: tadamon-2022
@@ -342,7 +342,7 @@ etapes:
       en vigueur le 1er du mois suivant la publication des textes d'application (art. 17, p. 5158) ;
       le décret 2-23-690 (BO 7258 du 21 décembre 2023) n'a pas de date propre : effet au
       1er janvier 2024, DÉDUIT.
-    # Traductions arabes : titres lus aux BO arabes n° 7204 et 7258 (sommaires et textes, couche texte, 2026-12-15).
+    # Traductions arabes : titres lus aux BO arabes n° 7204 et 7258 (sommaires et textes, couche texte, 2026-12-15) ; loi 60-22 relue sur l'image (p. 5156) et loi 21-24 lue sur l'image (BO ar 7328 p. 5364-5365), 29/12/2026.
     traductions:
       ar:
         periode: "منذ يناير 2024 (تاريخ مستنتج)"
