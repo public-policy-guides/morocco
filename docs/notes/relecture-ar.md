@@ -406,4 +406,8 @@ sec-fiscalite-ir-indemnites ar) : « مذكرتها الدورية رقم 717 »
 
 Arrêté directorial du Protectorat, sans édition arabe (BO fr 1937 p. 1515). Repris du BO ar (titre du décret 2.88.144,
 BO ar 3933 p. 263) : « الوهبات والمنافع العينية », « تقدير الأجرة الدنيا ». Forgé, à relire : « قرار مدير الشغل »,
-« المرشدات في قاعات السينما » (ouvreuses), « الصنف أ … ج », « المنطقة الأولى … الرابعة », « وعاء الاشتراك ».
+« الصنف أ … ج », « المنطقة الأولى … الرابعة », « وعاء الاشتراك ». Relais 104 (30/12) : « المرشدات في قاعات السينما » remplacé
+par le terme du BO ar 2493 p. 2366 (arrêté 60.219 de 1960) : « معينات المقاعد (الفاتحات) بالمؤسسات السينمائية » ; le BO y dit
+« الصنف أ أو ما فوقه », « الصنف ج أو دونه » (repris) et « الحلوان والمنافع العرضية » pour pourboires et avantages en nature (non
+repris : le guide garde « الوهبات والمنافع العينية » du décret 2.88.144). Forgé, à relire : « وقد رُفع هذا الجدول مرتين »,
+« فقدّمه … إلى فاتح أبريل 1960 », « وتختلف النشرتان في رقم واحد ».
