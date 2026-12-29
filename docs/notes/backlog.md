@@ -6,6 +6,8 @@ NOTE (relais 104, roadmap 29/12, décision de l'auteur) : le dépôt de travail 
 
 NOTE (relais 95, relations 29/12) : le mainteneur d'openfisca-morocco a répondu (Q152 a, non rouverte le 30/12) : signaler les PR par une demande de relecture GitHub ; aucun rythme imposé ; référence pour indexer la législation : LegiMaroc (https://sgg.gov.ma/legimaroc/) — à appliquer aux `reference` des paramètres portés au modèle ; AGENTS.md du dépôt proposé, accord à l'auteur (relations le soumet).
 
+CLOS (relais 109, 29/12) : éditions fr des lois 60-22 (dahir 1.23.41) et 21-24 (dahir 1.24.34) : LegiMaroc n'indexe que les éditions ar (BO 7204, 7328) ; aucune édition fr repérée, citations ar seules maintenues.
+
 FAIT (relais 102, 29/12) : loi 54-23, art. 19 lu sur l'image (BO ar 7478 p. 865, PDF p. 83) : vigueur 12 mois après le 1er du mois suivant la publication (29/1/2026), soit 1/2/2027 (déduit) ; divergence 1.25.68 / 1.26.01 levée : 1.25.68 promulgue la loi 52.23 (traducteurs assermentés), voisine au sommaire ; la loi 54-23 relève du dahir 1.26.01 (guide, amo.yml et references.json déjà conformes). note-amo-pensions.md corrigée.
 
 CLOS (relais 102) : loi 54-23, éléments non repris (majorations de retard 3 % puis 0,5 %/mois, prestations préventives art. 8 bis/ter, anciens résistants art. 2) : hors champ des repères (pas de barème ménage ; préventives renvoyées à un texte réglementaire) ; non versés.
