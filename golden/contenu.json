@@ -534,11 +534,11 @@
    ]
   },
   "ar/sante/index.html": {
-   "empreinte": "ede2fdbe033a4f28ab6589ad983eedb2193fbdb5",
+   "empreinte": "d66c153a678cf4cdb83e7d5b396b1fb57312f02e",
    "empreinte_cellules": "e97b5f2f32914a6fcc9ae4d9784dd12ad1635f8d",
-   "empreinte_titres": "d7dd9a14b68e16d1f340fa0f9168c0fbb45d5917",
+   "empreinte_titres": "162dc018d0bb14fb57dd1020d1597f6bb8d0a78a",
    "figures": 4,
-   "mots_prose": 5872,
+   "mots_prose": 6211,
    "n_cellules": 893,
    "titres": [
     "المحتويات",
@@ -548,15 +548,19 @@
     "1.2 خطة المجلد",
     "1.3 المواضيع المجاورة",
     "1.4 أنظمة التأمين الإجباري الأساسي عن المرض واشتراكاتها",
-    "1.5 نفقات الصحة سنة 2022",
-    "1.6 التأمين عن المرض سنة 2022",
-    "1.7 التأمين الإجباري الأساسي عن المرض سنة 2023 حسب هيئة المراقبة",
-    "1.7.1 الأعداد المشمولة بالتغطية من 2012 إلى 2023",
-    "1.7.2 حسابات الأنظمة من 2012 إلى 2023",
-    "1.7.3 احتياطيات الأنظمة",
-    "1.8 التغطية سنتي 2024 و2025 حسب المجلس الأعلى للحسابات",
-    "1.9 في الحسابات",
-    "1.10 من اشتراكات التأمين الإجباري الأساسي عن المرض إلى أرقام الحسابات"
+    "1.4.1 قواعد الاشتراك في قانون 2002",
+    "1.4.2 نسب الاشتراك",
+    "1.4.3 العمال غير الأجراء وأنظمة السجل الاجتماعي",
+    "1.5 إرجاع مصاريف العلاج",
+    "1.6 نفقات الصحة سنة 2022",
+    "1.7 التأمين عن المرض سنة 2022",
+    "1.8 التأمين الإجباري الأساسي عن المرض سنة 2023 حسب هيئة المراقبة",
+    "1.8.1 الأعداد المشمولة بالتغطية من 2012 إلى 2023",
+    "1.8.2 حسابات الأنظمة من 2012 إلى 2023",
+    "1.8.3 احتياطيات الأنظمة",
+    "1.9 التغطية سنتي 2024 و2025 حسب المجلس الأعلى للحسابات",
+    "1.10 في الحسابات",
+    "1.11 من اشتراكات التأمين الإجباري الأساسي عن المرض إلى أرقام الحسابات"
    ]
   },
   "fr/a-propos.html": {
@@ -1092,11 +1096,11 @@
    ]
   },
   "fr/sante/index.html": {
-   "empreinte": "f1f2cee7ad69c40a6cbeb774ba8fe070bd7dd416",
+   "empreinte": "ccca00e0ba29de2036cf4eaec222f0e00e6c4d2b",
    "empreinte_cellules": "cc18adf7b48fc024ec07c14c2c3b5ddbea757d37",
-   "empreinte_titres": "7151fde7eb008e0acb2a2453ab2e687bcbab129a",
+   "empreinte_titres": "198a8143ae1231c402c7d4d2684bce9ca8a17ee6",
    "figures": 4,
-   "mots_prose": 6243,
+   "mots_prose": 6634,
    "n_cellules": 893,
    "titres": [
     "Table des matières",
@@ -1106,15 +1110,19 @@
     "1.2 Le plan du volume",
     "1.3 Les sujets limitrophes",
     "1.4 Les régimes de l'AMO et leurs cotisations",
-    "1.5 La dépense de santé en 2022",
-    "1.6 L'assurance maladie en 2022",
-    "1.7 L'AMO en 2023 selon l'autorité de contrôle",
-    "1.7.1 Les effectifs couverts de 2012 à 2023",
-    "1.7.2 Les comptes des régimes de 2012 à 2023",
-    "1.7.3 Les réserves des régimes",
-    "1.8 La couverture en 2024 et 2025 selon la Cour des comptes",
-    "1.9 Dans les comptes",
-    "1.10 Des cotisations de l'AMO au chiffre des comptes"
+    "1.4.1 Les règles de cotisation de la loi de 2002",
+    "1.4.2 Les taux de cotisation",
+    "1.4.3 Les non-salariés et les régimes du registre social",
+    "1.5 Le remboursement des soins",
+    "1.6 La dépense de santé en 2022",
+    "1.7 L'assurance maladie en 2022",
+    "1.8 L'AMO en 2023 selon l'autorité de contrôle",
+    "1.8.1 Les effectifs couverts de 2012 à 2023",
+    "1.8.2 Les comptes des régimes de 2012 à 2023",
+    "1.8.3 Les réserves des régimes",
+    "1.9 La couverture en 2024 et 2025 selon la Cour des comptes",
+    "1.10 Dans les comptes",
+    "1.11 Des cotisations de l'AMO au chiffre des comptes"
    ]
   },
   "index.html": {
