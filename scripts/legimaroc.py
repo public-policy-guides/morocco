@@ -23,6 +23,8 @@ import csv
 import http.cookiejar
 import json
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -45,8 +47,23 @@ class LegiMaroc:
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": f"{BASE}/"})
         if getattr(self, "token", None):
             req.add_header("X-BO-Session", self.token)
-        with self.opener.open(req, timeout=self.timeout) as r:
-            return json.load(r)
+        # LegiMaroc limite le débit (HTTP 429) : reprises espacées, puis message clair.
+        for attente in (15, 60, None):
+            try:
+                with self.opener.open(req, timeout=self.timeout) as r:
+                    return json.load(r)
+            except urllib.error.HTTPError as e:
+                if e.code != 429:
+                    raise
+                delai = int(e.headers.get("Retry-After") or attente or 0)
+                if attente is None or delai > 120:
+                    sys.exit(
+                        f"LegiMaroc : trop de requêtes (HTTP 429) ; réessayer dans {delai or 'quelques minutes'} s,"
+                        " sans boucle serrée (un balayage de BO par --bo déclenche la limite)."
+                    )
+                print(f"LegiMaroc : HTTP 429, nouvelle tentative dans {delai} s", file=sys.stderr)
+                time.sleep(delai)
+        raise AssertionError("inaccessible")
 
     def textes(self, q: str, limite: int = 200) -> tuple[list[dict], int]:
         items, offset, total = [], 0, 0
