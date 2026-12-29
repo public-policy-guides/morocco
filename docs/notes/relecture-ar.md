@@ -386,3 +386,10 @@ Citations du BO ar 2465 p. 273 (image). Forgé, à relire : « ولم يكن ا�
 lue : « سقف شهري », « هذين الإقليمين », « يفوق بنقطة واحدة »). Question : le BO ar nomme la caisse « صندوق التعاون
 الاجتماعي » dans le 2.59.2034 et « صندوق الاعانة الاجتماعية » ailleurs ; le guide garde la seconde hors citation.
 
+
+## Santé, cotisation AMO des pensionnés de la CNSS (relais 101, 29/12/2026)
+
+Citations du BO ar 5981 p. 4731 (image, décret 2.11.464) : « يساوي أو يفوق المبلغ الأدنى الشهري لرواتب الزمانة أو
+الشيخوخة الذي يصرفه الصندوق الوطني للضمان الاجتماعي », « نفس نسبة الاشتراك على المعاشات المؤداة لذوي الحقوق »,
+« كيفما كان مبلغ المعاش ». Forgé, à relire (édition ar de 2005, BO 5344 ar, non lue) : « 910 دراهم في الشهر في قطاع
+الفلاحة و1 289 درهمًا في القطاعات الأخرى », « دون تاريخ نفاذ خاص به », « ويبقى شرط 2011 قائمًا ».

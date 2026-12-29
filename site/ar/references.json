@@ -6974,5 +6974,63 @@
       ]
     },
     "title-short": "BO ar 2471 (1960)"
+  },
+  {
+    "id": "bo-5984-2011",
+    "type": "legislation",
+    "title": "Décret n° 2-11-464 du 7 chaoual 1432 (6 septembre 2011) modifiant et complétant le décret n° 2-05-734 du 18 juillet 2005 fixant le taux de cotisation due à la CNSS au titre de l'assurance maladie obligatoire de base",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "5984",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2011/bo_5984_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          10,
+          6
+        ]
+      ]
+    },
+    "page": "2207-2208",
+    "note": "BO fr du 6 octobre 2011, p. 2207 (PDF p. 57, col. droite : visas, dont le décret 2-96-318 sur le minimum des pensions ; art. 1, nouvel art. 3 : 4 % « à condition que ce montant soit égal ou supérieur au montant minimum mensuel des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale » ; même taux pour les pensions de réversion « quel que soit le montant de la pension ») et p. 2208 (PDF p. 58 : art. 2, exécution, sans date d'effet). Édition ar : BO 5981 du 26 septembre 2011. PDF image, lu sur l'image le 2026-12-29 ; repéré par LegiMaroc.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "title-short": "BO 5984 (2011)"
+  },
+  {
+    "id": "bo-5981-2011-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.11.464 صادر في 7 شوال 1432 (6 سبتمبر 2011) بتغيير وتتميم المرسوم رقم 2.05.734 بتحديد نسبة الاشتراك الواجب أداؤها للصندوق الوطني للضمان الاجتماعي برسم نظام التأمين الإجباري الأساسي عن المرض",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "5981",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5981_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          9,
+          26
+        ]
+      ]
+    },
+    "page": "4731",
+    "note": "BO ar du 27 chaoual 1432 (26 septembre 2011), ص. 4731 (PDF p. 5 : intitulé et visas en col. droite, المادة الثالثة nouvelle en haut de la col. gauche : « شريطة أن يساوي أو يفوق المبلغ الأدنى الشهري لرواتب الزمانة أو الشيخوخة الذي يصرفه الصندوق الوطني للضمان الاجتماعي », « كيفما كان مبلغ المعاش »). PDF image, lu sur l'image le 2026-12-29 ; repéré par LegiMaroc.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "title-short": "BO ar 5981 (2011)"
   }
 ]
