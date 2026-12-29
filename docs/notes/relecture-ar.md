@@ -425,8 +425,8 @@ Repris du BO ar 6944 bis p. 8390 (LF 2021, art. 15, lu sur l'image) : « حسا�
 المساهمة في تمويل الحماية الاجتماعية ». Forgé (traduit du rapport CST fr, PLF 2026, § 2.2.8 ; édition ar non lue), à relire :
 « برنامج «تيسير» », « مبادرة «مليون محفظة» », « الدعم المدرسي » (aide à la scolarité), « مع احتساب الرصيد المرحل ».
 
-## Santé, revenus forfaitaires des non-salariés en 2021 (BO ar 7043 bis, relais 106, 30/12/2026)
+## Santé, renvoi aux revenus forfaitaires des non-salariés (relais 106, 30/12/2026)
 
-Repris du BO ar 7043 bis p. 9870-9881 (lu sur l'image) : formules entre guillemets, noms de catégories (« القوابل »,
-« المروضون الطبيون », « النظاراتيون », « مصححو النطق », « المختصون في علم النفس », « الصيادلة الإحيائيين »),
-« الواجبات التكميلية », « معامل قدره 1.57 ». Forgé, à relire : « وتعبر عنه بوحدة واحدة », « ويحدد الدخل الجزافي كما يلي », « وإلا فـ3,2 مرات ».
+Phrase de renvoi au volume des retraites (§ sec-retraites-tns-forfaits), forgée, à relire : « أما المضاعفات المحددة فئةً فئةً
+منذ سنة 2020 … فمفصلة في مجلد التقاعد », « للاشتراك … الأساس نفسه ». Termes repris du BO ar 7043 bis (« المساهمة المهنية
+الموحدة », « المقاولين الذاتيين »).

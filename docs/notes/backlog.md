@@ -661,9 +661,9 @@ limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (
       de 2005 (2-09-299 et 2-14-706 ne touchent que l'art. 1). Reste : BO 5542 (2-07-233), humain.
 - [ ] Suites AMO / ASD : loi 65-00 (art. 46-48, 107,
       148) et loi 60-22 en OCR/couche texte seulement, non reprises ; [x] revenus forfaitaires du
-      BO 7043 bis : FAIT relais 106 (30/12, lu sur l'image ; 8 décrets du 29/11/2021 versés au volume santé fr + ar,
-      clé bo-7043bis-2021-ar ; note /tmp/bo7043/note.md ; restent : montant du forfait des guides touristiques
-      (2.20.659, BO 6919), détail du 2.21.929, valeur en DH de l'unité SMIG × durée annuelle, non calculée) ; image du BO 4988 (taux CNSS) ;
+      BO 7043 bis : CLOS relais 106 (30/12) — déjà versés au volume retraites (§ sec-retraites-tns-forfaits, clé
+      bo-7043bis-2021, lus sur l'image) ; relus sur l'image par le juriste (/tmp/bo7043/note.md, mêmes multiples) ;
+      renvoi ajouté au volume santé fr + ar (même assiette AMO et retraite) ; image du BO 4988 (taux CNSS) ;
       éditions françaises des BO arabes ; texte réglementaire fixant l'aide aux enfants en
       institution (loi 58-23 art. 16 relu sur l'image le 2026-12-14, p. 10225 : montant renvoyé à un
       texte réglementaire, absent du décret 2-23-1067 ; écrit fr + ar, étape loi-58-23-art-16 dans
