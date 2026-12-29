@@ -424,3 +424,9 @@ Repris du BO ar 6944 bis p. 8390 (LF 2021, art. 15, lu sur l'image) : « حسا�
 الاجتماعي », « صندوق دعم الحماية الاجتماعية والتماسك الاجتماعي », « المبالغ المدفوعة لفائدة منظمات الحماية الاجتماعية برسم
 المساهمة في تمويل الحماية الاجتماعية ». Forgé (traduit du rapport CST fr, PLF 2026, § 2.2.8 ; édition ar non lue), à relire :
 « برنامج «تيسير» », « مبادرة «مليون محفظة» », « الدعم المدرسي » (aide à la scolarité), « مع احتساب الرصيد المرحل ».
+
+## Santé, renvoi aux revenus forfaitaires des non-salariés (relais 106, 30/12/2026)
+
+Phrase de renvoi au volume des retraites (§ sec-retraites-tns-forfaits), forgée, à relire : « أما المضاعفات المحددة فئةً فئةً
+منذ سنة 2020 … فمفصلة في مجلد التقاعد », « للاشتراك … الأساس نفسه ». Termes repris du BO ar 7043 bis (« المساهمة المهنية
+الموحدة », « المقاولين الذاتيين »).
