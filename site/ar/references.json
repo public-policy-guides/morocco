@@ -7496,5 +7496,88 @@
       ]
     },
     "title-short": "BO 5548 (2007)"
+  },
+  {
+    "id": "bo-6944bis-2020",
+    "type": "legislation",
+    "title": "Loi de finances n° 65-20 pour l'année budgétaire 2021, promulguée par le dahir n° 1-20-90 du 1er joumada I 1442 (16 décembre 2020)",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "6944 bis",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2020/BO_6944-bis_Fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          18
+        ]
+      ]
+    },
+    "page": "2062",
+    "note": "BO fr n° 6944 bis du 18 décembre 2020, p. 2062 (PDF p. 38, col. droite) : art. 15, « Modification du compte d'affectation spéciale intitulé « Fonds d'appui à la cohésion sociale » » ; à compter du 1er janvier 2021, l'art. 18 de la loi de finances n° 22-12 pour 2012 est modifié : compte intitulé « Fonds d'appui à la protection sociale et à la cohésion sociale » ; au débit, « les versements, au profit des organismes de protection sociale, au titre de la contribution au financement de la protection sociale ». Lu sur l'image le 2026-12-30 ; copie : corpus morocco, jo/pdf/fr/2020/BO_6944-bis_Fr.pdf.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "title-short": "BO 6944 bis (2020)"
+  },
+  {
+    "id": "bo-6944bis-2020-ar",
+    "type": "legislation",
+    "title": "قانون المالية رقم 65.20 للسنة المالية 2021، الصادر بتنفيذه الظهير الشريف رقم 1.20.90 بتاريخ فاتح جمادى الأولى 1442 (16 ديسمبر 2020)",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "6944 مكرر",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/2020/BO_6944-bis_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          18
+        ]
+      ]
+    },
+    "page": "8390",
+    "note": "BO ar n° 6944 bis du 18 décembre 2020, ص. 8390 (PDF p. 44, col. droite, en bas) : المادة 15, « تغيير الحساب المرصد لأمور خصوصية المسمى «صندوق دعم التماسك الاجتماعي» » ; المادة 18 من قانون المالية رقم 22.12 : « حساب مرصد لأمور خصوصية يسمى «صندوق دعم الحماية الاجتماعية والتماسك الاجتماعي» » ; في الجانب المدين : « المبالغ المدفوعة لفائدة منظمات الحماية الاجتماعية برسم المساهمة في تمويل الحماية الاجتماعية » (col. gauche). Lu sur l'image le 2026-12-30 ; copie : corpus morocco, jo/pdf/ar/2020/BO_6944-bis_Ar.pdf.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "title-short": "BO ar 6944 bis (2020)"
+  },
+  {
+    "id": "mef-cst-plf2026",
+    "type": "report",
+    "title": "Rapport sur les comptes spéciaux du Trésor, projet de loi de finances pour l'année 2026",
+    "URL": "https://web.archive.org/web/20260725000000id_/https://www.finances.gov.ma/Publication/db/2026/Rapport-CST_Fr.pdf",
+    "note": "Copie de l'Internet Archive (20260725) ; corpus sources-mena, maroc/mef-rapport-cst-plf2026-fr.pdf. § 2.2.8, PDF p. 41 (= p. imprimée 35), lu sur l'image le 2026-12-30.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "publisher": "Ministère de l'Économie et des Finances",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title-short": "Rapport CST, PLF 2026"
   }
 ]
