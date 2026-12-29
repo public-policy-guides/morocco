@@ -454,6 +454,6 @@ Forgé, à relire : phrases de liaison et paraphrases hors guillemets (art. 4, 9
 
 Repris du rapport ar de la Cour des comptes (cdc-relf-2024, p. 40 et tableau 72 p. 81, lus sur l'image) : « دعم أثمنة
 الاستهلاك والإجراءات المواكبة », « فصل التكاليف المشتركة للتسيير », « الاعتمادات النهائية / المفتوحة », intitulés des
-dotations par produit et des mesures d'accompagnement, « الالتزامات بالنفقات », « النفقات المأمور بصرفها المؤشر عليها ».
+dotations par produit et des mesures d'accompagnement, « الالتزامات بالنفقات », « النفقات المأمور بصرفها المؤشر عليها » ; tableau 11 p. 19 (fiscalité) : « المداخيل الجبائية », « مشروع قانون التصفية ».
 Forgé, à relire : « المكتب الوطني المهني للحبوب والقطاني » (nom de l'ONICL, repris de l'usage, absent des pages lues ;
 la synthèse citée est en français), phrases de comparaison avec la SCRT et le rapport sur la compensation.
