@@ -3583,7 +3583,7 @@
         ]
       ]
     },
-    "note": "BO n° 5210 du 16 rabii I 1425 (6 mai 2004) ; art. 184 (durée normale du travail : 2 288 heures par an dans les activités non agricoles, 2 496 heures dans les activités agricoles), p. 621 ; lu sur l'image (PDF p. 25).",
+    "note": "BO n° 5210 du 16 rabii I 1425 (6 mai 2004) ; art. 184 (durée normale du travail : 2 288 heures par an dans les activités non agricoles, 2 496 heures dans les activités agricoles), p. 621 ; lu sur l'image (PDF p. 25) ; art. 52 et 53 (indemnité de licenciement), p. 609, lus sur l'image (PDF p. 13).",
     "accessed": {
       "date-parts": [
         [
@@ -3594,6 +3594,64 @@
       ]
     },
     "title-short": "BO 5210 (2004)"
+  },
+  {
+    "id": "bo-5036-2002",
+    "type": "legislation",
+    "title": "Dahir n° 1-02-172 du 1er rabii II 1423 (13 juin 2002) portant promulgation de la loi n° 15-01 relative à la prise en charge (la kafala) des enfants abandonnés",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "5036",
+    "issued": {
+      "date-parts": [
+        [
+          2002,
+          9,
+          5
+        ]
+      ]
+    },
+    "page": "914-915",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/2002/bo_5036_fr.pdf",
+    "note": "BO n° 5036 du 27 joumada II 1423 (5 septembre 2002), p. 914 (dahir) et 915 (art. 1 et 2) ; texte arabe au BO n° 5031 du 19 août 2002 ; PDF image, lu sur l'image (page imprimée = page PDF + 896).",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "title-short": "BO 5036 (2002)"
+  },
+  {
+    "id": "bo-5031-2002-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.02.172 صادر في فاتح ربيع الآخر 1423 (13 يونيو 2002) بتنفيذ القانون رقم 15.01 المتعلق بكفالة الأطفال المهملين",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "5031",
+    "issued": {
+      "date-parts": [
+        [
+          2002,
+          8,
+          19
+        ]
+      ]
+    },
+    "page": "2362",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2002/BO_5031_ar.pdf",
+    "note": "BO ar n° 5031 du 10 joumada II 1423 (19 août 2002), p. 2362 (dahir, art. 1 et 2) ; PDF image sans couche texte, lu sur l'image (page imprimée = page PDF + 2352). URL sur le motif des BO ar de 2002-2004, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "title-short": "BO 5031 (2002, ar)"
   },
   {
     "id": "bo-3469-1979",
@@ -5127,7 +5185,7 @@
     },
     "page": "3969-4135",
     "URL": "http://www.sgg.gov.ma/BO/bo_ar/2003/BO_5167_ar.pdf",
-    "note": "BO ar n° 5167 du 13 chaoual 1424 (8 décembre 2003), p. 3969 (dahir de promulgation), 4027 (art. 184), 4071 (art. 356 à 358) et 4135 (art. 589) ; PDF image sans couche texte, lu sur l'image (page imprimée = page PDF + 3966). URL sur le motif des BO ar de 2002-2004, non testée.",
+    "note": "BO ar n° 5167 du 13 chaoual 1424 (8 décembre 2003), p. 3969 (dahir de promulgation), 3992 (art. 52 et 53, التعويض عن الفصل), 4027 (art. 184), 4071 (art. 356 à 358) et 4135 (art. 589) ; PDF image sans couche texte, lu sur l'image (page imprimée = page PDF + 3966). URL sur le motif des BO ar de 2002-2004, non testée.",
     "accessed": {
       "date-parts": [
         [
