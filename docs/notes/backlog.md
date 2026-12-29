@@ -2,7 +2,9 @@
 
 NOTE (relais 95, relations 29/12) : le mainteneur d'openfisca-morocco a répondu (Q152 a, non rouverte le 30/12) : signaler les PR par une demande de relecture GitHub ; aucun rythme imposé ; référence pour indexer la législation : LegiMaroc (https://sgg.gov.ma/legimaroc/) — à appliquer aux `reference` des paramètres portés au modèle ; AGENTS.md du dépôt proposé, accord à l'auteur (relations le soumet).
 
-[ ] (roadmap, audit 42001, 29/12) Page À propos fr + ar : remplacer le lien github.com/…/core/…/politique-ia.md (404 pour le public) par https://public-policy-guides.github.io/ai-policy.fr.html (fr et ar) DÈS que le portail l'a publiée (404 à 12 h 30) ; une PR puis [fait] à roadmap. Bandeaux de vérification : aucun dans ce guide (ni _gen/verification.json ni filtre), montée ppg-core / ppg-verification --write sans objet.
+FAIT (relais 98, 29/12) : json-model 5.2.0 publiée (npm, MR !17) → LexImpact legislation-parameters-explorer!7 (labels-ar) monté à ^5.2.0 (lock viewer + éditeur), pipeline vert, sorti du brouillon (fusion LexImpact) ; openfisca/openfisca-morocco#280 remplace le brouillon #172 (fermé) : label_ar sur 584 nœuds, CSV 580 libellés (15 valide, 565 provisoire, dont 230 traduits le 29/12 par sous-agent), CI verte, relecture demandée à MasterSwords1 ; worktree /tmp/ofma-labels-ar à retirer après fusion. [ ] Relecture ar des libellés (issue #173, Q224 : humain) ; usage الدرجة / الصنف à unifier ; معاش / راتب الزمانة à aligner.
+
+[x] (roadmap, audit 42001, 29/12 ; FAIT : #188 fusionnée, [fait] envoyé) Page À propos fr + ar : remplacer le lien github.com/…/core/…/politique-ia.md (404 pour le public) par https://public-policy-guides.github.io/ai-policy.fr.html (fr et ar) DÈS que le portail l'a publiée (404 à 12 h 30) ; une PR puis [fait] à roadmap. Bandeaux de vérification : aucun dans ce guide (ni _gen/verification.json ni filtre), montée ppg-core / ppg-verification --write sans objet.
 
 FAIT (relais 98, 29/12, accord de l'auteur 12 h 35 relayé par roadmap) : gazette-ar-2026-12-29-arabic2.sqlite et gazette-ar-2026-12-29-sans-repli.sqlite supprimés (713 Mo) ; gazette-ar.sqlite intact (check --strict OK) ; [fait] envoyé à roadmap.
 
@@ -410,7 +412,7 @@ limitrophes et `policies` dans `structure-ar.yml`, titres ar des 6 dispositifs (
   les lire pour alimenter/contrôler `sources/registre.yml` et les citations datées du guide (et adapter tout code qui
   lisait une liste, p. ex. `/parameter/{id}`).
   - 2026-12-25 : fait pour 0.20.1 : `scripts/references_openfisca.py` → `docs/notes/revue-openfisca/references-openfisca-morocco-0.20.1.csv` (476 références datées ; 383 vers des PDF du BO sur sgg.gov.ma, 44 Cour des comptes, 21 ANSS, 15 cnss.ma, 10 rcar.ma). Sert d'**aide au repérage** des BO (URL exactes, p. ex. `bo_fr/1977/bo_3389-bis_fr.pdf`), jamais de source citée. [ ] Reste : rapprocher avec les `textes` de `dispositifs/*.yml` (BO cités chez eux et absents chez nous, et inversement) ; NB : ils datent le plafond CNSS 6 000 DH du décret 2-02-175 du 11/07/2002 (href cnss.ma), nous du décret 2-01-2723 du 12/03/2002, art. 4 (BO 4988, lu sur l'image, statut verifie) → leur référence est probablement erronée ; à signaler à openfisca-morocco (envoi à un tiers : accord de Mahdi, à joindre au prochain échange avec A. Riyad).
-- [ ] **Libellés arabes des paramètres** : PR brouillon #172 d'openfisca-morocco, en attente de `label_ar` dans
+- [x] (relais 98 : remplacée par #280, json-model 5.2.0) **Libellés arabes des paramètres** : PR brouillon #172 d'openfisca-morocco, en attente de `label_ar` dans
   `@tax-benefit/openfisca-json-model` ; utile au vocabulaire arabe (`vocabulaire-ar.md`) une fois relue.
 - Il accepte nos tableaux CSV (`revue-openfisca/`) pour recouper l'historique des paramètres ; Mahdi a les droits
   d'écriture sur openfisca-morocco (collaborateur).
