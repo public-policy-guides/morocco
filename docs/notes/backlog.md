@@ -6,11 +6,16 @@ tiré (264e139) — les deux fichiers bloquants étaient identiques à origin/ma
 /tmp/mena-index-avant.db) ; (3) Q208 a terminé pour le Maroc : provenance du BO versionnée sous corpus/official-gazettes,
 corpus/jo ignoré (benjello/policy-guides-sources-morocco#6), repath du guide (21 fichiers). Après fusion de #6 : dans le
 main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche pas l'ancien chemin gelé).
-[ ] Index du Maroc : socle.toml [besoins] lit encore mena/corpus/index.db, dont la partie « maroc » (184 PDF) vient de
-    l'ancien chemin gelé mena/corpus/maroc (Q361 a : le Maroc sort de mena). Options à soumettre : indexer
-    morocco/corpus/national-sources seul, ou avec les BO (12 739 PDF, 32 Go, long) ; décision de l'auteur.
-[ ] Purge des anciens chemins gelés (morocco/corpus/jo, mena/corpus/maroc, official-gazettes/morocco) : après passe A
-    restic et accord de l'auteur.
+[x] Index du Maroc (roadmap 30/12, Q361 a) : core#448 (exclude + .Pdf), sources-morocco#7 ([index] maroc, jo exclu),
+    guide #232 ([besoins] index = morocco/corpus/index.db). [ ] Indexation lancée le 30/12 à 08 h 58 (systemd-run, log
+    /tmp/index-maroc.log, worktree core /tmp/core-index-run) : à la fin, contrôle
+    `sqlite3 ~/data/policy-guides-sources/morocco/corpus/index.db 'SELECT pays, folder, count(*) FROM documents GROUP BY 1,2'`,
+    [fait] à roadmap, retirer /tmp/core-index-run (`git -C ../core worktree remove`).
+[x] Registre, veille, série ACAPS, script, agent sources-maroc et data/maroc repris de mena (sources-morocco#8, #9 ;
+    mena#33) ; le guide lit morocco (#232).
+[ ] Purge des anciens chemins gelés (mena/corpus/maroc, morocco/corpus/jo, official-gazettes/morocco, mena/data/maroc) :
+    relevé docs/notes/releve-anciens-chemins-maroc-2026-12-30.md envoyé à roadmap, qui pose la question d'accord ; NE RIEN
+    SUPPRIMER avant. Après : ppg-index --depot mena (purge des 184 entrées maroc/), MANIFEST, ligne corpus/jo/ du .gitignore.
 
 EN ATTENTE mainteneur (relais 104, 30/12) : OUT-03 = openfisca/openfisca-morocco#281 (variables, git mv) et #282 (paramètres, 365/451 feuilles renommées, table docs/api/correspondance-parametres-out03.csv, invariance 0 écart), CI verte, relecture MasterSwords1 demandée, palier 3. Q357 b : paliers de fusion proposés au mainteneur (mail relations du 29/12) ; d'ici sa réponse, relecture demandée sur chaque PR et aucune fusion par nous. [ ] Après fusion : mettre à jour le guide avec la table — dispositifs/{aide-sociale-directe,allocations-familiales,amo,impot-revenu}.yml (chemin:), data/arbre-modele.yml, data/instantane-tables.yml, tables/prestations_sociales.yml, tables/af_cnss_*.liens.yml, site/fr/prestations_sociales/index.qmd, verrous tables*.lock.yml ; puis retirer /tmp/ofma-out03-*. [ ] label_ar des 12 nouveaux index.yaml (locuteur). #275 et #276 fusionnées (29-30/12) ; worktrees retirés.
 
