@@ -1410,6 +1410,33 @@
     "title-short": "LF 2025 (BO 7362)"
   },
   {
+    "id": "bo-7362-2024-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.24.65 صادر في 11 من جمادى الآخرة 1446 (13 ديسمبر 2024) بتنفيذ قانون المالية رقم 60.24 للسنة المالية 2025",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7362",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          19
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 7362 du 17 joumada II 1446 (19 décembre 2024), art. 5 (taxes intérieures de consommation), p. 9779 : tableau « أ » laissé en pointillés. Lu sur l'image le 2026-12-30. Corpus sources-morocco, official-gazettes/pdf/ar/2024/BO_7362_Ar.pdf (PDF p. 27).",
+    "title-short": "قانون المالية لسنة 2025 (BO 7362)"
+  },
+  {
     "id": "bo-7465bis-2025",
     "type": "legislation",
     "title": "Loi de finances n° 50-25 pour l'année budgétaire 2026",
