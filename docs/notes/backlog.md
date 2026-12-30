@@ -27,6 +27,7 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
 [ ] (relais 116, 30/12 soir) Fusionnés : #260 (TIC malt/énergisantes), #261 (marquage carburants, art. 42 bis), #262 (LF 2027 : alcools ad valorem + minimum,
     post-mix ; LF 2025 ar clé bo-7362-2024-ar), #263 (dépenses fiscales 2011-2015, rapports PLF 2015/2016) ; sources-morocco #11, #12.
     Relations 30/12 19 h 30 : runners de l'org openfisca bloqués (pas l'hébergeur) ; ne rien relancer.
+    Puis #265 (CGI 2009, 2013, 2020 consultés pour le tableau IS ; sources-morocco #13). Wayback : id_ et « available » rouverts, CDX 429.
 [ ] (relais 115) PR #252 (BROUILLON) : chemins OUT-03 appliqués au guide (dispositifs, tables, instantané, arbre, cliquet ; tableaux identiques).
     NE PAS fusionner avant que parameters.ma.tax-benefit.org serve les nouveaux chemins (404 le 30/12) : l'explorateur suit la version
     publiée ; OUT-03 est sur main (d1fda08) mais la version reste 0.27.0 ; les publications sont faites par le mainteneur. D'ici là, le job
@@ -906,7 +907,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       [x] Alcools (relais 115) : LF 2021 (BO 6944 bis fr p. 2044-2045 / ar p. 8369) bières 1 150, vins 850, spiritueux 18 000 ; LF 2024 1 550 / 1 150 / 25 500.
       [x] (relais 116, #260) boissons au malt (124,50) et énergisantes (600 DH/hl) reprises fr + ar, LF 2019-2024 lues sur l'image (2025-2027 vérifiées ensuite : inchangées ; LF 2027 ar p. 9538 : alcools en ad valorem 10/10/20 % avec minimum 1 705 / 1 265 / 28 050, sirops « post-mix » 200/100 DH/hl, repris au guide, relais 116 ; limonades d)/e) « abrogé » dans la rédaction LF 2024, non reprises).
       [x] (relais 116) marquage des carburants (art. 42 bis : LF 2024 fr p. 2927 / ar 7259 p. 11398 ; LF 2026 fr p. 3830-3831 / ar p. 9671 ; LF 2027 ar p. 9539-9540) repris fr + ar au § carburants.
-      [ ] TIC, restes : consolidé ADII du dahir 1-77-340 (douane.gov.ma, Wayback 429) ; édition fr de la LF 2027 absente du corpus ; terme ar « الضرائب » (BO) / « الرسوم » (glossaire) à trancher (relecture-ar.md). Loi-cadre 69-19 non lue (omise).
+      [ ] TIC, restes : consolidé ADII du dahir 1-77-340 (douane.gov.ma rouvert le 30/12 soir mais page « Nos textes législatifs et réglementaires » EN MAINTENANCE) ; édition fr de la LF 2027 absente du corpus ; terme ar « الضرائب » (BO) / « الرسوم » (glossaire) à trancher (relecture-ar.md). Loi-cadre 69-19 non lue (omise).
       [ ] Dépenses fiscales : série longue depuis 2006 (courant et constant) ; tableau 8 (mesures supprimées) à définir ;
           Relais 114 (30/12) : URL repérées — finances.gov.ma/Publication/db/<année>/dep_fisc_fr.pdf (2016 : capture Wayback
           20240619231845), synthèses db/2015/synthese_dep_fisc2016fr.pdf, db/2017/synthese_rapport_dep_fiscalesplf17.pdf ; rapport
