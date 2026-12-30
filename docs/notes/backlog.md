@@ -24,6 +24,18 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     Palier 2 : 72 h + un rappel ; LIENS DIRECTS vers les pages du BO dans la description de PR.
     Palier 3 : relecture du mainteneur. Titre « [tier N] … » sur chaque PR. LegiMaroc : https://www.sgg.gov.ma/legimaroc/
     (avec www, script et notes alignés). Index de Riyad : https://journal.omg.ma (ouvert le 01/01).
+[ ] (relais 117, 30/12 nuit) MOD-19 repris à la demande de roadmap (tableau-nav) : benjello/ceq-maroc#17 OUVERTE (étape 3, transferts
+    directs 2014 : Tayssir calé sur 490 MDH 2013-14, AF CNSS au barème openfisca 0.27.0 ; doc docs/transferts-2014-sources.md),
+    CI verte, assignée, « À relire », NE PAS fusionner (Q339 a) ; worktree /tmp/ceq-maroc-transferts à retirer après fusion.
+    #15 : « À relire » en 3 puces + assignée (recoup.py relancé : chiffres identiques) ; #16 : même format. Worktree /tmp/ceq-maroc-recoup
+    (branche de #15) à retirer après fusion. Source : étude d'impact social Tayssir (MENPS/MEF 2024, Banque mondiale) versée au corpus
+    (sources-morocco#14). Recette sources : `ppg-capture --corpus-root <worktree>/corpus --from-local …` écrit la provenance DANS le
+    worktree (l'arbre principal reste propre) ; PDF copié dans l'arbre principal après fusion (corpus/** ignoré par git).
+    [ ] Reports étape 3 : écart Tayssir (≈ 500 000 élèves imputés au barème × 10 mois contre 825 000 prévus ; 594 DH/élève/an) —
+        choix de l'auteur ; rapport historique Tayssir du MEF (finances.gov.ma/Publication/db/2025/TAYSSIRrapport-cloture-programme.pdf,
+        site muet, pas de capture) ; AF versées par la CNSS en 2014 (rapport annuel CNSS 2014) ; barème des AF du secteur public en 2014 ;
+        transferts en nature (RAMED, éducation) puis sorties CEQ (lots 5-6 du plan) ; calage et vieillissement (lot 7).
+    Contrôle 21 h : #252 toujours bloquée (prestations.contributives.* en 404 ; PyPI 0.27.0) ; réseau fermé (tax.gov.ma 403, finances.gov.ma muet).
 [ ] (relais 116, 30/12 soir) Fusionnés : #260 (TIC malt/énergisantes), #261 (marquage carburants, art. 42 bis), #262 (LF 2027 : alcools ad valorem + minimum,
     post-mix ; LF 2025 ar clé bo-7362-2024-ar), #263 (dépenses fiscales 2011-2015, rapports PLF 2015/2016) ; sources-morocco #11, #12.
     Relations 30/12 19 h 30 : runners de l'org openfisca bloqués (pas l'hébergeur) ; ne rien relancer.
