@@ -1,7 +1,7 @@
 # AF des salariés agricoles — texte d'application de la loi 26-79 art. 7 (juriste)
 
 **Texte trouvé : décret n° 2.08.357 du 5 rejeb 1429 (9 juillet 2008)**, « يقضي باستفادة الأجراء العاملين بمؤسسات الاستغلال الفلاحية والغابوية والمرافق التابعة لها من التعويضات العائلية » (admission des salariés des exploitations agricoles et forestières aux allocations familiales).
-- BO (général, ar) n° 5649 du 17 rejeb 1429 (21 juillet 2008), **p. imprimée 2234 (haut art. 1-2) et 2235 (art. 3-4)** = PDF p. 6 et 7 de `corpus/jo/pdf/ar/2008/BO_5649_Ar.pdf` (imprimée = PDF + 2228). Couche texte du PDF illisible : lu sur l'image (pdftoppm -r 110). Édition fr 5649 : absente du corpus (fr 2008 : 5648 puis 5654).
+- BO (général, ar) n° 5649 du 17 rejeb 1429 (21 juillet 2008), **p. imprimée 2234 (haut art. 1-2) et 2235 (art. 3-4)** = PDF p. 6 et 7 de `corpus/official-gazettes/pdf/ar/2008/BO_5649_Ar.pdf` (imprimée = PDF + 2228). Couche texte du PDF illisible : lu sur l'image (pdftoppm -r 110). Édition fr 5649 : absente du corpus (fr 2008 : 5648 puis 5654).
 - Signé Abbas El Fassi ; contreseing Jamal Aghmani (Emploi), Salaheddine Mezouar (Économie et Finances) ; conseil de gouvernement du 4 rejeb 1429 (8/7/2008).
 - Visas (lus) : dahir 1.72.184 du 15 joumada II 1392 (27/7/1972) modifié, notamment loi 17.02 (dahir 1.04.127 du 21 ramadan 1425, 4/11/2004) ; **loi 26.79 (dahir 1.81.178 du 3 joumada II 1401, 8/4/1981), « ولاسيما الفصل السابع منه »**. **Aucun décret antérieur n'est visé.**
 - Art. 1 : « تطبق أحكام الباب الثالث من الجزء الخامس من الظهير الشريف بمثابة قانون رقم 1.72.184 المتعلقة بالتعويضات العائلية على الأجراء العاملين بمؤسسات الاستغلال الفلاحية والغابوية والمرافق التابعة لها **ابتداء من فاتح يوليو 2008**. » → date d'application : 1/7/2008.

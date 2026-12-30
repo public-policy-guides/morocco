@@ -1,6 +1,6 @@
 # Allocations familiales : les textes de 1960 (2026-12-27, relais 81)
 
-Lus au BO (fr et ar, PDF image, sur l'image sauf mention), corpus ~/data/policy-guides-sources/morocco/corpus/jo/pdf/.
+Lus au BO (fr et ar, PDF image, sur l'image sauf mention), corpus ~/data/policy-guides-sources/morocco/corpus/official-gazettes/pdf/.
 Repérage : OCR des sommaires (p. 1-2) des BO fr 1960 (/tmp/ocr-1960-61/, tâche de fond, poursuivie sur 1961-1963).
 
 ## Dahir 1-59-148 du 31/12/1959 (BO fr 2465 du 22/1/1960 ; BO ar 2465)

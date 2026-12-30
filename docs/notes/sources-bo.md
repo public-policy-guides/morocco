@@ -6,7 +6,7 @@ accord de Mahdi, et par la collecte, pas par copie à la main.
 
 | Lieu | Contenu | Usage |
 |---|---|---|
-| `~/data/policy-guides-sources/morocco/corpus/jo/pdf/<ar\|fr>/<année>/BO_<n°>_<Ar\|Fr\|ar\|fr>.pdf` | **Collecte des BO** (≈ 12 740 PDF au 2026-12-26 : fr de 2026 à 1912, ar de 2026 à 1913). `provenance.csv` (url, chemin, taille, date, sha256), `collecte.log`, `mesures.csv`. Casse variable (`BO_7036_Ar.pdf`, `bo_4432_fr.pdf`, `.PDF`) : chercher avec `find -iname`. | **Premier lieu de lecture** d'un BO. |
+| `~/data/policy-guides-sources/morocco/corpus/official-gazettes/pdf/<ar\|fr>/<année>/BO_<n°>_<Ar\|Fr\|ar\|fr>.pdf` | **Collecte des BO** (≈ 12 740 PDF au 2026-12-26 : fr de 2026 à 1912, ar de 2026 à 1913). `provenance.csv` (url, chemin, taille, date, sha256), `collecte.log`, `mesures.csv`. Casse variable (`BO_7036_Ar.pdf`, `bo_4432_fr.pdf`, `.PDF`) : chercher avec `find -iname`. | **Premier lieu de lecture** d'un BO. |
 | `~/data/policy-guides-sources/morocco/` | BO isolés (`BO_*.pdf`), éditions du CGI, textes coordonnés de la loi 47-06, bulletins TGR des finances locales ; `SHA256SUMS`, notes de capture. | Pièces capturées avant la collecte. |
 | `~/data/policy-guides-sources/morocco/corpus/national-sources/` | Corpus de sources-mena (rapports, consolidés ACAPS/Adala, quelques BO) ; registre `mena/sources/registre.yml` (statuts). | Sources non législatives et statuts. |
 

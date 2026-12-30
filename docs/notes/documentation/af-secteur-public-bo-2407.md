@@ -1,6 +1,6 @@
 # Décret n° 2-58-1381 (27 nov. 1958) — lecture directe du BO fr 2407 (12 déc. 1958)
 
-Source : ~/data/policy-guides-sources/morocco/corpus/jo/pdf/fr/1958/bo_2407_fr.pdf (34 p., sans couche texte ; lu sur images, statut : lu sur l'image).
+Source : ~/data/policy-guides-sources/morocco/corpus/official-gazettes/pdf/fr/1958/bo_2407_fr.pdf (34 p., sans couche texte ; lu sur images, statut : lu sur l'image).
 **Page imprimée 2017 = PDF p. 13** (début du décret, intitulé, visas : imprimée 2016 / PDF 12, bas de colonne 2). Sommaire : p. imprimée 2006 = PDF 2 (imprimée = PDF + 2004).
 
 **Intitulé exact (corps du texte)** : « Décret n° 2-58-1381 du 15 joumada I 1378 (27 novembre 1958) fixant les conditions d'attribution des prestations familiales aux fonctionnaires, personnels militaires et agents de l'État, des municipalités et des établissements publics. » (le sommaire dit « d'attributions »). Signé Ahmed Balafrej, président du conseil. Pas « indemnités familiales » : l'intitulé parle de *prestations familiales*.
