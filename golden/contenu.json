@@ -336,11 +336,11 @@
    ]
   },
   "ar/fiscalite/index.html": {
-   "empreinte": "e712e8e624c071bfc07429a4c3446c675a9d3233",
+   "empreinte": "27a18cc143bd4bc1731fa7dd37ce8c1fa2452dc8",
    "empreinte_cellules": "2bf045833027a05677e0de31f3f491133af49cf6",
-   "empreinte_titres": "746f34b7ad2d124f10a5c7230c38b2c65bbe261b",
+   "empreinte_titres": "4d330b6711708c8c5f0d594eaa1d7b2fbe683cd1",
    "figures": 2,
-   "mots_prose": 10287,
+   "mots_prose": 10777,
    "n_cellules": 650,
    "titres": [
     "المحتويات",
@@ -370,6 +370,7 @@
     "1.10.1 الهبات والتركات",
     "1.10.2 واجبات التمبر",
     "1.10.3 الرسم على عقود التأمين",
+    "1.10.4 الضرائب الداخلية على الاستهلاك",
     "1.11 النفقات الجبائية",
     "1.11.1 المنهجية",
     "1.11.2 الكلفة حسب الضريبة، 2024 و2025",
@@ -908,11 +909,11 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "aaebd6a6944e824757f47a69d731f08bb4505cbf",
+   "empreinte": "952b0eb16ec10819b8467a6c4f31d3026e9928a7",
    "empreinte_cellules": "d83286e7650406eb73246b650a68b5b1769e9623",
-   "empreinte_titres": "50b4ea9847788248ead987b70700f82492c6f798",
+   "empreinte_titres": "d20106b66e8baf961157296fb90e4898e59de19e",
    "figures": 2,
-   "mots_prose": 12147,
+   "mots_prose": 12715,
    "n_cellules": 650,
    "titres": [
     "Table des matières",
@@ -942,6 +943,7 @@
     "1.10.1 Les donations et les successions",
     "1.10.2 Les droits de timbre",
     "1.10.3 La taxe sur les contrats d'assurances",
+    "1.10.4 Les taxes intérieures de consommation",
     "1.11 Les dépenses fiscales",
     "1.11.1 La méthode",
     "1.11.2 Le coût par impôt, 2024 et 2025",
