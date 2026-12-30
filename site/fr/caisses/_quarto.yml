@@ -5,6 +5,7 @@ project:
 lang: fr
 filters:
 - _socle_insecables.lua
+- _socle_verification.lua
 book:
   title: Les caisses de sécurité sociale
   author: Mahdi Ben Jelloul

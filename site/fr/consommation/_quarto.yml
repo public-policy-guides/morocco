@@ -5,6 +5,7 @@ project:
 lang: fr
 filters:
 - _socle_insecables.lua
+- _socle_verification.lua
 book:
   title: La consommation et le niveau de vie
   author: Mahdi Ben Jelloul

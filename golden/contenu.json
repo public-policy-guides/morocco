@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 51,
+ "n_pages": 53,
  "pages": {
   "ar/a-propos.html": {
    "empreinte": "3c9f44186ac5a6cd94de5e84d857458e8aca9989",
@@ -22,7 +22,7 @@
    "empreinte_cellules": "d98c02cd22baf5b5544bbde8bb0143395a544c1a",
    "empreinte_titres": "def8fb40ea2bf2fa6e4c0fdc0ee9eb4943f1297a",
    "figures": 1,
-   "mots_prose": 1290,
+   "mots_prose": 1311,
    "n_cellules": 298,
    "titres": [
     "المحتويات",
@@ -36,7 +36,7 @@
    "empreinte_cellules": "644e8087baa2f1e228d1c841d68881a2fba4ecb1",
    "empreinte_titres": "b382c0b15cc1fdfcfb9dc1b6179ceb9c0d89da57",
    "figures": 2,
-   "mots_prose": 1005,
+   "mots_prose": 1026,
    "n_cellules": 222,
    "titres": [
     "المحتويات",
@@ -64,7 +64,7 @@
    "empreinte_cellules": "dc4ac16359c522cf794f7e5d1bec88e4354fbf68",
    "empreinte_titres": "474c8b32aaf7bbe61a9c0bdefc6ec2f1eea5b861",
    "figures": 3,
-   "mots_prose": 1871,
+   "mots_prose": 1892,
    "n_cellules": 409,
    "titres": [
     "المحتويات",
@@ -99,7 +99,7 @@
    "empreinte_cellules": "ac7638c95f07ca69d5160d7ef7f35611b0b9e477",
    "empreinte_titres": "c32a8436281acd1aa5f11f2b49ff337c0827aa02",
    "figures": 6,
-   "mots_prose": 4880,
+   "mots_prose": 4985,
    "n_cellules": 353,
    "titres": [
     "المحتويات",
@@ -134,7 +134,7 @@
    "empreinte_cellules": "41165cc9ab4cbf6ff83a314d6ccc8de007907ddc",
    "empreinte_titres": "2d4aadfc08316d01ac77ca1e8b076df79a45054b",
    "figures": 3,
-   "mots_prose": 1766,
+   "mots_prose": 1787,
    "n_cellules": 163,
    "titres": [
     "المحتويات",
@@ -167,7 +167,7 @@
    "empreinte_cellules": "d9ab0328f1cafbebb44960c3ea12b1d312298ba1",
    "empreinte_titres": "54403e84fdf899a79c2d01d9364ecef2211a2de3",
    "figures": 0,
-   "mots_prose": 2276,
+   "mots_prose": 2297,
    "n_cellules": 723,
    "titres": [
     "المحتويات",
@@ -216,7 +216,7 @@
    "empreinte_cellules": "4672609ec718d6122a6b71f6a8ae624c0474a53b",
    "empreinte_titres": "d5bfd29fbe9cb4ebf2f3701662fb15500d7b0730",
    "figures": 3,
-   "mots_prose": 3874,
+   "mots_prose": 3895,
    "n_cellules": 191,
    "titres": [
     "المحتويات",
@@ -270,7 +270,7 @@
    "empreinte_cellules": "6a4f6108a8a4141512dcd4317b34f435033eda27",
    "empreinte_titres": "7a79cf235b78dafb4c114a93c2b48804b99c064e",
    "figures": 1,
-   "mots_prose": 6838,
+   "mots_prose": 6891,
    "n_cellules": 362,
    "titres": [
     "المحتويات",
@@ -340,7 +340,7 @@
    "empreinte_cellules": "2bf045833027a05677e0de31f3f491133af49cf6",
    "empreinte_titres": "746f34b7ad2d124f10a5c7230c38b2c65bbe261b",
    "figures": 2,
-   "mots_prose": 10266,
+   "mots_prose": 10287,
    "n_cellules": 650,
    "titres": [
     "المحتويات",
@@ -388,7 +388,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "1d63ebe37fbfe2f4e4c6a9c5b5618224bec84b1c",
    "figures": 0,
-   "mots_prose": 36,
+   "mots_prose": 44,
    "n_cellules": 0,
    "titres": [
     "دليل السياسات العمومية — المغرب",
@@ -418,11 +418,11 @@
    ]
   },
   "ar/prestations_sociales/index.html": {
-   "empreinte": "cbe8670ed2fce0bc235576c439d534c1876b7a0f",
-   "empreinte_cellules": "9c93376be6f405623ebe323bd04ac8d0300fbde7",
+   "empreinte": "bbd903016c3370f635a388c87913ab991bde2895",
+   "empreinte_cellules": "5da3c743884442d3e744a3511203bcf61f371e2d",
    "empreinte_titres": "609a02ff129be62ba10932fd54b1cf20d52efc58",
    "figures": 5,
-   "mots_prose": 16640,
+   "mots_prose": 17027,
    "n_cellules": 599,
    "titres": [
     "المحتويات",
@@ -488,7 +488,7 @@
    "empreinte_cellules": "d3bb4c5555c0b74ffbdc620cafd469c2bfe8d5dd",
    "empreinte_titres": "055c7631c3582b488e25af395c237ffd333a1367",
    "figures": 2,
-   "mots_prose": 9771,
+   "mots_prose": 9835,
    "n_cellules": 769,
    "titres": [
     "المحتويات",
@@ -538,7 +538,7 @@
    "empreinte_cellules": "2d62900fee0cd80efed8a608078e7bdb1a676359",
    "empreinte_titres": "162dc018d0bb14fb57dd1020d1597f6bb8d0a78a",
    "figures": 4,
-   "mots_prose": 6578,
+   "mots_prose": 6636,
    "n_cellules": 893,
    "titres": [
     "المحتويات",
@@ -563,6 +563,17 @@
     "1.11 من اشتراكات التأمين الإجباري الأساسي عن المرض إلى أرقام الحسابات"
    ]
   },
+  "ar/verification.html": {
+   "empreinte": "7e68918be9d4a68693f58c15a72287ebbb7ca9a1",
+   "empreinte_cellules": "67f708024e1452af7c90bab56d3734e0b4da187e",
+   "empreinte_titres": "726247cf790ad7a168be7cc7a9a4cad45ec12762",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 39,
+   "titres": [
+    "كيف يُتحقَّق من هذا الدليل"
+   ]
+  },
   "fr/a-propos.html": {
    "empreinte": "e3f764e49ed561260fc940e79ef3edec378c67eb",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
@@ -583,7 +594,7 @@
    "empreinte_cellules": "a5aa0533eeb12e52b0fb7679b85a9335c34ea664",
    "empreinte_titres": "fcc0bfa652ac0aee80ccc00605bdf7875235345a",
    "figures": 1,
-   "mots_prose": 1408,
+   "mots_prose": 1433,
    "n_cellules": 298,
    "titres": [
     "Table des matières",
@@ -597,7 +608,7 @@
    "empreinte_cellules": "a2520d7a66b67b2e8074b8eb70839cbeb4144464",
    "empreinte_titres": "7f759e73931ada9b54e4a66d9ba31ff76cbe87d0",
    "figures": 2,
-   "mots_prose": 1089,
+   "mots_prose": 1114,
    "n_cellules": 222,
    "titres": [
     "Table des matières",
@@ -625,7 +636,7 @@
    "empreinte_cellules": "9323e5b1cc926ec930216ea52dafc10a900c4653",
    "empreinte_titres": "d5cfae392001176284a666ae2254c975ccb93c65",
    "figures": 3,
-   "mots_prose": 2019,
+   "mots_prose": 2044,
    "n_cellules": 409,
    "titres": [
     "Table des matières",
@@ -660,7 +671,7 @@
    "empreinte_cellules": "049342b3d16d8e302036fa6b2e90e704eb043cbf",
    "empreinte_titres": "fb7e1081594615c4281719668b18a732f9c6629e",
    "figures": 6,
-   "mots_prose": 5587,
+   "mots_prose": 5612,
    "n_cellules": 353,
    "titres": [
     "Table des matières",
@@ -695,7 +706,7 @@
    "empreinte_cellules": "ef0e082c0b9baabd4a630336048d9910f5c793eb",
    "empreinte_titres": "7938e40da0b00cfcd5c39bfad5121fc2c7afd36e",
    "figures": 3,
-   "mots_prose": 1912,
+   "mots_prose": 1937,
    "n_cellules": 163,
    "titres": [
     "Table des matières",
@@ -728,7 +739,7 @@
    "empreinte_cellules": "072c2db08ca52d376a0e027912f8766195de1f59",
    "empreinte_titres": "4e9786e4b50a0cd24e7632d190d63d75651b6fcf",
    "figures": 0,
-   "mots_prose": 2559,
+   "mots_prose": 2584,
    "n_cellules": 723,
    "titres": [
     "Table des matières",
@@ -777,7 +788,7 @@
    "empreinte_cellules": "f4f37f0ae50106164321696cb5c02fd85726b3d9",
    "empreinte_titres": "f7855936cb0b5a1c5585a5c2acd52e342dd5a3d1",
    "figures": 3,
-   "mots_prose": 4292,
+   "mots_prose": 4317,
    "n_cellules": 191,
    "titres": [
     "Table des matières",
@@ -831,7 +842,7 @@
    "empreinte_cellules": "e1c83f0b46f02ef9863c028d977a07e27e661786",
    "empreinte_titres": "b028aa4f4bc0286afdee522a03ef48e149505383",
    "figures": 1,
-   "mots_prose": 8385,
+   "mots_prose": 8410,
    "n_cellules": 362,
    "titres": [
     "Table des matières",
@@ -901,7 +912,7 @@
    "empreinte_cellules": "d83286e7650406eb73246b650a68b5b1769e9623",
    "empreinte_titres": "50b4ea9847788248ead987b70700f82492c6f798",
    "figures": 2,
-   "mots_prose": 12122,
+   "mots_prose": 12147,
    "n_cellules": 650,
    "titres": [
     "Table des matières",
@@ -949,7 +960,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "6675b3f069311c589d2df614ad4dfccc03195808",
    "figures": 0,
-   "mots_prose": 240,
+   "mots_prose": 250,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Maroc",
@@ -984,7 +995,7 @@
    "empreinte_cellules": "2ee2f21418e6a2d0cd76d4a03f0a831b4e5cde56",
    "empreinte_titres": "6d7845f5431359c30901c053e06e2710b77097e2",
    "figures": 5,
-   "mots_prose": 18442,
+   "mots_prose": 18467,
    "n_cellules": 631,
    "titres": [
     "Table des matières",
@@ -1050,7 +1061,7 @@
    "empreinte_cellules": "087957bc1099402b859136c4b5486a808b2d120f",
    "empreinte_titres": "449d4dccdfbcec3758f41b271a70f15ab5988957",
    "figures": 2,
-   "mots_prose": 10757,
+   "mots_prose": 10782,
    "n_cellules": 769,
    "titres": [
     "Table des matières",
@@ -1100,7 +1111,7 @@
    "empreinte_cellules": "422a49ca179f7acf192aa96681e9739ee384ff5d",
    "empreinte_titres": "198a8143ae1231c402c7d4d2684bce9ca8a17ee6",
    "figures": 4,
-   "mots_prose": 6969,
+   "mots_prose": 6994,
    "n_cellules": 893,
    "titres": [
     "Table des matières",
@@ -1123,6 +1134,17 @@
     "1.9 La couverture en 2024 et 2025 selon la Cour des comptes",
     "1.10 Dans les comptes",
     "1.11 Des cotisations de l'AMO au chiffre des comptes"
+   ]
+  },
+  "fr/verification.html": {
+   "empreinte": "513c3048ffc2c15524ba04c2e609810735690629",
+   "empreinte_cellules": "d5d684f1fe7290966f597fe6c2926756324bd47a",
+   "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 39,
+   "titres": [
+    "Comment ce guide est vérifié"
    ]
   },
   "index.html": {
