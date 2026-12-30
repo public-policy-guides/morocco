@@ -13,9 +13,11 @@ main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche p
     [fait] à roadmap, retirer /tmp/core-index-run (`git -C ../core worktree remove`).
 [x] Registre, veille, série ACAPS, script, agent sources-maroc et data/maroc repris de mena (sources-morocco#8, #9 ;
     mena#33) ; le guide lit morocco (#232).
-[ ] Purge des anciens chemins gelés (mena/corpus/maroc, morocco/corpus/jo, official-gazettes/morocco, mena/data/maroc) :
-    relevé docs/notes/releve-anciens-chemins-maroc-2026-12-30.md envoyé à roadmap, qui pose la question d'accord ; NE RIEN
-    SUPPRIMER avant. Après : ppg-index --depot mena (purge des 184 entrées maroc/), MANIFEST, ligne corpus/jo/ du .gitignore.
+[x] Purge des anciens chemins gelés FAITE le 30/12 (Q367 a, accord de l'auteur) : provenance.csv comparés (mêmes URL ; le
+    nouveau contient tout), ppg-where, rm -rf de mena/corpus/maroc, mena/data/maroc, morocco/corpus/jo, official-gazettes/morocco
+    et /tmp/pgs-morocco-avant-pull ; official-gazettes/ vide retiré (rmdir) ; mena/index.db purgé (plus de dossier maroc) ;
+    MANIFEST annoté (benjello/machine-config#9) ; .gitignore et exclude d'index retirés (sources-morocco#10). Les BO se lisent
+    désormais sous corpus/official-gazettes/pdf/. Note : l'arbre principal de machine-config garde des annotations egypt non commitées.
 
 EN ATTENTE mainteneur (relais 104, 30/12) : OUT-03 = openfisca/openfisca-morocco#281 (variables, git mv) et #282 (paramètres, 365/451 feuilles renommées, table docs/api/correspondance-parametres-out03.csv, invariance 0 écart), CI verte, relecture MasterSwords1 demandée, palier 3. Q357 b : paliers de fusion proposés au mainteneur (mail relations du 29/12) ; d'ici sa réponse, relecture demandée sur chaque PR et aucune fusion par nous. [ ] Après fusion : mettre à jour le guide avec la table — dispositifs/{aide-sociale-directe,allocations-familiales,amo,impot-revenu}.yml (chemin:), data/arbre-modele.yml, data/instantane-tables.yml, tables/prestations_sociales.yml, tables/af_cnss_*.liens.yml, site/fr/prestations_sociales/index.qmd, verrous tables*.lock.yml ; puis retirer /tmp/ofma-out03-*. [ ] label_ar des 12 nouveaux index.yaml (locuteur). #275 et #276 fusionnées (29-30/12) ; worktrees retirés.
 
@@ -846,7 +848,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
           phrases TVA (4 taux 2007-2023) et cotisation minimale (0,50/0,75/0,60/0,40 %) ; CGI 2007 décodé (BO 5487 bis p. 19, 49-50, 69).
           Relevé : docs/notes/fiscalite-taux-is-tva-2007-2023.csv (chercheur-sources) ; éditions CGI 2008-2022 (copies IA) dans
           ${POLICY_GUIDES_SOURCES}/morocco (capture-notes-is-tva-histo.txt) ; clés dgi-cgi-2008…2022, bo-5487bis-2007, bo-7049bis-2021 (fr = ar).
-          [ ] Restes : LF 2016, 2018, 2020 au BO non obtenues ; LF 2019 (BO 6736 bis, image) art. 19 et 144 RELUS 30/12 (fr p. 1968, 1970,
+          [ ] Restes : LF 2020 RELUE au BO 6838 bis (30/12, fr + ar, IS et cotisation minimale) ; LF 2016 (BO 6422 bis, au corpus, image) et 2018 (BO non repéré) à relire ; LF 2019 (BO 6736 bis, image) art. 19 et 144 RELUS 30/12 (fr p. 1968, 1970,
               1975 ; ar p. 9620, 9627 ; effet 1/1/2019, art. 7-I) et cités fr + ar ; art. 144 au BO 7049 bis RELU 30/12 (fr p. 2620, effet p. 2629 ; ar p. 10499) et cité fr + ar ; éditions CGI 2009, 2013, 2016, 2020, 2023
               non obtenues ; sens de « taux proportionnels » / « progressifs » (2016-2017 et 2022 / 2018-2021) non expliqué faute de texte
               qui le définisse ; n° de BO 6422 bis, 6640 bis, 6840 bis non vérifiés ; signaler les captures à sources-mena (registre).

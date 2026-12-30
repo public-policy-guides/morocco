@@ -7880,5 +7880,59 @@
     },
     "note": "BO ar n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), art. 144-I-D du CGI (cotisation minimale 0,50 %, ramenée à 0,40 %, portée à 0,60 %), p. 10499 (PDF p. 17), lu sur l'image le 2026-12-30.",
     "title-short": "LF 2022 ar (BO 7049 bis)"
+  },
+  {
+    "id": "bo-6838bis-2019",
+    "type": "legislation",
+    "title": "Loi de finances n° 70-19 pour l'année budgétaire 2020",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "6838 bis",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          12,
+          14
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO n° 6838 bis du 17 rabii II 1441 (14 décembre 2019), imprimé = PDF + 2394 : art. 6-I (« A compter du 1er janvier 2020 »), p. 2403 ; art. 19-I-A (10 / 20 / 31 %, 28 % pour l'industrie), p. 2404 ; art. 144-I-D (cotisation minimale 0,50 %, 0,60 %), p. 2411 ; IV (dates d'effet) 6 et 18, p. 2415 et 2420 ; texte natif lu le 2026-12-30.",
+    "title-short": "LF 2020 (BO 6838 bis)"
+  },
+  {
+    "id": "bo-6838bis-2019-ar",
+    "type": "legislation",
+    "title": "Loi de finances n° 70-19 pour l'année budgétaire 2020",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "6838 bis",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          12,
+          14
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 6838 bis du 17 rabii II 1441 (14 décembre 2019) : art. 19-I-A, p. 11096 (PDF p. 12) ; art. 144-I-D, p. 11105 (PDF p. 21) ; lus sur l'image le 2026-12-30.",
+    "title-short": "LF 2020 ar (BO 6838 bis)"
   }
 ]
