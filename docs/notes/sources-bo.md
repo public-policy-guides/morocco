@@ -14,7 +14,7 @@ Trous connus (mis à jour 2026-12-26) : la collecte, arrêtée un temps en 1987,
 
 Repérage (jamais cité) : API du journal openmoroccangovernment (`/entries?filter[textNumber]=1.72.184`, numéros avec points),
 références datées d'openfisca-morocco (`docs/notes/revue-openfisca/references-openfisca-morocco-*.csv`), Legimaroc
-(https://sgg.gov.ma/legimaroc/, plein texte des sommaires et pages, fr et ar, 1912-2026 ; référence du mainteneur
+(https://www.sgg.gov.ma/legimaroc/, plein texte des sommaires et pages, fr et ar, 1912-2026 ; référence du mainteneur
 d'openfisca-morocco, Q152 a). API JSON de Legimaroc (29/12/2026) : `api/session` (avec User-Agent et Referer) rend un jeton
 (30 min) à passer en en-tête `X-BO-Session` ; `api/liste?q=<n°>&offset=0&limit=50` (textes du sommaire : langue, BO,
 date, numéro, titre, URL officielle), `api/fulltext?q=…&lang=fr|ar&bo=<n°>` (pages PDF où le mot paraît). Script : `uv run scripts/legimaroc.py texte <n°>` (éditions fr/ar, BO, date, URL ; `--titre`, `--csv`) et `uv run scripts/legimaroc.py pages <mots> --lang fr --bo <n°>`. Le numéro
