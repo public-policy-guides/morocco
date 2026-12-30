@@ -173,10 +173,21 @@ l'arrondi : DAMP = Σ(DAM/taille × coef_indiv)/Σ coef_indiv ; coefficients bud
   EN RELECTURE (relais 110, 30/12, demande roadmap « étape 1 ») : benjello/ceq-maroc#11 (NE PAS fusionner : relecture de
   l'auteur, Q339 a) — TVA + compensation par décile de DAMP, format CEQ ; charges 2014 butane 13,5 (PLF 2024 p. 35, image),
   sucre 3,4 et FNBT 1,3 MMDH (PLF 2016 p. 24 et 29, d'après la note ci-dessus, texte). Reports :
+  Relations (30/12, 07 h 26) : envoi DEPF 2027-01-14-2 SUSPENDU (date à décider par l'auteur) ; rien ne l'attend :
+  MOD-19 et le lot 2 avancent, montants sucre/farine marqués « non vérifiés sur l'image » en attendant.
   [ ] relire PLF 2016 p. 24 et 29 sur l'image et le verser au corpus (finances.gov.ma 403, Wayback 429 le 30/12, réessayé 30/12 à 08 h : Wayback 429 sur les deux copies, chambredesrepresentants.ma 403) ;
   [ ] farine 013 : part de farine nationale par décile ; primes blé / sucre brut (pain, produits sucrés) non réparties ;
   [ ] dépense butane déclarée 28 % au-dessus de 79 DH/bonbonne à 40 DH : à expliquer ;
   [ ] part informelle de la TVA (borne haute aujourd'hui).
+[ ] MOD-19 étape 2 (demande roadmap 30/12) EN RELECTURE : benjello/ceq-maroc#14 (NE PAS fusionner, Q339 a) — IR salaires et
+  pensions, cotisations CNSS/CMR/AMO salariales et patronales imputées depuis la DAM (parts égales entre percepteurs, brut par
+  inversion ; IR et CNSS lus dans openfisca-morocco 0.27.0 ; statuts calés sur les cotisants ACAPS 2014 ; scénarios rang /
+  uniforme). IR salaires 23,8 / 19,6 MMDH, 81-83 % au D10 ; doc ceq-maroc docs/directs-2014-sources.md. Reports :
+  [ ] vérifier au BO : retenue CMR 2014 (10 % + 10 %, loi 011-71 art. 11 avant la loi 71-14) ; minimum mensuel CNSS 2014
+      (seuil AMO des pensions, 1 000 DH supposés) ;
+  [ ] recouper : IR salaires 2014 (TGR), cotisations CNSS/CMR/CNOPS 2014 (ACAPS) ;
+  [ ] modèle (signalement, Q357 b) : AMO salariés absente avant 2016, pas de CMR ni de CNOPS, seuil AMO des pensions absent ;
+  [ ] indépendants (IR professionnel, forfaits), militaires, CIMR ; variante d'incidence des charges patronales (étape 4).
 FAIT le 2026-12-25 (session relais 59) : core PR #82 (surcharge [libelles.<langue>] avec trace) ; PR #58 (barème IR ar,
 libellés du CGI) ; #59 (RCAR 1977 : dahir 1-77-216 + décret 2-77-551, fr + ar, vocabulaire du BO ar 3389 مكرر) ; #60 (art. 61
 abrogé, loi 17-02) ; #61 (minima 1996/2002, loi 19-96, glossaire invalidite / pension-survivants / salaire-reference) ; #62
