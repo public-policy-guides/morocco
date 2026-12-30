@@ -838,7 +838,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       dialogue social 29 avril 2024), dépenses fiscales (méthode, T4 par impôt 2024-2025, mesures de tête, effets des réformes).
       [x] 2026-12-15 Porté en arabe (site/ar/fiscalite/index.qmd, 299 l., mêmes ids et clés ; vocabulaire lu dans le CGI ar 2025,
           relevé docs/notes/vocabulaire-ar.md § « Fiscalité développée » ; citations du MEF paraphrasées). Commité (960def6).
-      [ ] Relecture par un locuteur : formes a_verifier (النظام الجبائي المرجعي, الخسارة الأولية في المداخيل, مؤسسات التمويل الأصغر,
+      [ ] Relecture par un locuteur : formes a_verifier (النظام الجبائي المرجعي, الخسارة الأولية في المداخيل, [مؤسسات التمويل الأصغر : remplacé par « مؤسسات التمويلات الصغيرة » du BO ar 7465 bis p. 9674, 30/12],
           المنتجات المحتوية على السكر, abréviations ض.ق.م/ض.ش/ض.د/ر.د.ا) ; rapport arabe sur les dépenses fiscales : REÇU (wt_ihzmg1omn8rm), clé mef-depenses-fiscales-plf2026-ar ; النظام الضريبي المرجعي, الخسائر الحاصلة مباشرة في الموارد الجبائية, الرسوم الداخلية على الاستهلاك verifie et corrigés (page ar, glossaire, vocabulaire) ; depense-fiscale → valide. Restent a_verifier : microfinance, produits sucrés, abréviations, بعديًّا.
       [x] 2026-12-15 Barème LF 2010 lu sur l'image (BO 5800 bis, p. 1742 ; wt_d5qdp2ygjxz2) : tbl-fiscalite-bareme-2010 fr + ar, clé bo-5800bis-2009 (sans URL) ; discordance tranchée (LF 2010).
       [x] 2026-12-15 Barème 2010-2022 identique dans les éditions CGI 2010, 2011, 2012, 2014, 2015, 2017, 2018, 2019, 2021, 2022 (script pdftotext) : phrase + clés, fr + ar. [ ] (ancien) Barème 2011-2024 inchangé : affirmé d'après cdc / note PLF 2026 ; indice : le CGI 2026 (p. 119, notes 416-417) ne cite que les LF 2010 et 2025 pour l'art. 73-I. Lecture des LF 2011-2024 non demandée (coût élevé, indice concordant) — à relancer si besoin. N° de l'article de la LF (7, d'après le CGI) non relu au BO. [x] Frais pro LF 2010 (art. 59-I-A : 20 %, plafond 30 000 DH) lus sur l'image p. 1741, versés § sec-fiscalite-ir-frais fr + ar.
@@ -851,7 +851,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
               non obtenues ; sens de « taux proportionnels » / « progressifs » (2016-2017 et 2022 / 2018-2021) non expliqué faute de texte
               qui le définisse ; n° de BO 6422 bis, 6640 bis, 6840 bis non vérifiés ; signaler les captures à sources-mena (registre).
       [ ] Cotisation minimale : écart « progressive 2023-2026 » (note PLF 2026) / 0,25 % d'emblée (LF 2023) — exposé sans trancher.
-      [ ] LF 2026 (IS microfinance, TVA pâtes) cités par le CGI 2026 : relire au BO 7465 bis et citer la LF.
+      [x] LF 2026 (IS microfinance, TVA pâtes) relus au BO 7465 bis (fr p. 3832-3834, 3841 ; ar p. 9674, 9676-9677, images) et cités fr + ar (30/12) ; les pâtes courtes non cuites et non farcies passent à l'exonération sans droit à déduction.
       [~] TVA eau : 7 % lu au CGI 2022 (p. 170) et au CGI 2007 ; CGI 2023 non obtenu ; liste complète des exonérations (art. 91-94).
       [ ] TIC : quotités (dahir 1-77-340 consolidé) ; loi-cadre 69-19 non lue (omise).
       [ ] Dépenses fiscales : série longue depuis 2006 (courant et constant) ; tableau 8 (mesures supprimées) à définir ;

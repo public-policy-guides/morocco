@@ -7771,5 +7771,33 @@
     },
     "note": "BO ar n° 5207 du 6 rabii I 1425 (26 avril 2004), p. 1877 (PDF p. 55) : art. 1 et 2, mêmes taux et dates que l'édition française ; lu sur l'image le 2026-12-30.",
     "title-short": "BO 5207 (2004)"
+  },
+  {
+    "id": "bo-7465bis-2025-ar",
+    "type": "legislation",
+    "title": "Loi de finances n° 50-25 pour l'année budgétaire 2026",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7465 bis",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/2025/BO_7465-bis_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          16
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 7465 bis du 25 joumada II 1447 (16 décembre 2025), art. 7 (code général des impôts) : art. 19-I-C (institutions de microfinance, « مؤسسات التمويلات الصغيرة »), p. 9674 (PDF p. 28) ; art. 91-I-A-1° et 99-B-1° (pâtes alimentaires), p. 9676-9677 (PDF p. 30-31) ; lus sur l'image le 2026-12-30.",
+    "title-short": "BO 7465 bis ar (2025)"
   }
 ]

@@ -464,3 +464,7 @@ Relais 109 (cotisations, § sec-cotisations-sociales-d61) : forgé, à relire : 
 Relais 112 (retraites, § sec-retraites-cmr, taux avant 2016) : vocabulaire repris des BO ar lus sur l'image (3087 مكرر
 p. 3398 : « اقتطاعا قدره 7 % … مبلغ المرتب الأساسي » ; 5207 p. 1877 : « الاقتطاع من أجل معاش التقاعد »، « نسبة مساهمات
 الدولة والجماعات المحلية والمؤسسات العمومية المعنية »). Forgé, à relire : « وهذه النسب البالغة 10 % هي التي رفعها القانون رقم 71.14 ».
+
+Relais 112 (fiscalité, LF 2026) : citations du BO ar 7465 bis lues sur l'image (p. 9674 : « مؤسسات التمويلات الصغيرة … جمعيات
+التمويلات الصغيرة » ; p. 9676-9677 : « العجائن الغذائية قصيرة الشكل غير المطبوخة وغير المحشوة »). Forgé, à relire : « العجائن
+الغذائية غير القصيرة الشكل » (dans l'énumération des produits à 10 %), « ولا يبقي في سعر 10 % إلا ».

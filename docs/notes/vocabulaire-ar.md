@@ -252,7 +252,7 @@ pages imprimées) et la note de présentation du PLF 2026 en arabe (`plf2026-not
 | Dépense fiscale ; rapport sur les dépenses fiscales | النفقات الجبائية ; تقرير حول النفقات الجبائية | rapport arabe PLF 2026, couverture et sommaire (PDF p. 1, 5 ; sources-mena wt_ihzmg1omn8rm, relu) | verifie |
 | Régime fiscal de référence ; norme de référence | النظام الضريبي المرجعي ; النظام المرجعي | rapport arabe PLF 2026, sommaire partie 1 (PDF p. 5) et § 4 (p. 6 = PDF p. 14) ; « الجبائي » écarté | verifie |
 | Perte initiale en recette ; ex post | الخسائر الحاصلة مباشرة في الموارد الجبائية ; كلفة الفارق مقارنة مع النظام المرجعي (« الخسارة الأولية في المداخيل » écarté : absent) ; بعديًّا (forgé) | rapport arabe PLF 2026, § 4 « مناهج التقييم », p. 6 (PDF p. 14) | verifie (بعديًّا : a_verifier) |
-| Institutions de microfinance ; associations de microcrédit | مؤسسات التمويل الأصغر ; جمعيات القروض الصغرى | forgé (CGI ar 2025 : « جمعيات السلفات الصغيرة ») ; LF 2026 ar non lue | a_verifier |
+| Institutions (associations) de microfinance | مؤسسات التمويلات الصغيرة ; جمعيات التمويلات الصغيرة | BO ar 7465 bis (LF 2026, art. 19-I-C du CGI), p. 9674, lu sur l'image le 2026-12-30 (le CGI ar 2025 disait « جمعيات السلفات الصغيرة ») | valide |
 | Produits contenant du sucre (TIC) | المنتجات المحتوية على السكر | forgé ; LF 2023 ar non lue | a_verifier |
 | Abréviations de tableau ض.ق.م, ض.ش, ض.د, ر.د.ا | — | forgées pour la note de lecture | a_verifier |
 
