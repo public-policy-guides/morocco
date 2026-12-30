@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = []
 # ///
-"""Interroger LegiMaroc (https://sgg.gov.ma/legimaroc/), moteur plein texte du BO (fr et ar).
+"""Interroger LegiMaroc (https://www.sgg.gov.ma/legimaroc/), moteur plein texte du BO (fr et ar).
 
 Propre au Maroc : reste dans scripts/ (core/docs/conventions/core-et-surcharges.md).
 API notée dans docs/notes/sources-bo.md. Sortie courte : une ligne par texte ou par BO.
@@ -28,7 +28,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-BASE = "https://sgg.gov.ma/legimaroc"
+BASE = "https://www.sgg.gov.ma/legimaroc"
 UA = "Mozilla/5.0 (X11; Linux x86_64)"
 
 
