@@ -12,7 +12,9 @@ main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche p
     une page à la fois, --jobs 1). Lots de 500 PDF, récents d'abord, script /tmp/ocr-maroc/lot.sh (ocr puis indexer) sous
     `ppg-long --memory-max 2G --wait 30` ; reprise : relancer (ocr/*.txt déjà écrits sautés). Lot 1 lancé le 30/12 à 10 h 28
     (log /tmp/ocr-maroc/lot1.log) : 500 PDF, 35 663 pages, 11 642 restants ; 12 BO > 400 p. écartés (à traiter à part).
-    [fait] à roadmap par lot ; estimation de durée après le lot 1.
+    [fait] à roadmap par lot ; estimation de durée après le lot 1 (provisoire : 5-10 s/page, lot 1 = 2-4 jours, tout = 5-10 semaines).
+    Décision roadmap 30/12 (a) : l'OCR de fond ne compte pas comme « le » calcul lourd ; les rendus du guide passent à côté
+    sous ppg-long (--wait si refus ou swap > 85 %) ; pas de --jobs 2 avant le chiffre du lot 1 ; BO > 400 p. plus tard.
 [x] Registre, veille, série ACAPS, script, agent sources-maroc et data/maroc repris de mena (sources-morocco#8, #9 ;
     mena#33) ; le guide lit morocco (#232).
 [x] Purge des anciens chemins gelés FAITE le 30/12 (Q367 a, accord de l'auteur) : provenance.csv comparés (mêmes URL ; le
@@ -854,7 +856,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
               1975 ; ar p. 9620, 9627 ; effet 1/1/2019, art. 7-I) et cités fr + ar ; art. 144 au BO 7049 bis RELU 30/12 (fr p. 2620, effet p. 2629 ; ar p. 10499) et cité fr + ar ; éditions CGI 2009, 2013, 2016, 2020, 2023
               non obtenues ; sens de « taux proportionnels » / « progressifs » (2016-2017 et 2022 / 2018-2021) non expliqué faute de texte
               qui le définisse ; n° de BO 6422 bis, 6640 bis, 6840 bis non vérifiés ; signaler les captures à sources-mena (registre).
-      [ ] Cotisation minimale : écart « progressive 2023-2026 » (note PLF 2026) / 0,25 % d'emblée (LF 2023) — exposé sans trancher.
+      [x] Cotisation minimale : écart « progressive 2023-2026 » (note PLF 2026) / 0,25 % d'emblée (LF 2023) — CLOS 30/12 : le guide suit la loi (BO 7154 bis p. 2164-2165, 2170, aucun calendrier à l'art. 247-XXXVII) et cite la note comme telle ; rien d'autre à lire.
       [x] LF 2026 (IS microfinance, TVA pâtes) relus au BO 7465 bis (fr p. 3832-3834, 3841 ; ar p. 9674, 9676-9677, images) et cités fr + ar (30/12) ; les pâtes courtes non cuites et non farcies passent à l'exonération sans droit à déduction.
       [~] TVA eau : 7 % lu au CGI 2022 (p. 170) et au CGI 2007 ; CGI 2023 non obtenu ; liste complète des exonérations (art. 91-94).
       [ ] TIC : quotités (dahir 1-77-340 consolidé) ; loi-cadre 69-19 non lue (omise).
