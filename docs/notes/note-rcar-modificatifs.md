@@ -80,7 +80,7 @@ Non retenus comme modificatifs, mais voisins : dahir 1-93-29 du 10/09/1993 (coor
 
 ## 5. Recherches infructueuses et fiches à ouvrir
 
-- **RCAR-modif-01** — Texte attendu : édition **française** de la loi 91-12 (dahir 1-13-52) et du décret 2-13-437. Où : BO fr 2013 (`corpus/jo/pdf/fr/2013/`), à chercher aux numéros suivant les BO ar 6156 (30/05/2013) et 6176 (08/08/2013). Requêtes lancées : `find -iname 'BO_6156*' 'BO_6176*'` (seuls les ar sont au corpus). Passe du jour, couverture : aucun BO fr 2013 lu.
+- **RCAR-modif-01** — Texte attendu : édition **française** de la loi 91-12 (dahir 1-13-52) et du décret 2-13-437. Où : BO fr 2013 (`corpus/official-gazettes/pdf/fr/2013/`), à chercher aux numéros suivant les BO ar 6156 (30/05/2013) et 6176 (08/08/2013). Requêtes lancées : `find -iname 'BO_6156*' 'BO_6176*'` (seuls les ar sont au corpus). Passe du jour, couverture : aucun BO fr 2013 lu.
 - **RCAR-modif-02** — CLOS (relais 97, 29/12/2026) : le sommaire du BO ar 6126 a quatre pages ; le décret est à la 4e (p. 1648, rubrique « نظام موظفي الإدارات العامة »), texte p. 1721. Ancienne piste : Pistes : BO 6127-6130 (sommaire p. 1 lus : non), sgg.gov.ma, recherche plein texte du corps du BO 6126 (OCR ar, lourde).
 - **RCAR-modif-03** — Pages BO des D1, D2, R2 : BO 3403 fr/ar, 4026 ar, 4027 fr, 5591 ar / 5591 bis fr : au corpus, **non lus** ; BO 5591 : pas de couche texte exploitable pour le décret 2-07-1238.
 - **RCAR-modif-04** — Dahir 1-93-272 et décret 2-92-926 : éditions ar (BO 4220, 4225) au corpus, non lues (le BDJ donne p. 1644 pour 4220 ar).

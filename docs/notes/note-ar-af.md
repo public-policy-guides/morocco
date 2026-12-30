@@ -1,5 +1,5 @@
 # Vocabulaire officiel arabe des textes AF (lu sur l'image des BO ar, 2026-12-26)
-Corpus : ~/data/policy-guides-sources/morocco/corpus/jo/pdf/ar/<année>/. Lecture à 130-150 dpi ; OCR seulement pour localiser les pages.
+Corpus : ~/data/policy-guides-sources/morocco/corpus/official-gazettes/pdf/ar/<année>/. Lecture à 130-150 dpi ; OCR seulement pour localiser les pages.
 Statut : **vérifié (lu sur l'image)** pour tout ce qui est cité entre guillemets.
 
 ## 1. Décret 2-63-426 du 23 joumada II 1383 (11/11/1963)

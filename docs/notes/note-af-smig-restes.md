@@ -6,7 +6,7 @@
 - Recherches faites : web fr/ar (décret/مرسوم + 26-79/26.79 + art. 7), recueil CNSS, ACAPS dahir 1-72-184 ; sommaires BO fr 1981-1992 déjà relus (backlog). Pistes : sommaires fr 1993-2004 ; BO ar 1981-1995 ; recueil CNSS p. 60-63 (décrets taux) ; décret 2-08-358 (AF 2008) et ses visas.
 
 ## Q2. Code du travail, loi 65-99 — BO ar 5167 du 8/12/2003
-Fichier : ~/data/policy-guides-sources/morocco/corpus/jo/pdf/ar/2003/BO_5167_ar.pdf (176 p., image sans couche texte, pas d'édition fr dans le corpus). Page imprimée = page PDF + 3966.
+Fichier : ~/data/policy-guides-sources/morocco/corpus/official-gazettes/pdf/ar/2003/BO_5167_ar.pdf (176 p., image sans couche texte, pas d'édition fr dans le corpus). Page imprimée = page PDF + 3966.
 - Dahir 1-03-194 du 14 rejeb 1424 (11/9/2003) promulguant la loi 65-99 : sommaire p. 3969.
 - **Art. 589**, imprimée 4135 (PDF 169), image lue : « يسري مفعول هذا القانون بعد انصرام أجل ستة أشهر من تاريخ نشره في الجريدة الرسمية » (en vigueur six mois après publication). Publication 8/12/2003 → effet 8/6/2004 (calcul, à confirmer par la doctrine).
 - **Art. 184**, imprimée 4027 (PDF 61), OCR ara (page-titre « تحديد المدة ») : « تحدد في النشاطات غير الفلاحية مدة الشغل العادية المقررة للأجراء في 2288 ساعة في السنة أو 44 ساعة في الأسبوع » (étalement annuel ≤ 10 h/jour). Le « 191 h » n'est PAS dans le code : c'est 44 × 52 / 12 ≈ 190,7 (dérivé).

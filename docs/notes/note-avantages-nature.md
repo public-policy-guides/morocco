@@ -1,6 +1,6 @@
 # Avantages en nature (nourriture) : décrets modifiant l'arrêté du 19 ramadan 1368 (16/7/1949) — BO 4012, 4084, 4159
 Statut commun : LU SUR L'IMAGE (pdftoppm -r 130 ; pas de couche texte). Édition fr (traduction officielle) ; fichiers
-`corpus/jo/pdf/fr/{1989/bo_4012,1991/bo_4084,1992/bo_4159}_fr.pdf`. Éd. ar des trois non lues (BO ar 4012, 4084 [renvoie à ar 4082 du 23/1/1991], 4159 présents au corpus).
+`corpus/official-gazettes/pdf/fr/{1989/bo_4012,1991/bo_4084,1992/bo_4159}_fr.pdf`. Éd. ar des trois non lues (BO ar 4012, 4084 [renvoie à ar 4082 du 23/1/1991], 4159 présents au corpus).
 Les trois décrets modifient le « dernier alinéa du paragraphe I de l'article unique » de l'arrêté de 1949 : barème de la **nourriture du personnel des hôtels, cafés, restaurants**, par tranche de salaire mensuel en espèces, en multiples du S.M.L. (salaire horaire minimum légal). Aucun montant de logement ni de DH par jour n'y figure (le barème est un salaire de base, pas une valeur en DH de la nourriture).
 
 | | BO 4012 (20/9/1989) | BO 4084 (6/2/1991) | BO 4159 (15/7/1992) |
