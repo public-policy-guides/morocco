@@ -29,6 +29,8 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     publiée ; OUT-03 est sur main (d1fda08) mais la version reste 0.27.0 ; les publications sont faites par le mainteneur. D'ici là, le job
     programmé `ppg-tables --check` (modèle @main) peut signaler une dérive : attendue, c'est #252.
     Validate YAML relancé le 30/12 17 h 22 UTC : job resté « queued » sans runner (pas un échec) ; à relire.
+    Relations (30/12 19 h 30) : toute l'org GitHub openfisca sans runner depuis ~17 h 50 UTC (pas l'hébergeur) ; si encore bloqué le 31 au matin,
+    roadmap/core voit avec un admin de l'org. Ne rien relancer.
 [ ] (relais 115) Réponse à Riyad 2026-12-30-7 ENVOYÉE par l'auteur le 30/12 au soir (test d'index du 24/12 : ~/rendus-brouillons/index-bo-maroc/
     resume-test-2026-12-24.md ; clé GPG ; date de la prochaine version ; association). Attendus : fichiers git-crypt (à ranger HORS git),
     date de version (→ fusion de #252), réponse sur l'association.
@@ -896,7 +898,8 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       [x] TIC produits sucrés et boissons (relais 115, PR #253) : LF 2023 tableau L (BO 7154 bis fr p. 2149 / ar p. 8215) ; LF 2024 tableaux A et L, deux étapes 2024/2025, marques fiscales au 1/1/2026 (BO 7259 bis fr p. 2926-2927 / ar ordinaire 7259 p. 11396-11398), images ; clés bo-7154bis-2022-ar, bo-7259-2023-ar.
       [x] TIC boissons 2019-2024 (relais 115, #257) : LF 2019 (BO 6736 bis fr p. 1967 / ar p. 9616 : 45 / 15 DH/hl), LF 2020 (BO 6838 bis fr p. 2401-2402 / ar p. 11093 : 30/40/45 et 10/12,5/15 ; bières 1 000, vins 800), abrogation du I-b par la LF 2023 ; images.
       [x] Alcools (relais 115) : LF 2021 (BO 6944 bis fr p. 2044-2045 / ar p. 8369) bières 1 150, vins 850, spiritueux 18 000 ; LF 2024 1 550 / 1 150 / 25 500.
-      [ ] TIC, restes : boissons énergisantes (600 DH/hl en 2019-2020) et boissons au malt (124,5) non reprises ; consolidé ADII du dahir 1-77-340 (douane.gov.ma, Wayback 429) ; marquage gasoil/supercarburant (LF 2024 art. 42 bis au 1/1/2025, LF 2026 → 1/1/2028, LF 2027 → 1/7/2027) non repris ; édition fr de la LF 2027 absente du corpus ; terme ar « الضرائب » (BO) / « الرسوم » (glossaire) à trancher (relecture-ar.md). Loi-cadre 69-19 non lue (omise).
+      [x] (relais 116, #260) boissons au malt (124,50) et énergisantes (600 DH/hl) reprises fr + ar, LF 2019-2024 lues sur l'image (2025-2027 non vérifiées ; limonades d)/e) « abrogé » dans la rédaction LF 2024, non reprises).
+      [ ] TIC, restes : consolidé ADII du dahir 1-77-340 (douane.gov.ma, Wayback 429) ; marquage gasoil/supercarburant (LF 2024 art. 42 bis au 1/1/2025, LF 2026 → 1/1/2028, LF 2027 → 1/7/2027) non repris ; édition fr de la LF 2027 absente du corpus ; terme ar « الضرائب » (BO) / « الرسوم » (glossaire) à trancher (relecture-ar.md). Loi-cadre 69-19 non lue (omise).
       [ ] Dépenses fiscales : série longue depuis 2006 (courant et constant) ; tableau 8 (mesures supprimées) à définir ;
           Relais 114 (30/12) : URL repérées — finances.gov.ma/Publication/db/<année>/dep_fisc_fr.pdf (2016 : capture Wayback
           20240619231845), synthèses db/2015/synthese_dep_fisc2016fr.pdf, db/2017/synthese_rapport_dep_fiscalesplf17.pdf ; rapport
