@@ -7934,5 +7934,32 @@
     },
     "note": "BO ar n° 6838 bis du 17 rabii II 1441 (14 décembre 2019) : art. 19-I-A, p. 11096 (PDF p. 12) ; art. 144-I-D, p. 11105 (PDF p. 21) ; lus sur l'image le 2026-12-30.",
     "title-short": "LF 2020 ar (BO 6838 bis)"
+  },
+  {
+    "id": "bo-6423bis-2015",
+    "type": "legislation",
+    "title": "Loi de finances n° 70-15 pour l'année budgétaire 2016 (dahir n° 1-15-150 du 19 décembre 2015)",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "6423 bis",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          12,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO n° 6423 bis du 9 rabii I 1437 (21 décembre 2015), PDF image (imprimé = PDF + 4824) : art. 8-I (« A compter du 1er janvier 2016 »), p. 4830 ; art. 19-I-A du CGI (taux proportionnels 10 / 20 / 30 / 31 %), p. 4831 ; IV-2 (exercices ouverts à compter du 1er janvier 2016), p. 4847 ; lus sur l'image le 2026-12-30. Le BO 6422 bis est le rapport de Bank Al-Maghrib sur 2014, pas la loi de finances. Édition arabe non repérée au corpus (sgg : 404 sous BO_6423-bis_Ar).",
+    "title-short": "LF 2016 (BO 6423 bis)"
   }
 ]
