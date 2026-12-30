@@ -17,26 +17,26 @@ tableaux:
     colonne_periode: Effet
     colonne_texte: Texte
     parametres:
-    - chemin: prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3
+    - chemin: prestations.contributives.allocations_familiales.cnss.montant_enfants_1_a_3
       libelle: Rangs 1 à 3 (par enfant et par mois)
       format: amount
-    - chemin: prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6
+    - chemin: prestations.contributives.allocations_familiales.cnss.montant_enfants_4_a_6
       libelle: Rangs 4 à 6 (par enfant et par mois)
       format: amount
   af_cnss_etat.md:
     type: etat
     date: 2026-01-01
     entetes: [Paramètre, Valeur, Texte]
-    citations: {prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3: 'bo-6808-2019, art. 1, p. 5929',
-      prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6: 'bo-7453-2025, art. 1, p. 8357',
-      prestations_sociales.allocations_familiales.cnss.plafond_enfants: 'acaps-dahir-1-72-184, art. 40, p. 13-14'}
+    citations: {prestations.contributives.allocations_familiales.cnss.montant_enfants_1_a_3: 'bo-6808-2019, art. 1, p. 5929',
+      prestations.contributives.allocations_familiales.cnss.montant_enfants_4_a_6: 'bo-7453-2025, art. 1, p. 8357',
+      prestations.contributives.allocations_familiales.cnss.plafond_enfants: 'acaps-dahir-1-72-184, art. 40, p. 13-14'}
     parametres:
-    - chemin: prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3
+    - chemin: prestations.contributives.allocations_familiales.cnss.montant_enfants_1_a_3
       libelle: Montant par enfant, rangs 1 à 3
       format: amount
-    - chemin: prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6
+    - chemin: prestations.contributives.allocations_familiales.cnss.montant_enfants_4_a_6
       libelle: Montant par enfant, rangs 4 à 6
       format: amount
-    - chemin: prestations_sociales.allocations_familiales.cnss.plafond_enfants
+    - chemin: prestations.contributives.allocations_familiales.cnss.plafond_enfants
       libelle: Nombre maximal d'enfants ouvrant droit
       format: integer

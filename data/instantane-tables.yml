@@ -1,4 +1,4 @@
-prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3:
+prestations.contributives.allocations_familiales.cnss.montant_enfants_1_a_3:
   '1963-11-29': 16.0
   '1966-01-01': 24.0
   '1979-01-01': 36.0
@@ -8,16 +8,16 @@ prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3:
   '1996-07-01': 150.0
   '2008-07-01': 200.0
   '2019-07-01': 300.0
-prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6:
+prestations.contributives.allocations_familiales.cnss.montant_enfants_4_a_6:
   '1963-11-29': 16.0
   '1966-01-01': 24.0
   '1979-01-01': 36.0
   '2008-07-01': 36.0
   '2023-01-01': 100.0
-prestations_sociales.allocations_familiales.cnss.plafond_enfants:
+prestations.contributives.allocations_familiales.cnss.plafond_enfants:
   '1979-01-01': 6.0
 _metadonnees:
-  prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3:
+  prestations.contributives.allocations_familiales.cnss.montant_enfants_1_a_3:
     reference:
       '1963-11-29':
       - $ref: r1922ae4393
@@ -42,7 +42,7 @@ _metadonnees:
       '2019-07-01':
       - title: Décret n° 2-19-750 du 29 août 2019, art. 1 et 2 (BO n° 6808, p. 5929)
         href: https://www.sgg.gov.ma/BO/bo_ar/2019/BO_6808_Ar.pdf#page=3
-  prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6:
+  prestations.contributives.allocations_familiales.cnss.montant_enfants_4_a_6:
     reference:
       '1963-11-29':
       - $ref: r1922ae4393
@@ -55,7 +55,7 @@ _metadonnees:
       '2023-01-01':
       - title: Décret n° 2-23-715 du 29 octobre 2025, art. 1 (BO n° 7453, p. 8357)
         href: https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7453_Ar.pdf#page=5
-  prestations_sociales.allocations_familiales.cnss.plafond_enfants:
+  prestations.contributives.allocations_familiales.cnss.plafond_enfants:
     reference:
       '1979-01-01':
       - title: Dahir portant loi n° 1-72-184 du 27 juillet 1972, art. 40 (BO n° 3121 du 23 août 1972, p. 1153, PDF p. 5) — plafond de six enfants déclarés à l'état civil, appliqué depuis le début de la série (1979) ; le plafond antérieur (six déclarés plus quatre non déclarés) n'est pas modélisé
@@ -63,8 +63,8 @@ _metadonnees:
 _capture:
   distribution: openfisca-morocco
   version: 0.27.0
-  commit: bc11ff3ef7189fa0c67ecb929bcf5e95d4cf49d9
-  modifie: true
+  commit: null
+  modifie: null
 _references:
   r1922ae4393:
     title: 'Décret n° 2-63-426 du 11 novembre 1963, art. 1 (BO n° 2666 du 29 novembre 1963, p. 1849) — seize dirhams par enfant, quel que soit son rang ; le décret ne fixe pas de date d''effet : choix de modélisation, daté de sa publication'
