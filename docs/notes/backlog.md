@@ -17,6 +17,12 @@ main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche p
     30/12 : (a) lot 1 à --jobs 1 jusqu'au bout, pas de --jobs 2 ; puis (c) lot 2 resserré : BO cités par le guide et années
     des dispositifs d'abord, puis BO ar anciens sans couche texte. [ ] À la fin du lot 1 : chiffre final + proposition de
     périmètre du lot 2 à roadmap (liste des BO cités : clés bo-* des references.json → fichiers du corpus).
+    (relais 118, 30/12 23 h 45) /tmp/ocr-maroc SUPPRIMÉ par un tiers (nettoyage de /tmp ?) ; le lot 1 tourne (bash lit
+    lot.sh par son fd ; 105/500 OK, 0 erreur) ; son log n'est lisible que par /proc/1434423/fd/1. Tout est désormais dans
+    ~/rendus-brouillons/ocr-maroc/ : lot.sh restauré, copie du log, lot2.sh prêt (`ppg-index ocr --list`, core#480
+    fusionnée), listes lot2-candidats-strict.txt (BO cités, langue de la clé : 161 PDF, 8 440 p.) et
+    lot2-candidats-autre-edition.txt (autre édition des mêmes numéros : 79 PDF, 4 064 p.). [ ] Lancer lot2.sh après le lot 1
+    (commande en tête du script) ; reste du (c) : années des dispositifs, puis BO ar anciens.
     Décision roadmap 30/12 (a) : l'OCR de fond ne compte pas comme « le » calcul lourd ; les rendus du guide passent à côté
     sous ppg-long (--wait si refus ou swap > 85 %) ; pas de --jobs 2 avant le chiffre du lot 1 ; BO > 400 p. plus tard.
 DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : paliers de fusion openfisca/openfisca-morocco.
@@ -24,6 +30,7 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     Palier 2 : 72 h + un rappel ; LIENS DIRECTS vers les pages du BO dans la description de PR.
     Palier 3 : relecture du mainteneur. Titre « [tier N] … » sur chaque PR. LegiMaroc : https://www.sgg.gov.ma/legimaroc/
     (avec www, script et notes alignés). Index de Riyad : https://journal.omg.ma (ouvert le 01/01).
+(relais 118) ceq-maroc#16 FUSIONNÉE par l'auteur ; /tmp/ceq-maroc-comp16 retiré. CST PLF 2016 (RAMED 2014) : Wayback 429 encore.
 [ ] (relais 117 bis, 30/12 nuit) MOD-19, trois PR ceq-maroc « À relire », CI verte, assignées, NE PAS fusionner (Q339 a) :
     #17 étape 3 transferts (Q405 a tranchée : calage Tayssir sur 490 MDH) ; #18 étape 4 en nature (crédits LF 2014, BO 6217 bis
     tableau B p. 2951 / C p. 2954 lus sur l'image ; questions Q408-Q411) ; #19 vieillissement 2014 → 2022 → 2024 (ENNVM EV 1 / Inég 2,
