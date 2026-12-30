@@ -7710,5 +7710,59 @@
     },
     "note": "BO ar n° 7465 bis du 25 joumada II 1447 (16 décembre 2025), art. 7 (code général des impôts) : art. 19-I-C (institutions de microfinance, « مؤسسات التمويلات الصغيرة »), p. 9674 (PDF p. 28) ; art. 91-I-A-1° et 99-B-1° (pâtes alimentaires), p. 9676-9677 (PDF p. 30-31) ; lus sur l'image le 2026-12-30.",
     "title-short": "BO 7465 bis ar (2025)"
+  },
+  {
+    "id": "bo-6736bis-2018",
+    "type": "legislation",
+    "title": "Loi de finances n° 80-18 pour l'année budgétaire 2019",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "6736 bis",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          12,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO n° 6736 bis du 13 rabii II 1440 (21 décembre 2018), PDF image (imprimé = PDF + 1958) : art. 7-I (« A compter du 1er janvier 2019 »), p. 1968 ; art. 19-I-A (barème 10 / 17,50 / 31 %), p. 1970 ; art. 144-I-D (cotisation minimale 0,75 %), p. 1975 ; V (dates d'effet), p. 1986-1987 ; lus sur l'image le 2026-12-30.",
+    "title-short": "BO 6736 bis (2018)"
+  },
+  {
+    "id": "bo-6736bis-2018-ar",
+    "type": "legislation",
+    "title": "Loi de finances n° 80-18 pour l'année budgétaire 2019",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "6736 bis",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          12,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 6736 bis du 13 rabii II 1440 (21 décembre 2018), PDF image (imprimé = PDF + 9606) : art. 19-I-A, p. 9620 ; art. 144-I-D, p. 9627 ; lus sur l'image le 2026-12-30.",
+    "title-short": "BO 6736 bis ar (2018)"
   }
 ]
