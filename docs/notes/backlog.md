@@ -13,6 +13,10 @@ main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche p
     `ppg-long --memory-max 2G --wait 30` ; reprise : relancer (ocr/*.txt déjà écrits sautés). Lot 1 lancé le 30/12 à 10 h 28
     (log /tmp/ocr-maroc/lot1.log) : 500 PDF, 35 663 pages, 11 642 restants ; 12 BO > 400 p. écartés (à traiter à part).
     [fait] à roadmap par lot ; estimation de durée après le lot 1 (provisoire : 5-10 s/page, lot 1 = 2-4 jours, tout = 5-10 semaines).
+    Cadence mesurée (30/12 14 h 30) : 32 docs, 1 548 pages en 3,9 h = 6,6 p/min → lot 1 ≈ 90 h (fin 3-4/01). Décision roadmap
+    30/12 : (a) lot 1 à --jobs 1 jusqu'au bout, pas de --jobs 2 ; puis (c) lot 2 resserré : BO cités par le guide et années
+    des dispositifs d'abord, puis BO ar anciens sans couche texte. [ ] À la fin du lot 1 : chiffre final + proposition de
+    périmètre du lot 2 à roadmap (liste des BO cités : clés bo-* des references.json → fichiers du corpus).
     Décision roadmap 30/12 (a) : l'OCR de fond ne compte pas comme « le » calcul lourd ; les rendus du guide passent à côté
     sous ppg-long (--wait si refus ou swap > 85 %) ; pas de --jobs 2 avant le chiffre du lot 1 ; BO > 400 p. plus tard.
 EN ATTENTE (relais 113, Q390 a) : openfisca/openfisca-morocco#283 (validate_yaml @v2.2.0, branche origin ci/validate-yaml ; tests verts ; validate_yaml en échec, curl 22 —
