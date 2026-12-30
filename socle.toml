@@ -6,7 +6,7 @@ ecartes = ["modeliste", "analyste-openfisca"]   # pas de modèle OpenFisca du pa
 
 # Démarrage de session (lu par `ppg-session start`).
 [session]
-voisins = ["${POLICY_GUIDES_SOURCES}/mena", "../core", "../tunisia"]
+voisins = ["${POLICY_GUIDES_SOURCES}/morocco", "../core", "../tunisia"]
 relais = "docs/notes/backlog*.md"
 nb_relais = 2
 nb_fichiers = 10
@@ -27,7 +27,7 @@ blocking = "new"
 
 # Besoins documentaires (lu par `ppg-needs`) : index du corpus du dépôt de sources.
 [besoins]
-index = "${POLICY_GUIDES_SOURCES}/mena/corpus/index.db"
+index = "${POLICY_GUIDES_SOURCES}/morocco/corpus/index.db"   # Q361 a : index du dépôt de sources du pays
 pays = "maroc"
 
 [publication]
