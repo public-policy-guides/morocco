@@ -196,13 +196,24 @@ l'arrondi : DAMP = Σ(DAM/taille × coef_indiv)/Σ coef_indiv ; coefficients bud
   [ ] farine 013 : part de farine nationale par décile ; primes blé / sucre brut (pain, produits sucrés) non réparties ;
   [ ] dépense butane déclarée 28 % au-dessus de 79 DH/bonbonne à 40 DH : à expliquer ;
   [ ] part informelle de la TVA (borne haute aujourd'hui).
-[ ] MOD-19 étape 2 (demande roadmap 30/12) EN RELECTURE : benjello/ceq-maroc#14 (NE PAS fusionner, Q339 a) — IR salaires et
+[x] MOD-19 étape 2 : benjello/ceq-maroc#14 FUSIONNÉE par l'auteur (30/12, 07:37Z) ; worktree /tmp/ceq-maroc-etape2 retiré. Reports ci-dessous. — IR salaires et
   pensions, cotisations CNSS/CMR/AMO salariales et patronales imputées depuis la DAM (parts égales entre percepteurs, brut par
   inversion ; IR et CNSS lus dans openfisca-morocco 0.27.0 ; statuts calés sur les cotisants ACAPS 2014 ; scénarios rang /
   uniforme). IR salaires 23,8 / 19,6 MMDH, 81-83 % au D10 ; doc ceq-maroc docs/directs-2014-sources.md. Reports :
-  [ ] vérifier au BO : retenue CMR 2014 (10 % + 10 %, loi 011-71 art. 11 avant la loi 71-14) ; minimum mensuel CNSS 2014
-      (seuil AMO des pensions, 1 000 DH supposés) ;
-  [ ] recouper : IR salaires 2014 (TGR), cotisations CNSS/CMR/CNOPS 2014 (ACAPS) ;
+  [x] retenue CMR 2014 = 10 % + 10 % (loi 60-03 : 8 % 2004, 9 % 2005, 10 % 2006 ; art. 16, 19, 24 bis — l'art. 11 définit
+      l'assiette ; BO fr 5210 p. 716, ar 5207 p. 1877 ; 7 % en 1971, BO ar 3087 bis p. 3398 ; tout lu sur l'image) → guide
+      § sec-retraites-cmr fr + ar (PR relais 112). Reste : contribution de l'État avant 2004 et origine de l'art. 24 bis
+      (pistes BO 4027 de 1990, 4518 de 1997) ; à reporter dans ceq-maroc (CMR_2014 « vérifié ») avec le recoupement ;
+  [x] minimum mensuel CNSS 2014 = 1 000 DH depuis le 1/7/2011 (décret 2-11-342, BO 5959 ; déjà au guide, volume retraites,
+      § sec-retraites-cnss-revalorisation) : le seuil supposé par ceq-maroc est le bon ;
+  [ ] IR salaires 2014 : aucune ventilation de l'IR par catégorie au guide ni au corpus (ra_dgi2016 muet) ; rapport d'activité
+      DGI 2014 (tax.gov.ma : page anti-robot le 30/12 ; Wayback vide) et DGI 2015 (finances.gov.ma : délai dépassé) à réessayer ;
+  [x] recoupement ACAPS 2014 (30/12, script /tmp/recoup-acaps/recoup.py, hors dépôt), imputé rang / uniforme contre ACAPS (MDH) :
+      CNSS pensions (3,96 + 7,93 % plafonnés) 16 010 / 12 738 contre 19 444 ; CMR + RCAR 20 906 contre 18 151 (+15 % :
+      assiette = brut entier, RCAR à 10 + 10 %) ; AMO CNSS 9 677 / 7 402 contre 4 442 (cotisations ; ressources totales
+      6 571) ; CNOPS 5 061 contre 4 628. À expliquer : les assiettes implicites ACAPS se contredisent (AMO 4 442 / 4 % ≈
+      111 MMDH non plafonnés, pensions 19 444 / 11,89 % ≈ 164 MMDH plafonnés) — majoration 1,5 % hors « cotisations » ?
+      rapport annuel CNSS 2014 (masse salariale déclarée) à lire ; verser le recoupement à ceq-maroc docs/directs-2014-sources.md (PR, Q339 a) ;
   [ ] modèle (signalement, Q357 b) : AMO salariés absente avant 2016, pas de CMR ni de CNOPS, seuil AMO des pensions absent ;
   [ ] indépendants (IR professionnel, forfaits), militaires, CIMR ; variante d'incidence des charges patronales (étape 4).
 FAIT le 2026-12-25 (session relais 59) : core PR #82 (surcharge [libelles.<langue>] avec trace) ; PR #58 (barème IR ar,

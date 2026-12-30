@@ -460,3 +460,7 @@ la synthèse citée est en français), phrases de comparaison avec la SCRT et le
 
 Relais 109 (cotisations, § sec-cotisations-sociales-d61) : forgé, à relire : « الإدارات العمومية بصفتها مشغّلة », « الأسر بصفتها
 مشغّلة » (administrations publiques et ménages en tant qu'employeurs, D.12 par secteur), phrase sur la révision de 2021.
+
+Relais 112 (retraites, § sec-retraites-cmr, taux avant 2016) : vocabulaire repris des BO ar lus sur l'image (3087 مكرر
+p. 3398 : « اقتطاعا قدره 7 % … مبلغ المرتب الأساسي » ; 5207 p. 1877 : « الاقتطاع من أجل معاش التقاعد »، « نسبة مساهمات
+الدولة والجماعات المحلية والمؤسسات العمومية المعنية »). Forgé, à relire : « وهذه النسب البالغة 10 % هي التي رفعها القانون رقم 71.14 ».
