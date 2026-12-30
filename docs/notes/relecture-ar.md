@@ -523,3 +523,8 @@ Relais 115 (fiscalité, TIC alcools 2020-2024) : repris du BO ar 6944 مكرر p
 Relais 116 (fiscalité, TIC boissons au malt et énergisantes) : repris du BO ar sur l'image — « مشروب مستخلصات الملت »، « المشروبات المقوية »
 (BO 6736 مكرر p. 9616, 2019), « المشروبات المنبهة » (BO 6838 مكرر p. 11093, 2020). Divergence : l'édition ar de la LF 2020 porte « 14,5 غرام … 32 غرام »
 pour 100 ml, l'édition fr 14,5 mg et 32 mg ; dite dans le texte. Forgé, à relire : « مشروبين غير كحوليين »، « منقوطين ».
+
+Relais 116 (fiscalité, marquage des carburants, art. 42 مكرر) : repris du BO ar sur l'image — « علامة جبائية »، « الغازوال والوقود الممتاز »،
+« بنزين النفاثات والفيول وال والبروبان المسيل التجاري والبوتان المسيل التجاري » (BO 7259 p. 11398 ; 7465 مكرر p. 9671 ; 7568 مكرر p. 9539-9540 ;
+le BO 7568 مكرر écrit « يوليو », harmonisé en « يوليوز »). Forgé, à relire : « ولا تغير العلامة المقدار؛ وإنما تفيد في مراقبة … ».
+« الضرائب الداخلية على استهلاك المشروبات » (intertitre, forgé sur le BO « المكوس الداخلية على استهلاك المشروبات » ; même question « المكوس »/« الضرائب » que ci-dessus).
