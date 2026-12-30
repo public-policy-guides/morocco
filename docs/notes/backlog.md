@@ -7,10 +7,9 @@ tiré (264e139) — les deux fichiers bloquants étaient identiques à origin/ma
 corpus/jo ignoré (benjello/policy-guides-sources-morocco#6), repath du guide (21 fichiers). Après fusion de #6 : dans le
 main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche pas l'ancien chemin gelé).
 [x] Index du Maroc (roadmap 30/12, Q361 a) : core#448 (exclude + .Pdf), sources-morocco#7 ([index] maroc, jo exclu),
-    guide #232 ([besoins] index = morocco/corpus/index.db). [ ] Indexation lancée le 30/12 à 08 h 58 (systemd-run, log
-    /tmp/index-maroc.log, worktree core /tmp/core-index-run) : à la fin, contrôle
-    `sqlite3 ~/data/policy-guides-sources/morocco/corpus/index.db 'SELECT pays, folder, count(*) FROM documents GROUP BY 1,2'`,
-    [fait] à roadmap, retirer /tmp/core-index-run (`git -C ../core worktree remove`).
+    guide #232 ([besoins] index = morocco/corpus/index.db). [x] Indexation finie le 30/12 (~1 h) : 12 922 documents (official-gazettes 12 736, dont 11 119 scans sans texte ;
+    national-sources 184 ; dgi 2 ; aucun jo) ; [fait] à roadmap ; /tmp/core-index-run retiré. [ ] OCR des 11 119 BO scannés : non lancé
+    (calcul lourd, décision roadmap).
 [x] Registre, veille, série ACAPS, script, agent sources-maroc et data/maroc repris de mena (sources-morocco#8, #9 ;
     mena#33) ; le guide lit morocco (#232).
 [x] Purge des anciens chemins gelés FAITE le 30/12 (Q367 a, accord de l'auteur) : provenance.csv comparés (mêmes URL ; le
