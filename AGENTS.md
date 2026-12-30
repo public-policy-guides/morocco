@@ -6,8 +6,8 @@ Renvois seulement : le contenu vit dans le README, les notes et le socle.
   session ; réglages : `[session]` de `socle.toml`).
 - **Backlog** : `docs/notes/backlog.md`. Tout report y va, jamais seulement dans la conversation.
 - **Présentation** : `README.md`.
-- **Sources** : registre, statuts et corpus dans le dépôt de sources (`${POLICY_GUIDES_SOURCES}/mena` et
-  `~/data/policy-guides-sources/morocco`), pas ici ; repérage des BO : `docs/notes/sources-bo.md`.
+- **Sources** : registre, statuts, veille, index et corpus dans le dépôt de sources `~/data/policy-guides-sources/morocco`
+  (repris de mena le 30/12, Q361 a), pas ici ; repérage des BO : `docs/notes/sources-bo.md`.
 - **Structure** : `structure-<langue>.yml` ; `ppg-structure` en tire les `_quarto.yml` et l'accueil (ne pas les éditer).
 - **Agents** : génériques du socle + propres au dépôt (`.pi/agents/`, `herites/`), câblés par `socle.toml`
   (`ppg-agents --configure .`) ; ne jamais éditer les fichiers générés (`.claude/agents/`, `opencode.json`,

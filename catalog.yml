@@ -1,7 +1,7 @@
 # Catalogue des séries du Maroc. Validé par socle.serie.charger_catalogue() ; lu par les pages
 # (figtools_riche.charger_catalogue) pour la provenance des tableaux et figures riches.
 # Une série par instantané de data/series/ (écrits par scripts/series_ma.py). Les sources sont
-# celles de site/fr/references.json ; statuts tenus dans ${POLICY_GUIDES_SOURCES}/mena/sources/registre.yml.
+# celles de site/fr/references.json ; statuts tenus dans ${POLICY_GUIDES_SOURCES}/morocco/sources/registre.yml (mena jusqu au 30/12, Q361 a).
 
 - id: ma.hcp_b111_ressources_emplois
   titre: Ressources et emplois de biens et services, prix courants (base 2014)
@@ -384,7 +384,7 @@
       url: https://acaps.ma/sites/default/files/2026-07/Rapport%20PS_2023.pdf
       consulte_le: 2026-12-12
   caveats:
-    - Instantané data/series/acaps-effectifs-retraite.csv, pris dans la série contrôlée de sources-mena (maroc-acaps-effectifs-retraite.csv).
+    - Instantané data/series/acaps-effectifs-retraite.csv, pris dans la série contrôlée du dépôt de sources morocco (sources/series/maroc-acaps-effectifs-retraite.csv ; mena jusqu au 30/12).
     - "Écarts imprimés dans le document (relus sur l'image) : total des bénéficiaires 2016, rapport démographique du RCAR-RG 2015, total des bénéficiaires complémentaires 2017, actifs occupés 2021."
 
 - id: ma.mef_scrt_compensation
