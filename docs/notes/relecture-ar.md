@@ -472,3 +472,6 @@ Relais 112 (fiscalité, LF 2026) : citations du BO ar 7465 bis lues sur l'image 
 Relais 112 (fiscalité, LF 2019) : citation du BO ar 6736 مكرر p. 9620 (« على الشريحة التي يفوق فيها مبلغ الربح الصافي 1.000.000
 درهم ») et énumération reprise de la même page ; p. 9627 : « سعر الحد الأدنى للضريبة »، « المنتجات النفطية »، « الكهرباء »، « الأدوية »،
 « بالنسبة للمهن » (images). Forgé, à relire : « مع الإبقاء على 0,25 % بالنسبة لبعض العمليات ».
+
+Relais 112 (fiscalité, LF 2022) : citation du BO ar 7049 مكرر p. 10499 (« يخفض هذا السعر إلى 0,40% بالنسبة للمنشآت التي تصرح بحصيلة
+جارية إيجابية دون احتساب الاهتلاك », image). Forgé, à relire : « ويبقي … على سعر 0,50 % ».

@@ -847,7 +847,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
           Relevé : docs/notes/fiscalite-taux-is-tva-2007-2023.csv (chercheur-sources) ; éditions CGI 2008-2022 (copies IA) dans
           ${POLICY_GUIDES_SOURCES}/morocco (capture-notes-is-tva-histo.txt) ; clés dgi-cgi-2008…2022, bo-5487bis-2007, bo-7049bis-2021 (fr = ar).
           [ ] Restes : LF 2016, 2018, 2020 au BO non obtenues ; LF 2019 (BO 6736 bis, image) art. 19 et 144 RELUS 30/12 (fr p. 1968, 1970,
-              1975 ; ar p. 9620, 9627 ; effet 1/1/2019, art. 7-I) et cités fr + ar ; art. 144 au BO 7049 bis non relu ; éditions CGI 2009, 2013, 2016, 2020, 2023
+              1975 ; ar p. 9620, 9627 ; effet 1/1/2019, art. 7-I) et cités fr + ar ; art. 144 au BO 7049 bis RELU 30/12 (fr p. 2620, effet p. 2629 ; ar p. 10499) et cité fr + ar ; éditions CGI 2009, 2013, 2016, 2020, 2023
               non obtenues ; sens de « taux proportionnels » / « progressifs » (2016-2017 et 2022 / 2018-2021) non expliqué faute de texte
               qui le définisse ; n° de BO 6422 bis, 6640 bis, 6840 bis non vérifiés ; signaler les captures à sources-mena (registre).
       [ ] Cotisation minimale : écart « progressive 2023-2026 » (note PLF 2026) / 0,25 % d'emblée (LF 2023) — exposé sans trancher.

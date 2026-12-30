@@ -2005,7 +2005,7 @@
         ]
       ]
     },
-    "note": "BO n° 7049 bis du 20 décembre 2021. Art. 6 (code général des impôts) : art. 19-I-A p. 2618 ; effet p. 2629. Copie : corpus sources-mena, sgg-bo-7049bis-lf2022-fr.pdf.",
+    "note": "BO n° 7049 bis du 20 décembre 2021. Art. 6 (code général des impôts) : art. 19-I-A p. 2618 ; art. 144-I-D (cotisation minimale), p. 2620 ; effet p. 2629 (V-4 : 144-I-D aux exercices ouverts dès le 1er janvier 2022). Copie : corpus sources-mena, sgg-bo-7049bis-lf2022-fr.pdf.",
     "title-short": "LF 2022 (BO 7049 bis)",
     "accessed": {
       "date-parts": [
@@ -7853,5 +7853,32 @@
     },
     "note": "BO ar n° 6736 bis du 13 rabii II 1440 (21 décembre 2018), PDF image (imprimé = PDF + 9606) : art. 19-I-A, p. 9620 ; art. 144-I-D, p. 9627 ; lus sur l'image le 2026-12-30.",
     "title-short": "BO 6736 bis ar (2018)"
+  },
+  {
+    "id": "bo-7049bis-2021-ar",
+    "type": "legislation",
+    "title": "Loi de finances n° 76-21 pour l'année budgétaire 2022",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7049 bis",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          12,
+          20
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), art. 144-I-D du CGI (cotisation minimale 0,50 %, ramenée à 0,40 %, portée à 0,60 %), p. 10499 (PDF p. 17), lu sur l'image le 2026-12-30.",
+    "title-short": "LF 2022 ar (BO 7049 bis)"
   }
 ]
