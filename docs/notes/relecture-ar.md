@@ -478,3 +478,6 @@ Relais 112 (fiscalité, LF 2022) : citation du BO ar 7049 مكرر p. 10499 (« 
 
 Relais 112 (fiscalité, LF 2020) : citations du BO ar 6838 مكرر p. 11096 (« يخفض سعر الجدول من 31% إلى 28% … ») et p. 11105
 (« غير أنه يرفع هذا السعر إلى 0,60 % … »), images. Forgé, à relire : « ثم يحدده … في 0,50 % »، « بالنسبة للإقرارات المودعة ».
+
+Relais 112 (fiscalité, LF 2016 et 2018) : éditions ar non repérées au corpus ; seule l'édition fr est citée. Forgé, à relire :
+« بأربعة أسعار: 10 % إلى غاية 300 000 درهم … و31 % لما يفوق ذلك »، « ويصفها بأنها «تصاعدية» » (traduction de « aux taux progressifs »).

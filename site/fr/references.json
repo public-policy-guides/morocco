@@ -7872,5 +7872,32 @@
     },
     "note": "BO n° 6423 bis du 9 rabii I 1437 (21 décembre 2015), PDF image (imprimé = PDF + 4824) : art. 8-I (« A compter du 1er janvier 2016 »), p. 4830 ; art. 19-I-A du CGI (taux proportionnels 10 / 20 / 30 / 31 %), p. 4831 ; IV-2 (exercices ouverts à compter du 1er janvier 2016), p. 4847 ; lus sur l'image le 2026-12-30. Le BO 6422 bis est le rapport de Bank Al-Maghrib sur 2014, pas la loi de finances. Édition arabe non repérée au corpus (sgg : 404 sous BO_6423-bis_Ar).",
     "title-short": "LF 2016 (BO 6423 bis)"
+  },
+  {
+    "id": "bo-6633bis-2017",
+    "type": "legislation",
+    "title": "Loi de finances n° 68-17 pour l'année budgétaire 2018 (dahir n° 1-17-110 du 25 décembre 2017)",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "6633 bis",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          25
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO n° 6633 bis du 6 rabii II 1439 (25 décembre 2017), PDF image (imprimé = PDF + 1452) : art. 8-I (« A compter du 1er janvier 2018 »), p. 1461 ; art. 19-I-A du CGI (« taux progressifs » 10 / 20 / 31 %), p. 1464 ; III-5 (bénéfices des exercices ouverts à compter du 1er janvier 2018), p. 1484 ; lus sur l'image le 2026-12-30. Édition arabe non repérée au corpus.",
+    "title-short": "LF 2018 (BO 6633 bis)"
   }
 ]
