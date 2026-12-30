@@ -2,15 +2,15 @@
 
 | Volume | Chapitre | Statut |
 |---|---|---|
-| cadre | [Présentation](cadre/index.html) | premier jet |
-| cadre | [Le produit intérieur brut sur longue période](cadre/_annexe_pib.html) | premier jet |
-| cadre | [Les prélèvements sur longue période](cadre/_annexe_prelevements.html) | premier jet |
-| caisses | [Présentation](caisses/index.html) | premier jet |
-| compensation | [Présentation](compensation/index.html) | premier jet |
-| consommation | [Présentation](consommation/index.html) | premier jet |
-| cotisations_sociales | [Présentation](cotisations_sociales/index.html) | premier jet |
-| finances_locales | [Présentation](finances_locales/index.html) | premier jet |
-| fiscalite | [Présentation](fiscalite/index.html) | premier jet — 0/7 dispositions datées prouvées par un texte conservé |
-| prestations_sociales | [Présentation](prestations_sociales/index.html) | premier jet — 0/17 dispositions datées prouvées par un texte conservé |
-| retraites | [Présentation](retraites/index.html) | premier jet |
-| sante | [Présentation](sante/index.html) | premier jet — 0/11 dispositions datées prouvées par un texte conservé |
+| Le cadre | [Présentation](cadre/index.html) | premier jet |
+| Le cadre | [Le produit intérieur brut sur longue période](cadre/_annexe_pib.html) | premier jet |
+| Le cadre | [Les prélèvements sur longue période](cadre/_annexe_prelevements.html) | premier jet |
+| Les caisses de sécurité sociale | [Présentation](caisses/index.html) | premier jet |
+| La compensation | [Présentation](compensation/index.html) | premier jet |
+| La consommation et le niveau de vie | [Présentation](consommation/index.html) | premier jet |
+| Les cotisations sociales | [Présentation](cotisations_sociales/index.html) | premier jet |
+| Les finances locales | [Présentation](finances_locales/index.html) | premier jet |
+| La fiscalité | [Présentation](fiscalite/index.html) | premier jet — 0/7 dispositions datées prouvées par un texte conservé |
+| Les prestations sociales | [Présentation](prestations_sociales/index.html) | premier jet — 0/17 dispositions datées prouvées par un texte conservé |
+| Les retraites | [Présentation](retraites/index.html) | premier jet |
+| La santé | [Présentation](sante/index.html) | premier jet — 0/11 dispositions datées prouvées par un texte conservé |
