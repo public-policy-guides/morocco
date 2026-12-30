@@ -24,6 +24,15 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     Palier 2 : 72 h + un rappel ; LIENS DIRECTS vers les pages du BO dans la description de PR.
     Palier 3 : relecture du mainteneur. Titre « [tier N] … » sur chaque PR. LegiMaroc : https://www.sgg.gov.ma/legimaroc/
     (avec www, script et notes alignés). Index de Riyad : https://journal.omg.ma (ouvert le 01/01).
+[ ] (relais 117 bis, 30/12 nuit) MOD-19, trois PR ceq-maroc « À relire », CI verte, assignées, NE PAS fusionner (Q339 a) :
+    #17 étape 3 transferts (Q405 a tranchée : calage Tayssir sur 490 MDH) ; #18 étape 4 en nature (crédits LF 2014, BO 6217 bis
+    tableau B p. 2951 / C p. 2954 lus sur l'image ; questions Q408-Q411) ; #19 vieillissement 2014 → 2022 → 2024 (ENNVM EV 1 / Inég 2,
+    IPC ; Gini 0,404 pour 0,405 publié ; questions Q413-Q416). Worktrees à retirer après fusion : /tmp/ceq-maroc-transferts,
+    /tmp/ceq-maroc-nature, /tmp/ceq-maroc-vieillir, /tmp/ceq-maroc-recoup (#15). Accord roadmap : arrêt ici ; tableaux CEQ (pt 8) après
+    les relectures de #15-#19.
+    [ ] Reports : loi de règlement 2014 (Q408 c) ; dépense et bénéficiaires RAMED 2014 (rapport CST PLF 2016, Wayback
+        web/20240619224259 …/Publication/db/2016/cst_fr.pdf : 429 le 30/12) ; effectifs scolaires MEN 2013-14 ; population par milieu
+        2022/2024 (Q416 b) ; rapport historique Tayssir (MEF, site muet).
 [ ] (relais 117, 30/12 nuit) MOD-19 repris à la demande de roadmap (tableau-nav) : benjello/ceq-maroc#17 OUVERTE (étape 3, transferts
     directs 2014 : Tayssir calé sur 490 MDH 2013-14, AF CNSS au barème openfisca 0.27.0 ; doc docs/transferts-2014-sources.md),
     CI verte, assignée, « À relire », NE PAS fusionner (Q339 a) ; worktree /tmp/ceq-maroc-transferts à retirer après fusion.
