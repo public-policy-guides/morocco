@@ -24,6 +24,9 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     Palier 2 : 72 h + un rappel ; LIENS DIRECTS vers les pages du BO dans la description de PR.
     Palier 3 : relecture du mainteneur. Titre « [tier N] … » sur chaque PR. LegiMaroc : https://www.sgg.gov.ma/legimaroc/
     (avec www, script et notes alignés). Index de Riyad : https://journal.omg.ma (ouvert le 01/01).
+[ ] (relais 116, 30/12 soir) Fusionnés : #260 (TIC malt/énergisantes), #261 (marquage carburants, art. 42 bis), #262 (LF 2027 : alcools ad valorem + minimum,
+    post-mix ; LF 2025 ar clé bo-7362-2024-ar), #263 (dépenses fiscales 2011-2015, rapports PLF 2015/2016) ; sources-morocco #11, #12.
+    Relations 30/12 19 h 30 : runners de l'org openfisca bloqués (pas l'hébergeur) ; ne rien relancer.
 [ ] (relais 115) PR #252 (BROUILLON) : chemins OUT-03 appliqués au guide (dispositifs, tables, instantané, arbre, cliquet ; tableaux identiques).
     NE PAS fusionner avant que parameters.ma.tax-benefit.org serve les nouveaux chemins (404 le 30/12) : l'explorateur suit la version
     publiée ; OUT-03 est sur main (d1fda08) mais la version reste 0.27.0 ; les publications sont faites par le mainteneur. D'ici là, le job
@@ -230,7 +233,9 @@ l'arrondi : DAMP = Σ(DAM/taille × coef_indiv)/Σ coef_indiv ; coefficients bud
   sucre 3,4 et FNBT 1,3 MMDH (PLF 2016 p. 24 et 29, d'après la note ci-dessus, texte). Reports :
   Relations (30/12, 07 h 26) : envoi DEPF 2027-01-14-2 SUSPENDU (date à décider par l'auteur) ; rien ne l'attend :
   MOD-19 et le lot 2 avancent, montants sucre/farine marqués « non vérifiés sur l'image » en attendant.
-  [ ] relire PLF 2016 p. 24 et 29 sur l'image et le verser au corpus (finances.gov.ma 403, Wayback 429 le 30/12, réessayé 30/12 à 08 h : Wayback 429 sur les deux copies, chambredesrepresentants.ma 403) ;
+  [x] (relais 116, 30/12 soir) PLF 2016 p. 24 (PDF 27) et 29 (PDF 32) RELUES sur l'image : sucre 2014 consommation 3,4 / importation −0,2 / total 3,2 ;
+      FNBT 1,3 (blé 0,5, magasinage 0,3, total 2,2) ; versé au corpus (sources-morocco #12) ; doc ceq-maroc#16 (À RELIRE, ne pas fusionner, Q339 a).
+      Ancien libellé : relire PLF 2016 p. 24 et 29 sur l'image et le verser au corpus (finances.gov.ma 403, Wayback 429 le 30/12, réessayé 30/12 à 08 h : Wayback 429 sur les deux copies, chambredesrepresentants.ma 403) ;
   [ ] farine 013 : part de farine nationale par décile ; primes blé / sucre brut (pain, produits sucrés) non réparties ;
   [ ] dépense butane déclarée 28 % au-dessus de 79 DH/bonbonne à 40 DH : à expliquer ;
   [ ] part informelle de la TVA (borne haute aujourd'hui).
@@ -248,6 +253,7 @@ l'arrondi : DAMP = Σ(DAM/taille × coef_indiv)/Σ coef_indiv ; coefficients bud
       § sec-retraites-cnss-revalorisation) : le seuil supposé par ceq-maroc est le bon ;
   [ ] IR salaires 2014 : aucune ventilation de l'IR par catégorie au guide ni au corpus (ra_dgi2016 muet) ; rapport d'activité
       DGI 2014 (tax.gov.ma : page anti-robot le 30/12 ; Wayback vide) et DGI 2015 (finances.gov.ma : délai dépassé) à réessayer ;
+      Relais 116 : Wayback « available » vide pour finances.gov.ma/Publication/dgi/{2014,2015,2016}/ra_dgi{2013,2014,2015}.pdf ; CDX 429.
   [x] recoupement ACAPS 2014 (30/12, script /tmp/recoup-acaps/recoup.py, hors dépôt), imputé rang / uniforme contre ACAPS (MDH) :
       CNSS pensions (3,96 + 7,93 % plafonnés) 16 010 / 12 738 contre 19 444 ; CMR + RCAR 20 906 contre 18 151 (+15 % :
       assiette = brut entier, RCAR à 10 + 10 %) ; AMO CNSS 9 677 / 7 402 contre 4 442 (cotisations ; ressources totales
