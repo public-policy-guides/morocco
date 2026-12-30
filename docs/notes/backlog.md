@@ -15,6 +15,11 @@ main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche p
     [fait] à roadmap par lot ; estimation de durée après le lot 1 (provisoire : 5-10 s/page, lot 1 = 2-4 jours, tout = 5-10 semaines).
     Décision roadmap 30/12 (a) : l'OCR de fond ne compte pas comme « le » calcul lourd ; les rendus du guide passent à côté
     sous ppg-long (--wait si refus ou swap > 85 %) ; pas de --jobs 2 avant le chiffre du lot 1 ; BO > 400 p. plus tard.
+EN ATTENTE (relais 113, Q390 a) : openfisca/openfisca-morocco#283 (validate_yaml @v2.2.0, branche origin ci/validate-yaml ; tests verts ; validate_yaml en échec, curl 22 —
+    roadmap : le contenu envoyé est en cause, comme egypt#19 / ethiopia#6, ethiopia diagnostique). NE PAS fusionner ni assigner ; relecture MasterSwords1 demandée ;
+    worktree /tmp/ofma-validate-yaml à retirer après fusion. [ ] Appliquer la cause que donnera ethiopia.
+OCR lot 1 (relais 113) : 30 documents OK à 14 h 05 (3 h 37) sous charge machine 10-17 : cadence à mesurer à la fin du lot.
+
 [x] Q385 a (core, roadmap 30/12) : bandeau de vérification branché (ppg-core 463df977 ; core#464 compte l'index.qmd écrit à la main comme chapitre du volume) :
     verification.yml vide (version 1), `verification: true` et page au menu fr/ar, ppg-structure, ppg-verification --write (24 chapitres × langue, tous « premier jet »).
     [ ] Titres du récapitulatif : « Présentation » / « تقديم » partout (title: absent des index.qmd) ; un title: propre à chaque volume changerait le rendu : à voir.
