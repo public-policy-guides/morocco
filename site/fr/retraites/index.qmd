@@ -173,6 +173,8 @@ Avant la réforme, la pension était liquidée sur le dernier salaire, avec une 
 
 Avant la limite d'âge, le droit à pension est acquis, dans les conditions de l'article 5 de la loi de 1971, après 24 années de service effectif pour les hommes et 18 années pour les femmes. La pension est alors calculée avec une annuité de 2 % pour les services accomplis avant 2017 et de 1,5 % après, sauf au-delà de 41 années de service, où l'annuité normale s'applique [@bo-6496-2016, loi 71-14, art. 1, art. 4 et 12, p. 1380].
 
+Avant la réforme, la loi n° 011-71 de 1971 fixait la retenue à 7 % du traitement de base [@bo-3087bis-1971-ar, art. 16, p. 3398]. La loi n° 60-03, promulguée par le dahir n° 1-04-14 du 21 avril 2004, porte la retenue des agents et la contribution de l'État, des collectivités locales et des établissements publics à 8 % au 1^er^ janvier 2004, 9 % au 1^er^ janvier 2005 et 10 % au 1^er^ janvier 2006 [@bo-5210-2004-cmr, art. 1 et 2, p. 716; @bo-5207-2004-ar, art. 1 et 2, p. 1877]. Ce sont ces taux de 10 % que la loi n° 71-14 relève.
+
 Les lois n° 95-15 et 96-15 portent à 1 500 DH par mois, à compter du 1^er^ janvier 2018, la [pension minimale](#g-pension-minimale) des pensions militaires et celle du RCAR. Pour le RCAR, la loi prévoit les mêmes paliers transitoires (1 200 DH puis 1 350 DH) et le même minimum de 1 000 DH de 5 à moins de 10 ans de service [@bo-6496-2016, p. 1384].
 
 ::: {.callout-note title="La fiche de l'ACAPS et le texte de la loi"}
