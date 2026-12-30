@@ -1616,6 +1616,66 @@
     }
   },
   {
+    "id": "mef-depenses-fiscales-plf2015",
+    "type": "report",
+    "title": "Rapport sur les dépenses fiscales, projet de loi de finances pour l'année budgétaire 2015",
+    "author": [
+      {
+        "literal": "Ministère de l'Économie et des Finances"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          10
+        ]
+      ]
+    },
+    "URL": "https://web.archive.org/web/20240621015441id_/https://www.finances.gov.ma/Publication/db/2014/dep_fisc_fr.pdf",
+    "note": "Copie Wayback (20240621015441) ; finances.gov.ma muet le 30/12/2026. Corpus sources-morocco, national-sources/mef-depenses-fiscales-rapport-2014-fr.pdf (111 p.). Pages imprimées = pages PDF − 1. Date d'émission : métadonnées du PDF (octobre 2014).",
+    "title-short": "Dépenses fiscales PLF 2015",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mef-depenses-fiscales-plf2016",
+    "type": "report",
+    "title": "Rapport sur les dépenses fiscales, projet de loi de finances pour l'année budgétaire 2016",
+    "author": [
+      {
+        "literal": "Ministère de l'Économie et des Finances"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          10
+        ]
+      ]
+    },
+    "URL": "https://web.archive.org/web/20240619231845id_/https://www.finances.gov.ma/Publication/db/2016/dep_fisc_fr.pdf",
+    "note": "Copie Wayback (20240619231845) ; finances.gov.ma muet le 30/12/2026. Corpus sources-morocco, national-sources/mef-depenses-fiscales-rapport-2016-fr.pdf (109 p.). Pages imprimées = pages PDF − 1. Date d'émission : métadonnées du PDF (octobre 2015).",
+    "title-short": "Dépenses fiscales PLF 2016",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    }
+  },
+  {
     "id": "mef-depenses-fiscales-plf2026",
     "type": "report",
     "title": "Rapport sur les dépenses fiscales, projet de loi de finances pour l'année 2026",

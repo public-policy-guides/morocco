@@ -336,11 +336,11 @@
    ]
   },
   "ar/fiscalite/index.html": {
-   "empreinte": "850ddb66e085735958d0e7c907e5b8339aaa46d8",
+   "empreinte": "fbe30df037b1269a21fd3aef90299e81195d0a52",
    "empreinte_cellules": "2bf045833027a05677e0de31f3f491133af49cf6",
-   "empreinte_titres": "ac9f72057a7017b8bc7087753164dcc94be8d439",
+   "empreinte_titres": "bed959905cb76476668f6603c043a6d436e1818f",
    "figures": 2,
-   "mots_prose": 11954,
+   "mots_prose": 12141,
    "n_cellules": 650,
    "titres": [
     "المحتويات",
@@ -376,7 +376,8 @@
     "1.11.1 المنهجية",
     "1.11.2 الكلفة حسب الضريبة، 2024 و2025",
     "1.11.3 أهم التدبيرات",
-    "1.11.4 ما أزالته الإصلاحات",
+    "1.11.4 المبالغ من 2011 إلى 2015",
+    "1.11.5 ما أزالته الإصلاحات",
     "1.12 منشوران، مجالان",
     "1.13 المداخيل الإجمالية، 2024 و2025",
     "1.14 المداخيل الصافية، 2020 إلى 2024",
@@ -910,11 +911,11 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "1936507cd43b84f7dc53cf4304d7f7361d5eb152",
+   "empreinte": "b4ddee2e936727bb2f178df04bc9a06e79041dd8",
    "empreinte_cellules": "d83286e7650406eb73246b650a68b5b1769e9623",
-   "empreinte_titres": "03831d2d09689b5da6a89c203640037a4638ee4b",
+   "empreinte_titres": "fd06d4dca108d38bbbfb12599bb78430a88cddc7",
    "figures": 2,
-   "mots_prose": 14026,
+   "mots_prose": 14246,
    "n_cellules": 650,
    "titres": [
     "Table des matières",
@@ -950,7 +951,8 @@
     "1.11.1 La méthode",
     "1.11.2 Le coût par impôt, 2024 et 2025",
     "1.11.3 Les principales mesures",
-    "1.11.4 Ce que les réformes ont retiré",
+    "1.11.4 Les montants de 2011 à 2015",
+    "1.11.5 Ce que les réformes ont retiré",
     "1.12 Deux publications, deux champs",
     "1.13 Les recettes brutes, 2024 et 2025",
     "1.14 Les recettes nettes, 2020 à 2024",
