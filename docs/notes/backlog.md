@@ -223,8 +223,10 @@ l'arrondi : DAMP = Σ(DAM/taille × coef_indiv)/Σ coef_indiv ; coefficients bud
   uniforme). IR salaires 23,8 / 19,6 MMDH, 81-83 % au D10 ; doc ceq-maroc docs/directs-2014-sources.md. Reports :
   [x] retenue CMR 2014 = 10 % + 10 % (loi 60-03 : 8 % 2004, 9 % 2005, 10 % 2006 ; art. 16, 19, 24 bis — l'art. 11 définit
       l'assiette ; BO fr 5210 p. 716, ar 5207 p. 1877 ; 7 % en 1971, BO ar 3087 bis p. 3398 ; tout lu sur l'image) → guide
-      § sec-retraites-cmr fr + ar (PR relais 112). Reste : contribution de l'État avant 2004 et origine de l'art. 24 bis
-      (pistes BO 4027 de 1990, 4518 de 1997) ; à reporter dans ceq-maroc (CMR_2014 « vérifié ») avec le recoupement ;
+      § sec-retraites-cmr fr + ar (PR relais 112). Contribution de l'État avant 2004 : FAIT relais 114 (loi 19-97, BO fr 4518 p. 891-892 / ar p. 3743-3745,
+      images : art. 24 bis = 7 % des émoluments de base, art. 11-3° primes permanentes, retenue supplémentaire 4 %, effet 1/6/1997 ;
+      § sec-retraites-cmr fr + ar). [ ] Origine de l'art. 24 bis avant 1997 : non trouvée (LF 1990, BO 4027, OCR p. 3-30 : rien
+      sur les pensions) ; à reporter dans ceq-maroc (CMR_2014 « vérifié ») avec le recoupement ;
   [x] minimum mensuel CNSS 2014 = 1 000 DH depuis le 1/7/2011 (décret 2-11-342, BO 5959 ; déjà au guide, volume retraites,
       § sec-retraites-cnss-revalorisation) : le seuil supposé par ceq-maroc est le bon ;
   [ ] IR salaires 2014 : aucune ventilation de l'IR par catégorie au guide ni au corpus (ra_dgi2016 muet) ; rapport d'activité
