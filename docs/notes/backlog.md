@@ -15,6 +15,12 @@ main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche p
     [fait] à roadmap par lot ; estimation de durée après le lot 1 (provisoire : 5-10 s/page, lot 1 = 2-4 jours, tout = 5-10 semaines).
     Décision roadmap 30/12 (a) : l'OCR de fond ne compte pas comme « le » calcul lourd ; les rendus du guide passent à côté
     sous ppg-long (--wait si refus ou swap > 85 %) ; pas de --jobs 2 avant le chiffre du lot 1 ; BO > 400 p. plus tard.
+[x] Q385 a (core, roadmap 30/12) : bandeau de vérification branché (ppg-core 463df977 ; core#464 compte l'index.qmd écrit à la main comme chapitre du volume) :
+    verification.yml vide (version 1), `verification: true` et page au menu fr/ar, ppg-structure, ppg-verification --write (24 chapitres × langue, tous « premier jet »).
+    [ ] Titres du récapitulatif : « Présentation » / « تقديم » partout (title: absent des index.qmd) ; un title: propre à chaque volume changerait le rendu : à voir.
+[x] Citations ar : le séparateur « ؛ » entre clés cassait les citations multiples (seule la dernière clé rendue, locateurs perdus) ; remplacé par « ; » dans les crochets (fiscalité #244 : 24 ; autres volumes : 35, même PR que Q385).
+    Règle : dans une citation multiple ar, séparer les clés par « ; » ASCII ; « ؛ » reste permis entre locateurs d'une même clé.
+
 [x] Registre, veille, série ACAPS, script, agent sources-maroc et data/maroc repris de mena (sources-morocco#8, #9 ;
     mena#33) ; le guide lit morocco (#232).
 [x] Purge des anciens chemins gelés FAITE le 30/12 (Q367 a, accord de l'auteur) : provenance.csv comparés (mêmes URL ; le

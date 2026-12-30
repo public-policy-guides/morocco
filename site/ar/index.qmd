@@ -52,5 +52,6 @@ format:
 
 - [حول هذا الدليل](a-propos.html)
 - [المساهمة](contribute.html)
+- [كيف يُتحقَّق من هذا الدليل](verification.html)
 
 :::
