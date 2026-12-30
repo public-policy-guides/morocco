@@ -906,6 +906,9 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
           20240619231845), synthèses db/2015/synthese_dep_fisc2016fr.pdf, db/2017/synthese_rapport_dep_fiscalesplf17.pdf ; rapport
           sur chambredesrepresentants.ma ; finances.gov.ma muet, tax.gov.ma 403, Wayback 429 (CDX et id_) : collecte à réessayer.
           Réessayé relais 115 (30/12 18 h 40) : finances.gov.ma muet, tax.gov.ma 403, Wayback CDX 429 (« bot », code N3) : inchangé.
+          Relais 116 (30/12 soir) : Wayback id_ rouvert (CDX toujours 429). Rapports PLF 2015 (db/2014) et PLF 2016 (db/2016) versés
+          (sources-morocco #11) et repris au § sec-fiscalite-depenses-2011-2015 fr + ar (2011-2015). Captures db/2013, db/2017, db/2019
+          tronquées à 1 Mio DANS l'archive (reprise impossible). Autres années : noms de fichiers inconnus sans CDX ; à réessayer.
           ratio « autour de 2 % » du PIB non repris (base du PIB non dite) ; annonce 5,2 + 1 Md DH (note PLF 2026, PDF 142) non reprise.
       [x] Bibliographie : clé du CGI 2007 (bo-5487bis-2007) créée, TODO retirés (fr + ar). [ ] pages imprimées de mef-note-plf2026 (cité en pages PDF 99, 127, 128).
       [x] 2026-12-15 Glossaire : impot-societes, cotisation-minimale (valide), depense-fiscale (provisoire : terme ar « annonce »), ancres fr + ar ;
