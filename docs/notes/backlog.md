@@ -170,6 +170,13 @@ l'arrondi : DAMP = Σ(DAM/taille × coef_indiv)/Σ coef_indiv ; coefficients bud
 = groupes 8+9 et résidu à 100 de la publication. Jeu figé régénéré (+ resultats_publies.csv, lignage.json).
 [x] MOD-19 lot 1 FAIT (ceq-maroc main : src/ceq_maroc/incidence/tva_2014_rubriques.csv, docs/tva-2014-sources.md ; PR #2 et #3 fusionnées) ; la suite vit sous « Lot 1 suite ».
 [ ] MOD-19 lot 2 compensation : note docs/notes/compensation-2014-unitaires.md (documentaliste, 26/12, versionnée) ; à valider avant tout calcul d'incidence de la compensation.
+  EN RELECTURE (relais 110, 30/12, demande roadmap « étape 1 ») : benjello/ceq-maroc#11 (NE PAS fusionner : relecture de
+  l'auteur, Q339 a) — TVA + compensation par décile de DAMP, format CEQ ; charges 2014 butane 13,5 (PLF 2024 p. 35, image),
+  sucre 3,4 et FNBT 1,3 MMDH (PLF 2016 p. 24 et 29, d'après la note ci-dessus, texte). Reports :
+  [ ] relire PLF 2016 p. 24 et 29 sur l'image et le verser au corpus (finances.gov.ma 403, Wayback 429 le 30/12) ;
+  [ ] farine 013 : part de farine nationale par décile ; primes blé / sucre brut (pain, produits sucrés) non réparties ;
+  [ ] dépense butane déclarée 28 % au-dessus de 79 DH/bonbonne à 40 DH : à expliquer ;
+  [ ] part informelle de la TVA (borne haute aujourd'hui).
 FAIT le 2026-12-25 (session relais 59) : core PR #82 (surcharge [libelles.<langue>] avec trace) ; PR #58 (barème IR ar,
 libellés du CGI) ; #59 (RCAR 1977 : dahir 1-77-216 + décret 2-77-551, fr + ar, vocabulaire du BO ar 3389 مكرر) ; #60 (art. 61
 abrogé, loi 17-02) ; #61 (minima 1996/2002, loi 19-96, glossaire invalidite / pension-survivants / salaire-reference) ; #62
