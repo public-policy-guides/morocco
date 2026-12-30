@@ -69,4 +69,6 @@ site/*/a-propos.html
 site/*/a-propos_files/
 site/*/contribute.html
 site/*/contribute_files/
+site/*/verification.html
+site/*/verification_files/
 figures-denominateurs.csv*
