@@ -29,6 +29,9 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     publiée ; OUT-03 est sur main (d1fda08) mais la version reste 0.27.0 ; les publications sont faites par le mainteneur. D'ici là, le job
     programmé `ppg-tables --check` (modèle @main) peut signaler une dérive : attendue, c'est #252.
     Validate YAML relancé le 30/12 17 h 22 UTC : job resté « queued » sans runner (pas un échec) ; à relire.
+[ ] (relais 115) Réponse à Riyad 2026-12-30-7 ENVOYÉE par l'auteur le 30/12 au soir (test d'index du 24/12 : ~/rendus-brouillons/index-bo-maroc/
+    resume-test-2026-12-24.md ; clé GPG ; date de la prochaine version ; association). Attendus : fichiers git-crypt (à ranger HORS git),
+    date de version (→ fusion de #252), réponse sur l'association.
 [x] (relais 115) #281, #282 (OUT-03) et #283 (validate_yaml) FUSIONNÉES par le mainteneur le 30/12 vers 15 h (titres « [tier 3] »,
     coquille « openfisca-tunisia » dans les titres et le commit 8f51d28 : sans effet). Worktrees /tmp/ofma-out03-* et
     /tmp/ofma-validate-yaml retirés. Validate YAML en échec sur main (curl 22, 14 h UTC) : relancé le 30/12 18 h 30.
@@ -36,7 +39,9 @@ OCR lot 1 (relais 113) : 30 documents OK à 14 h 05 (3 h 37) sous charge machine
 
 [x] Q385 a (core, roadmap 30/12) : bandeau de vérification branché (ppg-core 463df977 ; core#464 compte l'index.qmd écrit à la main comme chapitre du volume) :
     verification.yml vide (version 1), `verification: true` et page au menu fr/ar, ppg-structure, ppg-verification --write (24 chapitres × langue, tous « premier jet »).
-    [ ] Titres du récapitulatif : « Présentation » / « تقديم » partout (title: absent des index.qmd) ; un title: propre à chaque volume changerait le rendu : à voir.
+    [x] Titres du récapitulatif (relais 115) : colonne « Volume » = book.title du volume (core#476, ppg-core 053dc58 ; morocco #255) ; « Présentation » reste
+        le titre du chapitre d'entrée. verification.html / verification_files/ retirés de git (versionnés par erreur dans #245) et ignorés.
+        Rendu des pages de tête seules : `ppg-assemble … --volumes .`.
 [x] Citations ar : le séparateur « ؛ » entre clés cassait les citations multiples (seule la dernière clé rendue, locateurs perdus) ; remplacé par « ; » dans les crochets (fiscalité #244 : 24 ; autres volumes : 35, même PR que Q385).
     Règle : dans une citation multiple ar, séparer les clés par « ; » ASCII ; « ؛ » reste permis entre locateurs d'une même clé.
 
