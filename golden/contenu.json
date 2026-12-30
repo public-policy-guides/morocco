@@ -336,11 +336,11 @@
    ]
   },
   "ar/fiscalite/index.html": {
-   "empreinte": "27a18cc143bd4bc1731fa7dd37ce8c1fa2452dc8",
+   "empreinte": "850ddb66e085735958d0e7c907e5b8339aaa46d8",
    "empreinte_cellules": "2bf045833027a05677e0de31f3f491133af49cf6",
-   "empreinte_titres": "4d330b6711708c8c5f0d594eaa1d7b2fbe683cd1",
+   "empreinte_titres": "ac9f72057a7017b8bc7087753164dcc94be8d439",
    "figures": 2,
-   "mots_prose": 11601,
+   "mots_prose": 11782,
    "n_cellules": 650,
    "titres": [
     "المحتويات",
@@ -371,6 +371,7 @@
     "1.10.2 واجبات التمبر",
     "1.10.3 الرسم على عقود التأمين",
     "1.10.4 الضرائب الداخلية على الاستهلاك",
+    "1.10.5 الضرائب الداخلية على استهلاك المشروبات",
     "1.11 النفقات الجبائية",
     "1.11.1 المنهجية",
     "1.11.2 الكلفة حسب الضريبة، 2024 و2025",
@@ -909,11 +910,11 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "952b0eb16ec10819b8467a6c4f31d3026e9928a7",
+   "empreinte": "1936507cd43b84f7dc53cf4304d7f7361d5eb152",
    "empreinte_cellules": "d83286e7650406eb73246b650a68b5b1769e9623",
-   "empreinte_titres": "d20106b66e8baf961157296fb90e4898e59de19e",
+   "empreinte_titres": "03831d2d09689b5da6a89c203640037a4638ee4b",
    "figures": 2,
-   "mots_prose": 13600,
+   "mots_prose": 13804,
    "n_cellules": 650,
    "titres": [
     "Table des matières",
@@ -944,6 +945,7 @@
     "1.10.2 Les droits de timbre",
     "1.10.3 La taxe sur les contrats d'assurances",
     "1.10.4 Les taxes intérieures de consommation",
+    "1.10.5 Les taxes intérieures de consommation sur les boissons",
     "1.11 Les dépenses fiscales",
     "1.11.1 La méthode",
     "1.11.2 Le coût par impôt, 2024 et 2025",
