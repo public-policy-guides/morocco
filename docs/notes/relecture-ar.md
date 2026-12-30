@@ -481,3 +481,10 @@ Relais 112 (fiscalité, LF 2020) : citations du BO ar 6838 مكرر p. 11096 («
 
 Relais 112 (fiscalité, LF 2016 et 2018) : éditions ar non repérées au corpus ; seule l'édition fr est citée. Forgé, à relire :
 « بأربعة أسعار: 10 % إلى غاية 300 000 درهم … و31 % لما يفوق ذلك »، « ويصفها بأنها «تصاعدية» » (traduction de « aux taux progressifs »).
+
+Relais 113 (fiscalité, LF 2008, BO ar 5591 p. 4611, 4624, images) : repris du BO « بالنسبة للسنوات المحاسبية المفتوحة ابتداء من
+فاتح يناير 2008 » (8-III-3). Forgé, à relire (8-IV non lu en ar) : « وتظلّ المنشآت المشار إليها في المادة 9 من قانون المالية لسنة 2004
+خاضعة لأسعار السنة المحاسبية 2007 ».
+LF 2013 (BO ar 6113 p. 6694, 6708, images) : « على الأرباح المحققة برسم السنوات المحاسبية المفتوحة ابتداء من فاتح يناير 2013 » repris du BO (IV-2) ; seul « يطبّق » est ajouté.
+LF 2014 (BO ar 6217 bis p. 8062, 8070, images) : forgé, à relire : « ويرجع الحد الأدنى البالغ 3 000 درهم بالنسبة للشركات إلى قانون المالية … الذي رفعه إلى هذا المبلغ بعد أن كان 1 500 درهم في مدونة 2007، وبقي الحد الأدنى … مطبقا على الخاضعين للضريبة على الدخل ».
+Relais 113 (LF 2016 et 2018, éditions ar trouvées aux numéros ordinaires 6423 p. 10085 et 6633 p. 7347, images) : « بالأسعار النسبية التالية » (2016) et « بالأسعار التصاعدية التالية » (2018) repris du BO ; « بأربعة أسعار » remplacé ; la mention « «تصاعدية» » du relais 112 est confirmée par le BO.

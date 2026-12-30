@@ -7959,7 +7959,7 @@
         ]
       ]
     },
-    "note": "BO n° 6423 bis du 9 rabii I 1437 (21 décembre 2015), PDF image (imprimé = PDF + 4824) : art. 8-I (« A compter du 1er janvier 2016 »), p. 4830 ; art. 19-I-A du CGI (taux proportionnels 10 / 20 / 30 / 31 %), p. 4831 ; IV-2 (exercices ouverts à compter du 1er janvier 2016), p. 4847 ; lus sur l'image le 2026-12-30. Le BO 6422 bis est le rapport de Bank Al-Maghrib sur 2014, pas la loi de finances. Édition arabe non repérée au corpus (sgg : 404 sous BO_6423-bis_Ar).",
+    "note": "BO n° 6423 bis du 9 rabii I 1437 (21 décembre 2015), PDF image (imprimé = PDF + 4824) : art. 8-I (« A compter du 1er janvier 2016 »), p. 4830 ; art. 19-I-A du CGI (taux proportionnels 10 / 20 / 30 / 31 %), p. 4831 ; IV-2 (exercices ouverts à compter du 1er janvier 2016), p. 4847 ; lus sur l'image le 2026-12-30. Le BO 6422 bis est le rapport de Bank Al-Maghrib sur 2014, pas la loi de finances. Édition arabe : numéro ordinaire 6423 (clé bo-6423-2015-ar).",
     "title-short": "LF 2016 (BO 6423 bis)"
   },
   {
@@ -7986,7 +7986,231 @@
         ]
       ]
     },
-    "note": "BO n° 6633 bis du 6 rabii II 1439 (25 décembre 2017), PDF image (imprimé = PDF + 1452) : art. 8-I (« A compter du 1er janvier 2018 »), p. 1461 ; art. 19-I-A du CGI (« taux progressifs » 10 / 20 / 31 %), p. 1464 ; III-5 (bénéfices des exercices ouverts à compter du 1er janvier 2018), p. 1484 ; lus sur l'image le 2026-12-30. Édition arabe non repérée au corpus.",
+    "note": "BO n° 6633 bis du 6 rabii II 1439 (25 décembre 2017), PDF image (imprimé = PDF + 1452) : art. 8-I (« A compter du 1er janvier 2018 »), p. 1461 ; art. 19-I-A du CGI (« taux progressifs » 10 / 20 / 31 %), p. 1464 ; III-5 (bénéfices des exercices ouverts à compter du 1er janvier 2018), p. 1484 ; lus sur l'image le 2026-12-30. Édition arabe : numéro ordinaire 6633 (clé bo-6633-2017-ar).",
     "title-short": "LF 2018 (BO 6633 bis)"
+  },
+  {
+    "id": "bo-5591bis-2007-lf",
+    "type": "legislation",
+    "title": "Loi de finances n° 38-07 pour l'année budgétaire 2008",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "5591 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/2007/BO_5591-bis_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          12,
+          31
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO n° 5591 bis du 20 hija 1428 (31 décembre 2007), police encodée (imprimé = PDF + 1744) : art. 8-I (« A compter du 1er janvier 2008 »), p. 1749 ; art. 19-I-A et B du CGI (30 % ; 37 %), p. 1751 ; 8-III-3 (exercices ouverts à compter du 1er janvier 2008, par dérogation à l'art. 163-II), p. 1762 ; 8-IV (taux de 2007 maintenus pour les entreprises de l'art. 9 de la LF 48-03), p. 1763 ; lus sur l'image le 2026-12-30. Même numéro que la clé bo-5591bis-2007 (décrets RCAR).",
+    "title-short": "BO 5591 bis (2007), LF 2008"
+  },
+  {
+    "id": "bo-5591-2007-lf-ar",
+    "type": "legislation",
+    "title": "قانون المالية رقم 38.07 للسنة المالية 2008",
+    "container-title": "الجريدة الرسمية",
+    "number": "5591",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2007/BO_5591_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          12,
+          31
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 5591 du 20 hija 1428 (31 décembre 2007), PDF image (imprimé = PDF + 4602) : loi de finances à partir de la p. 4605 ; art. 19-I (ألف 30 % ; باء 37 %), p. 4611 ; 8-III-3, p. 4624 ; lus sur l'image le 2026-12-30. L'édition ar de la LF 2008 paraît au numéro ordinaire 5591, le 5591 bis ar porte le rapport de Bank Al-Maghrib.",
+    "title-short": "BO 5591 ar (2007), LF 2008"
+  },
+  {
+    "id": "bo-6113bis-2012",
+    "type": "legislation",
+    "title": "Loi de finances n° 115-12 pour l'année budgétaire 2013",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "6113 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/2012/BO_6113-bis_Fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          12,
+          31
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO n° 6113 bis du 17 safar 1434 (31 décembre 2012), PDF image (imprimé = PDF + 2962) : loi de finances à partir de la p. 2965 ; art. 9-I (CGI), art. 19-II-B (10 % si bénéfice fiscal ≤ 300 000 DH), p. 3023 ; 9-IV-2 (bénéfices des exercices ouverts à compter du 1er janvier 2013), p. 3034 ; lus sur l'image le 2026-12-30.",
+    "title-short": "BO 6113 bis (2012)"
+  },
+  {
+    "id": "bo-6113-2012-ar",
+    "type": "legislation",
+    "title": "قانون المالية رقم 115.12 للسنة المالية 2013",
+    "container-title": "الجريدة الرسمية",
+    "number": "6113",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2012/BO_6113_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          12,
+          31
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 6113 du 17 safar 1434 (31 décembre 2012), PDF image (imprimé = PDF + 6632) : loi de finances à partir de la p. 6635 ; art. 19-II-باء, p. 6694 ; IV-2 (دخول حيز التطبيق), p. 6708 ; lus sur l'image le 2026-12-30. Pas de 6113 bis ar (404) : l'édition ar paraît au numéro ordinaire.",
+    "title-short": "BO 6113 ar (2012)"
+  },
+  {
+    "id": "bo-6217bis-2013",
+    "type": "legislation",
+    "title": "Loi de finances n° 110-13 pour l'année budgétaire 2014",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "6217 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/2013/BO_6217-bis_Fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          12,
+          31
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO n° 6217 bis du 27 safar 1435 (31 décembre 2013), PDF image (imprimé = PDF + 2892) : art. 4-I (CGI), p. 2898 ; art. 144-I-D (minimum 3 000 DH IS ; 1 500 DH IR), p. 2903 ; le IV (dates d'effet, p. 2910) ne vise pas l'art. 144 ; lus sur l'image le 2026-12-30.",
+    "title-short": "BO 6217 bis (2013)"
+  },
+  {
+    "id": "bo-6217bis-2013-ar",
+    "type": "legislation",
+    "title": "قانون المالية رقم 110.13 للسنة المالية 2014",
+    "container-title": "الجريدة الرسمية",
+    "number": "6217 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2013/BO_6217-bis_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          12,
+          31
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 6217 bis du 27 safar 1435 (31 décembre 2013), PDF image (imprimé = PDF + 8056) : art. 4-I, p. 8062 ; art. 144-I-دال (3000 درهم ; 1500 درهم), p. 8070 ; lus sur l'image le 2026-12-30.",
+    "title-short": "BO 6217 bis ar (2013)"
+  },
+  {
+    "id": "bo-6423-2015-ar",
+    "type": "legislation",
+    "title": "قانون المالية رقم 70.15 للسنة المالية 2016",
+    "container-title": "الجريدة الرسمية",
+    "number": "6423",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2015/BO_6423_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          12,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 6423 du 9 rabii I 1437 (21 décembre 2015), numéro ordinaire, PDF image (imprimé = PDF + 10078) : art. 19-I-ألف (« بالأسعار النسبية التالية » : 10 / 20 / 30 / 31 %), p. 10085 ; IV-2 (السنوات المحاسبية المفتوحة ابتداء من فاتح يناير 2016), p. 10103 ; lus sur l'image le 2026-12-30.",
+    "title-short": "BO 6423 ar (2015)"
+  },
+  {
+    "id": "bo-6633-2017-ar",
+    "type": "legislation",
+    "title": "قانون المالية رقم 68.17 للسنة المالية 2018",
+    "container-title": "الجريدة الرسمية",
+    "number": "6633",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/2017/BO_6633_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          25
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 6633 du 6 rabii II 1439 (25 décembre 2017), numéro ordinaire, PDF image (imprimé = PDF + 7334) : art. 19-I-ألف (« بالأسعار التصاعدية التالية » : 10 / 20 / 31 %), p. 7347 ; III-5 (الأرباح المحققة برسم السنوات المحاسبية المفتوحة ابتداء من فاتح يناير 2018), p. 7373 ; lus sur l'image le 2026-12-30.",
+    "title-short": "BO 6633 ar (2017)"
   }
 ]
