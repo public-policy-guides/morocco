@@ -7,10 +7,9 @@ tiré (264e139) — les deux fichiers bloquants étaient identiques à origin/ma
 corpus/jo ignoré (benjello/policy-guides-sources-morocco#6), repath du guide (21 fichiers). Après fusion de #6 : dans le
 main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche pas l'ancien chemin gelé).
 [x] Index du Maroc (roadmap 30/12, Q361 a) : core#448 (exclude + .Pdf), sources-morocco#7 ([index] maroc, jo exclu),
-    guide #232 ([besoins] index = morocco/corpus/index.db). [ ] Indexation lancée le 30/12 à 08 h 58 (systemd-run, log
-    /tmp/index-maroc.log, worktree core /tmp/core-index-run) : à la fin, contrôle
-    `sqlite3 ~/data/policy-guides-sources/morocco/corpus/index.db 'SELECT pays, folder, count(*) FROM documents GROUP BY 1,2'`,
-    [fait] à roadmap, retirer /tmp/core-index-run (`git -C ../core worktree remove`).
+    guide #232 ([besoins] index = morocco/corpus/index.db). [x] Indexation finie le 30/12 (~1 h) : 12 922 documents (official-gazettes 12 736, dont 11 119 scans sans texte ;
+    national-sources 184 ; dgi 2 ; aucun jo) ; [fait] à roadmap ; /tmp/core-index-run retiré. [ ] OCR des 11 119 BO scannés : non lancé
+    (calcul lourd, décision roadmap).
 [x] Registre, veille, série ACAPS, script, agent sources-maroc et data/maroc repris de mena (sources-morocco#8, #9 ;
     mena#33) ; le guide lit morocco (#232).
 [x] Purge des anciens chemins gelés FAITE le 30/12 (Q367 a, accord de l'auteur) : provenance.csv comparés (mêmes URL ; le
@@ -848,7 +847,7 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
           phrases TVA (4 taux 2007-2023) et cotisation minimale (0,50/0,75/0,60/0,40 %) ; CGI 2007 décodé (BO 5487 bis p. 19, 49-50, 69).
           Relevé : docs/notes/fiscalite-taux-is-tva-2007-2023.csv (chercheur-sources) ; éditions CGI 2008-2022 (copies IA) dans
           ${POLICY_GUIDES_SOURCES}/morocco (capture-notes-is-tva-histo.txt) ; clés dgi-cgi-2008…2022, bo-5487bis-2007, bo-7049bis-2021 (fr = ar).
-          [ ] Restes : LF 2020 RELUE au BO 6838 bis (30/12, fr + ar, IS et cotisation minimale) ; LF 2016 RELUE au BO 6423 bis fr (image, p. 4830-4831, 4847 ; le 6422 bis est le rapport BAM ; édition ar non repérée) ; LF 2018 (BO non repéré) à relire ; LF 2019 (BO 6736 bis, image) art. 19 et 144 RELUS 30/12 (fr p. 1968, 1970,
+          [ ] Restes : LF 2020 RELUE au BO 6838 bis (30/12, fr + ar, IS et cotisation minimale) ; LF 2016 RELUE au BO 6423 bis fr (image, p. 4830-4831, 4847 ; le 6422 bis est le rapport BAM ; édition ar non repérée) ; LF 2018 RELUE au BO 6633 bis fr (image, p. 1461, 1464, 1484 ; « taux progressifs » dans la loi même) ; éditions ar des LF 2016 et 2018 non repérées ; LF 2019 (BO 6736 bis, image) art. 19 et 144 RELUS 30/12 (fr p. 1968, 1970,
               1975 ; ar p. 9620, 9627 ; effet 1/1/2019, art. 7-I) et cités fr + ar ; art. 144 au BO 7049 bis RELU 30/12 (fr p. 2620, effet p. 2629 ; ar p. 10499) et cité fr + ar ; éditions CGI 2009, 2013, 2016, 2020, 2023
               non obtenues ; sens de « taux proportionnels » / « progressifs » (2016-2017 et 2022 / 2018-2021) non expliqué faute de texte
               qui le définisse ; n° de BO 6422 bis, 6640 bis, 6840 bis non vérifiés ; signaler les captures à sources-mena (registre).
