@@ -519,3 +519,7 @@ Relais 115 (fiscalité, TIC boissons 2019-2020) : repris du BO ar, sur l'image �
 
 Relais 115 (fiscalité, TIC alcools 2020-2024) : repris du BO ar 6944 مكرر p. 8369, sur l'image — « جعة بدون كحول »، « جعات أخرى »، « الخمور »،
 « الكحول الإيثيلي »، « الكحول الصافي ». Forgé, à relire : « الجعات الأخرى غير الخالية من الكحول »، « حسب الهكتولتر من الكحول الصافي ».
+
+Relais 116 (fiscalité, TIC boissons au malt et énergisantes) : repris du BO ar sur l'image — « مشروب مستخلصات الملت »، « المشروبات المقوية »
+(BO 6736 مكرر p. 9616, 2019), « المشروبات المنبهة » (BO 6838 مكرر p. 11093, 2020). Divergence : l'édition ar de la LF 2020 porte « 14,5 غرام … 32 غرام »
+pour 100 ml, l'édition fr 14,5 mg et 32 mg ; dite dans le texte. Forgé, à relire : « مشروبين غير كحوليين »، « منقوطين ».
