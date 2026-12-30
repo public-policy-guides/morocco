@@ -1761,6 +1761,35 @@
     }
   },
   {
+    "id": "dgi-cgi-2009",
+    "type": "legislation",
+    "title": "Code général des impôts, édition 2009",
+    "author": [
+      {
+        "literal": "Direction générale des impôts"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "URL": "https://web.archive.org/web/20240216104239id_/http://befec.ma/documentation/code_generale_des_impots/cgi-2009.pdf",
+    "note": "édition DGI 2009, hébergée par befec.ma. Copie Internet Archive ; corpus sources-morocco, national-sources/dgi-cgi-2009-fr.pdf (406 p.).",
+    "title-short": "CGI 2009",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    }
+  },
+  {
     "id": "dgi-cgi-2010",
     "type": "legislation",
     "title": "Code général des impôts, édition 2010",
@@ -1843,6 +1872,35 @@
           2026,
           12,
           15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "dgi-cgi-2013",
+    "type": "legislation",
+    "title": "Code général des impôts, édition 2013",
+    "author": [
+      {
+        "literal": "Direction générale des impôts"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "URL": "https://web.archive.org/web/20241204022744id_/http://befec.ma/documentation/code_generale_des_impots/cgi-2013.pdf",
+    "note": "édition DGI 2013, hébergée par befec.ma. Copie Internet Archive ; corpus sources-morocco, national-sources/dgi-cgi-2013-fr.pdf (438 p.).",
+    "title-short": "CGI 2013",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
         ]
       ]
     }
@@ -1988,6 +2046,35 @@
           2026,
           12,
           15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "dgi-cgi-2020",
+    "type": "legislation",
+    "title": "Code général des impôts, édition 2020",
+    "author": [
+      {
+        "literal": "Direction générale des impôts"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://web.archive.org/web/20260721110048id_/https://www.finances.gov.ma/Publication/dgi/2020/cgi2020-fr.pdf",
+    "note": "édition 2020 ; finances.gov.ma. Copie Internet Archive ; corpus sources-morocco, national-sources/dgi-cgi-2020-fr.pdf (640 p.).",
+    "title-short": "CGI 2020",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
         ]
       ]
     }
