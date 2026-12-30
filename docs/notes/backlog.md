@@ -24,6 +24,11 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     Palier 2 : 72 h + un rappel ; LIENS DIRECTS vers les pages du BO dans la description de PR.
     Palier 3 : relecture du mainteneur. Titre « [tier N] … » sur chaque PR. LegiMaroc : https://www.sgg.gov.ma/legimaroc/
     (avec www, script et notes alignés). Index de Riyad : https://journal.omg.ma (ouvert le 01/01).
+[ ] (relais 115) PR #252 (BROUILLON) : chemins OUT-03 appliqués au guide (dispositifs, tables, instantané, arbre, cliquet ; tableaux identiques).
+    NE PAS fusionner avant que parameters.ma.tax-benefit.org serve les nouveaux chemins (404 le 30/12) : l'explorateur suit la version
+    publiée ; OUT-03 est sur main (d1fda08) mais la version reste 0.27.0 ; les publications sont faites par le mainteneur. D'ici là, le job
+    programmé `ppg-tables --check` (modèle @main) peut signaler une dérive : attendue, c'est #252.
+    Validate YAML relancé le 30/12 17 h 22 UTC : job resté « queued » sans runner (pas un échec) ; à relire.
 [x] (relais 115) #281, #282 (OUT-03) et #283 (validate_yaml) FUSIONNÉES par le mainteneur le 30/12 vers 15 h (titres « [tier 3] »,
     coquille « openfisca-tunisia » dans les titres et le commit 8f51d28 : sans effet). Worktrees /tmp/ofma-out03-* et
     /tmp/ofma-validate-yaml retirés. Validate YAML en échec sur main (curl 22, 14 h UTC) : relancé le 30/12 18 h 30.
@@ -883,11 +888,13 @@ Note : docs/notes/revue-openfisca-morocco-2026-12-14.md.
       [x] LF 2026 (IS microfinance, TVA pâtes) relus au BO 7465 bis (fr p. 3832-3834, 3841 ; ar p. 9674, 9676-9677, images) et cités fr + ar (30/12) ; les pâtes courtes non cuites et non farcies passent à l'exonération sans droit à déduction.
       [~] TVA eau : 7 % lu au CGI 2022 (p. 170) et au CGI 2007 ; CGI 2023 non obtenu ; liste complète des exonérations (art. 91-94).
       [x] TIC (relais 114, 30/12, PR fiscalite/tic-quotites) : § sec-fiscalite-autres-tic fr + ar — carburants 242,2 / 376,4 DH/hl, seule hausse décret 2-96-629 (1996), poids 26 % / 36 % (avis Conseil de la concurrence A/3/22, BO 7140 bis fr p. 1889-1890, 1928 / ar p. 7127, 7165, images ; clés bo-7140bis-2022(-ar)) ; cigarettes 2023-2031 (LF 2022 art. 5-III, BO 7049 bis fr p. 2617 / ar p. 10496 ; LF 2027 art. 5, BO ar 7568 bis p. 9538-9539, images ; calendrier en prose : un tableau nouveau dépassait le cliquet « serie » du volume).
-      [ ] TIC, restes : consolidé ADII du dahir 1-77-340 (douane.gov.ma 404, Wayback 429, finances.gov.ma muet le 30/12 ; mcinet.gov.ma : consolidé 2006 seulement, /tmp/tic/mcinet-1-77-340.pdf) pour boissons, produits sucrés (LF 2023 tableau L, LF 2024 tableau A) ; marquage gasoil/supercarburant (LF 2024 art. 42 bis au 1/1/2025, LF 2026 → 1/1/2028, LF 2027 → 1/7/2027) non repris ; édition fr de la LF 2027 absente du corpus ; terme ar « الضرائب » (BO) / « الرسوم » (glossaire) à trancher (relecture-ar.md). Loi-cadre 69-19 non lue (omise).
+      [x] TIC produits sucrés et boissons (relais 115, PR #253) : LF 2023 tableau L (BO 7154 bis fr p. 2149 / ar p. 8215) ; LF 2024 tableaux A et L, deux étapes 2024/2025, marques fiscales au 1/1/2026 (BO 7259 bis fr p. 2926-2927 / ar ordinaire 7259 p. 11396-11398), images ; clés bo-7154bis-2022-ar, bo-7259-2023-ar.
+      [ ] TIC, restes : consolidé ADII du dahir 1-77-340 (douane.gov.ma, Wayback 429 encore le 30/12 au soir) pour l'historique avant 2023 des boissons ; tarifs des eaux sucrées avant la LF 2024 (abrogation du b) du 1 du tableau A par la LF 2023, non lue) ; marquage gasoil/supercarburant (LF 2024 art. 42 bis au 1/1/2025, LF 2026 → 1/1/2028, LF 2027 → 1/7/2027) non repris ; édition fr de la LF 2027 absente du corpus ; terme ar « الضرائب » (BO) / « الرسوم » (glossaire) à trancher (relecture-ar.md). Loi-cadre 69-19 non lue (omise).
       [ ] Dépenses fiscales : série longue depuis 2006 (courant et constant) ; tableau 8 (mesures supprimées) à définir ;
           Relais 114 (30/12) : URL repérées — finances.gov.ma/Publication/db/<année>/dep_fisc_fr.pdf (2016 : capture Wayback
           20240619231845), synthèses db/2015/synthese_dep_fisc2016fr.pdf, db/2017/synthese_rapport_dep_fiscalesplf17.pdf ; rapport
           sur chambredesrepresentants.ma ; finances.gov.ma muet, tax.gov.ma 403, Wayback 429 (CDX et id_) : collecte à réessayer.
+          Réessayé relais 115 (30/12 18 h 40) : finances.gov.ma muet, tax.gov.ma 403, Wayback CDX 429 (« bot », code N3) : inchangé.
           ratio « autour de 2 % » du PIB non repris (base du PIB non dite) ; annonce 5,2 + 1 Md DH (note PLF 2026, PDF 142) non reprise.
       [x] Bibliographie : clé du CGI 2007 (bo-5487bis-2007) créée, TODO retirés (fr + ar). [ ] pages imprimées de mef-note-plf2026 (cité en pages PDF 99, 127, 128).
       [x] 2026-12-15 Glossaire : impot-societes, cotisation-minimale (valide), depense-fiscale (provisoire : terme ar « annonce »), ancres fr + ar ;
