@@ -8,8 +8,11 @@ corpus/jo ignoré (benjello/policy-guides-sources-morocco#6), repath du guide (2
 main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche pas l'ancien chemin gelé).
 [x] Index du Maroc (roadmap 30/12, Q361 a) : core#448 (exclude + .Pdf), sources-morocco#7 ([index] maroc, jo exclu),
     guide #232 ([besoins] index = morocco/corpus/index.db). [x] Indexation finie le 30/12 (~1 h) : 12 922 documents (official-gazettes 12 736, dont 11 119 scans sans texte ;
-    national-sources 184 ; dgi 2 ; aucun jo) ; [fait] à roadmap ; /tmp/core-index-run retiré. [ ] OCR des 11 119 BO scannés : non lancé
-    (calcul lourd, décision roadmap).
+    national-sources 184 ; dgi 2 ; aucun jo) ; [fait] à roadmap ; /tmp/core-index-run retiré. [ ] OCR du corpus (accord roadmap 30/12) : core#452 (ppg-index ocr --limit, langue d'après _Ar/_fr et pdf/<langue>/,
+    une page à la fois, --jobs 1). Lots de 500 PDF, récents d'abord, script /tmp/ocr-maroc/lot.sh (ocr puis indexer) sous
+    `ppg-long --memory-max 2G --wait 30` ; reprise : relancer (ocr/*.txt déjà écrits sautés). Lot 1 lancé le 30/12 à 10 h 28
+    (log /tmp/ocr-maroc/lot1.log) : 500 PDF, 35 663 pages, 11 642 restants ; 12 BO > 400 p. écartés (à traiter à part).
+    [fait] à roadmap par lot ; estimation de durée après le lot 1.
 [x] Registre, veille, série ACAPS, script, agent sources-maroc et data/maroc repris de mena (sources-morocco#8, #9 ;
     mena#33) ; le guide lit morocco (#232).
 [x] Purge des anciens chemins gelés FAITE le 30/12 (Q367 a, accord de l'auteur) : provenance.csv comparés (mêmes URL ; le
