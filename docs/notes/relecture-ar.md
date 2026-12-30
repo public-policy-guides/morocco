@@ -488,3 +488,11 @@ Relais 113 (fiscalité, LF 2008, BO ar 5591 p. 4611, 4624, images) : repris du B
 LF 2013 (BO ar 6113 p. 6694, 6708, images) : « على الأرباح المحققة برسم السنوات المحاسبية المفتوحة ابتداء من فاتح يناير 2013 » repris du BO (IV-2) ; seul « يطبّق » est ajouté.
 LF 2014 (BO ar 6217 bis p. 8062, 8070, images) : forgé, à relire : « ويرجع الحد الأدنى البالغ 3 000 درهم بالنسبة للشركات إلى قانون المالية … الذي رفعه إلى هذا المبلغ بعد أن كان 1 500 درهم في مدونة 2007، وبقي الحد الأدنى … مطبقا على الخاضعين للضريبة على الدخل ».
 Relais 113 (LF 2016 et 2018, éditions ar trouvées aux numéros ordinaires 6423 p. 10085 et 6633 p. 7347, images) : « بالأسعار النسبية التالية » (2016) et « بالأسعار التصاعدية التالية » (2018) repris du BO ; « بأربعة أسعار » remplacé ; la mention « «تصاعدية» » du relais 112 est confirmée par le BO.
+
+Relais 114 (fiscalité, § sec-fiscalite-autres-tic) : repris du BO, sur l'image — « الضرائب الداخلية على الاستهلاك » (titre de
+l'art. 5 de la LF 2027, BO ar 7568 مكرر p. 9538 ; « الضريبة الداخلية على الاستهلاك », BO ar 7049 مكرر p. 10496 et avis ر/3/22, BO ar
+7140 مكرر p. 7127), « المقدار العيني », « المقدار القيمي لثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار العيني »,
+« المبلغ الأدنى للتحصيل », « لكل 1000 سيجارة » (tableaux de 10496 et 9539), « الغازوال », « البنزين », « درهم للهكتولتر »
+(7127). Écart à trancher : le glossaire (tic) a pour terme principal « الرسوم الداخلية على الاستهلاك » (note PLF 2026 p. 130) ; le
+BO dit « الضرائب » — la section nouvelle suit le BO, le § sec-fiscalite-2026 garde « الرسوم ». Forgé, à relire : « طريقتي الفرض »،
+« مبلغ ثابت حسب الحجم »، « ولم يرصد الدليل أي تعديل »، « السطر I من الجدول «ط» ».

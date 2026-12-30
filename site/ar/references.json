@@ -8212,5 +8212,59 @@
     },
     "note": "BO ar n° 6633 du 6 rabii II 1439 (25 décembre 2017), numéro ordinaire, PDF image (imprimé = PDF + 7334) : art. 19-I-ألف (« بالأسعار التصاعدية التالية » : 10 / 20 / 31 %), p. 7347 ; III-5 (الأرباح المحققة برسم السنوات المحاسبية المفتوحة ابتداء من فاتح يناير 2018), p. 7373 ; lus sur l'image le 2026-12-30.",
     "title-short": "BO 6633 ar (2017)"
+  },
+  {
+    "id": "bo-7140bis-2022",
+    "type": "legislation",
+    "title": "Rapport annuel 2021 du Conseil de la concurrence, dont l'avis n° A/3/22 sur la flambée des prix des intrants et matières premières au niveau mondial et ses conséquences sur le fonctionnement concurrentiel des marchés nationaux - cas des carburants (gasoil et essence)",
+    "container-title": "Bulletin officiel (édition de traduction officielle, en français)",
+    "number": "7140 bis",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          11,
+          3
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO n° 7140 bis du 8 rabii II 1444 (3 novembre 2022), avis A/3/22 : TIC du gasoil 242,2 DH/hl et de l'essence 376,4 DH/hl, seule modification par le décret 2-96-629 du 31/7/1996 (222,2 → 242,2 DH/hl), pp. 1889-1890 ; poids de la TIC dans le prix (26 % gasoil, 36 % essence, 2018-2021), p. 1928. Lu sur l'image le 2026-12-30. Corpus sources-morocco, official-gazettes/pdf/fr/2022/BO_7140_bis_Fr.pdf (PDF p. 253-254, 292).",
+    "title-short": "Conseil de la concurrence, avis A/3/22 (BO 7140 bis)"
+  },
+  {
+    "id": "bo-7140bis-2022-ar",
+    "type": "legislation",
+    "title": "التقرير السنوي لمجلس المنافسة برسم سنة 2021، ومنه رأي مجلس المنافسة عدد ر/3/22 حول الارتفاع الكبير في أسعار المواد الخام والمواد الأولية في السوق العالمية وتداعياته على السير التنافسي للأسواق الوطنية، حالة المحروقات (الغازوال والبنزين)",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "7140 bis",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          11,
+          3
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 7140 bis du 8 rabii II 1444 (3 novembre 2022), avis ر/3/22 : TIC 242,2 / 376,4 DH/hl et décret 2.96.629, p. 7127 ; poids de la TIC (26 % et 36 %, 2018-2021), p. 7165. Lu sur l'image le 2026-12-30. Corpus sources-morocco, official-gazettes/pdf/ar/2022/BO_7140-bis_Ar.pdf (PDF p. 313, 351).",
+    "title-short": "مجلس المنافسة، الرأي ر/3/22 (BO 7140 bis)"
   }
 ]

@@ -34,7 +34,7 @@ tm.riche(p, ("ma.tgr_bmsfp_recettes_brutes", "ma.mef_scrt_recettes_nettes", "ma.
 - @sec-fiscalite-is — L'impôt sur les sociétés, de ses taux de 2007 aux trois taux cibles de 20 %, 35 % et 40 % fixés par la loi de finances 2023, avec le calendrier de convergence des exercices ouverts de 2023 à 2026 et la cotisation minimale.
 - @sec-fiscalite-tva — La taxe sur la valeur ajoutée, que la loi de finances 2024 ramène de quatre taux (7 %, 10 %, 14 % et 20 %) à deux (10 % et 20 %) selon un calendrier qui s'achève le 1^er^ janvier 2026 ; la loi de finances 2027 en retouche les listes sans changer les taux.
 - @sec-fiscalite-ir — Le barème de l'impôt sur le revenu refondu par la loi de finances 2025 — tranche exonérée portée de 30 000 à 40 000 dirhams, taux marginal ramené de 38 % à 37 % —, la réduction pour charges de famille, les frais professionnels des salariés, l'exonération des pensions des régimes de base et le barème de la loi de finances 2027, et les indemnités des salariés, dont les indemnités de licenciement exonérées dans la limite d'un million de dirhams depuis 2023. Les règles propres aux salariés et aux retraités ont leur section (@sec-fiscalite-ir-salaires), de même que la loi de finances 2027 (@sec-fiscalite-ir-2027).
-- @sec-fiscalite-autres — Les autres impôts de l'État inscrits au code : les droits d'enregistrement sur les donations (1,5 % dans la famille) et les actes qui suivent un décès, le code ne connaissant pas de droit de succession, les droits de timbre et la taxe sur les contrats d'assurances (7 %, 10 % et 14 %).
+- @sec-fiscalite-autres — Les autres impôts de l'État : au code, les droits d'enregistrement sur les donations (1,5 % dans la famille) et les actes qui suivent un décès, le code ne connaissant pas de droit de succession, les droits de timbre et la taxe sur les contrats d'assurances (7 %, 10 % et 14 %) ; hors du code, les taxes intérieures de consommation sur les carburants, fixes depuis 1996, et sur les cigarettes, dont les lois de finances 2022 et 2027 fixent le calendrier jusqu'en 2031.
 - @sec-fiscalite-depenses — Les dépenses fiscales mesurées par le rapport annexé au projet de loi de finances 2026, selon la méthode de la perte initiale en recette : 274 mesures recensées et 32 015 millions de dirhams en 2025, dont la moitié pour la TVA, et ce que les réformes de 2023 et 2024 ont retiré.
 - @sec-fiscalite-deux-champs — Pourquoi les recettes brutes du bulletin de la Trésorerie générale du Royaume et les recettes nettes de la situation des charges et ressources du Trésor ne s'enchaînent pas : en 2024, la TVA à l'intérieur vaut 43 669 millions de dirhams dans l'une et 29 877 millions dans l'autre.
 - @sec-fiscalite-bmsfp — Les recettes fiscales brutes de l'État en 2024 et en 2025, avec la prévision de la loi de finances 2025, d'après le bulletin de décembre 2025 de la Trésorerie générale du Royaume.
@@ -52,7 +52,7 @@ Chaque impôt a sa propre date d'effet. Un taux de l'impôt sur les sociétés v
 
 {{< include _gen/overview-adjacent.md >}}
 
-<!-- TODO (documentaliste) : quotités des TIC (dahir 1-77-340 consolidé) ; série longue des dépenses fiscales (rapports annexés aux PLF depuis 2006). -->
+<!-- TODO (documentaliste) : quotités des TIC hors carburants et cigarettes (boissons, produits sucrés : dahir 1-77-340 consolidé, édition ADII) ; série longue des dépenses fiscales (rapports annexés aux PLF depuis 2006). -->
 
 ## Le dispositif en 2026 {#sec-fiscalite-2026}
 
@@ -68,7 +68,7 @@ En 2026, les trois impôts arrivent au terme des calendriers ouverts en 2023 et 
 
 Sources : impôt sur les sociétés [@bo-7154bis-2022, p. 2153, pp. 2164-2165] ; TVA [@bo-7259bis-2023, pp. 2931-2932, p. 2939] ; impôt sur le revenu [@bo-7362-2024, p. 2982; @bo-7465bis-2025, p. 3831] ; état consolidé [@dgi-cgi-2026, pp. 50-51, 119, 179].
 
-Les [taxes intérieures de consommation](#g-tic) n'ont pas leur texte dans le code général des impôts : elles reposent sur le dahir portant loi n° 1-77-340 du 9 octobre 1977, dont la loi de finances 2023 (article 5) modifie les articles 1, 9 et 10 à compter du 1^er^ janvier 2023, notamment pour créer une taxe sur les produits contenant du sucre [@bo-7154bis-2022, pp. 2148-2149].
+Les [taxes intérieures de consommation](#g-tic) n'ont pas leur texte dans le code général des impôts : elles reposent sur le dahir portant loi n° 1-77-340 du 9 octobre 1977, dont la loi de finances 2023 (article 5) modifie les articles 1, 9 et 10 à compter du 1^er^ janvier 2023, notamment pour créer une taxe sur les produits contenant du sucre [@bo-7154bis-2022, pp. 2148-2149]. Les quotités des carburants et des cigarettes sont présentées plus loin (@sec-fiscalite-autres-tic).
 
 ## L'impôt sur les sociétés {#sec-fiscalite-is}
 
@@ -259,7 +259,7 @@ La même loi relève la réduction pour charges de famille à 700 dirhams par pe
 
 ## Les autres impôts de l'État {#sec-fiscalite-autres}
 
-À côté des trois grands impôts, le code général des impôts réunit les [droits d'enregistrement](#g-droits-enregistrement) (livre I, titre IV), les [droits de timbre](#g-droits-timbre) et la [taxe sur les contrats d'assurances](#g-taxe-contrats-assurances) (livre III) [@dgi-cgi-2026, pp. 226, 488, 517]. La loi de finances 2026 en prévoit le rendement : 24 321 millions de dirhams pour les droits d'enregistrement et de timbre ensemble [@bo-7465bis-2025, p. 3849], 1 685 millions pour la taxe sur les contrats d'assurances [@bo-7465bis-2025, p. 3856]. Ce sont des prévisions de recettes, non des recettes encaissées.
+À côté des trois grands impôts, et hors des taxes intérieures de consommation régies par un texte propre (@sec-fiscalite-autres-tic), le code général des impôts réunit les [droits d'enregistrement](#g-droits-enregistrement) (livre I, titre IV), les [droits de timbre](#g-droits-timbre) et la [taxe sur les contrats d'assurances](#g-taxe-contrats-assurances) (livre III) [@dgi-cgi-2026, pp. 226, 488, 517]. La loi de finances 2026 en prévoit le rendement : 24 321 millions de dirhams pour les droits d'enregistrement et de timbre ensemble [@bo-7465bis-2025, p. 3849], 1 685 millions pour la taxe sur les contrats d'assurances [@bo-7465bis-2025, p. 3856]. Ce sont des prévisions de recettes, non des recettes encaissées.
 
 ### Les donations et les successions {#sec-fiscalite-autres-enregistrement}
 
@@ -305,6 +305,14 @@ La taxe sur les contrats d'assurances est entrée au livre III du code par la lo
 : Les taux de la taxe sur les contrats d'assurances en 2026 (article 284) {#tbl-fiscalite-assurances}
 
 Source : [@dgi-cgi-2026, p. 521].
+
+### Les taxes intérieures de consommation {#sec-fiscalite-autres-tic}
+
+Les [taxes intérieures de consommation](#g-tic) n'appartiennent pas au code général des impôts. Le dahir portant loi n° 1-77-340 du 9 octobre 1977 en fixe les quotités à son article 9, en tableaux par famille de produits, et les lois de finances les modifient en réécrivant les lignes de ces tableaux [@bo-7154bis-2022, pp. 2148-2149]. Deux familles montrent les deux manières de taxer : un montant fixe par volume pour les carburants, un montant fixe complété par un pourcentage du prix pour les cigarettes.
+
+Pour les carburants, la taxe s'élève à 242,2 dirhams par hectolitre de gasoil et à 376,4 dirhams par hectolitre d'essence, selon l'avis n° A/3/22 du Conseil de la concurrence sur les prix des carburants, reproduit dans le rapport annuel 2021 du Conseil publié au Bulletin officiel. Le Conseil ajoute que, depuis son institution, la taxe n'a été modifiée qu'une fois, pour le seul gasoil, par le décret n° 2-96-629 du 31 juillet 1996, qui l'a portée de 222,2 à 242,2 dirhams par hectolitre [@bo-7140bis-2022, pp. 1889-1890; @bo-7140bis-2022-ar, p. 7127]. Parce qu'elle ne suit pas le prix, son poids varie avec lui : environ 26 % du prix de vente du gasoil et 36 % de celui de l'essence de 2018 à 2021, selon le même avis [@bo-7140bis-2022, p. 1928; @bo-7140bis-2022-ar, p. 7165]. Le guide n'a pas relevé de modification de ces deux montants dans les lois de finances 2023 à 2027.
+
+Pour les cigarettes, la taxe cumule une quotité spécifique, en dirhams pour 1 000 cigarettes, et une quotité *ad valorem*, en pourcentage du prix de vente public hors TVA et hors quotité spécifique, sous un minimum de perception. La loi de finances 2022 en fixe le calendrier de 2023 à 2026 (article 5-III) : chaque 1^er^ janvier, la quotité spécifique passe de 175 dirhams en 2023 à 275, 400 puis 550 dirhams en 2026, pendant que la quotité *ad valorem* descend de 66 % à 64 %, 61 % puis 56,5 %, et que le minimum de perception passe de 782,1 à 826,7, 900,9 puis 953,0 dirhams [@bo-7049bis-2021, p. 2617; @bo-7049bis-2021-ar, p. 10496]. La loi de finances 2027 (article 5) fixe au 1^er^ janvier 2027 une quotité spécifique de 645 dirhams, une quotité *ad valorem* de 57,5 % et un minimum de 1 025 dirhams (ligne I du tableau G de l'article 9), puis un calendrier au long duquel les deux quotités montent ensemble : chaque 1^er^ janvier de 2028 à 2031, 741, 838, 948 et 1 053 dirhams, 58,5 %, 59,5 %, 60,5 % et 61,5 %, avec un minimum de 1 097, 1 176, 1 261 et 1 346 dirhams [@bo-7568bis-2026, pp. 9538-9539].
 
 ## Les dépenses fiscales {#sec-fiscalite-depenses}
 
