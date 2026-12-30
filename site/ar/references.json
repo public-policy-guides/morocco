@@ -8266,5 +8266,59 @@
     },
     "note": "BO ar n° 7140 bis du 8 rabii II 1444 (3 novembre 2022), avis ر/3/22 : TIC 242,2 / 376,4 DH/hl et décret 2.96.629, p. 7127 ; poids de la TIC (26 % et 36 %, 2018-2021), p. 7165. Lu sur l'image le 2026-12-30. Corpus sources-morocco, official-gazettes/pdf/ar/2022/BO_7140-bis_Ar.pdf (PDF p. 313, 351).",
     "title-short": "مجلس المنافسة، الرأي ر/3/22 (BO 7140 bis)"
+  },
+  {
+    "id": "bo-4518-1997",
+    "type": "legislation",
+    "title": "Dahir n° 1-97-167 du 27 rabii I 1418 (2 août 1997) portant promulgation de la loi n° 19-97 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles",
+    "container-title": "Bulletin officiel (édition de traduction officielle, en français)",
+    "number": "4518",
+    "issued": {
+      "date-parts": [
+        [
+          1997,
+          9,
+          18
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO n° 4518 du 15 joumada I 1418 (18 septembre 1997), pp. 891-892 : art. 1 (art. 11-3°, 12, 24 bis : contribution de l'État 7 % des émoluments de base), art. 3 (retenue supplémentaire 4 %), art. 4 (effet 1er juin 1997). Scan sans couche texte, lu sur l'image le 2026-12-30 (PDF p. 47-48). Corpus sources-morocco, official-gazettes/pdf/fr/1997/bo_4518_fr.pdf.",
+    "title-short": "Loi 19-97 (BO 4518)"
+  },
+  {
+    "id": "bo-4518-1997-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.97.167 صادر في 27 من ربيع الأول 1418 (2 أغسطس 1997) بتنفيذ القانون رقم 19.97 القاضي بتغيير وتتميم القانون رقم 011.71 بتاريخ 12 من ذي القعدة 1391 (30 ديسمبر 1971) المحدث بموجبه نظام المعاشات المدنية",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "4518",
+    "issued": {
+      "date-parts": [
+        [
+          1997,
+          9,
+          18
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "BO ar n° 4518 du 15 joumada I 1418 (18 septembre 1997), pp. 3743-3745 (PDF p. 25-27) : art. 1 (الفصل 11 البند 3، الفصل 24 ـ 2 : 7 %), art. 3 (اقتطاع إضافي 4 %), art. 4 (فاتح يونيو 1997). Scan, lu sur l'image le 2026-12-30. Corpus sources-morocco, official-gazettes/pdf/ar/1997/BO_4518_ar.PDF.",
+    "title-short": "القانون 19.97 (BO 4518)"
   }
 ]
