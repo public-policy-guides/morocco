@@ -78,7 +78,12 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         subdivisions du code à la forme du BO ar dans le chapitre ar : ألف، باء، جيم، زاي) ; [ ] LF 2008-2023 (listes par taux) ; LF 2022 boissons ; [x] cigarettes 2019-2022 (relais 125 : étapes lf-2019 — 462 DH / 25 % / 630, LF 2019 art. 5-I, BO 6736 bis fr p. 1967 /
         ar p. 9616, inchangé par les LF 2020 et 2021 — et lf-2022-2022 — 100 DH / 67 % / 710,2 au 1/1/2022, LF 2022 art. 5-I, BO 7049 bis fr p. 2616 /
         ar p. 10495 ; le « 58 % » de la LF 2021 art. 5-II est un plancher de recettes, pas une quotité ; note /tmp/tabacs/note.md) ;
-        [ ] valeurs des cigarettes avant 2019 (LF 2018 ne touche que le tableau C) ; [x] décret 2-96-629
+        [x] cigarettes 2013-2018 (relais 126) : LF 2013 (BO fr 6113 bis p. 3021 / ar 6113 p. 6692, image : I-A tabac brun 217/25 %/265,
+        I-B autres 214/50 %/500, calendrier I-B 2014 332/40 %/533 et 2015 462/25 %/567) ; LF 2017 (BO fr 6577 bis p. 679 / ar 6577 p. 3463,
+        image : I-A 315/25 %/386 au 12/6/2017, date du BO faute de date d'effet ; 2018 388/476 ; 2019 prévu 462/567, remplacé par la ligne
+        unique de la LF 2019 à 630) ; LF 2014-2016 et 2018 sans changement de la ligne I (texte OCR) ; [ ] cigarettes avant 2013 (LF 2012
+        et antérieures : OCR des BO fr 2008-2011 incomplet, à reprendre après le lot) ; [ ] art. 5-III de la LF 2013 (plancher de recettes
+        53,6 % du prix TTC, modifié par la LF 2019 art. 5-II, « 58 % » LF 2021) non repris ; [x] décret 2-96-629
         (relais 123 : BO fr 4400 p. 443 / ar p. 1450 ; gasoil seul 242,2 DH/hl, pas de date d'effet ; versé fr + ar) ; [x] dahir
         1-77-340 d'origine (BO 3389 bis fr p. 1229 / ar p. 2986 : gasoil 16,40, supercarburant 47,00 DH/hl ; le « une seule
         modification » du Conseil ne tient pas, dit au chapitre) ; [ ] textes intermédiaires 1977-1996 (16,40 → 222,2 ; 47,00 →

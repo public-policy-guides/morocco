@@ -8155,7 +8155,7 @@
         ]
       ]
     },
-    "note": "BO n° 6113 bis du 17 safar 1434 (31 décembre 2012), PDF image (imprimé = PDF + 2962) : loi de finances à partir de la p. 2965 ; art. 9-I (CGI), art. 19-II-B (10 % si bénéfice fiscal ≤ 300 000 DH), p. 3023 ; 9-IV-2 (bénéfices des exercices ouverts à compter du 1er janvier 2013), p. 3034 ; lus sur l'image le 2026-12-30.",
+    "note": "BO n° 6113 bis du 17 safar 1434 (31 décembre 2012), PDF image (imprimé = PDF + 2962) : loi de finances à partir de la p. 2965 ; art. 9-I (CGI), art. 19-II-B (10 % si bénéfice fiscal ≤ 300 000 DH), p. 3023 ; 9-IV-2 (bénéfices des exercices ouverts à compter du 1er janvier 2013), p. 3034 ; lus sur l'image le 2026-12-30. Art. 5-I et II (TIC, tableau G, lignes I-A et I-B des cigarettes, calendrier 2014-2015), p. 3021, lus sur l'image le 2026-12-31.",
     "title-short": "BO 6113 bis (2012)"
   },
   {
@@ -8183,7 +8183,7 @@
         ]
       ]
     },
-    "note": "BO ar n° 6113 du 17 safar 1434 (31 décembre 2012), PDF image (imprimé = PDF + 6632) : loi de finances à partir de la p. 6635 ; art. 19-II-باء, p. 6694 ; IV-2 (دخول حيز التطبيق), p. 6708 ; lus sur l'image le 2026-12-30. Pas de 6113 bis ar (404) : l'édition ar paraît au numéro ordinaire.",
+    "note": "BO ar n° 6113 du 17 safar 1434 (31 décembre 2012), PDF image (imprimé = PDF + 6632) : loi de finances à partir de la p. 6635 ; art. 19-II-باء, p. 6694 ; IV-2 (دخول حيز التطبيق), p. 6708 ; lus sur l'image le 2026-12-30. Pas de 6113 bis ar (404) : l'édition ar paraît au numéro ordinaire. Art. 5-I et II (TIC, tableau « ط »، السطران I-أ وI-ب), p. 6692, lus sur l'image le 2026-12-31.",
     "title-short": "BO 6113 ar (2012)"
   },
   {
@@ -8744,5 +8744,61 @@
     },
     "note": "BO n° 7568 bis du 1er rejeb 1448 (11 décembre 2026), édition de traduction officielle (page imprimée = PDF + 2000) : art. 5 (TIC), p. 2008-2009 ; art. 7 (code général des impôts), p. 2011-2033 (dates d'effet p. 2032-2033). Lu sur l'image et la couche texte le 2026-12-31 ; chiffres et dates concordants avec l'édition arabe (clé bo-7568bis-2026). Corpus sources-morocco, official-gazettes/pdf/fr/2026/BO_7568-bis_Fr.pdf.",
     "title-short": "Loi de finances 2027 (BO 7568 bis, fr)"
+  },
+  {
+    "id": "bo-6577bis-2017",
+    "type": "legislation",
+    "title": "Loi de finances n° 73-16 pour l'année budgétaire 2017",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "6577 bis",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2017/BO_6577-bis_Fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          6,
+          12
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "BO n° 6577 bis du 17 ramadan 1438 (12 juin 2017), PDF image (imprimé = PDF + 672) : art. 5-I (art. 2 et tableau G, ligne I-A des cigarettes de tabac brun) et 5-II (calendrier 2018-2019), p. 679 ; lus sur l'image le 2026-12-31.",
+    "title-short": "BO 6577 bis (2017)"
+  },
+  {
+    "id": "bo-6577-2017-ar",
+    "type": "legislation",
+    "title": "قانون المالية رقم 73.16 للسنة المالية 2017",
+    "container-title": "الجريدة الرسمية",
+    "number": "6577",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/2017/BO_6577_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          6,
+          12
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "BO ar n° 6577 du 17 ramadan 1438 (12 juin 2017), PDF image (imprimé = PDF + 3454) : loi de finances à partir de la p. 3457 ; art. 5-I et II (tableau « ط », السطر I-أ), p. 3463 ; lus sur l'image le 2026-12-31. L'édition ar paraît au numéro ordinaire.",
+    "title-short": "BO 6577 ar (2017)"
   }
 ]
