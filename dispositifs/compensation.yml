@@ -1,12 +1,10 @@
 # Dispositif « Caisse de compensation : subventions des produits de base » (Maroc).
 # Chapitre : site/fr/compensation/index.qmd (opération des comptes nationaux : D.31, subventions sur les produits).
-# Sources : registre sources-mena, entrée « Rapport sur la compensation, annexe au PLF (MEF) » (charges,
-# statut verifie, 2026-12-13) : cette entrée ne contient AUCUN texte juridique. Les textes ci-dessous
-# viennent de la recherche juridique du 2026-12-15 : site de la Caisse de compensation (cdc.gov.ma : page
-# « Historique », pages « Dahirs » et « Bulletins officiels », lues) ; loi 104-12 lue dans l'édition annotée
-# du ministère de la Justice (WIPO Lex, ma076fr.pdf) ; table des matières du BO 6322 (legisium.com).
-# Aucun BO de cette fiche n'a été ouvert sur l'image : les étapes 2013-2015 reposent sur des titres et
-# des extraits de recherche, donc statut a_verifier. Textes de loi non recopiés.
+# Sources : toutes les étapes ci-dessous sont lues sur l'IMAGE du Bulletin officiel conservé au corpus
+# (fascicules fr : BO 1480 du 7 mars 1941, BO 3388 bis du 10 octobre 1977, BO 6184, 6222, 6280, 6314, 6322 ;
+# lecture du 2026-12-31). Le registre sources-mena, entrée « Rapport sur la compensation, annexe au PLF
+# (MEF) » (charges, statut verifie, 2026-12-13), ne contient AUCUN texte juridique. Éditions arabes non
+# ouvertes. Textes de loi non recopiés.
 # Écart de champ à garder : la charge de la Caisse (comptabilité de la caisse) n'est pas la subvention D.31
 # des comptes nationaux (31 487 MDH en 2014, 13 072 MDH en 2015, HCP B441).
 
@@ -16,129 +14,169 @@ traductions:
   ar: {titre: 'المقاصة ودعم المواد الأساسية'}
 etapes:
   - id: dahir-1941
-    periode: depuis 1941
-    date_effet: "1941-02-25"        # date de l'acte ; date d'effet non relevée
+    periode: du 25 février 1941 au 8 novembre 1977
+    date_effet: "1941-02-25"        # date du dahir (BO du 7 mars 1941) ; le texte ne fixe pas de date d'effet
     portee: rupture
-    statut: a_reconstituer
-    population: consommateurs des produits de première nécessité (sucre, huiles, produits pétroliers, gaz butane)
+    statut: verifie
+    population: consommateurs des produits de première nécessité
     nature: >
-      Un dahir institue la Caisse de compensation, établissement public chargé de stabiliser les prix
-      des produits de première nécessité par péréquation et, plus tard, par subvention. La subvention
-      est la différence entre le prix de revient arrêté pour chaque produit (et chaque société, pour
-      le sucre) et le prix de vente fixé par les pouvoirs publics.
+      Un dahir crée une caisse de compensation ayant pour objet de régulariser les prix et, d'une manière
+      générale, de concourir au ravitaillement du pays en facilitant les importations de produits de
+      première nécessité et les exportations productrices de devises ou ne permettant pas un bénéfice
+      normal (art. 1). La caisse peut recevoir ou consentir des avances ou des subventions (art. 2). Elle
+      est administrée par un conseil d'administration présidé par le secrétaire général du Protectorat
+      (art. 3). Les exportations de produits dont la sortie est autorisée par dérogation peuvent être
+      assujetties à des « taxes de licence », fixées par décision du secrétaire général du Protectorat et
+      centralisées pour être reversées à la caisse (art. 6 et 7). Un arrêté résidentiel fixe les modalités
+      d'administration (art. 10 ; arrêté publié p. 242, non lu).
     textes:
-      - titre: Dahir du 25 février 1941 (28 moharrem 1360) instituant une Caisse de compensation
-        jo: Bulletin officiel non identifié ici
-        # RECHERCHE (23/12/2026) : à chercher dans les BO du protectorat (mars 1941).
-        lecture: titre et date lus sur cdc.gov.ma/dahirs ; PDF (1,07 Mo) non ouvert ; description de la mission lue sur cdc.gov.ma/historique ; articles non lus (texte non ouvert)
-        cle: cdc-dahirs
+      - titre: "Dahir du 25 février 1941 (28 moharrem 1360) instituant une caisse de compensation"
+        article: "art. 1 à 10"
+        jo: "BO n° 1480 du 7 mars 1941, p. 241"
+        lecture: "image, p. 9 du PDF (lu le 2026-12-31) ; sommaire (p. 1) lu aussi ; arrêté résidentiel p. 242 non lu"
+        cle: bo-1480-1941
 
   - id: dahir-loi-1977
-    periode: depuis 1977
-    date_effet: "1977-09-19"        # date de l'acte ; date d'effet non relevée
+    periode: depuis le 9 novembre 1977
+    date_effet: "1977-11-09"        # art. 17 : abrogation du dahir de 1941 « à compter du 30e jour suivant celui de la publication » (BO du 10 octobre 1977) ; date calculée, non écrite dans le texte
     portee: rupture
-    statut: a_reconstituer
+    statut: verifie
     nature: >
-      Le dahir portant loi 1-74-403 réorganise la Caisse de compensation. La Caisse indique que sa
-      mission et ses objectifs sont décrits par le dahir de 1941 et redéfinis par celui de 1977 :
-      stabiliser les prix du sucre, des huiles, des produits pétroliers et du gaz butane. La farine
-      nationale de blé tendre est compensée par l'ONICL (Office national interprofessionnel des
-      céréales et des légumineuses).
+      Le dahir portant loi 1-74-403 réorganise la Caisse de compensation, « instituée par le dahir du 28
+      moharrem 1360 (25 février 1941) » (art. 1) : établissement doté de la personnalité morale et de
+      l'autonomie financière, sous la tutelle du Premier ministre, siège à Rabat. Elle est chargée de
+      mettre en œuvre la politique gouvernementale de stabilisation des prix et seule habilitée à connaître
+      des opérations de stabilisation des prix (art. 2). Son conseil d'administration, présidé par le
+      Premier ministre, fixe les opérations qui bénéficient de l'aide de la Caisse ou font l'objet de
+      prélèvements à son profit et détermine le montant des subventions et des prélèvements (art. 3 et 5).
+      Ses ressources comprennent les prélèvements à son profit et les subventions de l'État (art. 8). Les
+      dispositions du dahir de 1941 et des textes pris pour son application sont abrogées à compter du 30e
+      jour suivant la publication (art. 17). Le texte ne nomme aucun produit.
     textes:
-      - titre: Dahir portant loi n° 1-74-403 du 5 chaoual 1397 (19 septembre 1977) réorganisant la Caisse de compensation
-        jo: BO n° 3388 du 26 chaoual 1397 (10 octobre 1977), numéro relevé sur une copie du texte hébergée par un site non officiel
-        lecture: titre lu sur cdc.gov.ma/dahirs ; PDF (1,56 Mo) non ouvert ; BO 3388 non ouvert ; articles non lus
-        cle: cdc-dahirs
-
-  - id: loi-104-12
-    periode: depuis 2014-2015
-    date_effet: "2014-12-04"        # publication du décret d'application ; date d'effet de la loi (art. 111) non lue
-    portee: rupture
-    statut: a_reconstituer
-    nature: >
-      La loi 104-12 pose le principe de la liberté des prix (art. 2). Elle permet de réglementer par
-      arrêté les prix d'une liste de biens fixée par voie réglementaire. Elle permet aussi la
-      réglementation des prix là où la concurrence est limitée, notamment en cas de soutien de
-      l'administration à certains produits (art. 3), et les mesures temporaires contre des hausses ou
-      baisses excessives (art. 4). Le décret 2-14-652 (art. 1) confie la liste et les prix à un arrêté
-      du chef du gouvernement, après avis du Conseil de la concurrence et de la commission
-      interministérielle des prix. Le texte vaut cadre juridique de la fixation des prix du butane, du
-      sucre et de la farine : la liste des produits visés est à lire (étape suivante).
-    textes:
-      - titre: Dahir n° 1-14-116 du 2 ramadan 1435 (30 juin 2014) portant promulgation de la loi n° 104-12 relative à la liberté des prix et de la concurrence
-        article: art. 2 à 4
-        jo: BO n° 6280 du 10 chaoual 1435 (7 août 2014), p. 3731
-        lecture: texte lu (édition annotée du ministère de la Justice, WIPO Lex) ; BO non ouvert
-        cle: bo-6280-2014
-      - titre: Décret n° 2-14-652 du 8 safar 1436 (1er décembre 2014) pris pour l'application de la loi 104-12
-        article: art. 1 et 3, cités en note de l'édition annotée
-        jo: BO n° 6314 du 11 safar 1436 (4 décembre 2014), p. 4771
-        lecture: articles lus dans les notes de l'édition annotée ; BO non ouvert
-        cle: bo-6314-2014
+      - titre: "Dahir portant loi n° 1-74-403 du 5 chaoual 1397 (19 septembre 1977) réorganisant la Caisse de compensation"
+        article: "art. 1 à 3, 5, 8 et 17"
+        jo: "BO n° 3388 bis du 26 chaoual 1397 (10 octobre 1977), édition en langue française, p. 1114-1115"
+        lecture: "image, p. 10-11 du PDF (lu le 2026-12-31) ; édition arabe (BO 3388, du 21 chaoual 1397, 5 octobre 1977) non lue"
+        cle: bo-3388bis-1977
 
   - id: indexation-2013
-    periode: du 16 septembre 2013 à fin 2014
-    date_effet: "2013-09-16"
+    periode: du 16 septembre 2013 au 15 janvier 2014
+    date_effet: "2013-09-16"        # première révision (le 16 du mois) suivant la publication du BO du 5 septembre 2013 ; le texte ne fixe pas de date d'effet (art. 3 : révision « le 16 de chaque mois »)
     portee: rupture
-    statut: a_reconstituer
+    statut: verifie
     nature: >
-      Décompensation des produits pétroliers (première étape) : indexation partielle des prix du
-      supercarburant, du gasoil et du fuel n° 2. Les prix de vente maxima au public sont calculés le
-      1er et le 16 de chaque mois sur la base des prix de reprise, avec plafonnement des subventions
-      unitaires (niveaux 2013 : 2,6 DH/L gasoil ; 0,8 DH/L supercarburant ; 930 DH/t fuel n° 2).
-      Sources de ces précisions : extraits de recherche des rapports sur la compensation (PLF 2014 et
-      PLF 2016), non ouverts.
+      Indexation partielle des prix du supercarburant, du gasoil et du fuel-oil n° 2 sur le marché
+      international. Les prix de reprise maxima sont fixés les 1er et 16 de chaque mois (art. 1) ; les
+      prix de vente de base maxima au public sont calculés aux mêmes dates (art. 2) et révisés le 16 de
+      chaque mois (art. 3). Les variations sont répercutées à la pompe par rapport aux niveaux de
+      subvention unitaire de l'article 4, avec réajustement des prix à la consommation quand l'incidence
+      dépasse 2,5 %. Pour l'année 2013, la subvention unitaire est fixée à 2,6 DH le litre de gasoil,
+      0,8 DH le litre de supercarburant et 930 DH la tonne de fuel-oil n° 2 (art. 4). Le texte est abrogé
+      par l'arrêté 3-01-14 (art. 6), à compter du 16 janvier 2014.
     textes:
-      - titre: Arrêté du chef du gouvernement n° 3-69-13 du 19 août 2013 relatif à l'indexation partielle de certains combustibles liquides
-        jo: "BO n° 6184 (la page adala porte « 28 chaoual 1434 (19 août 2013) » : 28 chaoual 1434 tombe vers le 5 septembre 2013, incohérence à lever)"
-        lecture: titre sur cdc.gov.ma/bulletins-officiels ; extrait de la page adala 184136 (non ouverte, échec) ; PDF de la Caisse non ouvert ; articles non lus
-        cle: cdc-bulletins-officiels
+      - titre: "Arrêté du Chef du gouvernement n° 3-69-13 du 11 chaoual 1434 (19 août 2013) instituant un système d'indexation partielle des prix de certains combustibles liquides"
+        article: "art. 1 à 5"
+        jo: "BO n° 6184 du 28 chaoual 1434 (5 septembre 2013), édition de traduction officielle, p. 2293-2294"
+        lecture: "image, p. 15-16 du PDF (lu le 2026-12-31) ; sommaire lu p. 1. Correction de l'incohérence de date relevée précédemment (28 chaoual 1434 = date du BO, 5 septembre 2013 ; l'arrêté est du 11 chaoual 1434, 19 août 2013)"
+        cle: bo-6184-2013
 
   - id: decompensation-2014
-    periode: "2014"
+    periode: du 16 janvier au 31 décembre 2014
     date_effet: "2014-01-16"
     portee: etape
     rupture_de: indexation-2013
-    statut: a_reconstituer
+    statut: verifie
     nature: >
-      Le supercarburant et le fuel n° 2 sortent des produits subventionnés ; seul le gasoil reste
-      subventionné, avec une subvention dégressive trimestrielle : 2,15 DH/L en janvier, 1,70 en avril,
-      1,25 en juillet, 0,80 en octobre (arrêté conjoint n° 31-14). Date d'effet du 16 janvier 2014
-      d'après la date du BO 6222 sur le site de la Caisse ; non confirmée.
+      L'arrêté 3-01-14 institue un système d'indexation des prix du supercarburant, du gasoil et du
+      fuel-oil n° 2 : prix de reprise maxima fixés les 1er et 16 de chaque mois (art. 1), prix de vente
+      de base maxima calculés aux mêmes dates (art. 2). Seule la subvention unitaire du gasoil est
+      prévue (art. 3 et 4) : pour le gasoil, les variations sont répercutées par rapport au niveau de
+      cette subvention ; pour le supercarburant et le fuel-oil n° 2, le texte n'en prévoit aucune. Il
+      abroge l'arrêté 3-69-13 (art. 6) et prend effet le 16 janvier 2014 à zéro heure. L'arrêté conjoint
+      31-14 fixe la subvention unitaire du gasoil pour 2014 : 2,15 DH le litre à partir du 16 janvier,
+      1,70 à partir du 16 avril, 1,25 à partir du 16 juillet, 0,80 à partir du 16 octobre. L'arrêté 98-14
+      fixe les prix de vente maxima : supercarburant 1 202,00 DH/hl, gasoil 854,00 DH/hl, fuel-oil n° 2
+      4 944,42 DH/t, à compter du 16 janvier 2014 à zéro heure.
     textes:
-      - titre: Arrêté du chef du gouvernement n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides
-        jo: BO n° 6222 (« du 16 janvier 2014 » d'après le titre du fichier de la Caisse)
-        lecture: titre cité par l'arrêté 3-471-14 (table des matières du BO 6322) ; fichier de la Caisse non ouvert ; articles non lus
-        cle: cdc-bulletins-officiels
-      - titre: "Arrêté conjoint n° 31-14 (gasoil : niveaux de subvention 2014)"
-        jo: Bulletin officiel non identifié ici
-        lecture: numéro et niveaux relevés dans un extrait de recherche des rapports PLF 2014 / 2015 ; texte jamais vu ; articles non lus
-        cle: mef-compensation-plf2016
+      - titre: "Arrêté du Chef du gouvernement n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides"
+        article: "art. 1 à 6"
+        jo: "BO n° 6222 du 14 rabii I 1435 (16 janvier 2014), édition de traduction officielle, p. 270"
+        lecture: "image, p. 20 du PDF (lu le 2026-12-31) ; annexes des structures de prix (p. 271-272) non lues"
+        cle: bo-6222-2014
+      - titre: "Arrêté conjoint du ministre de l'économie et des finances, du ministre de l'énergie, des mines, de l'eau et de l'environnement et du ministre délégué auprès du Chef du gouvernement, chargé des affaires générales et de la gouvernance n° 31-14 du 13 rabii I 1435 (15 janvier 2014) fixant la subvention unitaire allouée au profit du gasoil au titre de l'année 2014"
+        article: "art. 1"
+        jo: "BO n° 6222 du 14 rabii I 1435 (16 janvier 2014), édition de traduction officielle, p. 273"
+        lecture: "image, p. 23 du PDF (lu le 2026-12-31)"
+        cle: bo-6222-2014
+      - titre: "Arrêté du ministre délégué auprès du Chef du gouvernement, chargé des affaires générales et de la gouvernance n° 98-14 du 13 rabii I 1435 (15 janvier 2014) portant fixation des prix de vente de certains combustibles liquides"
+        article: "art. 1 et 2"
+        jo: "BO n° 6222 du 14 rabii I 1435 (16 janvier 2014), édition de traduction officielle, p. 273"
+        lecture: "image, p. 23 du PDF (lu le 2026-12-31)"
+        cle: bo-6222-2014
+
+  - id: loi-104-12
+    periode: depuis le 4 décembre 2014
+    date_effet: "2014-12-04"        # publication du décret d'application (BO du 4 décembre 2014) : l'art. 111 de la loi la fait prendre effet « à compter de l'entrée en vigueur des textes réglementaires nécessaires à sa pleine application » ; l'art. 45 du décret ne fixe pas d'autre date
+    portee: rupture
+    statut: verifie
+    nature: >
+      La loi 104-12 pose le principe de la liberté des prix (art. 2). Elle permet de réglementer par
+      arrêté les prix d'une liste de biens fixée par voie réglementaire après consultation du conseil de
+      la concurrence (art. 2, 2e alinéa), la réglementation des prix là où la concurrence est limitée,
+      notamment en cas de soutien accordé par l'administration à certains secteurs ou produits (art. 3),
+      et les mesures temporaires contre des hausses ou baisses excessives (art. 4, six mois au plus,
+      renouvelables une fois). Elle prend effet à l'entrée en vigueur des textes réglementaires nécessaires
+      (art. 111). Le décret 2-14-652 confie la liste des biens à un arrêté du chef du gouvernement, après
+      consultation du conseil de la concurrence et avis de la commission interministérielle des prix
+      (art. 1), et les prix des biens visés à l'article 3 de la loi au même arrêté (art. 2) ; il abroge le
+      décret 2-00-854 pris pour l'application de la loi 06-99 (art. 45). La liste des biens visés est
+      fixée par l'arrêté 3086-14 (étape suivante).
+    textes:
+      - titre: "Dahir n° 1-14-116 du 2 ramadan 1435 (30 juin 2014) portant promulgation de la loi n° 104-12 relative à la liberté des prix et de la concurrence"
+        article: "art. 2 à 4 et 111"
+        jo: "BO n° 6280 du 10 chaoual 1435 (7 août 2014), édition de traduction officielle, p. 3731 et 3745 ; texte arabe au BO 6276 du 24 juillet 2014"
+        lecture: "image, p. 5 et 19 du PDF (lu le 2026-12-31) ; édition arabe non lue"
+        cle: bo-6280-2014
+      - titre: "Décret n° 2-14-652 du 8 safar 1436 (1er décembre 2014) pris pour l'application de la loi n° 104-12 relative à la liberté des prix et de la concurrence"
+        article: "art. 1, 2 et 45 (correction : l'art. 3, cité précédemment, n'a pas été retenu)"
+        jo: "BO n° 6314 du 11 safar 1436 (4 décembre 2014), édition de traduction officielle, p. 4771 et 4777 ; texte arabe au BO 6310 du 20 novembre 2014 (selon la note du BO)"
+        lecture: "image, p. 19 et 25 du PDF (lu le 2026-12-31) ; art. 3 à 44 non lus"
+        cle: bo-6314-2014
 
   - id: fin-subvention-2015
-    periode: depuis janvier 2015
-    date_effet: "2015-01-01"        # date du BO ; date d'effet non lue
+    periode: depuis le 1er janvier 2015
+    date_effet: "2015-01-01"        # art. 2 de l'arrêté 3-471-14 et art. 5 de l'arrêté 4554-14 : effet à compter du 1er janvier 2015 à zéro heure
     portee: rupture
-    statut: a_reconstituer
+    statut: verifie
     nature: >
-      Décompensation des produits pétroliers (étape finale) : l'arrêté qui instituait l'indexation est
-      abrogé et un second arrêté fixe les prix de reprise en raffinerie et de vente des combustibles
-      liquides. Deux lectures coexistent : (a) fin de la subvention au 1er janvier 2015, date du
-      BO 6322 ; (b) libéralisation totale des prix des carburants au 1er décembre 2015, énoncée par un
-      rapport du ministère des Finances (extrait de recherche, rapport PLF 2017). Les deux ne sont pas
-      contradictoires : (a) arrête la subvention, (b) arrête l'homologation des prix. Tranchée à
-      confirmer sur le BO 6322 et l'arrêté de 2015 (non trouvé). Après cela, la Caisse ne soutient plus
-      que le gaz butane, le sucre et la farine nationale de blé tendre (PLF 2026-2027).
+      L'arrêté 3-471-14 abroge l'arrêté 3-01-14 (art. 1) et prend effet le 1er janvier 2015 à zéro heure
+      (art. 2). L'arrêté 4554-14, pris au vu de l'accord signé le 26 décembre 2014 entre le gouvernement
+      et les professionnels du secteur, fixe les prix de reprise maxima et les prix de vente de base maxima
+      des combustibles liquides les 1er et 16 de chaque mois (art. 1 et 2), avec des frais de distribution
+      en gros et des marges de détail définis (art. 3) ; il prend effet le 1er janvier 2015 à zéro heure
+      (art. 5) et abroge l'arrêté 2380-06. Ces textes ne mentionnent plus de subvention unitaire ; les
+      annexes de structure des prix ne sont pas lues. L'arrêté 3086-14 fixe la liste des biens, produits et
+      services dont les prix sont réglementés (annexe 1) : notamment la farine nationale de blé tendre, le
+      sucre et les « combustibles liquides et gazeux » ; le butane n'y est pas nommé. Deux lectures de la
+      fin du soutien coexistent : (a) fin de l'indexation avec subvention au 1er janvier 2015 (textes lus) ;
+      (b) libéralisation totale des prix des carburants au 1er décembre 2015, énoncée par un rapport du
+      ministère des Finances (extrait de recherche, rapport PLF 2017) : cette seconde date n'est pas
+      prouvée par un texte lu ; (a) arrête l'indexation, (b) arrêterait l'homologation des prix. Après cela,
+      la Caisse ne soutient plus que le gaz butane, le sucre et la farine nationale de blé tendre
+      (PLF 2026-2027, source budgétaire, non juridique).
     textes:
-      - titre: Arrêté du chef du gouvernement n° 3-471-14 du 6 rabii I 1436 (29 décembre 2014) abrogeant l'arrêté n° 3-01-14
-        jo: BO n° 6322 du 9 rabii I 1436 (1er janvier 2015)
-        lecture: titre lu dans la table des matières du BO 6322 (legisium.com, source non officielle) ; BO non ouvert ; articles non lus
+      - titre: "Arrêté du Chef du gouvernement n° 3-471-14 du 6 rabii I 1436 (29 décembre 2014) abrogeant l'arrêté n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides"
+        article: "art. 1 et 2"
+        jo: "BO n° 6322 du 9 rabii I 1436 (1er janvier 2015), édition de traduction officielle, p. 113 ; texte arabe au BO 6321 bis du 30 décembre 2014 (selon la note du BO)"
+        lecture: "image, p. 113 du PDF (lu le 2026-12-31)"
         cle: bo-6322-2015
-      - titre: Arrêté n° 4554-14 du 6 rabii I 1436 (29 décembre 2014) relatif à la fixation des prix de reprise en raffinerie et de vente des combustibles liquides
-        jo: BO n° 6322 du 1er janvier 2015
-        lecture: idem (accord d'homologation du 26 décembre 2014 cité par mag.gov.ma, extrait de recherche) ; articles non lus
+      - titre: "Arrêté du ministre délégué auprès du Chef du gouvernement chargé des affaires générales et de la gouvernance n° 4554-14 du 6 rabii I 1436 (29 décembre 2014) relatif à la fixation des prix de reprise en raffinerie et de vente des combustibles liquides"
+        article: "art. 1 à 5"
+        jo: "BO n° 6322 du 1er janvier 2015, édition de traduction officielle, p. 114"
+        lecture: "image, p. 114 du PDF (lu le 2026-12-31) ; annexes (p. 115 et suivantes) non lues"
         cle: bo-6322-2015
-      - titre: Arrêté n° 3086-14 du 6 rabii I 1436 (29 décembre 2014) fixant la liste des biens, produits et services dont les prix sont réglementés
-        jo: BO n° 6322 du 1er janvier 2015, p. 216
-        lecture: titre et page lus dans la table des matières et dans la note 3 de l'édition annotée de la loi 104-12 ; BO non ouvert ; articles non lus (la liste précise est à lire ; farine nationale de blé tendre et sucre y figurent d'après des extraits de presse, butane non confirmé)
+      - titre: "Arrêté du ministre délégué auprès du Chef du gouvernement chargé des affaires générales et de la gouvernance n° 3086-14 du 6 rabii I 1436 (29 décembre 2014) fixant la liste des biens, produits et services dont les prix sont réglementés"
+        article: "art. 1 et 2, annexes 1 et 2"
+        jo: "BO n° 6322 du 1er janvier 2015, édition de traduction officielle, p. 216 (le visa de l'arrêté 4554-14, p. 114, date l'arrêté « du 16 rabii I 1436 (29 décembre 2014) » : la date juste est le 6 rabii I = 29 décembre 2014, comme l'intitulé p. 216)"
+        lecture: "image, p. 216 du PDF (lu le 2026-12-31)"
         cle: bo-6322-2015

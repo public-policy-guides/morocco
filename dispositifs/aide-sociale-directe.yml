@@ -391,5 +391,6 @@ parametres:
   - id: seuil
     chemin: prestations_sociales.aide_sociale_directe.seuil_score_rsu
     libelle: Seuil d'éligibilité (indice du registre social unifié)
+    etapes: {"2023-12-01": decrets-2023#2}   # décret 2-23-1068 (2e texte de l'étape)
     valeurs:
       "2023-12-01": 9.743001

@@ -1,1 +1,114 @@
-[]
+[
+ {
+  "id": "bo-1480-1941",
+  "type": "legislation",
+  "title": "Dahir du 25 février 1941 (28 moharrem 1360) instituant une caisse de compensation",
+  "container-title": "Bulletin officiel (édition française)",
+  "number": "1480",
+  "URL": "https://www.sgg.gov.ma/BO/bo_fr/1941/bo_1480_fr.pdf",
+  "note": "BO du 7 mars 1941, p. 241 (PDF p. 9), lu sur l'image le 2026-12-31 ; arrêté résidentiel d'application p. 242 non lu.",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     31
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1941,
+     3,
+     7
+    ]
+   ]
+  },
+  "title-short": "BO 1480 (1941)"
+ },
+ {
+  "id": "bo-3388bis-1977",
+  "type": "legislation",
+  "title": "Dahir portant loi n° 1-74-403 du 5 chaoual 1397 (19 septembre 1977) réorganisant la Caisse de compensation",
+  "container-title": "Bulletin officiel (édition française)",
+  "number": "3388 bis",
+  "URL": "https://www.sgg.gov.ma/BO/bo_fr/1977/bo_3388-bis_fr.pdf",
+  "note": "BO du 10 octobre 1977, p. 1114-1115 (PDF p. 10-11), lu sur l'image le 2026-12-31 ; édition arabe (BO 3388 du 5 octobre 1977) non lue.",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     31
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1977,
+     10,
+     10
+    ]
+   ]
+  },
+  "title-short": "BO 3388 bis (1977)"
+ },
+ {
+  "id": "bo-6184-2013",
+  "type": "legislation",
+  "title": "Arrêté du Chef du gouvernement n° 3-69-13 du 11 chaoual 1434 (19 août 2013) instituant un système d'indexation partielle des prix de certains combustibles liquides",
+  "container-title": "Bulletin officiel (édition de traduction officielle)",
+  "number": "6184",
+  "URL": "https://www.sgg.gov.ma/BO/bo_fr/2013/BO_6184_Fr.pdf",
+  "note": "BO du 5 septembre 2013, p. 2293-2294 (PDF p. 15-16), lu sur l'image le 2026-12-31.",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     31
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     9,
+     5
+    ]
+   ]
+  },
+  "title-short": "BO 6184 (2013)"
+ },
+ {
+  "id": "bo-6222-2014",
+  "type": "legislation",
+  "title": "Arrêtés du 13 rabii I 1435 (15 janvier 2014) : n° 3-01-14 (système d'indexation des prix de certains combustibles liquides), n° 31-14 (subvention unitaire du gasoil pour 2014), n° 98-14 (prix de vente de certains combustibles liquides)",
+  "container-title": "Bulletin officiel (édition de traduction officielle)",
+  "number": "6222",
+  "URL": "https://www.sgg.gov.ma/BO/bo_fr/2014/BO_6222_Fr.pdf",
+  "note": "BO du 16 janvier 2014, p. 270 et 273 (PDF p. 20 et 23), lu sur l'image le 2026-12-31.",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     31
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     1,
+     16
+    ]
+   ]
+  },
+  "title-short": "BO 6222 (2014)"
+ }
+]

@@ -76,3 +76,15 @@ working_notes_blocking = true
 tranche_n = { texte = "الشريحة {n}", commun = "الشطر {n}", source = "CGI 2025 (ar), art. 73-I, p. 120" }
 exonere_jusqua = { texte = "معفاة إلى غاية {a}", commun = "معفى إلى حدود {a}", source = "CGI 2025 (ar), art. 73-I, p. 120" }
 taux_de_a = { texte = "{t} من {a} إلى {b}", source = "CGI 2025 (ar), art. 73-I, p. 120 (clé facultative ; commun : « {t} فيما يفوق {a} »)" }
+
+# Noyau « redistribution sociofiscale » (GUI-69, Q434 b ; périmètre Q436 a, Q437 a, Q439 a, 31/12/2026).
+# Impôts directs sur les ménages et TVA/accises (fiscalité), cotisations, transferts monétaires, subventions
+# indirectes (compensation), retraites. Santé et éducation en nature : hors noyau.
+[redistribution_core]
+chapters = [
+  "fiscalite/index.qmd",
+  "cotisations_sociales/index.qmd",
+  "prestations_sociales/index.qmd",
+  "compensation/index.qmd",
+  "retraites/index.qmd",
+]

@@ -1,4 +1,5 @@
 # Présentation {#sec-compensation-presentation}
+<!-- Dispositif : dispositifs/compensation.yml (dispositions datées du chapitre, niveau 2 de vérification). -->
 
 Les subventions sur les produits de base et l'énergie : leur caisse, leurs montants et leurs réformes.
 
@@ -29,7 +30,7 @@ tm.riche(p, ("ma.mef_scrt_compensation", "ma.mef_scrt_recettes_nettes", "ma.hcp_
 ## Le plan du volume {#sec-compensation-plan}
 
 - @sec-compensation-scrt — La charge de compensation que la situation des charges et ressources du Trésor inscrit parmi les dépenses ordinaires, en charges dues : 13 532 millions de dirhams en 2020, 42 115 millions en 2022, 25 470 millions en 2024.
-- @sec-compensation-produits — La charge par produit — gaz butane, sucre, blé tendre et farine nationale — d'après le rapport sur la compensation annexé au projet de loi de finances. Ces produits ne couvrent pas toute la ligne budgétaire : 24,7 milliards de dirhams sur 30,1 milliards en 2023.
+- @sec-compensation-produits — La charge par produit (gaz butane, sucre, blé tendre et farine nationale), d'après le rapport sur la compensation annexé au projet de loi de finances. Ces produits ne couvrent pas toute la ligne budgétaire : 24,7 milliards de dirhams sur 30,1 milliards en 2023.
 - @sec-compensation-d31 — Les subventions sur les produits versées par les administrations publiques dans les comptes nationaux du HCP, de 2014 à 2020 : 31 487 millions de dirhams en 2014, 13 072 millions en 2015.
 
 {{< include _gen/overview-families.md >}}

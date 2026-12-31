@@ -1,0 +1,472 @@
+# Dispositif « retraites » (Maroc) : dispositions datées du chapitre site/fr|ar/retraites/index.qmd (niveau 2 de vérification).
+# Lignée choisie : seulement les règles que le chapitre expose déjà ET dont le fascicule du Bulletin officiel (BO) conservé
+# a été relu sur l'IMAGE le 2026-12-31 (pdftoppm -r 110, lecture de la page, pas d'OCR). Une règle non relue n'est pas ici.
+# Régimes mêlés dans une seule série (population dit lequel) : régime des pensions civiles (CMR), régime collectif
+# d'allocation de retraite (RCAR), pensions de vieillesse et d'invalidité de la CNSS, régime des travailleurs non salariés.
+# Copies : ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/{fr,ar}/<année>/ ; empreintes dans le registre des citations.
+# Choix non faits (reportés au backlog) : décret 2-77-551 de 1977 (art. 35 : 9 000 DH, p. 1254), décret 2-92-926 de 1993 (BO 4225),
+# décret 2-12-359 de 2013 (BO 6126), décret 2-18-625 de 2019 (taux 10 % ; BO 6745), décrets de forfaits 2021-2023 ; revalorisations
+# CNSS de 1979, 1993, 2007 et 2022 : non relus sur l'image dans cette session.
+
+id: retraites
+titre: Régimes de retraite (pensions civiles, RCAR, pensions de la CNSS, travailleurs non salariés)
+traductions:
+  ar: {titre: 'أنظمة التقاعد (المعاشات المدنية، النظام الجماعي لمنح رواتب التقاعد، رواتب الصندوق الوطني للضمان الاجتماعي، غير الأجراء)'}
+etapes:
+  - id: loi-011-71
+    periode: "depuis décembre 1971 (loi n° 011-71, régime des pensions civiles)"
+    date_effet: "1971-12-31"        # date de publication (BO 3087 bis) ; date d'effet non lue (l'article sur l'entrée en vigueur n'a pas été relu)
+    portee: rupture
+    statut: verifie
+    population: fonctionnaires et agents de l'État, des collectivités et des établissements publics (régime des pensions civiles)
+    nature: >
+      La loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) institue le régime des pensions civiles. Le taux
+      de la pension de retraite est de 2,5 % des émoluments de base par annuité liquidable (art. 12). La retenue
+      à la charge des fonctionnaires et des stagiaires est de 7 % du montant des émoluments de base (art. 16),
+      et les agents supportent le même taux de 7 % (art. 19). La loi n° 19-97 (1997) modifie ensuite les art. 11
+      et 12, et la loi n° 71-14 (2016) les art. 12 et 16.
+    traductions:
+      ar:
+        periode: "منذ دجنبر 1971 (القانون رقم 011.71 المحدث لنظام المعاشات المدنية)"
+        nature: "يحدث القانون رقم 011.71 بتاريخ 12 ذي القعدة 1391 (30 دجنبر 1971) نظام رواتب التقاعد المدنية. يحدد راتب التقاعد في 2,5 في المائة من المرتبات الأساسية عن كل قسط سنوي قابل للتصفية (الفصل 12). ويتحمل الموظفون والمتمرنون اقتطاعا قدره 7 في المائة من مبلغ المرتب الأساسي (الفصل 16)، وبنفس النسبة يقتطع من الأعوان (الفصل 19)."
+    textes:
+      - titre: Loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles (texte du BO en arabe)
+        article: art. 12, 16 et 19, p. 3398 (art. 1 à 10 et titre, p. 3396-3397)
+        jo: BO (édition générale, en arabe) n° 3087 bis du 13 kaada 1391 (31 décembre 1971)
+        lecture: image, p. 6, 7 et 8 du PDF (lu le 2026-12-31)
+        cle: bo-3087bis-1971-ar
+        traductions:
+          ar:
+            titre: "قانون رقم 011.71 بتاريخ 12 ذي القعدة 1391 (30 دجنبر 1971) يحدث بموجبه نظام لرواتب التقاعد المدنية"
+            article: "الفصول 12 و16 و19، ص. 3398 (العنوان، ص. 3396)"
+
+  - id: dahir-loi-1-72-184-pensions
+    periode: "depuis 1972 (pension de vieillesse de la CNSS)"
+    date_effet: "1972-08-23"        # date de publication (BO 3121) ; date d'effet non lue
+    portee: rupture
+    statut: verifie
+    population: assurés de la CNSS (régime général de sécurité sociale)
+    nature: >
+      Le dahir portant loi n° 1-72-184 fixe, dans sa rédaction d'origine, la pension de vieillesse de la CNSS.
+      Elle est due à l'assuré de 60 ans qui cesse toute activité et justifie de 3 240 jours d'assurance au
+      moins (art. 53) ; l'âge est de 55 ans pour les mineurs ayant au moins cinq ans de travail au fond.
+      Elle prend effet le premier jour du mois civil qui suit la cessation d'activité si la demande est
+      faite dans les six mois (art. 54). Son montant mensuel est de 50 % du salaire moyen des trois ou des
+      cinq dernières années (un trente-sixième ou un soixantième de la somme des salaires), au choix de
+      l'assuré (art. 55) ; ce taux augmente de 1 % par période de 216 jours au-delà de 3 240 jours, sans
+      dépasser 70 % (art. 56).
+    traductions:
+      ar:
+        periode: "منذ 1972 (راتب الشيخوخة للصندوق الوطني للضمان الاجتماعي)"
+        nature: "يحدد الظهير الشريف بمثابة قانون رقم 1.72.184، في صيغته الأصلية، راتب الشيخوخة للصندوق الوطني للضمان الاجتماعي. يخول المؤمن له البالغ من العمر ستين عاما والمتوقف عن كل نشاط حق راتب الشيخوخة إذا أثبت توفره على 3240 يوما على الأقل من التأمين (الفصل 53)، ويخفض السن إلى 55 سنة لعمال المناجم الذين أثبتوا خمس سنوات على الأقل من العمل في باطن الأرض. يعمل بالراتب ابتداء من اليوم الأول من الشهر المدني الموالي لتاريخ التوقف عن العمل شريطة توجيه الطلب في أجل ستة أشهر (الفصل 54). ويعادل المبلغ الشهري 50 في المائة من معدل الأجرة المحتسب على أساس الجزء السادس والثلاثين أو الجزء الستين من مجموع الأجور خلال الثلاث أو الخمس سنوات الأخيرة، حسب اختيار المؤمن له (الفصل 55)، ويزاد عليه 1 في المائة عن كل مدة 216 يوما بعد 3240 يوما دون أن يتجاوز 70 في المائة (الفصل 56)."
+    textes:
+      - titre: Dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale (texte du BO en arabe)
+        article: art. 53 à 56, p. 2185
+        jo: BO (édition générale, en arabe) n° 3121 du 13 rejeb 1392 (23 août 1972)
+        lecture: image, p. 9 du PDF (lu le 2026-12-31)
+        cle: bo-3121-1972-ar
+        # Titre ar lu sur l'image du même BO, p. 2178 (PDF p. 2), selon dispositifs/cotisations-cnss.yml ; articles lus sur la p. 2185 (PDF p. 9).
+        traductions:
+          ar:
+            titre: "ظهير شريف بمثابة قانون رقم 1.72.184 بتاريخ 15 جمادى الثانية 1392 (27 يوليوز 1972) يتعلق بنظام الضمان الاجتماعي"
+            article: "الفصول 53 إلى 56، ص. 2185"
+
+  - id: dahir-loi-1-77-216
+    periode: "depuis janvier 1978 (RCAR, dahir portant loi du 4 octobre 1977)"
+    date_effet: "1978-01-13"        # art. 63 : trois mois après la publication (BO 3389 bis du 13/10/1977) ; date calculée
+    portee: rupture
+    statut: verifie
+    population: agents contractuels, temporaires et occasionnels de l'État et des collectivités locales, personnel d'établissements publics (régime général)
+    nature: >
+      Le dahir portant loi n° 1-77-216 crée le Régime collectif d'allocation de retraite (RCAR), établissement doté
+      de la personnalité morale et géré par la Caisse nationale de retraites et d'assurances, avec un régime général
+      et un régime complémentaire (art. 1). Le régime général s'applique obligatoirement aux agents contractuels,
+      temporaires et occasionnels de l'État et des collectivités locales et au personnel des organismes soumis au
+      contrôle financier de l'État (art. 2). La cotisation salariale est de 6 % des émoluments fixes, hors indemnités
+      de frais et de charges familiales (art. 15) ; la contribution patronale comprend une part fixe égale à la
+      cotisation salariale et une part variable fixée chaque année (art. 16) ; l'assiette est limitée à quatre fois
+      le salaire moyen du régime (art. 17). L'âge normal de la retraite est de 60 ans, au plus bas 55 ans pour les
+      emplois actifs (art. 19) ; l'allocation normale est de 60 % du salaire moyen de la carrière après 30 ans de
+      services sédentaires (art. 20). Le dahir entre en vigueur trois mois après sa publication (art. 63).
+    traductions:
+      ar:
+        periode: "منذ يناير 1978 (النظام الجماعي لمنح رواتب التقاعد، الظهير الشريف بمثابة قانون الصادر في 4 أكتوبر 1977)"
+        nature: "يحدث الظهير الشريف بمثابة قانون رقم 1.77.216 النظام الجماعي لمنح رواتب التقاعد، وهو مؤسسة تتمتع بالشخصية المعنوية والاستقلال المالي يدبرها صندوق التقاعد والتأمينات، ويتألف من نظام عام ونظام تكميلي (الفصل الأول). ويطبق النظام العام إجباريا على الأعوان المتعاقدين والمؤقتين والعرضيين للدولة والجماعات المحلية وعلى مستخدمي الهيئات الخاضعة لمراقبة الدولة المالية (الفصل 2). والاشتراك الأجري 6 في المائة من الأجور الثابتة دون تعويضات المصاريف والأعباء العائلية (الفصل 15)، ويشمل الاشتراك التحملي للمشغل جزءا ثابتا يساوي الاشتراك الأجري وجزءا متغيرا يحدد كل سنة (الفصل 16)، ويحدد الوعاء في أربعة أضعاف متوسط الأجر السنوي للنظام (الفصل 17). والسن العادي للتقاعد 60 سنة، ولا يقل عن 55 سنة للوظائف النشيطة (الفصل 19)، ويبلغ راتب التقاعد العادي 60 في المائة من متوسط أجر الحياة المهنية بعد 30 سنة من الخدمة (الفصل 20). يعمل بالظهير بعد ثلاثة أشهر من نشره (الفصل 63)."
+    textes:
+      - titre: Dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de retraite
+        article: art. 1 et 2, p. 1246 ; art. 15 à 17, p. 1247 ; art. 19 et 20, p. 1247 ; art. 63, p. 1251
+        jo: BO (édition de traduction officielle) n° 3389 bis du 29 chaoual 1397 (13 octobre 1977)
+        lecture: image, p. 26, 27, 28 et 31 du PDF (lu le 2026-12-31)
+        cle: bo-3389bis-1977
+        traductions:
+          ar:
+            titre: "Dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de retraite"
+            article: "الفصلان 1 و2، ص. 1246 ؛ الفصول 15 إلى 17 و19 و20، ص. 1247 (النشرة الفرنسية) ؛ الفصل 63، ص. 1251"
+
+  - id: loi-18-96-decret-2-96-318
+    periode: "depuis janvier 1996 (minimum des pensions de la CNSS)"
+    date_effet: "1996-01-01"        # loi 18-96 (« à compter du 1er janvier 1996 ») et décret art. 2 (effet au 1er janvier 1996)
+    portee: rupture
+    statut: verifie
+    population: titulaires d'une pension d'invalidité ou de vieillesse de la CNSS
+    nature: >
+      La loi n° 18-96 institue, à compter du 1er janvier 1996, un montant minimum de la pension d'invalidité ou
+      de vieillesse servie par la CNSS, fixé par voie réglementaire (article unique). Le décret n° 2-96-318 du
+      14 octobre 1996 fixe ce minimum à cinq cents dirhams par mois (art. 1) et prend effet à compter du
+      1er janvier 1996 (art. 2).
+    traductions:
+      ar:
+        periode: "منذ يناير 1996 (الحد الأدنى لرواتب الصندوق الوطني للضمان الاجتماعي)"
+        nature: "يحدث القانون رقم 18.96، ابتداء من فاتح يناير 1996، مبلغا أدنى لراتب الزمانة أو الشيخوخة الذي يصرفه الصندوق الوطني للضمان الاجتماعي، يحدد بنص تنظيمي (مادة فريدة). ويحدده المرسوم رقم 2.96.318 الصادر في 14 أكتوبر 1996 في خمسمائة درهم في الشهر (المادة الأولى) ويسري مفعوله ابتداء من فاتح يناير 1996 (المادة 2)."
+    textes:
+      - titre: Loi n° 18-96 instituant un montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale
+        article: article unique, p. 750
+        jo: BO (édition de traduction officielle) n° 4432 du 9 rejeb 1417 (21 novembre 1996)
+        lecture: image, p. 4 du PDF (lu le 2026-12-31)
+        cle: bo-4432-1996
+        traductions:
+          ar:
+            titre: "Loi n° 18-96 instituant un montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale"
+            article: "مادة فريدة، ص. 750 (النشرة الفرنسية)"
+      - titre: Décret n° 2-96-318 du 1er joumada II 1417 (14 octobre 1996) fixant le montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale
+        article: art. 1 et 2, p. 750
+        jo: BO (édition de traduction officielle) n° 4432 du 9 rejeb 1417 (21 novembre 1996)
+        lecture: image, p. 4 du PDF (lu le 2026-12-31)
+        cle: bo-4432-1996
+        traductions:
+          ar:
+            titre: "Décret n° 2-96-318 du 1er joumada II 1417 (14 octobre 1996) fixant le montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale"
+            article: "المادتان 1 و2، ص. 750 (النشرة الفرنسية)"
+
+  - id: loi-19-97
+    periode: "depuis juin 1997 (loi n° 19-97, contribution de l'État de 7 %)"
+    date_effet: "1997-06-01"        # art. 4 : « prend effet à compter du 1er juin 1997 »
+    portee: rupture
+    statut: verifie
+    population: fonctionnaires affiliés au régime des pensions civiles et employeurs publics (État, collectivités, établissements publics)
+    nature: >
+      La loi n° 19-97, promulguée par le dahir n° 1-97-167 du 2 août 1997, modifie la loi n° 011-71. L'État, les
+      collectivités locales et les établissements publics versent une
+      contribution de 7 % des émoluments de base définis à l'article 11, pour la constitution des droits à pension
+      (art. 24 bis, réécrit par l'art. 1). Une retenue supplémentaire de 4 % de la moitié des indemnités et primes
+      à caractère permanent s'ajoute, pour chaque année de service antérieure, précomptée sur dix ans au plus à
+      compter du 1er janvier 2000 (art. 3). La loi prend effet à compter du 1er juin 1997 (art. 4).
+    traductions:
+      ar:
+        periode: "منذ يونيو 1997 (القانون رقم 19.97، مساهمة الدولة بنسبة 7 في المائة)"
+        nature: "يغير القانون رقم 19.97، الصادر بتنفيذه الظهير الشريف رقم 1.97.167 بتاريخ 2 غشت 1997، القانون رقم 011.71. تؤدي الدولة والجماعات المحلية والمؤسسات العمومية مساهمة قدرها 7 في المائة من المرتبات الأساسية المعرفة في الفصل 11 لتكوين الحقوق في المعاش (الفصل 24 مكررا، المعاد صياغته بالمادة الأولى). ويضاف اقتطاع إضافي قدره 4 في المائة من نصف التعويضات والعلاوات ذات الطابع الدائم عن كل سنة خدمة سابقة، يستخلص في عشر سنوات على الأكثر ابتداء من فاتح يناير 2000 (المادة 3). ويسري القانون ابتداء من فاتح يونيو 1997 (المادة 4)."
+    textes:
+      - titre: Loi n° 19-97 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles
+        article: art. 1 (art. 24 bis), p. 891-892 ; art. 3 et 4, p. 892
+        jo: BO (édition de traduction officielle) n° 4518 du 15 joumada I 1418 (18 septembre 1997)
+        lecture: image, p. 47 et 48 du PDF (lu le 2026-12-31)
+        cle: bo-4518-1997
+        traductions:
+          ar:
+            titre: "Loi n° 19-97 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles"
+            article: "المادة 1 (الفصل 24 مكررا)، ص. 891-892 ؛ المادتان 3 و4، ص. 892 (النشرة الفرنسية)"
+
+  - id: loi-60-03
+    periode: "depuis janvier 2004 (loi n° 60-03, relèvement progressif de la retenue et de la contribution à 10 %)"
+    date_effet: "2004-01-01"        # art. 1 et 2 : 8 % à compter du 1er janvier 2004 ; 9 % en 2005 ; 10 % en 2006
+    portee: ajustement
+    statut: verifie
+    population: fonctionnaires affiliés au régime des pensions civiles et employeurs publics
+    nature: >
+      La loi n° 60-03, promulguée par le dahir n° 1-04-14 du 21 avril 2004, modifie les articles 16, 19 et 24 bis
+      de la loi n° 011-71. La retenue pour pension est fixée à 8 % à compter du 1er janvier 2004, 9 % à compter
+      du 1er janvier 2005 et 10 % à compter du 1er janvier 2006 (art. 1). La contribution de l'État, des
+      collectivités locales et des établissements publics suit les mêmes taux (art. 2).
+    traductions:
+      ar:
+        periode: "منذ يناير 2004 (القانون رقم 60.03، رفع الاقتطاع والمساهمة تدريجيا إلى 10 في المائة)"
+        nature: "يغير القانون رقم 60.03، الصادر بتنفيذه الظهير الشريف رقم 1.04.14 بتاريخ 21 أبريل 2004، الفصول 16 و19 و24 مكررا من القانون رقم 011.71. يحدد الاقتطاع من أجل المعاش في 8 في المائة ابتداء من فاتح يناير 2004 و9 في المائة ابتداء من فاتح يناير 2005 و10 في المائة ابتداء من فاتح يناير 2006 (المادة الأولى). وتسري نفس النسب على مساهمة الدولة والجماعات المحلية والمؤسسات العمومية (المادة 2)."
+    textes:
+      - titre: Loi n° 60-03 modifiant les articles 16, 19 et 24 bis de la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles
+        article: art. 1 et 2, p. 716
+        jo: BO (édition de traduction officielle) n° 5210 du 16 rabii I 1425 (6 mai 2004)
+        lecture: image, p. 120 du PDF (lu le 2026-12-31)
+        cle: bo-5210-2004-cmr
+        traductions:
+          ar:
+            titre: "Loi n° 60-03 modifiant les articles 16, 19 et 24 bis de la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles"
+            article: "المادتان 1 و2، ص. 716 (النشرة الفرنسية)"
+
+  - id: decret-2-08-360
+    periode: "depuis juillet 2008 (minimum de pension de la CNSS : 600 DH)"
+    date_effet: "2008-07-01"        # art. 2 : « ... ويعمل به ابتداء من فاتح يوليو 2008 »
+    portee: ajustement
+    statut: verifie
+    population: titulaires d'une pension d'invalidité ou de vieillesse de la CNSS
+    nature: >
+      Le décret n° 2-08-360 du 9 juillet 2008 modifie l'article premier du décret n° 2-96-318 : le montant
+      minimum mensuel des pensions d'invalidité ou de vieillesse servies par la CNSS est fixé à 600 dirhams
+      (art. 1). Il produit effet à compter du 1er juillet 2008 (art. 2).
+    traductions:
+      ar:
+        periode: "منذ يوليو 2008 (الحد الأدنى لرواتب الصندوق الوطني للضمان الاجتماعي: 600 درهم)"
+        nature: "يغير المرسوم رقم 2.08.360 الصادر في 9 يوليو 2008 المادة الأولى من المرسوم رقم 2.96.318: يحدد المبلغ الأدنى الشهري لرواتب الزمانة أو الشيخوخة التي يصرفها الصندوق الوطني للضمان الاجتماعي في ستمائة درهم (المادة الأولى)، ويعمل به ابتداء من فاتح يوليو 2008 (المادة 2)."
+    textes:
+      - titre: Décret n° 2-08-360 du 5 rejeb 1429 (9 juillet 2008) modifiant le décret n° 2-96-318 du 1er joumada II 1417 (14 octobre 1996) fixant le montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale
+        article: art. 1 et 2, p. 2236
+        jo: BO (édition générale, en arabe) n° 5649 du 17 rejeb 1429 (21 juillet 2008)
+        lecture: image, p. 8 du PDF (lu le 2026-12-31)
+        cle: bo-5649-2008
+        traductions:
+          ar:
+            titre: "مرسوم رقم 2.08.360 صادر في 5 رجب 1429 (9 يوليو 2008) بتغيير المرسوم رقم 2.96.318 الصادر في فاتح جمادى الآخرة 1417 (14 أكتوبر 1996) بتحديد المبلغ الأدنى لرواتب الزمانة أو الشيخوخة التي يصرفها الصندوق الوطني للضمان الاجتماعي"
+            article: "المادتان 1 و2، ص. 2236"
+
+  - id: decret-2-11-342
+    periode: "depuis juillet 2011 (minimum de pension de la CNSS : 1 000 DH)"
+    date_effet: "2011-07-01"        # art. 2 : « ... ويعمل به ابتداء من فاتح يوليو 2011 »
+    portee: ajustement
+    statut: verifie
+    population: titulaires d'une pension d'invalidité ou de vieillesse de la CNSS
+    nature: >
+      Le décret n° 2-11-342 du 29 juin 2011 modifie à nouveau l'article premier du décret n° 2-96-318 : le montant
+      minimum mensuel des pensions d'invalidité ou de vieillesse servies par la CNSS est fixé à mille dirhams
+      (art. 1). Il produit effet à compter du 1er juillet 2011 (art. 2).
+    traductions:
+      ar:
+        periode: "منذ يوليو 2011 (الحد الأدنى لرواتب الصندوق الوطني للضمان الاجتماعي: 1000 درهم)"
+        nature: "يغير المرسوم رقم 2.11.342 الصادر في 29 يونيو 2011 من جديد المادة الأولى من المرسوم رقم 2.96.318: يحدد المبلغ الأدنى الشهري لرواتب الزمانة أو الشيخوخة التي يصرفها الصندوق الوطني للضمان الاجتماعي في ألف درهم (المادة الأولى)، ويعمل به ابتداء من فاتح يوليو 2011 (المادة 2)."
+    textes:
+      - titre: Décret n° 2-11-342 du 26 rejeb 1432 (29 juin 2011) modifiant le décret n° 2-96-318 du 1er joumada II 1417 (14 octobre 1996) fixant le montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale
+        article: art. 1 et 2, p. 3306
+        jo: BO (édition générale, en arabe) n° 5959 du 9 chaabane 1432 (11 juillet 2011)
+        lecture: image, p. 4 du PDF (lu le 2026-12-31)
+        cle: bo-5959-2011
+        traductions:
+          ar:
+            titre: "مرسوم رقم 2.11.342 صادر في 26 من رجب 1432 (29 يونيو 2011) بتغيير المرسوم رقم 2.96.318 بتاريخ فاتح جمادى الآخرة 1417 (14 أكتوبر 1996) بتحديد المبلغ الأدنى لرواتب الزمانة أو الشيخوخة التي يصرفها الصندوق الوطني للضمان الاجتماعي"
+            article: "المادتان 1 و2، ص. 3306"
+
+  - id: loi-91-12-decret-2-13-437
+    periode: "depuis juillet 2012 (RCAR : pension minimale de 1 000 DH)"
+    date_effet: "2012-07-01"        # art. 35 bis (loi 91-12) : « ابتداء من فاتح يوليو 2012 » ; le décret 2-13-437 du 1/7/2013 fixe le montant
+    portee: rupture
+    statut: verifie
+    population: affiliés au régime général du RCAR et leurs ayants cause
+    nature: >
+      La loi n° 91-12, promulguée le 10 mai 2013, ajoute au dahir portant loi n° 1-77-216 un article 35 bis : à
+      compter du 1er juillet 2012, le montant minimum des pensions de retraite ou d'invalidité du RCAR, fixé par
+      un texte réglementaire, est dû aux affiliés qui comptent au moins cinq années de services effectifs,
+      valables ou validables ; cette condition n'est pas exigée en cas de décès en activité. Le décret n° 2-13-437
+      du 1er juillet 2013 insère dans le décret n° 2-77-551 l'article 37 bis : la valeur mensuelle de ce minimum est
+      fixée à mille dirhams.
+    traductions:
+      ar:
+        periode: "منذ يوليو 2012 (النظام الجماعي لمنح رواتب التقاعد: معاش أدنى قدره 1000 درهم)"
+        nature: "يضيف القانون رقم 91.12، الصادر بتنفيذه الظهير الشريف في 10 ماي 2013، إلى الظهير الشريف بمثابة قانون رقم 1.77.216 الفصل 35 المكرر: ابتداء من فاتح يوليو 2012 يحدد بمقتضى نص تنظيمي مبلغ أدنى لمعاشات التقاعد أو الزمانة المستحقة من النظام الجماعي لمنح رواتب التقاعد، شريطة أن تبلغ مدة الخدمة الفعلية الصحيحة أو الممكن تصحيحها خمس سنوات على الأقل، ولا يطالب بهذا الشرط في حالة وفاة مؤمن منخرط يوجد في وضعية مزاولة النشاط. ويحدد المرسوم رقم 2.13.437 الصادر في فاتح يوليو 2013 (الفصل 37 المكرر من المرسوم رقم 2.77.551) قيمة المبلغ الأدنى الشهري في ألف درهم."
+    textes:
+      - titre: Dahir n° 1-13-52 du 29 joumada II 1434 (10 mai 2013) portant promulgation de la loi n° 91-12 modifiant et complétant le dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de retraite
+        article: art. 1 (art. 35 bis), p. 4390
+        jo: BO (édition générale, en arabe) n° 6156 du 19 rejeb 1434 (30 mai 2013)
+        lecture: image, p. 32 du PDF (lu le 2026-12-31) ; le titre imprime « 1.03.52 », apparente coquille pour 1.13.52
+        cle: bo-6156-2013-ar
+        traductions:
+          ar:
+            titre: "ظهير شريف رقم 1.03.52 [كذا] صادر في 29 من جمادى الآخرة 1434 (10 ماي 2013) بتنفيذ القانون رقم 91.12 القاضي بتغيير وتتميم الظهير الشريف بمثابة قانون رقم 1.77.216 الصادر في 20 من شوال 1397 (4 أكتوبر 1977) المتعلق بإحداث نظام جماعي لمنح رواتب التقاعد"
+            article: "المادة الأولى (الفصل 35 المكرر)، ص. 4390"
+      - titre: Décret n° 2-13-437 du 22 chaabane 1434 (1er juillet 2013) complétant le décret n° 2-77-551 du 20 chaoual 1397 (4 octobre 1977) fixant les modalités d'application du Régime collectif d'allocation de retraite (régime général)
+        article: art. 1 (art. 37 bis), p. 5720
+        jo: BO (édition générale, en arabe) n° 6176 du 30 ramadan 1434 (8 août 2013)
+        lecture: image, p. 38 du PDF (lu le 2026-12-31)
+        cle: bo-6176-2013-ar
+        traductions:
+          ar:
+            titre: "مرسوم رقم 2.13.437 صادر في 22 من شعبان 1434 (فاتح يوليو 2013) بتتميم المرسوم رقم 2.77.551 بتاريخ 20 من شوال 1397 (4 أكتوبر 1977) بتحديد كيفيات تطبيق النظام الجماعي لمنح رواتب التقاعد ـ النظام العام"
+            article: "المادة الأولى (الفصل 37 المكرر)، ص. 5720"
+
+  - id: reforme-2016-pensions-civiles
+    periode: "depuis 2017 (lois n° 71-14 et n° 72-14 de 2016, pensions civiles)"
+    date_effet: "2017-01-01"        # art. 12 (annuité) : services « à compter du 1er janvier 2017 » ; art. 12 ter : radiations 2017 (24 mois) ; taux transitoires dès le mois suivant la publication
+    portee: rupture
+    statut: verifie
+    population: fonctionnaires et personnels affiliés au régime des pensions civiles
+    nature: >
+      La loi n° 71-14 modifie la loi n° 011-71. L'annuité est de 2,5 % du salaire de référence pour les services
+      accomplis avant le 1er janvier 2017 et de 2 % à compter de cette date (art. 12). Le salaire de référence
+      (art. 12 ter) est la moyenne des émoluments de base des 96 derniers mois, ramenée à 24 mois pour les radiations
+      de 2017, 48 mois pour 2018 et 72 mois pour 2019. La retenue des fonctionnaires (art. 16) et la contribution des
+      employeurs (art. 24 bis) sont fixées à 14 %, avec des taux transitoires de 11 % à compter du mois suivant la
+      publication, 12 % en 2017 et 13 % en 2018 (art. 4). La loi n° 72-14 fixe la limite d'âge à 63 ans, avec des âges
+      transitoires de 60 ans (nés avant 1957) à 62 ans et 6 mois (nés en 1961), et à 65 ans pour les enseignants-chercheurs
+      et les ambassadeurs (art. 1).
+    traductions:
+      ar:
+        periode: "منذ 2017 (القانونان رقم 71.14 و72.14 لسنة 2016، المعاشات المدنية)"
+        nature: "يغير القانون رقم 71.14 القانون رقم 011.71. يحدد القسط السنوي في 2,5 في المائة من أجرة المرجع عن الخدمة المنجزة قبل فاتح يناير 2017 وفي 2 في المائة ابتداء من هذا التاريخ (الفصل 12). وأجرة المرجع هي معدل المرتبات الأساسية خلال آخر 96 شهرا، تخفض إلى 24 شهرا بالنسبة للمحالين سنة 2017 و48 شهرا سنة 2018 و72 شهرا سنة 2019 (الفصل 12 ثالثا). ويحدد الاقتطاع (الفصل 16) ومساهمة المشغل (الفصل 24 مكررا) في 14 في المائة، مع نسب انتقالية: 11 في المائة ابتداء من فاتح الشهر الموالي للنشر، و12 في المائة سنة 2017 و13 في المائة سنة 2018 (المادة 4). ويحدد القانون رقم 72.14 سن التقاعد في 63 سنة مع أسنان انتقالية من 60 سنة (المزدادون قبل 1957) إلى 62 سنة وستة أشهر (المزدادون سنة 1961)، وفي 65 سنة للأساتذة الباحثين والسفراء (المادة الأولى)."
+    textes:
+      - titre: Dahir n° 1-16-109 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 71-14 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles
+        article: art. 1 (art. 12, p. 1380 ; art. 16, 19 et 24 bis, p. 1381) ; art. 2 (art. 12 ter, p. 1381-1382) ; art. 4, p. 1382
+        jo: BO (édition de traduction officielle) n° 6496 du 28 kaada 1437 (1er septembre 2016)
+        lecture: image, p. 28 à 30 du PDF (lu le 2026-12-31)
+        cle: bo-6496-2016
+        traductions:
+          ar:
+            titre: "Dahir n° 1-16-109 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 71-14 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles"
+            article: "المادة 1 (الفصل 12، ص. 1380 ؛ الفصول 16 و19 و24 مكررا، ص. 1381) ؛ المادة 2 (الفصل 12 ثالثا، ص. 1381-1382) ؛ المادة 4، ص. 1382 (النشرة الفرنسية)"
+      - titre: Dahir n° 1-16-110 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 72-14 fixant la limite d'âge des fonctionnaires et personnels affiliés au régime de pensions civiles
+        article: art. 1, p. 1383
+        jo: BO (édition de traduction officielle) n° 6496 du 28 kaada 1437 (1er septembre 2016)
+        lecture: image, p. 31 du PDF (lu le 2026-12-31)
+        cle: bo-6496-2016
+        traductions:
+          ar:
+            titre: "Dahir n° 1-16-110 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 72-14 fixant la limite d'âge des fonctionnaires et personnels affiliés au régime de pensions civiles"
+            article: "المادة الأولى، ص. 1383 (النشرة الفرنسية)"
+
+  - id: loi-99-15
+    periode: "depuis décembre 2017 (loi n° 99-15, régime de pensions des travailleurs non salariés)"
+    date_effet: "2017-12-21"        # date de publication (BO 6632) ; l'art. 54 renvoie l'entrée en vigueur, catégorie par catégorie, aux décrets d'application : pas de date unique
+    portee: rupture
+    statut: verifie
+    population: professionnels, travailleurs indépendants et personnes non salariées exerçant une activité libérale
+    nature: >
+      La loi n° 99-15 institue un régime de pensions pour les catégories des professionnels, des travailleurs
+      indépendants et des personnes non salariées exerçant une activité libérale (art. 1). Y sont soumises les
+      personnes visées par la loi n° 98-15 sur l'assurance maladie obligatoire (art. 2) ; l'assujettissement est
+      facultatif lorsque le revenu forfaitaire ne dépasse pas un montant fixé par voie réglementaire (art. 5). La
+      CNSS gère le régime (art. 8), dans un budget autonome (art. 12). La cotisation est déterminée sur le revenu
+      forfaitaire de la catégorie, que l'adhérent peut relever (art. 14 et 15), et d'un taux fixé par voie
+      réglementaire (art. 16). La loi entre en vigueur, catégorie par catégorie, le premier jour du mois qui suit
+      la publication des textes réglementaires nécessaires (art. 54).
+    traductions:
+      ar:
+        periode: "منذ دجنبر 2017 (القانون رقم 99.15، نظام المعاشات للعاملين غير الأجراء)"
+        nature: "يحدث القانون رقم 99.15 نظاما للمعاشات لفئات المهنيين والعمال المستقلين والأشخاص غير الأجراء الذين يمارسون نشاطا حرا (المادة الأولى). ويخضع له الأشخاص الخاضعون للقانون رقم 98.15 المتعلق بنظام التأمين الإجباري الأساسي عن المرض (المادة 2)، ويكون الخضوع اختياريا إذا لم يتجاوز الدخل الجزافي مبلغا يحدد بنص تنظيمي (المادة 5). ويتولى الصندوق الوطني للضمان الاجتماعي تدبير النظام (المادة 8) بميزانية مستقلة (المادة 12). ويحدد الاشتراك على أساس الدخل الجزافي للفئة، ويمكن للمنخرط اختيار دخل أعلى (المادتان 14 و15)، وبنسبة تحدد بنص تنظيمي (المادة 16). ويدخل القانون حيز التنفيذ، حسب كل فئة، في فاتح الشهر الموالي لنشر النصوص التنظيمية اللازمة (المادة 54)."
+    textes:
+      - titre: Dahir n° 1-17-109 du 16 rabii I 1439 (5 décembre 2017) portant promulgation de la loi n° 99-15 instituant un régime de pensions pour les catégories des professionnels, des travailleurs indépendants et des personnes non salariées exerçant une activité libérale
+        article: art. 1 à 5, p. 1354 ; art. 8, p. 1354 ; art. 12 à 16, p. 1355 ; art. 54, p. 1359
+        jo: BO (édition de traduction officielle) n° 6632 du 2 rabii II 1439 (21 décembre 2017)
+        lecture: image, p. 18, 19 et 23 du PDF (lu le 2026-12-31)
+        cle: bo-6632-2017
+        traductions:
+          ar:
+            titre: "Dahir n° 1-17-109 du 16 rabii I 1439 (5 décembre 2017) portant promulgation de la loi n° 99-15 instituant un régime de pensions pour les catégories des professionnels, des travailleurs indépendants et des personnes non salariées exerçant une activité libérale"
+            article: "المواد 1 إلى 5 و8، ص. 1354 ؛ المواد 12 إلى 16، ص. 1355 ؛ المادة 54، ص. 1359 (النشرة الفرنسية)"
+
+  - id: pension-minimale-1500-2018
+    periode: "depuis janvier 2018 (pension minimale de 1 500 DH : pensions civiles, pensions militaires et RCAR)"
+    date_effet: "2018-01-01"        # loi 71-14 (art. 13), loi 95-15 (art. 15) et loi 96-15 (art. 35 bis) : « à compter du 1er janvier 2018 »
+    portee: ajustement
+    statut: verifie
+    population: titulaires d'une pension de retraite des régimes des pensions civiles, des pensions militaires et du RCAR
+    nature: >
+      Le montant minimum de la pension de retraite ne peut être inférieur à mille cinq cents dirhams par mois à
+      compter du 1er janvier 2018, dans le régime des pensions civiles (loi n° 71-14, art. 13), dans celui des
+      pensions militaires (loi n° 95-15, art. 15) et au RCAR (loi n° 96-15, art. 35 bis). Il faut dix ans de service
+      effectif, valable ou validable, sauf décès en activité ; de cinq à moins de dix ans, le minimum est de
+      mille dirhams. À titre transitoire, il est de 1 200 DH à compter du mois suivant la publication des lois,
+      puis de 1 350 DH en 2017.
+    traductions:
+      ar:
+        periode: "منذ يناير 2018 (معاش أدنى قدره 1500 درهم: المعاشات المدنية والعسكرية والنظام الجماعي لمنح رواتب التقاعد)"
+        nature: "لا يمكن أن يقل المبلغ الأدنى لمعاش التقاعد عن 1500 درهم في الشهر ابتداء من فاتح يناير 2018، في نظام المعاشات المدنية (القانون رقم 71.14، الفصل 13) وفي نظام المعاشات العسكرية (القانون رقم 95.15، الفصل 15) وفي النظام الجماعي لمنح رواتب التقاعد (القانون رقم 96.15، الفصل 35 المكرر). ويشترط أن تكون مدة الخدمة الفعلية الصحيحة أو الممكن تصحيحها عشر سنوات على الأقل، إلا في حالة وفاة شخص في وضعية مزاولة النشاط؛ ويحدد المبلغ في 1000 درهم عندما تتراوح المدة بين خمس سنوات وأقل من عشر. وبصفة انتقالية 1200 درهم ابتداء من الشهر الموالي للنشر ثم 1350 درهما سنة 2017."
+    textes:
+      - titre: Dahir n° 1-16-109 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 71-14 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles
+        article: art. 1 (art. 13), p. 1380-1381 ; art. 3, p. 1382
+        jo: BO (édition de traduction officielle) n° 6496 du 28 kaada 1437 (1er septembre 2016)
+        lecture: image, p. 28, 29 et 30 du PDF (lu le 2026-12-31)
+        cle: bo-6496-2016
+        traductions:
+          ar:
+            titre: "Dahir n° 1-16-109 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 71-14 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles"
+            article: "المادة 1 (الفصل 13)، ص. 1380-1381 ؛ المادة 3، ص. 1382 (النشرة الفرنسية)"
+      - titre: Dahir n° 1-16-112 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 96-15 modifiant et complétant le dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de retraite
+        article: "art. 1 (art. 35 bis) et art. 2, p. 1384 (même page : loi n° 95-15, art. 15, pensions militaires)"
+        jo: BO (édition de traduction officielle) n° 6496 du 28 kaada 1437 (1er septembre 2016)
+        lecture: image, p. 32 du PDF (lu le 2026-12-31)
+        cle: bo-6496-2016
+        traductions:
+          ar:
+            titre: "Dahir n° 1-16-112 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 96-15 modifiant et complétant le dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de retraite"
+            article: "المادة 1 (الفصل 35 المكرر) والمادة 2، ص. 1384 (النشرة الفرنسية)"
+
+  - id: decret-2-20-935
+    periode: "depuis août 2021 (RCAR : revalorisation, anticipation, ajournement)"
+    date_effet: "2021-08-19"        # date de publication du texte arabe (BO 7014 du 19/8/2021, indiquée au bas du BO fr 7036) ; le décret ne porte pas de clause d'entrée en vigueur : effet non lu
+    portee: ajustement
+    statut: verifie
+    population: affiliés au régime général du RCAR et pensionnés
+    nature: >
+      Le décret n° 2-20-935 du 27 juillet 2021 modifie le décret n° 2-77-551. L'anticipation réduit la pension de
+      0,5 % par mois, sans dépasser 30 % de l'allocation normale ou proportionnelle (art. 33) ; l'ajournement la
+      majore de 0,5 % par mois d'ajournement (art. 34). Le taux de revalorisation annuelle est fixé aux deux tiers du
+      taux d'évolution du salaire annuel moyen du régime, plafonné au taux d'évolution de l'indice des prix à la
+      consommation et jamais inférieur à zéro (art. 35). Le salaire annuel moyen du régime est la somme des salaires
+      annuels déclarés rapportée au cumul des durées de service ; il est fixé à 9 000 DH pour la première année (art. 35).
+      Le délai de demande d'assurance volontaire est de 60 mois (art. 20).
+    traductions:
+      ar:
+        periode: "منذ غشت 2021 (النظام الجماعي لمنح رواتب التقاعد: إعادة التقييم، التقاعد المبكر، التأجيل)"
+        nature: "يغير المرسوم رقم 2.20.935 الصادر في 27 يوليو 2021 المرسوم رقم 2.77.551. يخفض التقاعد المبكر المعاش بـ 0,5 في المائة عن كل شهر دون أن يتجاوز 30 في المائة من المبلغ العادي (الفصل 33)، ويرفع التأجيل المعاش بـ 0,5 في المائة عن كل شهر تأجيل (الفصل 34). ويحدد معدل إعادة التقييم السنوي في ثلثي معدل تطور متوسط الأجر السنوي للنظام، على ألا يتجاوز معدل تطور الرقم الاستدلالي للأسعار عند الاستهلاك وألا يقل عن صفر (الفصل 35). ومتوسط الأجر السنوي للنظام هو مجموع الأجور السنوية المصرح بها مقسوما على مجموع مدد الخدمة، ويحدد في 9000 درهم في السنة الأولى (الفصل 35). وأجل طلب التأمين الاختياري 60 شهرا (الفصل 20)."
+    textes:
+      - titre: Décret n° 2-20-935 du 16 hija 1442 (27 juillet 2021) modifiant et complétant le décret n° 2-77-551 du 20 chaoual 1397 (4 octobre 1977) fixant les modalités d'application du Régime collectif d'allocation de retraite (régime général)
+        article: art. 1 (art. 20, 33, 34 et 44), p. 2169-2170 ; art. 2 (art. 35), p. 2170
+        jo: BO (édition de traduction officielle) n° 7036 du 28 rabii I 1443 (4 novembre 2021)
+        lecture: image, p. 59 et 60 du PDF (lu le 2026-12-31)
+        cle: bo-7036-2021
+        traductions:
+          ar:
+            titre: "Décret n° 2-20-935 du 16 hija 1442 (27 juillet 2021) modifiant et complétant le décret n° 2-77-551 du 20 chaoual 1397 (4 octobre 1977) fixant les modalités d'application du Régime collectif d'allocation de retraite (régime général)"
+            article: "المادة 1 (الفصول 20 و33 و34 و44)، ص. 2169-2170 ؛ المادة 2 (الفصل 35)، ص. 2170 (النشرة الفرنسية)"
+
+  - id: decret-2-25-265
+    periode: "depuis janvier 2023 (pension de vieillesse minimale de la CNSS par tranche de jours d'assurance)"
+    date_effet: "2023-01-01"        # art. 2, al. 2 : « ابتداء من فاتح يناير 2023 » (le décret est publié le 28/4/2025 : effet rétroactif)
+    portee: rupture
+    statut: verifie
+    population: titulaires d'une pension d'invalidité ou de vieillesse de la CNSS
+    nature: >
+      Le décret n° 2-25-265 du 24 avril 2025 applique l'article 55 du dahir portant loi n° 1-72-184 pour les assurés
+      qui comptent de 1 320 à moins de 3 240 jours d'assurance : la pension est égale à 50 % du salaire moyen
+      multiplié par le rapport entre les jours d'assurance et 3 240 (art. 1). Il fixe le minimum mensuel de la pension
+      d'invalidité à 1 000 DH (art. 2, al. 1). À compter du 1er janvier 2023, le minimum de la pension de vieillesse
+      est de 600 DH de 1 320 à 1 704 jours, 700 DH de 1 705 à 2 088 jours, 800 DH de 2 089 à 2 472 jours, 900 DH de
+      2 473 à 2 856 jours et 1 000 DH à partir de 2 857 jours (art. 2, al. 2). Le décret n° 2-96-318 est abrogé (art. 3).
+    traductions:
+      ar:
+        periode: "منذ يناير 2023 (الحد الأدنى لراتب الشيخوخة حسب أيام التأمين، الصندوق الوطني للضمان الاجتماعي)"
+        nature: "يطبق المرسوم رقم 2.25.265 الصادر في 24 أبريل 2025 الفصل 55 من الظهير الشريف بمثابة قانون رقم 1.72.184 على المؤمن له الذي يتوفر على 1320 يوما على الأقل وأقل من 3240 يوما من التأمين: ويعادل الراتب 50 في المائة من معدل الأجرة مضروبا في نسبة أيام التأمين إلى 3240 (المادة الأولى). ويحدد المبلغ الأدنى الشهري لراتب الزمانة في ألف درهم (المادة 2، الفقرة الأولى). وابتداء من فاتح يناير 2023 يحدد الحد الأدنى لراتب الشيخوخة في 600 درهم من 1320 إلى 1704 أيام، و700 من 1705 إلى 2088 يوما، و800 من 2089 إلى 2472 يوما، و900 من 2473 إلى 2856 يوما، و1000 ابتداء من 2857 يوما (المادة 2، الفقرة 2). وينسخ المرسوم رقم 2.96.318 (المادة 3)."
+    textes:
+      - titre: Décret n° 2-25-265 du 25 chaoual 1446 (24 avril 2025) relatif aux pensions d'invalidité et de vieillesse servies par la Caisse nationale de sécurité sociale
+        article: art. 1 à 3, p. 2389
+        jo: BO (édition générale, en arabe) n° 7399 du 29 chaoual 1446 (28 avril 2025)
+        lecture: image, p. 3 du PDF (lu le 2026-12-31)
+        cle: bo-7399-2025
+        traductions:
+          ar:
+            titre: "مرسوم رقم 2.25.265 صادر في 25 من شوال 1446 (24 أبريل 2025) في شأن رواتب الزمانة و الشيخوخة التي يصرفها الصندوق الوطني للضمان الاجتماعي"
+            article: "المواد 1 إلى 3، ص. 2389"
+
+  - id: loi-02-24
+    periode: "depuis avril 2025 (loi n° 02-24, pension de vieillesse dès 1 320 jours d'assurance)"
+    date_effet: "2025-04-01"        # art. 14 : premier jour du mois qui suit la publication (BO du 3/3/2025) ; les arts. 7 à 12 remontent au 1/1/2023
+    portee: rupture
+    statut: verifie
+    population: assurés de la CNSS
+    nature: >
+      La loi n° 02-24, promulguée par le dahir du 20 février 2025, modifie le dahir portant loi n° 1-72-184. Le nouvel
+      article 53 ouvre droit à la pension de vieillesse à l'assuré de 60 ans (55 ans pour les mineurs ayant au moins
+      cinq ans de travail au fond) qui compte au moins 1 320 jours d'assurance, au lieu de 3 240 en 1972. La loi entre
+      en vigueur le premier jour du mois qui suit sa publication au Bulletin officiel, soit le 1er avril 2025 ; les
+      dispositions qui exigent un texte d'application entrent en vigueur le premier jour du mois qui suit la
+      publication de ce texte (art. 14). Pour les survivants d'un assuré mort depuis le 1er janvier 2023 avec 1 320
+      à 3 239 jours d'assurance, les art. 11 et 12 ouvrent la pension avec effet rétroactif.
+    traductions:
+      ar:
+        periode: "منذ أبريل 2025 (القانون رقم 02.24، راتب الشيخوخة ابتداء من 1320 يوما من التأمين)"
+        nature: "يغير القانون رقم 02.24، الصادر بتنفيذه الظهير الشريف بتاريخ 20 فبراير 2025، الظهير الشريف بمثابة قانون رقم 1.72.184. يخول الفصل 53 الجديد راتب الشيخوخة للمؤمن له البالغ ستين عاما (55 سنة لعمال المناجم الذين أثبتوا خمس سنوات من العمل في باطن الأرض) إذا توفر على 1320 يوما على الأقل من التأمين، بعد أن كانت 3240 يوما سنة 1972. ويدخل القانون حيز التنفيذ في فاتح الشهر الموالي لتاريخ نشره بالجريدة الرسمية، أي فاتح أبريل 2025، وتدخل الأحكام التي تستلزم صدور نصوص تنظيمية حيز التنفيذ في فاتح الشهر الموالي لتاريخ نشر هذه النصوص (المادة 14). وتفتح المادتان 11 و12 الحق في راتب للمستفيدين من المؤمن لهم المتوفين منذ فاتح يناير 2023 والمتوفرين على 1320 إلى 3239 يوما من التأمين، بأثر رجعي."
+    textes:
+      - titre: Loi n° 02-24 modifiant et complétant le dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale
+        article: art. 1 (art. 53 nouveau), p. 1524 ; art. 11 à 14, p. 1529
+        jo: BO (édition générale, en arabe) n° 7383 du 2 ramadan 1446 (3 mars 2025)
+        lecture: image, p. 6, 8 et 13 du PDF (lu le 2026-12-31)
+        cle: bo-7383-2025
+        traductions:
+          ar:
+            titre: "قانون رقم 02.24 بتغيير وتتميم الظهير الشريف بمثابة قانون رقم 1.72.184 بتاريخ 15 من جمادى الآخرة 1392 (27 يوليو 1972) المتعلق بنظام الضمان الاجتماعي"
+            article: "المادة 1 (الفصل 53 الجديد)، ص. 1524 ؛ المواد 11 إلى 14، ص. 1529"
