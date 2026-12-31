@@ -1,0 +1,457 @@
+citations:
+- jo: BO (édition générale, en arabe) n° 7253 du 4 décembre 2023
+  texte_cite: Loi n° 58-23 relative au régime de l'aide sociale directe, promulguée par le dahir n° 1-23-87 du 30
+    novembre 2023
+  url: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7253_Ar.pdf
+  cle: bo-7253-2023
+  fichiers:
+  - dispositifs/aide-sociale-directe.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2023/BO_7253_Ar.pdf
+  sha256: 35b138de44ac7096d2a5b370347ca9dc8fb18ff3e2625a8e57d0ef41453e04f3
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 17-18 du PDF; image, p.
+    19 du PDF; image, p. 3-4 du PDF; image, p. 5 du PDF (relue le 2026-12-14)'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, en arabe) n° 7321 du 29 juillet 2024
+  texte_cite: Décret n° 2-24-706 du 25 juillet 2024 complétant l'annexe du décret n° 2-23-1067
+  url: https://www.sgg.gov.ma/BO/AR/3111/2024/BO_7321_Ar.pdf
+  cle: bo-7321-2024
+  fichiers:
+  - dispositifs/aide-sociale-directe.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2024/BO_7321_Ar.pdf
+  sha256: de367254d14a7be5dd41b0814e792bf2e7e94294ab3068398226c37d0c53e437
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image (copie de la liste des textes
+    de la CNSS)'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, en arabe) n° 7468 du 25 décembre 2025
+  texte_cite: Décret n° 2-25-1064 du 23 décembre 2025 relatif au bénéfice de l'aide spéciale (ASD)
+  url: https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7468_Ar.pdf
+  cle: bo-7468-2025
+  fichiers:
+  - dispositifs/aide-sociale-directe.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2025/BO_7468_Ar.pdf
+  sha256: a8868fa37de8559cdd8da41bb8af10eb134f492c8491887b92cce8b885a83e18
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte (art. 1 à 16) ; art.
+    12-13 relus sur l''image le 2026-12-14'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, en arabe) n° 7523 du 6 juillet 2026
+  texte_cite: Loi n° 41.26 modifiant et complétant la loi n° 58.23 relative au régime de l'aide sociale directe,
+    promulguée par le dahir n° 1.26.23 du 25 juin 2026
+  url: https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7523_Ar.pdf
+  cle: bo-7523-2026
+  fichiers:
+  - dispositifs/aide-sociale-directe.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2026/BO_7523_Ar.pdf
+  sha256: 438df58e1b33e6e35c74c5a2fa7d968a795e94943fa6148a134feefc61614484
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte, p. 22-23 du PDF (relue
+    le 2026-12-14) ; image relue par sources-mena'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, en arabe) n° 7530 du 30 juillet 2026
+  texte_cite: Décret n° 2.26.434 du 23 juillet 2026 complétant le décret n° 2.23.1067
+  url: https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7530_Ar.pdf
+  cle: bo-7530-2026
+  fichiers:
+  - dispositifs/aide-sociale-directe.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2026/BO_7530_Ar.pdf
+  sha256: 848c7e7abfeb5a5e8799caf5c0d2e59cf497df57f41f96d4a223797be1af5d22
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte, p. 6 du PDF (relue
+    le 2026-12-14) ; image relue par sources-mena'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, en arabe) n° 7567 du 7 décembre 2026
+  texte_cite: Décret n° 2.26.838 du 25 novembre 2026 modifiant le décret n° 2.23.1067
+  url: https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7567_Ar.pdf
+  cle: bo-7567-2026
+  fichiers:
+  - dispositifs/aide-sociale-directe.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2026/BO_7567_Ar.pdf
+  sha256: 40783bc764ce457572c0e266b215ca6cc835d908aff32b8ca410b91bd6f137da
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte, p. 4 du PDF (relue
+    le 2026-12-14) ; image relue par sources-mena'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition française) n° 2465 du 22 janvier 1960
+  texte_cite: Dahir n° 1-59-148 du 30 joumada II 1379 (31 décembre 1959) instituant un régime de sécurité sociale
+  url: https://www.sgg.gov.ma/BO/bo_fr/1960/bo_2465_fr.pdf
+  cle: bo-2465-1960
+  fichiers:
+  - dispositifs/allocations-familiales.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/1960/bo_2465_fr.pdf
+  sha256: 256571e85fb4d4d89c494c8437bca9bdb8ad54d206c54e5726dafc299ec3073d
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, PDF p. 4, 5-7 et 9, lu les
+    2026-12-25 et 27'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition française) n° 2488 du 1er juillet 1960
+  texte_cite: Dahir n° 1-60-104 du 30 hija 1379 (25 juin 1960) modifiant et complétant le dahir n° 1-59-148 instituant
+    un régime de sécurité sociale
+  url: https://www.sgg.gov.ma/BO/bo_fr/1960/bo_2488_fr.pdf
+  cle: bo-2488-1960
+  fichiers:
+  - dispositifs/allocations-familiales.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/1960/bo_2488_fr.pdf
+  sha256: 109cb1000dc15fed49307f13c53b2acec2d10a7ecb2875cd52393a218ae081ab
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, PDF p. 3-4, lu le 2026-12-27
+    ; édition arabe BO 2488, p. 2043-2044, lue sur l''image'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition française) n° 2493 du 5 août 1960
+  texte_cite: Décret n° 2-60-319 du 30 moharrem 1380 (25 juillet 1960) relatif aux prestations servies par la Caisse
+    nationale de sécurité sociale
+  url: https://www.sgg.gov.ma/BO/bo_fr/1960/bo_2493_fr.pdf
+  cle: bo-2493-1960
+  fichiers:
+  - dispositifs/allocations-familiales.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/1960/bo_2493_fr.pdf
+  sha256: faf3128a454051c2f10ce1f9316f76ee1933973e5d8fcc0f20580033fc9a5dd2
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image (art. 4 à 9), PDF p. 3, lu
+    le 2026-12-27 ; édition arabe BO 2495, p. 2508-2509, lue sur l''image'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition française) n° 3121 du 23 août 1972
+  texte_cite: Dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité
+    sociale, rédaction d'origine
+  url: https://www.sgg.gov.ma/BO/bo_fr/1972/bo_3121_fr.pdf
+  cle: bo-3121-1972
+  fichiers:
+  - dispositifs/allocations-familiales.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/1972/bo_3121_fr.pdf
+  sha256: 73054bc52cc7830d0e08231b2f2961be5d94a00bf14afee923297011bf01c412
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, lu le 2026-12-24'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, en arabe) n° 5649 du 21 juillet 2008
+  texte_cite: Décret n° 2.08.358 du 9 juillet 2008 fixant le montant des allocations familiales servies par la CNSS
+  url: https://www.sgg.gov.ma/BO/bo_ar/2008/BO_5649_Ar.pdf
+  cle: bo-5649-2008
+  fichiers:
+  - dispositifs/allocations-familiales.yml
+  - dispositifs/cotisations-cnss.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2008/BO_5649_Ar.pdf
+  sha256: 7f56a043787f572daeb8978f608f87523057679b84c08a8bbc716fc3fd395e19
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, PDF p. 7-8 (sources-mena,
+    2026-12-12) ; couche texte illisible; image, p. 7 du PDF'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, en arabe) n° 6808 du 29 août 2019
+  texte_cite: Décret n° 2.19.750 du 29 août 2019 modifiant le décret n° 2.08.358
+  url: https://www.sgg.gov.ma/BO/bo_ar/2019/BO_6808_Ar.pdf
+  cle: bo-6808-2019
+  fichiers:
+  - dispositifs/allocations-familiales.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2019/BO_6808_Ar.pdf
+  sha256: c38fcbff589a9bed1eac80589ded35577f439c35869081d7104eef449ab50784
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 3 du PDF'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, en arabe) n° 7453 du 3 novembre 2025
+  texte_cite: Décret n° 2.23.715 du 29 octobre 2025 modifiant le décret n° 2.08.358
+  url: https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7453_Ar.pdf
+  cle: bo-7453-2025
+  fichiers:
+  - dispositifs/allocations-familiales.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2025/BO_7453_Ar.pdf
+  sha256: e15f6ccd0d73de03aa45205a051166b9a3cd7e8c6c3bc155361e9aaf54f1043d
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 5 du PDF'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition de traduction officielle, en français) n° 5058 du 21 novembre 2002
+  texte_cite: Loi n° 65-00 portant code de la couverture médicale de base, promulguée par le dahir n° 1-02-296 du
+    3 octobre 2002
+  url: https://www.sgg.gov.ma/BO/bo_fr/2002/bo_5058_fr.pdf
+  cle: bo-5058-2002
+  fichiers:
+  - dispositifs/amo.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2002/bo_5058_fr.pdf
+  sha256: 51d5ace8a41e2e76194ee41344430fcd243af54e7dab5f4584b99e2570941384
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : page de garde sur l''image (registre
+    sources-mena, 94e) ; corps du texte en OCR seulement'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition de traduction officielle, en français) n° 5344 du 18 août 2005
+  texte_cite: Décret n° 2-05-734 du 18 juillet 2005 fixant le taux de cotisation due à la Caisse nationale de sécurité
+    sociale au titre du régime de l'assurance maladie obligatoire de base
+  url: https://www.sgg.gov.ma/BO/bo_fr/2005/bo_5344_fr.pdf
+  cle: bo-5344-2005
+  fichiers:
+  - dispositifs/amo.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2005/bo_5344_fr.pdf
+  sha256: 66735e8559e32571de8c80dc0f988f05003db30a451199f6f581adae593f5b96
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 6-7 du PDF; image, p.
+    7 du PDF'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, en arabe) n° 6310 du 20 novembre 2014
+  texte_cite: Décret n° 2-14-707 du 10 novembre 2014 modifiant le décret n° 2-05-734
+  url: https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6310_Ar.pdf
+  cle: bo-6310-2014
+  fichiers:
+  - dispositifs/amo.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2014/BO_6310_Ar.pdf
+  sha256: 3933d36018c5c3ae1e1e41710417f051f5f3e053b8d993d2a8ec29fa119e3840
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 12 du PDF'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, en arabe) n° 6586 du 13 juillet 2017
+  texte_cite: Loi n° 98-15 relative au régime de l'assurance maladie obligatoire de base des catégories des professionnels,
+    des travailleurs indépendants et des personnes non salariées exerçant une activité libérale, promulguée par
+    le dahir n° 1-17-15 du 23 juin 2017
+  url: https://www.sgg.gov.ma/BO/bo_ar/2017/BO_6586_ar.pdf
+  cle: bo-6586-2017
+  fichiers:
+  - dispositifs/amo.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2017/BO_6586_ar.pdf
+  sha256: 20ae780be93aac964b9a754395c6a3dc9ded203f9626d2a21c0cdff2735d630e
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : page de garde et art. 27 sur l''image
+    (registre sources-mena) ; reste en OCR'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, en arabe) n° 6745 du 21 janvier 2019
+  texte_cite: Décret n° 2-18-623 du 17 janvier 2019 fixant les taux de cotisation due à la CNSS au titre de l'AMO
+    des professionnels, travailleurs indépendants et personnes non salariées
+  url: https://www.sgg.gov.ma/BO/bo_ar/2019/BO_6745_Ar.pdf
+  cle: bo-6745-2019
+  fichiers:
+  - dispositifs/amo.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2019/BO_6745_Ar.pdf
+  sha256: 2a333b23dcdbe278270302dcab82a694d92ed25cc35d0d31cea79b0e91e05c6a
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 15 du PDF'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (en arabe) n° 7147 bis du 30 novembre 2022
+  texte_cite: Décret n° 2-22-858 du 25 novembre 2022 (personnes physiques tenant une comptabilité)
+  url: https://www.sgg.gov.ma/BO/AR/3111/2022/BO_7147-bis_Ar.pdf
+  cle: bo-7147bis-2022
+  fichiers:
+  - dispositifs/amo.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2022/BO_7147-bis_Ar.pdf
+  sha256: a99436a4e4866c1b49524152343926c104bbad2e3f71e371873adbf3c5d1a578
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 11 du PDF; image, p. 9
+    et 10 du PDF; image, relue par sources-mena (2026-12-14)'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition de traduction officielle, en français) n° 7132 du 6 octobre 2022 (édition arabe n° 6975 du 5 avril
+    2021, non ouverte)
+  texte_cite: Loi-cadre n° 09-21 relative à la protection sociale, promulguée par le dahir n° 1-21-30 du 23 mars
+    2021
+  url: https://www.sgg.gov.ma/BO/AR/3111/2022/BO_7132_Ar.pdf
+  cle: bo-7132-2022
+  fichiers:
+  - dispositifs/amo.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2022/BO_7132_Ar.pdf
+  sha256: 51ec46ae52465294550e8da1266e9bf6fa2064e9638476951e3128385b55cfe5
+  verifie_le: '2026-12-31'
+  note_verification: texte lu au BO par le guide (dispositif)
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (en arabe) n° 7204 du 15 juin 2023
+  texte_cite: Loi n° 60-22 relative au régime de l'AMO des personnes capables de s'acquitter des cotisations qui
+    n'exercent aucune activité, promulguée par le dahir n° 1-23-41 du 25 mai 2023
+  url: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7204_Ar.pdf
+  cle: bo-7204-2023
+  fichiers:
+  - dispositifs/amo.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2023/BO_7204_Ar.pdf
+  sha256: 0a212db50fcb0f9796e0f24a24d74a83a1a1a5ce0dc86c27890f3a54e824dc92
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 4-6 du PDF (29/12/2026)'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (en arabe) n° 7258 du 21 décembre 2023
+  texte_cite: Décret n° 2-23-690 du 15 décembre 2023 pris pour l'application de la loi n° 60-22
+  url: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7258_Ar.pdf
+  cle: bo-7258-2023
+  fichiers:
+  - dispositifs/amo.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2023/BO_7258_Ar.pdf
+  sha256: 4017e75a1a0d137c50047665fd757add487d1f2b9109eb48aed5783705484efb
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image du tableau, p. 9 du PDF'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (en arabe) n° 7328 du 22 août 2024
+  texte_cite: Loi n° 21-24 fixant des dispositions particulières relatives au régime de l'AMO des personnes capables
+    de s'acquitter des cotisations qui n'exercent aucune activité, promulguée par le dahir n° 1-24-34 du 24 juillet
+    2024
+  url: https://www.sgg.gov.ma/BO/AR/3111/2024/BO_7328_Ar.pdf
+  cle: bo-7328-2024
+  fichiers:
+  - dispositifs/amo.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2024/BO_7328_Ar.pdf
+  sha256: 99d77de82f10c069c840f28704730aed69d7adefaffbedd05c2208ada621eb24
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 40-41 du PDF (29/12/2026)'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (en arabe) n° 7478 du 29 janvier 2026
+  texte_cite: Loi n° 54-23 modifiant et complétant la loi n° 65-00 relative à l'assurance maladie obligatoire de
+    base et édictant des dispositions particulières, promulguée par le dahir n° 1-26-01 du 22 janvier 2026
+  url: https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7478_Ar.pdf
+  cle: bo-7478-2026
+  fichiers:
+  - dispositifs/amo.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2026/BO_7478_Ar.pdf
+  sha256: 37211bbf0024fb2c97b6b5f4d3f24c025c0d4433f737b33bf460337776000000
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte (session Maroc) ; image
+    (chercheur-sources, registre sources-mena)'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition de traduction officielle fr, et édition ar) n° 4988 du 6 moharrem 1423 (21 mars 2002)
+  texte_cite: Décret n° 2-01-2723 du 12 mars 2002 (27 hija 1422) fixant le montant des cotisations dues à la CNSS
+  url: https://www.sgg.gov.ma/BO/bo_fr/2002/bo_4988_fr.pdf
+  cle: bo-4988-2002
+  fichiers:
+  - dispositifs/cotisations-cnss.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2002/bo_4988_fr.pdf
+  sha256: cffe39f0d29aea9aca62ce653a73cdafe7cc5135c6e190aa214e19ad603c865d
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image (BO fr, PDF p. 11-12 ; BO
+    ar, PDF p. 12-13), sources-mena, 2026-12-15 ; art. 2 à 4 relus sur le recueil CNSS (texte consolidé), PDF p.
+    73'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, ar) n° 5542 du 26 joumada II 1428 (12 juillet 2007)
+  texte_cite: Décret n° 2-07-234 du 28 juin 2007 modifiant le décret 2-01-2723
+  url: https://www.sgg.gov.ma/BO/bo_ar/2007/BO_5542_Ar.pdf
+  cle: bo-5542-2007
+  fichiers:
+  - dispositifs/cotisations-cnss.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2007/BO_5542_Ar.pdf
+  sha256: 38e799912671fb651ca405b86462100189586cb527232f4b044c71937759afe4
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image (sources-mena, 2026-12-15)
+    ; date et BO relus dans la note du recueil CNSS'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, ar) n° 6290 du 11 septembre 2014
+  texte_cite: Dahir n° 1-14-143 du 22 août 2014 portant promulgation de la loi n° 03-14 complétant le dahir portant
+    loi 1-72-184 (indemnité pour perte d'emploi)
+  url: https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6290_Ar.pdf
+  cle: bo-6290-2014
+  fichiers:
+  - dispositifs/cotisations-cnss.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2014/BO_6290_Ar.pdf
+  sha256: dc5647ecf07a169e672b119cd094f31b1731bb45f278560f8aed1f5607e986ab
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image (sources-mena, 2026-12-14)'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (édition générale, ar) n° 6317 du 22 safar 1436 (15 décembre 2014)
+  texte_cite: Décret n° 2-14-14 du 17 safar 1436 (10 décembre 2014) modifiant le décret 2-01-2723
+  url: https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6317_Ar.pdf
+  cle: bo-6317-2014
+  fichiers:
+  - dispositifs/cotisations-cnss.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2014/BO_6317_Ar.pdf
+  sha256: d0dd0e37e53190036570e2c83f3fe9a1c86179a8fd266ef041dbf4b40e7684f2
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, PDF p. 4 (sources-mena, 2026-12-14)
+    ; art. 2 consolidé relu au recueil CNSS (PDF p. 73)'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO n° 5487 bis du 1er janvier 2007
+  texte_cite: Loi de finances n° 43-06 pour l'année budgétaire 2007
+  url: https://www.sgg.gov.ma/BO/bo_fr/2007/bo_5487-bis_fr.pdf
+  cle: bo-5487bis-2007
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2007/bo_5487-bis_fr.pdf
+  sha256: 3e08e24d70228d92f2fbf5cefa41265d547a387256e0e4401180d7e2cef663e9
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : texte décodé, page lue'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (en arabe) n° 5695 bis du 31 décembre 2008
+  texte_cite: Loi de finances n° 40-08 pour l'année budgétaire 2009 (dahir n° 1-08-147 du 30 décembre 2008)
+  url: https://www.sgg.gov.ma/BO/bo_ar/2008/BO_5695-bis_Ar.pdf
+  cle: bo-5695bis-2008
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2008/BO_5695-bis_Ar.pdf
+  sha256: a417d89931fca788936e14d7a88338b0dbf5187fee88420c1378059b2f1a5ffc
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO n° 5800 bis du 31 décembre 2009
+  texte_cite: Loi de finances n° 48-09 pour l'année budgétaire 2010
+  url: https://www.sgg.gov.ma/BO/bo_fr/2009/bo_5800-bis_fr.pdf
+  cle: bo-5800bis-2009
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2009/bo_5800-bis_fr.pdf
+  sha256: 2493e36fc446b41ff9df4756885a235257d70b4b565c3b859c088835dac2973a
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO n° 7154 bis du 23 décembre 2022
+  texte_cite: Loi de finances n° 50-22 pour l'année budgétaire 2023
+  url: https://www.sgg.gov.ma/BO/FR/2873/2022/BO_7154-bis_Fr.pdf
+  cle: bo-7154bis-2022
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2022/BO_7154-bis_Fr.pdf
+  sha256: fbef899c8dd5ebf2a500ffbcad10e1469f8efc5918c2e7e6528ba0be28753d70
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO n° 7362 du 19 décembre 2024
+  texte_cite: Loi de finances n° 60-24 pour l'année budgétaire 2025 (dahir n° 1-24-65 du 13 décembre 2024)
+  url: https://www.sgg.gov.ma/BO/FR/2873/2024/BO_7362_fr.pdf
+  cle: bo-7362-2024
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2024/BO_7362_fr.pdf
+  sha256: c2a0e81a8dd8671d72800fe5a55587b8840460f11281ed4ab7a6c6da093096a4
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO n° 7465 bis du 16 décembre 2025
+  texte_cite: Loi de finances n° 50-25 pour l'année budgétaire 2026
+  url: https://www.sgg.gov.ma/BO/FR/2873/2025/BO_7465-bis_fr.pdf
+  cle: bo-7465bis-2025
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2025/BO_7465-bis_fr.pdf
+  sha256: 053a070a4026b69ab963b72514e4d7347f5a541ebe31cb14a7cd7a738cf3fe2f
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: BO (en arabe) n° 7568 bis du 11 décembre 2026
+  texte_cite: Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026)
+  cle: bo-7568bis-2026
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/bo-7568-bis-ar-2026-lf2027.pdf
+  sha256: 4f6f50ac15c783bbe062c6ce9792c6ea0e9e8ca315c8981382781a208c070246
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte'
+  note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
