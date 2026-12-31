@@ -47,6 +47,13 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     [ ] Compensation : éditions ar des 7 BO ; traductions ar des étapes (aucune) ; annexes de prix (3-01-14, 4554-14) ;
         texte du 1/12/2015 (libéralisation, extrait de rapport seul) ; TODO de compensation/index.qmd à rafraîchir ;
         site/*/references.json : bo-6280-2014, bo-6314-2014, bo-6322-2015 portent des adresses non officielles.
+    retraites.yml : 15 étapes (1971-2025) lues sur l'image ; 14 entrées au registre. Niveaux du noyau : 5/5 au niveau 3
+    (fr + ar) ; avant : cotisations 2, fiscalité 1, prestations 1, compensation 1, retraites 1. Style du noyau 18 → 9.
+    [ ] Retraites : éditions ar non ouvertes (BO 3389 bis, 4432, 4518, 5210, 6495 bis, 6632, 7014) ; natures ar à relire
+        (relecture-ar.md) ; dates d'effet non lues (loi 011-71, dahir-loi 1972, décret 2-20-935) ; décrets non relus
+        (2-77-551, 2-92-926, 2-12-359, 2-18-625, forfaits 2021-2023, revalorisations CNSS) ; chapitre : art. 41 RCAR
+        à la p. 1249 (non 1246/1248).
+    [ ] TVA/TIC : dispositif daté à créer (consigne roadmap) ; seulement des étapes prouvées (fiscalité est au niveau 3).
     [ ] Source_checks : SSA SSPTW (403 / Wayback 429) non capturé ; un relecteur par chapitre reste à trouver (relations).
     [ ] Reports MOD-19 (réseau) : rapport Tayssir historique ; AF CNSS versées 2014 ; RAMED 2014 (CST PLF 2016, Wayback 429) ;
     loi de règlement 2014.

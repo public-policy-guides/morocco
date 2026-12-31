@@ -130,11 +130,11 @@
    ]
   },
   "ar/compensation/index.html": {
-   "empreinte": "ba1b8e32dde6ec3eb5e32642b4656abb89bb34a6",
-   "empreinte_cellules": "41165cc9ab4cbf6ff83a314d6ccc8de007907ddc",
+   "empreinte": "712edc9f583a0b86cea0e81d57838ca19bf9a851",
+   "empreinte_cellules": "5863552f40609b007ef6e3f40d74dc54b1694190",
    "empreinte_titres": "2d4aadfc08316d01ac77ca1e8b076df79a45054b",
    "figures": 3,
-   "mots_prose": 1787,
+   "mots_prose": 1786,
    "n_cellules": 163,
    "titres": [
     "المحتويات",
@@ -183,17 +183,16 @@
    ]
   },
   "ar/contribute.html": {
-   "empreinte": "05eef588f6155929786996dee1f48d078c7d6c49",
+   "empreinte": "51bc76514fb0beac1d51c385290a462be0dac55e",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "d099eb8cb36903604034ea0a9735b890a66421bc",
+   "empreinte_titres": "e570770d8205467f1d067ef5a446b2f3788a1f1a",
    "figures": 0,
-   "mots_prose": 156,
+   "mots_prose": 72,
    "n_cellules": 0,
    "titres": [
     "المساهمة",
     "كيفية المساهمة",
-    "النصوص المطلوبة",
-    "المقاصة ودعم المواد الأساسية"
+    "النصوص المطلوبة"
    ]
   },
   "ar/cotisations_sociales/_glossaire.html": {
@@ -566,8 +565,8 @@
    ]
   },
   "ar/verification.html": {
-   "empreinte": "582c9fdccad7a518481e5a3e979e8265f285e4d6",
-   "empreinte_cellules": "405322c7e9460c752c9346c719e63c7e77dc37f1",
+   "empreinte": "705cab7350141be75fc761f6eaded07bec6a06ca",
+   "empreinte_cellules": "e7490cf41d86c59e87962b89b35ba462394f28f8",
    "empreinte_titres": "726247cf790ad7a168be7cc7a9a4cad45ec12762",
    "figures": 0,
    "mots_prose": 0,
@@ -704,11 +703,11 @@
    ]
   },
   "fr/compensation/index.html": {
-   "empreinte": "4a0745ed6b0631d80c1790bf0c9b827b5fd9f92c",
-   "empreinte_cellules": "ef0e082c0b9baabd4a630336048d9910f5c793eb",
+   "empreinte": "93caca25ef4e782a49bdcf4fc00a069994d24331",
+   "empreinte_cellules": "99e16d9ab3213035f42599b8d5b0dd98d39687d0",
    "empreinte_titres": "7938e40da0b00cfcd5c39bfad5121fc2c7afd36e",
    "figures": 3,
-   "mots_prose": 1937,
+   "mots_prose": 1936,
    "n_cellules": 163,
    "titres": [
     "Table des matières",
@@ -757,17 +756,16 @@
    ]
   },
   "fr/contribute.html": {
-   "empreinte": "a98ad1ba21682cb687229c9da6c795cebd8b3f12",
+   "empreinte": "d013e59a8e88b026caa026e656dfae6782fbf678",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "bcf2c6239a233424cacb6d3f96810922cb821887",
+   "empreinte_titres": "05aecc744baff73a0b7fa8831386044bd61bb620",
    "figures": 0,
-   "mots_prose": 325,
+   "mots_prose": 84,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
     "Comment contribuer",
-    "Les textes recherchés",
-    "Caisse de compensation, subventions des produits de base"
+    "Les textes recherchés"
    ]
   },
   "fr/cotisations_sociales/_glossaire.html": {
@@ -1141,8 +1139,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "f8ade31e568cc7773a6c4987a7db87f28bedfbb9",
-   "empreinte_cellules": "98f83ad50d987e00137ac1879f22b1bcf915890c",
+   "empreinte": "76dc5e1b626a4e0c0ad9b6d033404e5d416bdbd1",
+   "empreinte_cellules": "bfffeedc76a84f9227894826c8924ad75e31cbb0",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
