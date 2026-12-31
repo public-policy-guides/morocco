@@ -338,7 +338,7 @@
    "empreinte_cellules": "2bf045833027a05677e0de31f3f491133af49cf6",
    "empreinte_titres": "bed959905cb76476668f6603c043a6d436e1818f",
    "figures": 2,
-   "mots_prose": 12315,
+   "mots_prose": 12444,
    "n_cellules": 650,
    "titres": [
     "المحتويات",
@@ -565,8 +565,8 @@
    ]
   },
   "ar/verification.html": {
-   "empreinte": "504c4b64585b889692b9464cbf801f19e0299039",
-   "empreinte_cellules": "9be343299a21b324066f65f5272bac79dab3e2b8",
+   "empreinte": "f2d72575e7384f873c2bed90851321eb8e04d870",
+   "empreinte_cellules": "57f883f3fb7e82b5fe185f3fd406f58ef6cae05a",
    "empreinte_titres": "726247cf790ad7a168be7cc7a9a4cad45ec12762",
    "figures": 0,
    "mots_prose": 0,
@@ -911,7 +911,7 @@
    "empreinte_cellules": "d83286e7650406eb73246b650a68b5b1769e9623",
    "empreinte_titres": "fd06d4dca108d38bbbfb12599bb78430a88cddc7",
    "figures": 2,
-   "mots_prose": 14442,
+   "mots_prose": 14574,
    "n_cellules": 650,
    "titres": [
     "Table des matières",
@@ -1139,8 +1139,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "ce676729e3430807af588af065ed184bf5d5d8cd",
-   "empreinte_cellules": "6ff8a428f9f16549bc5cf3567094e22f29acbc26",
+   "empreinte": "6c72e6f3dec428f5e14506d48cd7f0c23d2617d2",
+   "empreinte_cellules": "e4f2d1cadf17fc8f9ff0cb6c9c9f393f899204fa",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
