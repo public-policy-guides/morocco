@@ -14,8 +14,8 @@ traductions:
   ar: {titre: 'أنظمة التقاعد (المعاشات المدنية، النظام الجماعي لمنح رواتب التقاعد، رواتب الصندوق الوطني للضمان الاجتماعي، غير الأجراء)'}
 etapes:
   - id: loi-011-71
-    periode: "depuis décembre 1971 (loi n° 011-71, régime des pensions civiles)"
-    date_effet: "1971-12-31"        # date de publication (BO 3087 bis) ; date d'effet non lue (l'article sur l'entrée en vigueur n'a pas été relu)
+    periode: "depuis le 1er janvier 1972 (loi n° 011-71, régime des pensions civiles)"
+    date_effet: "1972-01-01"        # art. 61 : « يعمل ابتداء من فاتح يناير 1972 بهذا القانون » (BO 3087 bis, p. 3403, image p. 13 du PDF, lue le 2026-12-31)
     portee: rupture
     statut: verifie
     population: fonctionnaires et agents de l'État, des collectivités et des établissements publics (régime des pensions civiles)
@@ -27,22 +27,22 @@ etapes:
       et 12, et la loi n° 71-14 (2016) les art. 12 et 16.
     traductions:
       ar:
-        periode: "منذ دجنبر 1971 (القانون رقم 011.71 المحدث لنظام المعاشات المدنية)"
+        periode: "منذ فاتح يناير 1972 (القانون رقم 011.71 المحدث لنظام المعاشات المدنية)"
         nature: "يحدث القانون رقم 011.71 بتاريخ 12 ذي القعدة 1391 (30 دجنبر 1971) نظام رواتب التقاعد المدنية. يحدد راتب التقاعد في 2,5 في المائة من المرتبات الأساسية عن كل قسط سنوي قابل للتصفية (الفصل 12). ويتحمل الموظفون والمتمرنون اقتطاعا قدره 7 في المائة من مبلغ المرتب الأساسي (الفصل 16)، وبنفس النسبة يقتطع من الأعوان (الفصل 19)."
     textes:
       - titre: Loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles (texte du BO en arabe)
-        article: art. 12, 16 et 19, p. 3398 (art. 1 à 10 et titre, p. 3396-3397)
+        article: art. 12, 16 et 19, p. 3398 (art. 1 à 10 et titre, p. 3396-3397) ; art. 61 (entrée en vigueur), p. 3403
         jo: BO (édition générale, en arabe) n° 3087 bis du 13 kaada 1391 (31 décembre 1971)
-        lecture: image, p. 6, 7 et 8 du PDF (lu le 2026-12-31)
+        lecture: image, p. 6, 7, 8 et 13 du PDF (lu le 2026-12-31)
         cle: bo-3087bis-1971-ar
         traductions:
           ar:
             titre: "قانون رقم 011.71 بتاريخ 12 ذي القعدة 1391 (30 دجنبر 1971) يحدث بموجبه نظام لرواتب التقاعد المدنية"
-            article: "الفصول 12 و16 و19، ص. 3398 (العنوان، ص. 3396)"
+            article: "الفصول 12 و16 و19، ص. 3398 (العنوان، ص. 3396) ؛ الفصل 61، ص. 3403"
 
   - id: dahir-loi-1-72-184-pensions
-    periode: "depuis 1972 (pension de vieillesse de la CNSS)"
-    date_effet: "1972-08-23"        # date de publication (BO 3121) ; date d'effet non lue
+    periode: "depuis le 1er octobre 1972 (pension de vieillesse de la CNSS)"
+    date_effet: "1972-10-01"        # art. 87 : « ظهيرنا الشريف هذا الذي يعمل به ابتداء من فاتح أكتوبر 1972 » (BO 3121, p. 2188, image p. 12 du PDF, lue le 2026-12-31) ; texte français au BO 3119 du 9/8/1972 (mention au bas de la p. 2188), non ouvert
     portee: rupture
     statut: verifie
     population: assurés de la CNSS (régime général de sécurité sociale)
@@ -57,19 +57,19 @@ etapes:
       dépasser 70 % (art. 56).
     traductions:
       ar:
-        periode: "منذ 1972 (راتب الشيخوخة للصندوق الوطني للضمان الاجتماعي)"
+        periode: "منذ فاتح أكتوبر 1972 (راتب الشيخوخة للصندوق الوطني للضمان الاجتماعي)"
         nature: "يحدد الظهير الشريف بمثابة قانون رقم 1.72.184، في صيغته الأصلية، راتب الشيخوخة للصندوق الوطني للضمان الاجتماعي. يخول المؤمن له البالغ من العمر ستين عاما والمتوقف عن كل نشاط حق راتب الشيخوخة إذا أثبت توفره على 3240 يوما على الأقل من التأمين (الفصل 53)، ويخفض السن إلى 55 سنة لعمال المناجم الذين أثبتوا خمس سنوات على الأقل من العمل في باطن الأرض. يعمل بالراتب ابتداء من اليوم الأول من الشهر المدني الموالي لتاريخ التوقف عن العمل شريطة توجيه الطلب في أجل ستة أشهر (الفصل 54). ويعادل المبلغ الشهري 50 في المائة من معدل الأجرة المحتسب على أساس الجزء السادس والثلاثين أو الجزء الستين من مجموع الأجور خلال الثلاث أو الخمس سنوات الأخيرة، حسب اختيار المؤمن له (الفصل 55)، ويزاد عليه 1 في المائة عن كل مدة 216 يوما بعد 3240 يوما دون أن يتجاوز 70 في المائة (الفصل 56)."
     textes:
       - titre: Dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale (texte du BO en arabe)
-        article: art. 53 à 56, p. 2185
+        article: art. 53 à 56, p. 2185 ; art. 87 (entrée en vigueur), p. 2188
         jo: BO (édition générale, en arabe) n° 3121 du 13 rejeb 1392 (23 août 1972)
-        lecture: image, p. 9 du PDF (lu le 2026-12-31)
+        lecture: image, p. 9 et 12 du PDF (lu le 2026-12-31)
         cle: bo-3121-1972-ar
         # Titre ar lu sur l'image du même BO, p. 2178 (PDF p. 2), selon dispositifs/cotisations-cnss.yml ; articles lus sur la p. 2185 (PDF p. 9).
         traductions:
           ar:
             titre: "ظهير شريف بمثابة قانون رقم 1.72.184 بتاريخ 15 جمادى الثانية 1392 (27 يوليوز 1972) يتعلق بنظام الضمان الاجتماعي"
-            article: "الفصول 53 إلى 56، ص. 2185"
+            article: "الفصول 53 إلى 56، ص. 2185 ؛ الفصل 87، ص. 2188"
 
   - id: dahir-loi-1-77-216
     periode: "depuis janvier 1978 (RCAR, dahir portant loi du 4 octobre 1977)"
@@ -387,7 +387,7 @@ etapes:
 
   - id: decret-2-20-935
     periode: "depuis août 2021 (RCAR : revalorisation, anticipation, ajournement)"
-    date_effet: "2021-08-19"        # date de publication du texte arabe (BO 7014 du 19/8/2021, indiquée au bas du BO fr 7036) ; le décret ne porte pas de clause d'entrée en vigueur : effet non lu
+    date_effet: "2021-08-19"        # date de publication du texte arabe (BO 7014 du 19/8/2021) ; le décret ne porte pas de clause d'entrée en vigueur (art. 4 = exécution, BO ar 7014 p. 6286, image lue le 2026-12-31) : la publication fait foi
     portee: ajustement
     statut: verifie
     population: affiliés au régime général du RCAR et pensionnés
@@ -411,8 +411,17 @@ etapes:
         cle: bo-7036-2021
         traductions:
           ar:
-            titre: "Décret n° 2-20-935 du 16 hija 1442 (27 juillet 2021) modifiant et complétant le décret n° 2-77-551 du 20 chaoual 1397 (4 octobre 1977) fixant les modalités d'application du Régime collectif d'allocation de retraite (régime général)"
+            titre: "مرسوم رقم 2.20.935 صادر في 16 من ذي الحجة 1442 (27 يوليو 2021) بتغيير وتتميم المرسوم رقم 2.77.551 بتاريخ 20 من شوال 1397 (4 أكتوبر 1977) بتحديد كيفيات تطبيق النظام الجماعي لمنح رواتب التقاعد - النظام العام"
             article: "المادة 1 (الفصول 20 و33 و34 و44)، ص. 2169-2170 ؛ المادة 2 (الفصل 35)، ص. 2170 (النشرة الفرنسية)"
+      - titre: Décret n° 2-20-935 du 16 hija 1442 (27 juillet 2021) modifiant et complétant le décret n° 2-77-551 (texte du BO en arabe)
+        article: art. 1 (art. 20, 33, 34 et 44), p. 6284-6285 ; art. 2 (art. 35), p. 6285 ; art. 4 (exécution, sans clause d'entrée en vigueur), p. 6286
+        jo: BO (édition générale, en arabe) n° 7014 du 10 moharrem 1443 (19 août 2021)
+        lecture: image, p. 94, 95 et 96 du PDF (lu le 2026-12-31) ; sommaire p. 4 du PDF
+        cle: bo-7014-2021-ar
+        traductions:
+          ar:
+            titre: "مرسوم رقم 2.20.935 صادر في 16 من ذي الحجة 1442 (27 يوليو 2021) بتغيير وتتميم المرسوم رقم 2.77.551 بتاريخ 20 من شوال 1397 (4 أكتوبر 1977) بتحديد كيفيات تطبيق النظام الجماعي لمنح رواتب التقاعد - النظام العام"
+            article: "المادة الأولى (الفصول 20 و23 و30 و33 و34 و36 و37 و44)، ص. 6284-6285 ؛ المادة الثانية (الفصل 35)، ص. 6285 ؛ المادة الرابعة، ص. 6286"
 
   - id: decret-2-25-265
     periode: "depuis janvier 2023 (pension de vieillesse minimale de la CNSS par tranche de jours d'assurance)"

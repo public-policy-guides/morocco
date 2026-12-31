@@ -716,6 +716,19 @@ citations:
     2026-12-31)'
   note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
     analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition générale, en arabe) n° 7014 du 10 moharrem 1443 (19 août 2021)
+  texte_cite: Décret n° 2-20-935 du 27 juillet 2021 modifiant et complétant le décret n° 2-77-551 (RCAR, régime général)
+  url: http://www.sgg.gov.ma/BO/bo_ar/2021/BO_7014_Ar.pdf
+  cle: bo-7014-2021-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2021/BO_7014_Ar.pdf
+  sha256: 747360aeef0db736fd6145e389e22124f3249d69b93428148c1eeb50cff826a2
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 94, 95 et 96 du PDF (lu
+    le 2026-12-31) ; aucune clause d''entrée en vigueur'
+  note: Ajouté le 2026-12-31 (dates d'effet, retraites) ; URL reprise de site/*/references.json.
 - jo: BO (édition générale, en arabe) n° 7383 du 2 ramadan 1446 (3 mars 2025)
   texte_cite: Loi n° 02-24 modifiant et complétant le dahir portant loi n° 1-72-184 (régime de sécurité sociale)
   url: https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7383_Ar.pdf
