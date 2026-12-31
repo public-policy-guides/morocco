@@ -589,3 +589,13 @@ bo-6495bis-2016-ar est rectifié (« المغير والمتمم بموجبه ا
 المالية … » ; CNSS : titre du décret ou du dahir), relevé du juriste (/tmp/titres-ar/note.md), trois titres recontrôlés par la session (1.18.104, 2.07.234, 2.14.14).
 Variantes imprimées gardées telles quelles (« يقضي » / « القاضي » ; « الصادر » / « بتاريخ ») ; « قانون الماليةرقم » sans espace dans les dahirs 2026 et 2027 n'est pas repris
 (seul le titre de la loi, correctement espacé, est cité). Rien de forgé.
+
+## Listes de TVA 2008-2023 (article 99 du CGI) (2026-12-31, relais 130)
+
+Douze étapes `lf-AAAA-listes` de `dispositifs/tva.yml` et la liste datée du § sec-fiscalite-tva-taux (chapitre ar). Termes **repris du BO ar** (images) : les alinéas
+ajoutés, lus dans chaque loi (« الكسب »، « غاز النفط والهيدروكاربورات الغازية الأخرى »، « المرابحة »، « إجارة منتهية بالتمليك »، « السلم »، « الاستصناع »،
+« المسخنات الشمسية » en 2014-2015 et « السخانات الشمسية » en 2022, tels qu'imprimés) ; les alinéas abrogés, que les lois ne nomment pas (« (تنسخ) »), pris dans la liste du
+code de 2007 (BO ar 5487 p. 57-58, image : « عمليات الإيجار التمويلي »، « عمليات مقاولات الأشغال العقارية »، « الشحوم الغذائية … والمرغرين والشحوم المذوبة »،
+« السيارة النفعية الخفيفة الاقتصادية »، « الدراجة النارية الاقتصادية »، « القرض العقاري والقرض الخاص بالبناء والقرض الفندقي »). La nature ar de l'étape cgi-2007 disait
+« أشغال الأعمال العقارية » : remplacé par la forme du BO, « عمليات مقاولات الأشغال العقارية ». Forgé (phrases de liaison, à relire) : « يُعرف البند المقصود بموضعه من
+القائمة السابقة »، « تُجمع بنود الفنادق والمطاعم في عبارة … ». Les noms ar des professions de l'article 89-I-12° ne sont pas donnés (non lus au BO ar).
