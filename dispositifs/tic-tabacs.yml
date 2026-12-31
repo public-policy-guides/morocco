@@ -7,13 +7,142 @@
 # brun et I-B autres tabacs, calendrier I-B 2014-2015) ; loi de finances 2017 (BO fr 6577 bis p. 679, ar 6577 p. 3463 : ligne I-A,
 # calendrier 2018-2019) ; lois de finances 2014-2016 et 2018 sans changement de la ligne I (texte OCR du BO : 2014 tableau A,
 # 2015 sans TIC, 2016 ligne III, 2018 tableau C) ; loi de finances 2012 (BO fr 6048 p. 1992, ar 6048 p. 3157 : 61 % ad valorem
-# seul) ; loi de finances 2011 (BO 5904 bis) : tableau C seul. Valeurs antérieures non relues. Textes de loi non recopiés.
+# seul) ; loi de finances 2011 (BO 5904 bis) : tableau C seul. Tableau G créé par la loi de finances 2003 (BO fr 5069 bis
+# p. 6) ; décret 2-03-138 (BO fr 5096 p. 268, ar 5095 p. 1055) ; lois de finances 2004 (BO 5174 p. 6) et 2008 (BO fr 5591 bis
+# p. 1748, ar 5591 p. 4608). Textes de loi non recopiés.
 
 id: tic-tabacs
 titre: Taxes intérieures de consommation sur les cigarettes (tableau G, ligne I)
 traductions:
   ar: {titre: 'الضرائب الداخلية على الاستهلاك المفروضة على السجائر (الجدول «ط»، السطر I)'}
 etapes:
+  - id: lf-2003
+    periode: du 1er janvier 2003 au 30 mars 2003
+    date_effet: "2003-01-01"        # art. 4-I : « A compter du 1er janvier 2003 » (BO fr 5069 bis p. 6)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de tabacs manufacturés, cigarettes comprises
+    nature: >
+      La loi de finances 2003 ajoute, à compter du 1er janvier 2003, les tabacs manufacturés aux marchandises
+      soumises aux taxes intérieures de consommation (article premier, 8°, du dahir portant loi n° 1-77-340),
+      en donne la liste (cigares et cigarillos, cigarettes, tabac fine coupe, autres tabacs à fumer, à priser,
+      à mâcher) et crée le tableau G de l'article 9 : une ligne unique, « tabacs manufacturés », taxée à 52 %
+      du prix de vente public. Le même article ajoute au dahir un chapitre VI sur les tabacs manufacturés
+      (articles 54 à 54 quater).
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2003 إلى 30 مارس 2003"
+        nature: "يضيف قانون المالية 2003، ابتداء من فاتح يناير 2003، التبغ المصنع إلى البضائع والمصوغات الخاضعة للضرائب الداخلية على الاستهلاك (الفصل الأول، 8، من الظهير الشريف المعتبر بمثابة قانون رقم 1.77.340)، ويحدد أنواعه (السيكار الكبير والسيكار الصغير، والسيجارة، والتبغ الرهيف المقطع المعد لبرم السجائر، وأنواع التبغ الأخرى المعدة للتدخين، والتبغ المعد للاستنشاق، والتبغ المعد للمضغ)، وينشئ الجدول «ط» من الفصل 9: سطر واحد، «التبغ المصنع»، بمقدار 52 في المائة من ثمن البيع للعموم. وتضيف المادة نفسها إلى الظهير بابا سادسا يتعلق بالتبغ المصنع (الفصول 54 إلى 54 المكرر ثلاث مرات)."
+    textes:
+      - titre: "Loi de finances n° 45-02 pour l'année budgétaire 2003 (article 4 : taxes intérieures de consommation)"
+        article: "art. 4-I (art. 1er, 2, 9 tableau G, 54 à 54 quater), p. 6-7"
+        jo: "BO n° 5069 bis du 27 chaoual 1423 (1er janvier 2003), édition en langue française, p. 6-7"
+        lecture: "image, p. 6-7 du PDF (lu le 2026-12-31)"
+        cle: bo-5069bis-2003
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 45.02 للسنة المالية 2003"
+            article: "المادة 4-I (الفصول 1 و2 و9، الجدول «ط»، و54)، ص. 6-7 (النشرة الفرنسية)"
+      - titre: "Loi de finances n° 45-02 pour l'année budgétaire 2003 (article 4 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 4-I (art. 9, tableau imprimé « ط »), p. 6-7"
+        jo: "BO (édition générale, en arabe) n° 5069 bis du 27 chaoual 1423 (1er janvier 2003), p. 6-7"
+        lecture: "image, p. 6-7 du PDF (lu le 2026-12-31) ; « التبغ المصنع »، « ثمن البيع للعموم »، 52 ; chiffre identique au français"
+        cle: bo-5069bis-2003-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 45.02 للسنة المالية 2003"
+            article: "المادة 4-I (الفصل 9، الجدول «ط»)، ص. 6-7"
+  - id: decret-2003
+    periode: du 31 mars 2003 au 31 décembre 2003
+    date_effet: "2003-03-31"        # décret sans date d'effet : date du BO ar 5095 (31 mars 2003), première publication ; fr BO 5096 du 3 avril 2003
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de tabacs manufacturés, cigarettes comprises
+    nature: >
+      Le décret n° 2-03-138 du 26 mars 2003, pris en vertu de l'article 2-I de la loi de finances 2003 et
+      soumis à la ratification du Parlement, réécrit le tableau G : la ligne unique « tabacs manufacturés »
+      est taxée à 59,4 % du prix de vente public hors taxe sur la valeur ajoutée. Le décret ne fixe pas de
+      date d'effet ; il paraît d'abord à l'édition générale en arabe du 31 mars 2003, puis à l'édition
+      française du 3 avril 2003. La loi de finances 2004 le ratifie (article 2-II).
+    traductions:
+      ar:
+        periode: "من 31 مارس 2003 إلى 31 دجنبر 2003"
+        nature: "يغير المرسوم رقم 2.03.138 الصادر في 26 مارس 2003، المتخذ بناء على البند I من المادة 2 من قانون المالية 2003 والمعروض على مصادقة البرلمان، الجدول «ط»: يخضع السطر الوحيد «التبغ المصنع» لمقدار 59,4 في المائة من ثمن البيع للعموم بدون احتساب الضريبة على القيمة المضافة. ولا يحدد المرسوم تاريخا للعمل به؛ ونُشر أولا في النشرة العامة باللغة العربية بتاريخ 31 مارس 2003، ثم في النشرة الفرنسية بتاريخ 3 أبريل 2003. وصادق عليه قانون المالية 2004 (المادة 2-II)."
+    textes:
+      - titre: "Décret n° 2-03-138 du 22 moharrem 1424 (26 mars 2003) modifiant les quotités de la taxe intérieure de consommation applicable aux tabacs manufacturés"
+        article: "art. 1er (art. 9, tableau G), p. 268"
+        jo: "BO n° 5096 du 30 moharrem 1424 (3 avril 2003), édition en langue française, p. 268"
+        lecture: "image, p. 28 du PDF (lu le 2026-12-31)"
+        cle: bo-5096-2003
+        traductions:
+          ar:
+            titre: "مرسوم رقم 2.03.138 صادر في 22 من محرم 1424 (26 مارس 2003) بتغيير مقدار الضريبة الداخلية على الاستهلاك المطبقة على التبغ المصنع"
+            article: "المادة الأولى (الفصل 9، الجدول «ط»)، ص. 268 (النشرة الفرنسية)"
+      - titre: "Décret n° 2-03-138 du 22 moharrem 1424 (26 mars 2003) modifiant les quotités de la taxe intérieure de consommation applicable aux tabacs manufacturés (texte du BO en arabe)"
+        article: "art. 1er (art. 9, tableau imprimé « ط »), p. 1055"
+        jo: "BO (édition générale, en arabe) n° 5095 du 27 moharrem 1424 (31 mars 2003), p. 1055"
+        lecture: "image, p. 11 du PDF (lu le 2026-12-31) ; « ثمن البيع للعموم بدون احتساب الضريبة على القيمة المضافة »، 59,4 % ; chiffre identique au français"
+        cle: bo-5095-2003-ar
+        traductions:
+          ar:
+            titre: "مرسوم رقم 2.03.138 صادر في 22 من محرم 1424 (26 مارس 2003) بتغيير مقدار الضريبة الداخلية على الاستهلاك المطبقة على التبغ المصنع"
+            article: "المادة الأولى (الفصل 9، الجدول «ط»)، ص. 1055"
+  - id: lf-2004
+    periode: du 1er janvier 2004 au 16 mai 2012
+    date_effet: "2004-01-01"        # art. 5-II : modifications des tableaux C et G au 1er janvier 2004 (BO fr 5174 p. 6) ; LF 2008 art. 5 bis (cigares 25 %) au 1er janvier 2008
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de tabacs manufacturés, cigarettes comprises
+    nature: >
+      La loi de finances 2004 réécrit, à compter du 1er janvier 2004, le tableau G : les cigares et cigarillos
+      sont taxés à 15 % du prix de vente public hors taxe sur la valeur ajoutée, les autres tabacs
+      manufacturés, cigarettes comprises, à 59,4 %. La loi de finances 2008 (article 5 bis) porte, à compter
+      du 1er janvier 2008, la quotité des cigares et cigarillos à 25 % et laisse celle des autres tabacs
+      inchangée. Les lois de finances 2005 à 2007 et 2009 à 2011 ne modifient pas le tableau G, et aucun des
+      décrets ratifiés par les lois de finances 2005 à 2013 ne porte sur les tabacs (texte du BO, OCR ou
+      couche texte).
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2004 إلى 16 ماي 2012"
+        nature: "يغير قانون المالية 2004، ابتداء من فاتح يناير 2004، الجدول «ط»: يخضع السيكار الكبير والسيكار الصغير لمقدار 15 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة، والتبغ المصنع الآخر، بما فيه السجائر، لمقدار 59,4 في المائة. ويرفع قانون المالية 2008 (المادة 5 المكررة)، ابتداء من فاتح يناير 2008، مقدار السيكار الكبير والسيكار الصغير إلى 25 في المائة، ويبقي مقدار التبغ المصنع الآخر دون تغيير. ولا تغير قوانين المالية من 2005 إلى 2007 ومن 2009 إلى 2011 الجدول «ط»، ولا يتعلق أي من المراسيم التي صادقت عليها قوانين المالية من 2005 إلى 2013 بالتبغ."
+    textes:
+      - titre: "Loi de finances n° 48-03 pour l'année budgétaire 2004 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-I et II (art. 9, tableau G), p. 6"
+        jo: "BO n° 5174 du 8 kaada 1424 (1er janvier 2004), édition en langue française, p. 6"
+        lecture: "image, p. 6 du PDF (lu le 2026-12-31)"
+        cle: bo-5174-2004
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 48.03 للسنة المالية 2004"
+            article: "المادة 5-I وII (الفصل 9، الجدول «ط»)، ص. 6 (النشرة الفرنسية)"
+      - titre: "Loi de finances n° 48-03 pour l'année budgétaire 2004 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-I (art. 9, tableau imprimé « ط »), p. 6"
+        jo: "BO (édition générale, en arabe) n° 5174 du 8 kaada 1424 (1er janvier 2004), p. 6"
+        lecture: "image, p. 6 du PDF (lu le 2026-12-31) ; « السيكار الكبير والسيكار الصغير » 15، « تبغ مصنع آخر » 59,4 ; chiffres identiques au français"
+        cle: bo-5174-2004-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 48.03 للسنة المالية 2004"
+            article: "المادة 5-I (الفصل 9، الجدول «ط»)، ص. 6"
+      - titre: "Loi de finances n° 38-07 pour l'année budgétaire 2008 (article 5 bis : taxes intérieures de consommation)"
+        article: "art. 5 bis (art. 9, tableau G), p. 1748"
+        jo: "BO n° 5591 bis du 20 hija 1428 (31 décembre 2007), édition en langue française, p. 1748"
+        lecture: "image, p. 4 du PDF (lu le 2026-12-31) ; autres tabacs : ligne en pointillés (inchangée)"
+        cle: bo-5591bis-2007-lf
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 38.07 للسنة المالية 2008"
+            article: "المادة 5 المكررة (الفصل 9، الجدول «ط»)، ص. 1748 (النشرة الفرنسية)"
+      - titre: "Loi de finances n° 38-07 pour l'année budgétaire 2008 (article 5 bis : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5 bis (art. 9, tableau imprimé « ط »), p. 4608"
+        jo: "BO (édition générale, en arabe) n° 5591 du 20 hija 1428 (31 décembre 2007), p. 4608"
+        lecture: "image, p. 6 du PDF (lu le 2026-12-31) ; « السيكار الكبير والسيكار الصغير » 25 ; chiffre identique au français"
+        cle: bo-5591-2007-lf-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 38.07 للسنة المالية 2008"
+            article: "المادة 5 المكررة (الفصل 9، الجدول «ط»)، ص. 4608"
+
   - id: lf-2012
     periode: du 17 mai 2012 au 31 décembre 2012
     date_effet: "2012-05-17"        # art. 5 sans date d'effet propre : date du BO (17 mai 2012) ; LF 2011 (BO 5904 bis, art. 5) : tableau C seul (texte OCR)
@@ -26,11 +155,11 @@ etapes:
       taxe sur la valeur ajoutée, hors coût du marquage fiscal, sans quotité spécifique ni minimum de
       perception (35 % pour les cigares et cigarillos, 65 % pour les autres tabacs manufacturés). Le même
       article abroge l'article 14 du dahir portant loi n° 1-77-340. L'article 5 ne fixe pas de date d'effet.
-      Les valeurs antérieures ne sont pas relues ; la loi de finances 2011 ne modifie que le tableau C.
+      Jusque-là, les cigarettes relevaient des autres tabacs manufacturés, à 59,4 % (étape précédente).
     traductions:
       ar:
         periode: "من 17 ماي 2012 إلى 31 دجنبر 2012"
-        nature: "يغير قانون المالية 2012، المنشور بالجريدة الرسمية بتاريخ 17 ماي 2012، الجدول «ط» من الفصل 9: تخضع فيه السجائر لمقدار قيمي واحد قدره 61 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة، دون كلفة العلامة الجبائية، بلا مقدار عيني ولا مبلغ أدنى للتحصيل (35 في المائة بالنسبة للسيكار الكبير والسيكار الصغير، و65 في المائة بالنسبة للتبغ المصنع الآخر). وتنسخ المادة نفسها أحكام الفصل 14 من الظهير الشريف بمثابة قانون رقم 1.77.340. ولا تحدد المادة 5 تاريخا للعمل بها. ولم تُقرأ القيم السابقة؛ ولا يغير قانون المالية 2011 إلا الجدول «ت»."
+        nature: "يغير قانون المالية 2012، المنشور بالجريدة الرسمية بتاريخ 17 ماي 2012، الجدول «ط» من الفصل 9: تخضع فيه السجائر لمقدار قيمي واحد قدره 61 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة، دون كلفة العلامة الجبائية، بلا مقدار عيني ولا مبلغ أدنى للتحصيل (35 في المائة بالنسبة للسيكار الكبير والسيكار الصغير، و65 في المائة بالنسبة للتبغ المصنع الآخر). وتنسخ المادة نفسها أحكام الفصل 14 من الظهير الشريف بمثابة قانون رقم 1.77.340. ولا تحدد المادة 5 تاريخا للعمل بها. وكانت السجائر تندرج قبل ذلك ضمن التبغ المصنع الآخر، بمقدار 59,4 في المائة (المرحلة السابقة)."
     textes:
       - titre: "Loi de finances n° 22-12 pour l'année budgétaire 2012 (article 5 : taxes intérieures de consommation)"
         traductions:
