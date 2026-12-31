@@ -31,6 +31,11 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     Palier 3 : relecture du mainteneur. Titre « [tier N] … » sur chaque PR. LegiMaroc : https://www.sgg.gov.ma/legimaroc/
     (avec www, script et notes alignés). Index de Riyad : https://journal.omg.ma (ouvert le 01/01).
 (relais 118) ceq-maroc#16 FUSIONNÉE par l'auteur ; /tmp/ceq-maroc-comp16 retiré. CST PLF 2016 (RAMED 2014) : Wayback 429 encore.
+(relais 118, 31/12) MOD-19 : #15, #17 (auteur), #18, #19 (roadmap, approuvées) FUSIONNÉES ; Q408-Q411, Q413-Q416 tranchées (reco) ;
+    worktrees retirés. [ ] Pt 8 : benjello/ceq-maroc#20 (tableaux CEQ 2014, docs/tableaux-ceq-2014.md) « À relire », CI verte,
+    assignée, NE PAS fusionner (Q339 a) ; questions Q422-Q426 (publiées) ; disponible = DAM, note HCP ENCDM 2014 reproduite
+    (pauvreté 4,78/4,8 %, Gini 0,3955/39,5 %) ; source versée sources-morocco#15 (hcp.ma/file/229769). Worktree
+    /tmp/ceq-maroc-tableaux à retirer après fusion. Suite possible : contributions marginales, dominance, scénario 2024 (lot 7).
 [ ] (relais 117 bis, 30/12 nuit) MOD-19, trois PR ceq-maroc « À relire », CI verte, assignées, NE PAS fusionner (Q339 a) :
     #17 étape 3 transferts (Q405 a tranchée : calage Tayssir sur 490 MDH) ; #18 étape 4 en nature (crédits LF 2014, BO 6217 bis
     tableau B p. 2951 / C p. 2954 lus sur l'image ; questions Q408-Q411) ; #19 vieillissement 2014 → 2022 → 2024 (ENNVM EV 1 / Inég 2,
