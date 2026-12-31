@@ -574,3 +574,11 @@ Lecture : /tmp/comp-ar/note.md (juriste), trois pages recontrôlées par la sess
 - **Rédigé pour ce dossier**, à relire : les natures elles-mêmes (traduction des natures fr) ; « عتبة قدرها 2,5 % » ; « مصدر ميزانياتي لا قانوني » ; « التحرير الكلي لأسعار المحروقات ».
 - Graphie : les titres gardent l'orthographe imprimée (« احداث »، « الاسعار » sans hamza en 1941 et 1977 ; « سبتمبر » au titre de 1977, « شتنبر » au sommaire).
 Question au relecteur : confirmer les termes rédigés.
+
+## Dispositif retraites : titres ar des textes (2026-12-31, relais 124)
+
+Les titres ar de dix textes de `dispositifs/retraites.yml` (jusqu'ici le titre fr recopié) sont remplacés par les titres **lus sur l'image** des éditions ar :
+BO ar 3389 bis p. 3007 (1.77.216, « باحداث » sans hamza, tel qu'imprimé) ; 4432 p. 2559 (18.96, 2.96.318) ; 4518 p. 3743 (1.97.167) ; **5207** p. 1877 (60.03 ; le
+BO 5210 est l'édition de traduction) ; 6495 bis p. 6442, 6445, 6446 (1.16.109, 1.16.110, 1.16.112) ; 6632 p. 7224 (1.17.109). Lecture : /tmp/retr-ar/note.md (juriste),
+titres recontrôlés sur l'image par la session ; une coquille de transcription du juriste corrigée (« المحدث بموجبه نظام للمعاشات المدنية », 60.03). Le titre de la clé
+bo-6495bis-2016-ar est rectifié (« المغير والمتمم بموجبه الظهير الشريف … الصادر في 20 من شوال 1397 »). Rien de forgé dans ce lot.

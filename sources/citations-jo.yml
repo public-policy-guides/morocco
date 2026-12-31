@@ -903,3 +903,87 @@ citations:
   verifie_le: '2026-12-31'
   note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 8777-8789 (lu le 2026-12-31)"
   note: Ajouté le 2026-12-31 (édition arabe des textes de la compensation), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 3389 bis du 13/10/1977"
+  texte_cite: "Dahir portant loi n° 1-77-216 créant le RCAR (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/1977/BO_3389-bis_ar.PDF
+  cle: bo-3389bis-1977-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/1977/BO_3389-bis_ar.PDF
+  sha256: 6265639a3739d4e6f9af4ac052581819be46f4dd3687a44fc6690ca412563e5d
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 31 du PDF (p. 3007)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de retraite), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 4432 du 21/11/1996"
+  texte_cite: "Loi n° 18-96 et décret n° 2-96-318 (minimum des pensions CNSS, texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/1996/BO_4432_ar.PDF
+  cle: bo-4432-1996-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/1996/BO_4432_ar.PDF
+  sha256: bda33654ab031d3448bc7c45b50a6fa65f8fefdb08b87268b43e38090cbe777a
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 5-6 du PDF (p. 2559-2560)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de retraite), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 4518 du 18/09/1997"
+  texte_cite: "Loi n° 19-97 modifiant la loi n° 011-71 (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/1997/BO_4518_ar.PDF
+  cle: bo-4518-1997-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/1997/BO_4518_ar.PDF
+  sha256: 9b950c5e7ee0bea23f544bdd19e3d718a82e90905663a8e8bb4eb4cf75393102
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 25-27 du PDF (p. 3743-3745)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de retraite), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 5207 du 26/04/2004"
+  texte_cite: "Loi n° 60-03 modifiant les articles 16, 19 et 24 bis de la loi n° 011-71 (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2004/BO_5207_ar.pdf
+  cle: bo-5207-2004-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2004/BO_5207_ar.pdf
+  sha256: 22dbd6c17b3390a87022567c87b17429dd908755f43c0983cf1a7ac24517bab0
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 55 du PDF (p. 1877)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de retraite), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 6495 bis du 30/08/2016"
+  texte_cite: "Lois n° 71-14 et 72-14 (pensions civiles, limite d'âge ; texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2016/BO_6495-bis_Ar.pdf
+  cle: bo-6495bis-2016-pc-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2016/BO_6495-bis_Ar.pdf
+  sha256: acaf3cb032ecc52650077a3cc7e7d4df7ee141e5a5e4373efe7f4cf74c510e0a
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 2-5 du PDF (p. 6442-6445)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de retraite), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 6495 bis du 30/08/2016"
+  texte_cite: "Loi n° 96-15 modifiant le dahir portant loi n° 1-77-216 (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2016/BO_6495-bis_Ar.pdf
+  cle: bo-6495bis-2016-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2016/BO_6495-bis_Ar.pdf
+  sha256: acaf3cb032ecc52650077a3cc7e7d4df7ee141e5a5e4373efe7f4cf74c510e0a
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 6-7 du PDF (p. 6446-6447)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de retraite), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 6632 du 21/12/2017"
+  texte_cite: "Loi n° 99-15 (régime de pensions des non-salariés, texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2017/BO_6632_Ar.pdf
+  cle: bo-6632-2017-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2017/BO_6632_Ar.pdf
+  sha256: d301dba8eef478e1ec4c0bee91fda68e7ec4affeb935d1990c8605608ffcf935
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 4-11 du PDF (p. 7224-7231)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de retraite), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).

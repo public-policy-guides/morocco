@@ -54,7 +54,8 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         [x] bo-6280-2014, bo-6314-2014, bo-6322-2015 : adresses officielles (relais 124).
     retraites.yml : 15 étapes (1971-2025) lues sur l'image ; 14 entrées au registre. Niveaux du noyau : 5/5 au niveau 3
     (fr + ar) ; avant : cotisations 2, fiscalité 1, prestations 1, compensation 1, retraites 1. Style du noyau 18 → 9.
-    [ ] Retraites : éditions ar non ouvertes (BO 3389 bis, 4432, 4518, 5210, 6495 bis, 6632, 7014) ; natures ar à relire
+    [x] Retraites (relais 124) : éditions ar lues sur l'image (3389 bis, 4432, 4518, 5207 — loi 60-03, et non 5210 —, 6495 bis,
+        6632 ; 7014 au relais 123) ; titres ar des 10 textes, 8 entrées « texte du BO en arabe », 7 clés au registre ; natures ar à relire
         (relecture-ar.md) ; [x] dates d'effet (relais 123) : loi 011-71 art. 61 → 1/1/1972 (BO ar 3087 bis p. 3403) ;
         dahir-loi 1-72-184 art. 87 → 1/10/1972 (BO ar 3121 p. 2188 ; texte fr au BO 3119 du 9/8/1972, non ouvert) ;
         décret 2-20-935 sans clause (art. 4 = exécution, BO ar 7014 p. 6286 ; titre ar repris, clé au registre) ; [x] décrets 2-77-551
