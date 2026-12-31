@@ -778,6 +778,7 @@ citations:
   cle: bo-6736bis-2018
   fichiers:
   - dispositifs/tic-boissons.yml
+  - dispositifs/tic-tabacs.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2018/BO_6736%20bis_fr.pdf
   sha256: 4790a0d5c5eb68e4ce819dfcce8b3d2b714ee8bfa1436364b9f99b9d5fbd2d5d
@@ -790,6 +791,7 @@ citations:
   cle: bo-6838bis-2019
   fichiers:
   - dispositifs/tic-boissons.yml
+  - dispositifs/tic-tabacs.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2019/BO_6838-bis_Fr.pdf
   sha256: 4995be8c540ea52a5dd8025b6555fbd3b14d19a09da83b7472cce1b37eaaad65
@@ -802,6 +804,7 @@ citations:
   cle: bo-6944bis-2020
   fichiers:
   - dispositifs/tic-boissons.yml
+  - dispositifs/tic-tabacs.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2020/BO_6944-bis_Fr.pdf
   sha256: e545bd22f23b3f3237e78ec0f5b3c674995d1c9cb478301c12882ce58fc673d2
@@ -1006,6 +1009,7 @@ citations:
   cle: bo-6736bis-2018-ar
   fichiers:
   - dispositifs/tic-boissons.yml
+  - dispositifs/tic-tabacs.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2018/BO_6736-bis_Ar.pdf
   sha256: 6e5df070c26102141e6dc4cc29c56f90b0b84ab929b46a7434018171b7dfc16c

@@ -2,15 +2,104 @@
 # dahir portant loi n° 1-77-340 du 9 octobre 1977.
 # Chapitre : site/fr|ar/fiscalite/index.qmd (sec-fiscalite-autres-tic) ; niveau 2 de vérification.
 # Sources : étapes lues sur l'IMAGE du Bulletin officiel (BO) conservé au corpus (BO fr 7049 bis, calendrier 2023-2026 ;
-# BO ar 7568 bis, calendrier 2027-2031 ; lecture du 2026-12-31). Série ouverte à la première étape relue (2023) ; les quotités
-# antérieures (par exemple 462 dirhams et 25 % en 2019, vus au BO 6736 bis, p. 1967) ne sont pas reprises : leurs étapes
-# intermédiaires n'ont pas été relues. Textes de loi non recopiés.
+# BO ar 7568 bis, calendrier 2027-2031 ; BO fr et ar 6736 bis, 6838 bis, 6944 bis pour 2019-2021 et 7049 bis pour 2022 ;
+# lecture du 2026-12-31). Série ouverte à la loi de finances 2019 (premier texte relu) ; la loi de finances 2018 (BO 6633 bis)
+# ne touche que le tableau C ; valeurs antérieures non cherchées. Textes de loi non recopiés.
 
 id: tic-tabacs
 titre: Taxes intérieures de consommation sur les cigarettes (tableau G, ligne I)
 traductions:
   ar: {titre: 'الضرائب الداخلية على الاستهلاك المفروضة على السجائر (الجدول «ط»، السطر I)'}
 etapes:
+  - id: lf-2019
+    periode: du 1er janvier 2019 au 31 décembre 2021
+    date_effet: "2019-01-01"        # art. 5-I : « À compter du 1er janvier 2019 » (p. 1967) ; LF 2020 et 2021 sans changement de la ligne I
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      La loi de finances 2019 réécrit le tableau G de l'article 9 : pour les cigarettes (ligne I), quotité
+      spécifique de 462 dirhams pour 1 000 cigarettes, quotité ad valorem de 25 % du prix de vente public hors
+      taxe sur la valeur ajoutée et hors taxe intérieure spécifique, minimum de perception de 630 dirhams pour
+      1 000 cigarettes. Les lois de finances 2020 (art. 5 : tableaux A, F et H seulement) et 2021 (art. 5-I :
+      ligne I du tableau G laissée en pointillés) ne modifient pas la ligne.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2019 إلى 31 دجنبر 2021"
+        nature: "يعيد قانون المالية 2019 صياغة الجدول «ط» من الفصل 9: بالنسبة للسجائر (السطر I)، مقدار عيني قدره 462 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 25 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار العيني، ومبلغ أدنى للتحصيل قدره 630 درهما لكل 1000 سيجارة. ولا يغير قانونا المالية 2020 (المادة 5: الجداول «أ» و«ح» و«ظ» وحدها) و2021 (المادة 5-I: السطر I من الجدول «ط» بنقط متتابعة) هذا السطر."
+    textes:
+      - titre: "Loi de finances n° 80-18 pour l'année budgétaire 2019 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 80.18 للسنة المالية 2019"
+            article: "المادة 5-I (الفصل 9، الجدول «ط»، السطر I)، ص. 1967 (النشرة الفرنسية)"
+        article: "art. 5-I (art. 9, tableau G, ligne I), p. 1967"
+        jo: "BO n° 6736 bis du 13 rabii II 1440 (21 décembre 2018), édition en langue française, p. 1967"
+        lecture: "image, p. 9 du PDF (fascicule scanné ; lu le 2026-12-31)"
+        cle: bo-6736bis-2018
+      - titre: "Loi de finances n° 80-18 pour l'année budgétaire 2019 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-I (art. 9, tableau G imprimé « ط », ligne I), p. 9616"
+        jo: "BO (édition générale, en arabe) n° 6736 bis du 13 rabii II 1440 (21 décembre 2018), p. 9616"
+        lecture: "image, p. 10 du PDF (lu le 2026-12-31) ; chiffres identiques au français"
+        cle: bo-6736bis-2018-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 80.18 للسنة المالية 2019"
+            article: "المادة 5-I (الفصل 9، الجدول «ط»، السطر I)، ص. 9616"
+      - titre: "Loi de finances n° 70-19 pour l'année budgétaire 2020 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 70.19 للسنة المالية 2020"
+            article: "المادة 5 (الجداول «أ» و«ح» و«ظ»)، ص. 2402 (النشرة الفرنسية)"
+        article: "art. 5 (tableaux A, F et H ; tableau G non modifié), p. 2402"
+        jo: "BO n° 6838 bis du 17 rabii II 1441 (14 décembre 2019), édition en langue française, p. 2402"
+        lecture: "image, p. 8 du PDF (lu le 2026-12-31) ; édition arabe p. 11093 (PDF p. 9), même liste"
+        cle: bo-6838bis-2019
+      - titre: "Loi de finances n° 65-20 pour l'année budgétaire 2021 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 65.20 للسنة المالية 2021"
+            article: "المادة 5-I (الجدول «ط»، السطر I بنقط متتابعة)، ص. 2045 (النشرة الفرنسية)"
+        article: "art. 5-I (tableau G, ligne I en pointillés), p. 2045"
+        jo: "BO n° 6944 bis du 3 joumada I 1442 (18 décembre 2020), édition en langue française, p. 2045"
+        lecture: "image, p. 21 du PDF (lu le 2026-12-31) ; édition arabe p. 8370 (PDF p. 24), même état"
+        cle: bo-6944bis-2020
+
+  - id: lf-2022-2022
+    periode: du 1er janvier 2022 au 31 décembre 2022
+    date_effet: "2022-01-01"        # art. 5-I : « À compter du 1er janvier 2022 » (p. 2616)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      La loi de finances 2022 réécrit, à compter du 1er janvier 2022, la ligne I du tableau G : quotité
+      spécifique de 100 dirhams pour 1 000 cigarettes, quotité ad valorem de 67 % du prix de vente public hors
+      taxe sur la valeur ajoutée et hors taxe intérieure spécifique, minimum de perception de 710,2 dirhams pour
+      1 000 cigarettes. Son article 5-III fixe ensuite le calendrier de 2023 à 2026 (étapes suivantes).
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2022 إلى 31 دجنبر 2022"
+        nature: "يعيد قانون المالية 2022، ابتداء من فاتح يناير 2022، صياغة السطر I من الجدول «ط»: مقدار عيني قدره 100 درهم لكل 1000 سيجارة، ومقدار قيمي قدره 67 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار العيني، ومبلغ أدنى للتحصيل قدره 710,2 درهما لكل 1000 سيجارة. ثم يحدد البند III من مادته 5 الجدول الزمني من 2023 إلى 2026 (المراحل التالية)."
+    textes:
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 5-I (الفصل 9، الجدول «ط»، السطر I)، ص. 2616 (النشرة الفرنسية)"
+        article: "art. 5-I (art. 9, tableau G, ligne I), p. 2616"
+        jo: "BO n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), édition en langue française, p. 2616"
+        lecture: "image, p. 12 du PDF (lu le 2026-12-31)"
+        cle: bo-7049bis-2021
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-I (art. 9, tableau G imprimé « ط », ligne I), p. 10495"
+        jo: "BO (édition générale, en arabe) n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), p. 10495"
+        lecture: "image, p. 13 du PDF (lu le 2026-12-31) ; chiffres identiques au français"
+        cle: bo-7049bis-2021-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 5-I (الفصل 9، الجدول «ط»، السطر I)، ص. 10495"
+
   - id: lf-2022-2023
     periode: du 1er janvier 2023 au 31 décembre 2023
     date_effet: "2023-01-01"        # art. 5-III du texte : calendrier « à compter du 1er janvier 2023 » (p. 2617)
