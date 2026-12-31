@@ -1,0 +1,153 @@
+# Dispositif « Taxes intérieures de consommation (TIC) sur les boissons » (Maroc), tableau A de l'article 9 du dahir
+# portant loi n° 1-77-340 du 9 octobre 1977.
+# Chapitre : site/fr|ar/fiscalite/index.qmd (sec-fiscalite-autres-tic-boissons) ; niveau 2 de vérification.
+# Sources : toutes les étapes sont lues sur l'IMAGE du Bulletin officiel (BO) conservé au corpus (fascicules fr : BO 6736 bis,
+# 6838 bis, 6944 bis, 7154 bis, 7259 bis ; fascicule ar 7568 bis ; lecture du 2026-12-31).
+# Série ouverte à la loi de finances 2019 (premier texte relu) ; la série est celle des boissons seules : les quotités des
+# produits sucrés (tableau L) et des carburants sont dans leurs propres dispositifs. Textes de loi non recopiés.
+# Non repris : lois de finances 2022 et 2025 à 2026 (aucune réécriture relue des lignes), dahir de 1977 (non relu).
+
+id: tic-boissons
+titre: Taxes intérieures de consommation sur les boissons (tableau A)
+traductions:
+  ar: {titre: 'الضرائب الداخلية على الاستهلاك المفروضة على المشروبات (الجدول أ)'}
+etapes:
+  - id: lf-2019
+    periode: du 1er janvier 2019 au 31 décembre 2019
+    date_effet: "2019-01-01"        # art. 5-I : « A compter du 1er janvier 2019 » (p. 1967)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de boissons
+    nature: >
+      Quotités au tableau A (par hectolitre) : eaux gazeuses ou non, eaux minérales, eaux de table, aromatisées
+      par addition de moins de 10 % de jus de fruits, contenant du sucre, 45 dirhams ; avec 10 % ou plus de jus,
+      contenant du sucre, 15 dirhams ; limonades préparées avec moins de 6 % de jus de citron, contenant du sucre,
+      45 dirhams, et avec 6 % ou plus, 15 dirhams ; « boisson aux extraits de malt » 124,50 dirhams ;
+      « boissons énergisantes » contenant de la caféine, de la taurine et du glucuronolactone ou au moins deux de
+      ces ingrédients, 600 dirhams.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2019 إلى 31 دجنبر 2019"
+        nature: "المقادير في الجدول (أ) (للهكتولتر): المياه الغازية وغير الغازية والمياه المعدنية ومياه المائدة المنكهة بإضافة أقل من 10 في المائة من عصير الفواكه، المحتوية على السكر، 45 درهما؛ وعند 10 في المائة فأكثر من العصير، المحتوية على السكر، 15 درهما؛ والليموناضة المحضرة بأقل من 6 في المائة من عصير الليمون، المحتوية على السكر، 45 درهما، وبـ6 في المائة فأكثر 15 درهما؛ «مشروب مستخلص الشعير» 124,50 درهما؛ «المشروبات المنشطة» المحتوية على الكافيين والتورين والكلوكورونولاكتون أو على مكونين منها على الأقل 600 درهم."
+    textes:
+      - titre: "Loi de finances n° 80-18 pour l'année budgétaire 2019 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-I (art. 9, tableau A), p. 1967"
+        jo: "BO n° 6736 bis du 13 rabii II 1440 (21 décembre 2018), édition en langue française, p. 1967"
+        lecture: "image, p. 9 du PDF (lu le 2026-12-31)"
+        cle: bo-6736bis-2018
+
+  - id: lf-2020
+    periode: du 1er janvier 2020 au 31 décembre 2020
+    date_effet: "2020-01-01"        # art. 5 : « A compter du 1er janvier 2020 » (p. 2401) ; tableau p. 2402
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de boissons
+    nature: >
+      Quotités modulées selon le sucre ajouté (par hectolitre) : eaux, limonades et boissons à moins de 10 % de
+      jus contenant du sucre, 30 dirhams jusqu'à 5 g pour 100 ml, 40 dirhams de plus de 5 g à moins de 10 g,
+      45 dirhams à partir de 10 g ; avec 10 % ou plus de jus, 10, 12,50 et 15 dirhams ; « boissons énergisantes »
+      de teneur en caféine supérieure à 14,5 mg et inférieure à 32 mg pour 100 ml (avec ou sans autres
+      stimulants), 600 dirhams ; bières autres que sans alcool, 1 000 dirhams ; vins, 800 dirhams.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2020 إلى 31 دجنبر 2020"
+        nature: "مقادير مختلفة حسب السكر المضاف (للهكتولتر): المياه والليموناضة والمشروبات المحتوية على أقل من 10 في المائة من العصير والمحتوية على السكر، 30 درهما حتى 5 غرامات لكل 100 ملل، و40 درهما من أكثر من 5 غرامات إلى أقل من 10 غرامات، و45 درهما ابتداء من 10 غرامات؛ ومع 10 في المائة فأكثر من العصير 10 و12,50 و15 درهما؛ «المشروبات المنشطة» التي يفوق محتواها من الكافيين 14,5 ملغ ويقل عن 32 ملغ لكل 100 ملل 600 درهم؛ البيرة غير الخالية من الكحول 1.000 درهم؛ الخمور 800 درهم."
+    textes:
+      - titre: "Loi de finances n° 70-19 pour l'année budgétaire 2020 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5 (art. 9, tableau A), p. 2401-2402"
+        jo: "BO n° 6838 bis du 17 rabii II 1441 (14 décembre 2019), édition en langue française, p. 2401-2402"
+        lecture: "image, p. 7 et 8 du PDF (lu le 2026-12-31)"
+        cle: bo-6838bis-2019
+
+  - id: lf-2021
+    periode: du 1er janvier 2021 au 31 décembre 2023
+    date_effet: "2021-01-01"        # art. 5-I : « A compter du 1er janvier 2021 » (p. 2044)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de boissons alcoolisées
+    nature: >
+      Quotités au tableau A (par hectolitre) : bières sans alcool 600 dirhams, autres bières 1 150 dirhams ;
+      vins 850 dirhams ; eaux-de-vie, liqueurs, apéritifs et autres spiritueux (par hectolitre d'alcool pur)
+      18 000 dirhams.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2021 إلى 31 دجنبر 2023"
+        nature: "المقادير في الجدول (أ) (للهكتولتر): البيرة الخالية من الكحول 600 درهم، والبيرة الأخرى 1.150 درهما؛ الخمور 850 درهما؛ الكحول المقطر والمشروبات الروحية الأخرى (للهكتولتر من الكحول الصافي) 18.000 درهم."
+    textes:
+      - titre: "Loi de finances n° 65-20 pour l'année budgétaire 2021 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-I (art. 9, tableau A), p. 2044-2045"
+        jo: "BO n° 6944 bis du 3 joumada I 1442 (18 décembre 2020), édition en langue française, p. 2044-2045"
+        lecture: "image, p. 20 et 21 du PDF (lu le 2026-12-31)"
+        cle: bo-6944bis-2020
+
+  - id: lf-2023
+    periode: depuis le 1er janvier 2023 (abrogation de la ligne des boissons à 10 % de jus ou plus)
+    date_effet: "2023-01-01"        # art. 5-II : « Est abrogé, à compter du 1er janvier 2023 » (p. 2149)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de boissons
+    nature: >
+      La loi de finances 2023 abroge, à compter du 1er janvier 2023, le b) du I du tableau A de l'article 9 du
+      dahir de 1977 : la ligne des eaux et limonades aromatisées par addition de 10 % ou plus de jus de fruits,
+      qui portait en 2020 des quotités de 10, 12,50 et 15 dirhams. Ces boissons sont désormais taxées au tableau L
+      (produits contenant du sucre, ligne 6). Le texte lu ne dit pas ce que contenait le b) : l'identification
+      repose sur la rédaction de 2020 (étape lf-2020).
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2023 (نسخ سطر المشروبات المحتوية على 10 في المائة فأكثر من العصير)"
+        nature: "ينسخ قانون المالية 2023، ابتداء من فاتح يناير 2023، البند ب) من I من الجدول (أ) من المادة 9 من ظهير 1977: سطر المياه والليموناضة المنكهة بإضافة 10 في المائة فأكثر من عصير الفواكه، التي كانت مقاديرها في 2020 هي 10 و12,50 و15 درهما. وتخضع هذه المشروبات منذئذ للجدول L (المنتجات المحتوية على السكر، السطر 6). ولا يذكر النص المقروء محتوى البند ب)؛ ويستند التحديد إلى صيغة 2020 (المرحلة lf-2020)."
+    textes:
+      - titre: "Loi de finances n° 50-22 pour l'année budgétaire 2023 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-II (abrogation du b) du 1 du tableau A), p. 2149"
+        jo: "BO n° 7154 bis du 28 joumada I 1444 (23 décembre 2022), édition en langue française, p. 2149"
+        lecture: "image, p. 23 du PDF (lu le 2026-12-31)"
+        cle: bo-7154bis-2022
+
+  - id: lf-2024
+    periode: du 1er janvier 2024 au 31 décembre 2026
+    date_effet: "2024-01-01"        # art. 5-I : « A compter du 1er janvier 2024 » (p. 2926)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de boissons
+    nature: >
+      Rédaction du tableau A (par hectolitre) : eaux et limonades à moins de 10 % de jus de fruits, contenant du
+      sucre, 30 dirhams jusqu'à 5 g pour 100 ml, 40 dirhams de plus de 5 g à moins de 10 g, 45 dirhams à partir de
+      10 g ; sans sucre (« autres »), 20 dirhams ; bières autres que sans alcool, 1 550 dirhams ; vins,
+      1 150 dirhams ; eaux-de-vie, liqueurs, apéritifs et autres spiritueux, 25 500 dirhams (par hectolitre
+      d'alcool pur).
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2024 إلى 31 دجنبر 2026"
+        nature: "صيغة الجدول (أ) (للهكتولتر): المياه والليموناضة المحتوية على أقل من 10 في المائة من عصير الفواكه والمحتوية على السكر، 30 درهما حتى 5 غرامات لكل 100 ملل، و40 درهما من أكثر من 5 غرامات إلى أقل من 10 غرامات، و45 درهما ابتداء من 10 غرامات؛ وغير المحتوية على السكر («أخرى») 20 درهما؛ البيرة غير الخالية من الكحول 1.550 درهما؛ الخمور 1.150 درهما؛ الكحول المقطر والمشروبات الروحية الأخرى 25.500 درهم (للهكتولتر من الكحول الصافي)."
+    textes:
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-I (art. 9, tableau A), p. 2926"
+        jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2926"
+        lecture: "image, p. 16 du PDF (lu le 2026-12-31)"
+        cle: bo-7259bis-2023
+
+  - id: lf-2027
+    periode: depuis le 1er janvier 2027
+    date_effet: "2027-01-01"        # art. 5-I : « ابتداء من فاتح يناير 2027 » (p. 9538)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de boissons alcoolisées et de sirops
+    nature: >
+      La loi de finances 2027, lue dans son édition arabe, remplace au tableau A la quotité par hectolitre des
+      boissons alcoolisées par un taux de la valeur et un minimum de perception : bières 10 %, minimum 1 705 dirhams
+      par hectolitre ; vins 10 %, minimum 1 265 dirhams par hectolitre ; eaux-de-vie, liqueurs, apéritifs et autres
+      spiritueux 20 %, minimum 28 050 dirhams par hectolitre d'alcool pur. La valeur est la valeur en douane à
+      l'importation et le prix sortie d'usine pour les produits fabriqués au Maroc, hors taxe sur la valeur
+      ajoutée et hors minimum de perception. Une ligne nouvelle taxe les sirops et concentrés « post-mix »
+      servant à préparer les boissons gazeuses et les limonades : 200 dirhams par hectolitre s'ils contiennent du
+      sucre, 100 dirhams sinon.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2027"
+        nature: "يعوض قانون المالية 2027 في الجدول (أ) مقدار المشروبات الكحولية للهكتولتر بمقدار قيمي ومبلغ أدنى للتحصيل: البيرة 10 في المائة بمبلغ أدنى قدره 1.705 درهما للهكتولتر؛ الخمور 10 في المائة بمبلغ أدنى قدره 1.265 درهما للهكتولتر؛ الكحول المقطر والمشروبات الروحية الأخرى 20 في المائة بمبلغ أدنى قدره 28.050 درهما للهكتولتر من الكحول الصافي. وتطبق القيمة الجمركية على المنتجات المستوردة والثمن عند الخروج من المعمل على المنتجات المصنعة محليا، خارج الضريبة على القيمة المضافة وخارج المبلغ الأدنى للتحصيل. ويضاف سطر يخضع الشراب والمركزات المسماة «post-mix» المستعملة في إعداد المشروبات الغازية والليموناضة لمقدار 200 درهم للهكتولتر إن احتوت على السكر و100 درهم إن لم تحتو عليه."
+    textes:
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition en langue arabe)"
+        article: "art. 5-I (art. 9, tableau A, lignes 1-ز، 1-س et 2 à 4), p. 9538"
+        jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9538"
+        lecture: "image, p. 10 du PDF du corpus national-sources (lu le 2026-12-31)"
+        cle: bo-7568bis-2026

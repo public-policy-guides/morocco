@@ -1,0 +1,106 @@
+# Dispositif « Taxes intérieures de consommation (TIC) sur les produits contenant du sucre » (Maroc), tableau L de l'article 9
+# du dahir portant loi n° 1-77-340 du 9 octobre 1977.
+# Chapitre : site/fr|ar/fiscalite/index.qmd (sec-fiscalite-autres-tic) ; niveau 2 de vérification.
+# Sources : étapes lues sur l'IMAGE du Bulletin officiel (BO) conservé au corpus (fascicules fr : BO 7154 bis, 7259 bis ;
+# lecture du 2026-12-31). Série ouverte à la loi de finances 2023, qui crée le tableau L. Textes de loi non recopiés.
+
+id: tic-sucre
+titre: Taxes intérieures de consommation sur les produits contenant du sucre (tableau L)
+traductions:
+  ar: {titre: 'الضرائب الداخلية على الاستهلاك المفروضة على المنتجات المحتوية على السكر (الجدول L)'}
+etapes:
+  - id: lf-2023
+    periode: du 1er janvier 2023 au 31 décembre 2023
+    date_effet: "2023-01-01"        # art. 5-I : « A compter du 1er janvier 2023 » (p. 2148)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de produits contenant du sucre
+    nature: >
+      La loi de finances 2023 ajoute au dahir de 1977 une quatorzième catégorie de produits, « les produits
+      contenant du sucre » (art. 1), et un tableau L à l'article 9 : taxe par 100 kg selon la teneur en sucre
+      ajouté pour 100 g ou 100 ml. Biscuits (plus de 50 g) 70 dirhams ; confiserie (plus de 70 g) 300 dirhams ;
+      chocolat en tablettes et en poudre (plus de 50 g) 200 dirhams ; autres chocolats, chocolat fourré et pâte à
+      tartiner (plus de 60 g) 150 dirhams ; yaourt présenté comme boisson (plus de 10 g), desserts lactés (plus de
+      20 g), lait concentré (plus de 50 g) 40 dirhams ; confiture et marmelade (plus de 60 g) 50 dirhams ; boissons
+      préparées à base d'eau et de jus de fruits, contenant 10 % ou plus de jus (plus de 9 g) 12,50 dirhams.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2023 إلى 31 دجنبر 2023"
+        nature: "يضيف قانون المالية 2023 إلى ظهير 1977 صنفا رابع عشر من المنتجات هو «المنتجات المحتوية على السكر» (الفصل الأول) وجدولا L في المادة 9: ضريبة لكل 100 كلغ حسب محتوى السكر المضاف لكل 100 غ أو 100 ملل. البسكويت (أكثر من 50 غ) 70 درهما؛ الحلويات (أكثر من 70 غ) 300 درهم؛ الشوكولاتة في ألواح ومسحوق (أكثر من 50 غ) 200 درهم؛ الشوكولاتة الأخرى والمحشوة ومعجون الدهن (أكثر من 60 غ) 150 درهما؛ الياغورت المقدم كمشروب (أكثر من 10 غ) والحلويات الحليبية (أكثر من 20 غ) والحليب المركز (أكثر من 50 غ) 40 درهما؛ المربى والمرملاد (أكثر من 60 غ) 50 درهما؛ المشروبات المحضرة على أساس الماء وعصير الفواكه المحتوية على 10 في المائة فأكثر من العصير (أكثر من 9 غ) 12,50 درهما."
+    textes:
+      - titre: "Loi de finances n° 50-22 pour l'année budgétaire 2023 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-I (art. 1, 9 : tableau L), p. 2148-2149"
+        jo: "BO n° 7154 bis du 28 joumada I 1444 (23 décembre 2022), édition en langue française, p. 2148-2149"
+        lecture: "image, p. 22 et 23 du PDF (lu le 2026-12-31)"
+        cle: bo-7154bis-2022
+
+  - id: lf-2024-etape-1
+    periode: du 1er janvier 2024 au 31 décembre 2024
+    date_effet: "2024-01-01"        # art. 5-I : « A compter du 1er janvier 2024 » (p. 2926)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de produits contenant du sucre
+    nature: >
+      La loi de finances 2024 réécrit le tableau L en onze rubriques et deux étapes, en abaissant les seuils de
+      sucre ajouté et en relevant les quotités (par 100 kg). Première étape, au 1er janvier 2024 : produits de la
+      pâtisserie industrielle et de la biscuiterie (plus de 41 g) 140 dirhams ; confiserie dure (plus de 64 g),
+      confiserie tendre (plus de 59 g) et chewing-gum (plus de 66 g) 600 dirhams ; chocolat (plus de 47 g)
+      300 dirhams ; pâte à tartiner (plus de 58 g) 400 dirhams ; confiture et marmelade (plus de 57,5 g)
+      100 dirhams ; boissons préparées à base d'eau contenant 10 % ou plus de jus de fruits (plus de 8 g)
+      25 dirhams ; sirops (plus de 57 g) 300 dirhams. La taxe s'étend notamment aux préparations en poudre
+      contenant du café, aux céréales de petit déjeuner, aux biscottes et aux préparations pour sauces et soupes.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2024 إلى 31 دجنبر 2024"
+        nature: "يعيد قانون المالية 2024 كتابة الجدول L في إحدى عشرة فقرة ومرحلتين، بتخفيض عتبات السكر المضاف ورفع المقادير (لكل 100 كلغ). المرحلة الأولى في فاتح يناير 2024: منتجات الحلويات الصناعية والبسكويت (أكثر من 41 غ) 140 درهما؛ الحلويات الصلبة (أكثر من 64 غ) والحلويات اللينة (أكثر من 59 غ) والعلك (أكثر من 66 غ) 600 درهم؛ الشوكولاتة (أكثر من 47 غ) 300 درهم؛ معجون الدهن (أكثر من 58 غ) 400 درهم؛ المربى والمرملاد (أكثر من 57,5 غ) 100 درهم؛ المشروبات المحضرة على أساس الماء المحتوية على 10 في المائة فأكثر من عصير الفواكه (أكثر من 8 غ) 25 درهما؛ الأشربة (أكثر من 57 غ) 300 درهم. وتشمل الضريبة كذلك المحضرات المسحوقة المحتوية على القهوة وحبوب الفطور والبسكويت المحمص ومحضرات الصلصات والحساء."
+    textes:
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-I (art. 9, tableau L, colonnes « 1er janvier 2024 »), p. 2926-2927"
+        jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2926-2927"
+        lecture: "image, p. 16 et 17 du PDF (lu le 2026-12-31)"
+        cle: bo-7259bis-2023
+
+  - id: lf-2024-etape-2
+    periode: depuis le 1er janvier 2025
+    date_effet: "2025-01-01"
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de produits contenant du sucre
+    nature: >
+      Deuxième étape du tableau L réécrit par la loi de finances 2024, au 1er janvier 2025 : seuils plus bas et
+      quotités relevées (par 100 kg). Produits de la pâtisserie industrielle et de la biscuiterie (plus de 39 g)
+      210 dirhams ; confiserie dure (plus de 61 g), confiserie tendre (plus de 56 g) et chewing-gum (plus de 62 g)
+      900 dirhams ; chocolat (plus de 46 g) 450 dirhams ; pâte à tartiner (plus de 56 g) 600 dirhams ; confiture
+      et marmelade (plus de 55 g) 150 dirhams ; boissons préparées à base d'eau contenant 10 % ou plus de jus de
+      fruits (plus de 7 g) 37,5 dirhams ; sirops (plus de 49 g) 450 dirhams.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2025"
+        nature: "المرحلة الثانية من الجدول L كما أعاد قانون المالية 2024 كتابته، في فاتح يناير 2025: عتبات أخفض ومقادير مرتفعة (لكل 100 كلغ). منتجات الحلويات الصناعية والبسكويت (أكثر من 39 غ) 210 دراهم؛ الحلويات الصلبة (أكثر من 61 غ) والحلويات اللينة (أكثر من 56 غ) والعلك (أكثر من 62 غ) 900 درهم؛ الشوكولاتة (أكثر من 46 غ) 450 درهما؛ معجون الدهن (أكثر من 56 غ) 600 درهم؛ المربى والمرملاد (أكثر من 55 غ) 150 درهما؛ المشروبات المحضرة على أساس الماء المحتوية على 10 في المائة فأكثر من عصير الفواكه (أكثر من 7 غ) 37,5 دراهم؛ الأشربة (أكثر من 49 غ) 450 درهما."
+    textes:
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-I (art. 9, tableau L, colonnes « 1er janvier 2025 »), p. 2926-2927"
+        jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2926-2927"
+        lecture: "image, p. 16 et 17 du PDF (lu le 2026-12-31)"
+        cle: bo-7259bis-2023
+
+  - id: marques-fiscales-2026
+    periode: depuis le 1er janvier 2026
+    date_effet: "2026-01-01"        # art. 5-III-1 : « sera étendue à compter du 1er janvier 2026 » (p. 2927)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de produits contenant du sucre
+    nature: >
+      La mise à la consommation dans des contenants et emballages munis de marques fiscales ou de tout autre
+      procédé, prévue à l'article 10 du dahir de 1977, est étendue à compter du 1er janvier 2026 aux produits
+      contenant du sucre du tableau L tel que modifié par la loi de finances 2024 (art. 5-III-1).
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2026"
+        nature: "يوسع ابتداء من فاتح يناير 2026 وضع العلامات الجبائية أو أي وسيلة أخرى على الأوعية والتغليفات عند الطرح للاستهلاك، المنصوص عليه في الفصل 10 من ظهير 1977، ليشمل المنتجات المحتوية على السكر الواردة في الجدول L كما غيره قانون المالية 2024 (المادة 5-III-1)."
+    textes:
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-III-1 (marques fiscales), p. 2927"
+        jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2927"
+        lecture: "image, p. 17 du PDF (lu le 2026-12-31)"
+        cle: bo-7259bis-2023

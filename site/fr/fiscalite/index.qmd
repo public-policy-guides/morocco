@@ -1,4 +1,5 @@
 # Présentation {#sec-fiscalite-presentation}
+<!-- Dispositifs : dispositifs/tva.yml, dispositifs/tic-boissons.yml, dispositifs/tic-sucre.yml, dispositifs/tic-tabacs.yml, dispositifs/tic-carburants.yml (dispositions datées, niveau 2). -->
 
 Ce volume présente les trois grands impôts de l'État marocain : l'[impôt sur les sociétés](#g-impot-societes), la taxe sur la valeur ajoutée ([TVA](#g-tva)) et l'[impôt sur le revenu](#g-ir). Tous trois relèvent du code général des impôts, que chaque loi de finances réécrit article par article. Le volume dit leurs taux et leurs barèmes, la manière dont les lois de finances de 2023 à 2026 les ont transformés, le coût des exonérations et des [taux réduits](#g-taux-reduit) qui s'en écartent, puis leur rendement selon trois publications qui n'ont pas le même champ. Il présente aussi les autres impôts de l'État inscrits au code : droits d'enregistrement, droits de timbre et taxe sur les contrats d'assurances (@sec-fiscalite-autres).
 

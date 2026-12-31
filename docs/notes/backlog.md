@@ -53,7 +53,12 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         (relecture-ar.md) ; dates d'effet non lues (loi 011-71, dahir-loi 1972, décret 2-20-935) ; décrets non relus
         (2-77-551, 2-92-926, 2-12-359, 2-18-625, forfaits 2021-2023, revalorisations CNSS) ; chapitre : art. 41 RCAR
         à la p. 1249 (non 1246/1248).
-    [ ] TVA/TIC : dispositif daté à créer (consigne roadmap) ; seulement des étapes prouvées (fiscalité est au niveau 3).
+    [x] TVA/TIC (relais 121) : dispositifs tva, tic-boissons, tic-sucre, tic-tabacs, tic-carburants (marquage) ; étapes lues
+        sur l'image (BO 5487 bis, 6736 bis, 6838 bis, 6944 bis, 7049 bis, 7154 bis, 7259 bis, 7465 bis, 7568 bis ar) ;
+        fiscalité 37/37, niveau 3. [ ] Restes : titres ar (éditions ar de 6736 bis … 7465 bis à ouvrir) ; LF 2027 TVA
+        (art. 91, 92, 99) ; LF 2008-2023 (listes par taux) ; LF 2022 boissons ; tabacs 2020-2022 ; quotités carburants
+        (décret 2-96-629, BO 1996) ; dahir 1-77-340 ; date d'effet du CGI 2007 (dispositions transitoires) ; chapitre :
+        LF 2026 art. 5 à la p. 3830 seule (non 3830-3831) ; LF 2027 carburéacteur/propane/butane non dits au BO ar.
     [ ] Source_checks : SSA SSPTW (403 / Wayback 429) non capturé ; un relecteur par chapitre reste à trouver (relations).
     [ ] Reports MOD-19 (réseau) : rapport Tayssir historique ; AF CNSS versées 2014 ; RAMED 2014 (CST PLF 2016, Wayback 429) ;
     loi de règlement 2014.

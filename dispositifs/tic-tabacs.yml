@@ -1,0 +1,205 @@
+# Dispositif « Taxes intérieures de consommation (TIC) sur les cigarettes » (Maroc), ligne I du tableau G de l'article 9 du
+# dahir portant loi n° 1-77-340 du 9 octobre 1977.
+# Chapitre : site/fr|ar/fiscalite/index.qmd (sec-fiscalite-autres-tic) ; niveau 2 de vérification.
+# Sources : étapes lues sur l'IMAGE du Bulletin officiel (BO) conservé au corpus (BO fr 7049 bis, calendrier 2023-2026 ;
+# BO ar 7568 bis, calendrier 2027-2031 ; lecture du 2026-12-31). Série ouverte à la première étape relue (2023) ; les quotités
+# antérieures (par exemple 462 dirhams et 25 % en 2019, vus au BO 6736 bis, p. 1967) ne sont pas reprises : leurs étapes
+# intermédiaires n'ont pas été relues. Textes de loi non recopiés.
+
+id: tic-tabacs
+titre: Taxes intérieures de consommation sur les cigarettes (tableau G, ligne I)
+traductions:
+  ar: {titre: 'الضرائب الداخلية على الاستهلاك المفروضة على السجائر (الجدول G، السطر I)'}
+etapes:
+  - id: lf-2022-2023
+    periode: du 1er janvier 2023 au 31 décembre 2023
+    date_effet: "2023-01-01"        # art. 5-III du texte : calendrier « à compter du 1er janvier 2023 » (p. 2617)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Calendrier de la loi de finances 2022 pour les cigarettes (ligne I du tableau G) : à compter du
+      1er janvier 2023, quotité spécifique de 175 dirhams pour 1 000 cigarettes, quotité ad valorem de 66 % du
+      prix de vente public hors taxe sur la valeur ajoutée et hors taxe intérieure spécifique, minimum de
+      perception de 782,1 dirhams pour 1 000 cigarettes.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2023 إلى 31 دجنبر 2023"
+        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول G): ابتداء من فاتح يناير 2023، مقدار نوعي قدره 175 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 66 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 782,1 درهما لكل 1000 سيجارة."
+    textes:
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-III (tableau des quotités et du minimum de perception), p. 2617"
+        jo: "BO n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), édition en langue française, p. 2617"
+        lecture: "image, p. 13 du PDF (lu le 2026-12-31)"
+        cle: bo-7049bis-2021
+
+  - id: lf-2022-2024
+    periode: du 1er janvier 2024 au 31 décembre 2024
+    date_effet: "2024-01-01"        # art. 5-III du texte : calendrier « à compter du 1er janvier 2024 » (p. 2617)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Calendrier de la loi de finances 2022 pour les cigarettes (ligne I du tableau G) : à compter du
+      1er janvier 2024, quotité spécifique de 275 dirhams pour 1 000 cigarettes, quotité ad valorem de 64 % du
+      prix de vente public hors taxe sur la valeur ajoutée et hors taxe intérieure spécifique, minimum de
+      perception de 826,7 dirhams pour 1 000 cigarettes.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2024 إلى 31 دجنبر 2024"
+        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول G): ابتداء من فاتح يناير 2024، مقدار نوعي قدره 275 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 64 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 826,7 درهما لكل 1000 سيجارة."
+    textes:
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-III (tableau des quotités et du minimum de perception), p. 2617"
+        jo: "BO n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), édition en langue française, p. 2617"
+        lecture: "image, p. 13 du PDF (lu le 2026-12-31)"
+        cle: bo-7049bis-2021
+
+  - id: lf-2022-2025
+    periode: du 1er janvier 2025 au 31 décembre 2025
+    date_effet: "2025-01-01"        # art. 5-III du texte : calendrier « à compter du 1er janvier 2025 » (p. 2617)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Calendrier de la loi de finances 2022 pour les cigarettes (ligne I du tableau G) : à compter du
+      1er janvier 2025, quotité spécifique de 400 dirhams pour 1 000 cigarettes, quotité ad valorem de 61 % du
+      prix de vente public hors taxe sur la valeur ajoutée et hors taxe intérieure spécifique, minimum de
+      perception de 900,9 dirhams pour 1 000 cigarettes.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2025 إلى 31 دجنبر 2025"
+        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول G): ابتداء من فاتح يناير 2025، مقدار نوعي قدره 400 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 61 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 900,9 درهما لكل 1000 سيجارة."
+    textes:
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-III (tableau des quotités et du minimum de perception), p. 2617"
+        jo: "BO n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), édition en langue française, p. 2617"
+        lecture: "image, p. 13 du PDF (lu le 2026-12-31)"
+        cle: bo-7049bis-2021
+
+  - id: lf-2022-2026
+    periode: du 1er janvier 2026 au 31 décembre 2026
+    date_effet: "2026-01-01"        # art. 5-III du texte : calendrier « à compter du 1er janvier 2026 » (p. 2617)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Calendrier de la loi de finances 2022 pour les cigarettes (ligne I du tableau G) : à compter du
+      1er janvier 2026, quotité spécifique de 550 dirhams pour 1 000 cigarettes, quotité ad valorem de 56,5 % du
+      prix de vente public hors taxe sur la valeur ajoutée et hors taxe intérieure spécifique, minimum de
+      perception de 953,0 dirhams pour 1 000 cigarettes.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2026 إلى 31 دجنبر 2026"
+        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول G): ابتداء من فاتح يناير 2026، مقدار نوعي قدره 550 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 56,5 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 953,0 درهما لكل 1000 سيجارة."
+    textes:
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-III (tableau des quotités et du minimum de perception), p. 2617"
+        jo: "BO n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), édition en langue française, p. 2617"
+        lecture: "image, p. 13 du PDF (lu le 2026-12-31)"
+        cle: bo-7049bis-2021
+
+  - id: lf-2027-2027
+    periode: du 1er janvier 2027 au 31 décembre 2027
+    date_effet: "2027-01-01"        # art. 5-I : « ابتداء من فاتح يناير 2027 » (p. 9538)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Loi de finances 2027, lue dans son édition arabe : à compter du 1er janvier 2027, quotité spécifique de
+      645 dirhams pour 1 000 cigarettes, quotité ad valorem de 57,5 % du prix de vente public hors taxe sur la
+      valeur ajoutée et hors quotité spécifique, minimum de perception de 1 025 dirhams pour 1 000 cigarettes.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2027 إلى 31 دجنبر 2027"
+        nature: "قانون المالية 2027: ابتداء من فاتح يناير 2027، مقدار نوعي قدره 645 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 57,5 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار النوعي، وحد أدنى للتحصيل قدره 1025 درهما لكل 1000 سيجارة."
+    textes:
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition en langue arabe)"
+        article: "art. 5-I (art. 9, tableau G, ligne I), p. 9539"
+        jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9538-9539"
+        lecture: "image, p. 10 et 11 du PDF du corpus national-sources (lu le 2026-12-31)"
+        cle: bo-7568bis-2026
+
+  - id: lf-2027-2028
+    periode: du 1er janvier 2028 au 31 décembre 2028
+    date_effet: "2028-01-01"        # art. 5-II-1 : tableau « ابتداء من فاتح يناير 2028 » (p. 9539)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Loi de finances 2027, lue dans son édition arabe : à compter du 1er janvier 2028, quotité spécifique de
+      741 dirhams pour 1 000 cigarettes, quotité ad valorem de 58,5 % du prix de vente public hors taxe sur la
+      valeur ajoutée et hors quotité spécifique, minimum de perception de 1 097 dirhams pour 1 000 cigarettes.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2028 إلى 31 دجنبر 2028"
+        nature: "قانون المالية 2027: ابتداء من فاتح يناير 2028، مقدار نوعي قدره 741 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 58,5 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار النوعي، وحد أدنى للتحصيل قدره 1097 درهما لكل 1000 سيجارة."
+    textes:
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition en langue arabe)"
+        article: "art. 5-II-1 (calendrier 2028-2031), p. 9539"
+        jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
+        lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
+        cle: bo-7568bis-2026
+
+  - id: lf-2027-2029
+    periode: du 1er janvier 2029 au 31 décembre 2029
+    date_effet: "2029-01-01"        # art. 5-II-1 : tableau « ابتداء من فاتح يناير 2029 » (p. 9539)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Loi de finances 2027, lue dans son édition arabe : à compter du 1er janvier 2029, quotité spécifique de
+      838 dirhams pour 1 000 cigarettes, quotité ad valorem de 59,5 % du prix de vente public hors taxe sur la
+      valeur ajoutée et hors quotité spécifique, minimum de perception de 1 176 dirhams pour 1 000 cigarettes.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2029 إلى 31 دجنبر 2029"
+        nature: "قانون المالية 2027: ابتداء من فاتح يناير 2029، مقدار نوعي قدره 838 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 59,5 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار النوعي، وحد أدنى للتحصيل قدره 1176 درهما لكل 1000 سيجارة."
+    textes:
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition en langue arabe)"
+        article: "art. 5-II-1 (calendrier 2028-2031), p. 9539"
+        jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
+        lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
+        cle: bo-7568bis-2026
+
+  - id: lf-2027-2030
+    periode: du 1er janvier 2030 au 31 décembre 2030
+    date_effet: "2030-01-01"        # art. 5-II-1 : tableau « ابتداء من فاتح يناير 2030 » (p. 9539)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Loi de finances 2027, lue dans son édition arabe : à compter du 1er janvier 2030, quotité spécifique de
+      948 dirhams pour 1 000 cigarettes, quotité ad valorem de 60,5 % du prix de vente public hors taxe sur la
+      valeur ajoutée et hors quotité spécifique, minimum de perception de 1 261 dirhams pour 1 000 cigarettes.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2030 إلى 31 دجنبر 2030"
+        nature: "قانون المالية 2027: ابتداء من فاتح يناير 2030، مقدار نوعي قدره 948 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 60,5 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار النوعي، وحد أدنى للتحصيل قدره 1261 درهما لكل 1000 سيجارة."
+    textes:
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition en langue arabe)"
+        article: "art. 5-II-1 (calendrier 2028-2031), p. 9539"
+        jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
+        lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
+        cle: bo-7568bis-2026
+
+  - id: lf-2027-2031
+    periode: du 1er janvier 2031 au 31 décembre 2031
+    date_effet: "2031-01-01"        # art. 5-II-1 : tableau « ابتداء من فاتح يناير 2031 » (p. 9539)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Loi de finances 2027, lue dans son édition arabe : à compter du 1er janvier 2031, quotité spécifique de
+      1 053 dirhams pour 1 000 cigarettes, quotité ad valorem de 61,5 % du prix de vente public hors taxe sur la
+      valeur ajoutée et hors quotité spécifique, minimum de perception de 1 346 dirhams pour 1 000 cigarettes.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2031 إلى 31 دجنبر 2031"
+        nature: "قانون المالية 2027: ابتداء من فاتح يناير 2031، مقدار نوعي قدره 1053 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 61,5 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار النوعي، وحد أدنى للتحصيل قدره 1346 درهما لكل 1000 سيجارة."
+    textes:
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition en langue arabe)"
+        article: "art. 5-II-1 (calendrier 2028-2031), p. 9539"
+        jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
+        lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
+        cle: bo-7568bis-2026

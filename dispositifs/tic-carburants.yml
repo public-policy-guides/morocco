@@ -1,0 +1,104 @@
+# Dispositif « Taxes intérieures de consommation (TIC) sur les carburants : marquage » (Maroc), article 42 bis du dahir portant
+# loi n° 1-77-340 du 9 octobre 1977 (marquage des carburants).
+# Chapitre : site/fr|ar/fiscalite/index.qmd (sec-fiscalite-autres-tic) ; niveau 2 de vérification.
+# Sources : étapes lues sur l'IMAGE du Bulletin officiel (BO) conservé au corpus (BO fr 7259 bis, 7465 bis ; BO ar 7568 bis ;
+# lecture du 2026-12-31). Ce dispositif ne porte QUE le marquage, qui ne change pas la quotité (contrôle des produits mis à la
+# consommation). Les quotités (242,2 dirhams par hectolitre de gasoil, 376,4 dirhams d'essence) ne sont pas ici : le chapitre les
+# tire de l'avis A/3/22 du Conseil de la concurrence (BO 7140 bis, p. 1889-1890), qui n'est pas un texte de loi ; le décret
+# n° 2-96-629 du 31 juillet 1996 qu'il cite n'a pas été relu (à reconstituer via le BO de 1996).
+
+id: tic-carburants
+titre: Taxes intérieures de consommation sur les carburants, marquage fiscal (article 42 bis)
+traductions:
+  ar: {titre: 'الضرائب الداخلية على الاستهلاك المفروضة على المحروقات: وسم المحروقات (الفصل 42 مكرر)'}
+etapes:
+  - id: marquage-2025
+    periode: du 1er janvier 2025 au 31 décembre 2025
+    date_effet: "2025-01-01"        # art. 5-III-2 : « doivent être mis à la consommation à compter du 1er janvier 2025 » (p. 2927)
+    portee: rupture
+    statut: verifie
+    population: producteurs, importateurs et distributeurs de gasoil et de supercarburant
+    nature: >
+      La loi de finances 2024 ajoute au dahir de 1977 un article 42 bis : le gasoil et le supercarburant du
+      tableau C de l'article 9 ne peuvent être mis à la consommation que s'ils sont marqués selon des procédés
+      agréés par l'administration ; seuls des industriels et prestataires agréés par l'administration peuvent
+      produire ou fournir les marqueurs, et ils sont soumis à sa surveillance (art. 5-II). Le gasoil et le
+      supercarburant doivent être mis à la consommation dans ces conditions à compter du 1er janvier 2025
+      (art. 5-III-2).
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2025 إلى 31 دجنبر 2025"
+        nature: "يضيف قانون المالية 2024 إلى ظهير 1977 الفصل 42 مكررا: لا يمكن طرح الغازوال والوقود الممتاز المنصوص عليهما في الجدول C من المادة 9 للاستهلاك إلا إذا وسما وفق مساطر معتمدة من الإدارة؛ ولا يمكن إنتاج أو توريد مواد الوسم إلا للصناعيين ومقدمي الخدمات المعتمدين من الإدارة الخاضعين لمراقبتها (المادة 5-II). ويجب طرح الغازوال والوقود الممتاز للاستهلاك وفق هذه الشروط ابتداء من فاتح يناير 2025 (المادة 5-III-2)."
+    textes:
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-II (art. 42 bis) et III-2 (date), p. 2927"
+        jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2927"
+        lecture: "image, p. 17 du PDF (lu le 2026-12-31)"
+        cle: bo-7259bis-2023
+
+  - id: extension-2026
+    periode: du 1er janvier 2026 au 30 juin 2027
+    date_effet: "2026-01-01"        # art. 5-I : « A compter du 1er janvier 2026 » (p. 3830)
+    portee: rupture
+    statut: verifie
+    population: producteurs, importateurs et distributeurs de produits énergétiques du tableau C
+    nature: >
+      La loi de finances 2026 complète, à compter du 1er janvier 2026, l'article 42 bis : le marquage vise
+      désormais le gasoil, le supercarburant, le carburéacteur, les fuel oils, le propane liquéfié commercial et
+      le butane liquéfié commercial du tableau C. Le gasoil et le supercarburant ne sont mis à la consommation
+      marqués qu'à compter du 1er janvier 2028, de même que le carburéacteur, les fuel oils, le propane et le
+      butane liquéfiés commerciaux (art. 5-II-1) ; les dispositions de l'article 56-1 du dahir sont applicables à
+      compter du 1er janvier 2028 (art. 5-II-2). Ces dates sont avancées par la loi de finances 2027 (étapes
+      ci-dessous).
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2026 إلى 30 يونيو 2027"
+        nature: "يتمم قانون المالية 2026، ابتداء من فاتح يناير 2026، الفصل 42 مكررا: يشمل الوسم من الآن الغازوال والوقود الممتاز والكيروزين الخاص بالطائرات والفيول والبروبان المسيل التجاري والبوتان المسيل التجاري الواردة في الجدول C. ولا يطرح الغازوال والوقود الممتاز للاستهلاك موسومين إلا ابتداء من فاتح يناير 2028، وكذا الكيروزين والفيول والبروبان والبوتان المسيلان التجاريان (المادة 5-II-1)؛ وتسري أحكام الفصل 56-1 من الظهير ابتداء من فاتح يناير 2028 (المادة 5-II-2). وقد قدم قانون المالية 2027 هذه الآجال (المراحل أدناه)."
+    textes:
+      - titre: "Loi de finances n° 50-25 pour l'année budgétaire 2026 (article 5 : taxes intérieures de consommation)"
+        article: "art. 5-I (art. 42 bis) et II (dates d'effet), p. 3830"
+        jo: "BO n° 7465 bis du 25 joumada II 1447 (16 décembre 2025), édition en langue française, p. 3830"
+        lecture: "image, p. 22 du PDF (lu le 2026-12-31)"
+        cle: bo-7465bis-2025
+
+  - id: lf-2027-gasoil-supercarburant
+    periode: depuis le 1er juillet 2027 (gasoil et supercarburant)
+    date_effet: "2027-07-01"        # art. 5-II-2 (p. 9539-9540) : « ابتداء من فاتح يوليوز 2027 » pour le gasoil et le supercarburant
+    portee: rupture
+    statut: verifie
+    population: producteurs, importateurs et distributeurs de gasoil et de supercarburant
+    nature: >
+      La loi de finances 2027, lue dans son édition arabe, change l'article 5-II de la loi de finances 2026 : la
+      mise à la consommation du gasoil et du supercarburant marqués est avancée au 1er juillet 2027 (au lieu du
+      1er janvier 2028), de même que l'application de l'article 56-1 du dahir de 1977 à ces produits.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يوليوز 2027 (الغازوال والوقود الممتاز)"
+        nature: "يغير قانون المالية 2027 البند II من المادة 5 من قانون المالية 2026: يقدم الطرح للاستهلاك موسوما للغازوال والوقود الممتاز إلى فاتح يوليوز 2027 (بدل فاتح يناير 2028)، وكذا تطبيق الفصل 56-1 من ظهير 1977 على هذين المنتوجين."
+    textes:
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition en langue arabe)"
+        article: "art. 5-II-2, p. 9539-9540"
+        jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539-9540"
+        lecture: "image, p. 11 et 12 du PDF du corpus national-sources (lu le 2026-12-31)"
+        cle: bo-7568bis-2026
+
+  - id: lf-2027-fuel-oils
+    periode: depuis le 1er octobre 2027 (fuel oils)
+    date_effet: "2027-10-01"        # art. 5-II-2 (p. 9539-9540) : « ابتداء من فاتح أكتوبر 2027 » pour le fuel (la liste continue dans le texte, non lue au-delà de « الفيول »)
+    portee: rupture
+    statut: verifie
+    population: producteurs, importateurs et distributeurs de fuel oils
+    nature: >
+      La loi de finances 2027, lue dans son édition arabe, avance au 1er octobre 2027 la mise à la consommation
+      des fuel oils marqués (au lieu du 1er janvier 2028). Le texte lu ne précise pas, dans sa liste, le sort du
+      carburéacteur, du propane et du butane liquéfiés commerciaux.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح أكتوبر 2027 (الفيول)"
+        nature: "يقدم قانون المالية 2027 إلى فاتح أكتوبر 2027 الطرح للاستهلاك موسوما بالنسبة للفيول (بدل فاتح يناير 2028). ولا يحدد النص المقروء في لائحته مصير الكيروزين الخاص بالطائرات والبروبان والبوتان المسيلين التجاريين."
+    textes:
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition en langue arabe)"
+        article: "art. 5-II-2, p. 9539-9540"
+        jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539-9540"
+        lecture: "image, p. 11 et 12 du PDF du corpus national-sources (lu le 2026-12-31)"
+        cle: bo-7568bis-2026
