@@ -6,13 +6,51 @@
 # lecture du 2026-12-31). Série ouverte à la loi de finances 2013 (BO fr 6113 bis p. 3021, ar 6113 p. 6692 : lignes I-A tabac
 # brun et I-B autres tabacs, calendrier I-B 2014-2015) ; loi de finances 2017 (BO fr 6577 bis p. 679, ar 6577 p. 3463 : ligne I-A,
 # calendrier 2018-2019) ; lois de finances 2014-2016 et 2018 sans changement de la ligne I (texte OCR du BO : 2014 tableau A,
-# 2015 sans TIC, 2016 ligne III, 2018 tableau C). Valeurs antérieures à 2013 non cherchées. Textes de loi non recopiés.
+# 2015 sans TIC, 2016 ligne III, 2018 tableau C) ; loi de finances 2012 (BO fr 6048 p. 1992, ar 6048 p. 3157 : 61 % ad valorem
+# seul) ; loi de finances 2011 (BO 5904 bis) : tableau C seul. Valeurs antérieures non relues. Textes de loi non recopiés.
 
 id: tic-tabacs
 titre: Taxes intérieures de consommation sur les cigarettes (tableau G, ligne I)
 traductions:
   ar: {titre: 'الضرائب الداخلية على الاستهلاك المفروضة على السجائر (الجدول «ط»، السطر I)'}
 etapes:
+  - id: lf-2012
+    periode: du 17 mai 2012 au 31 décembre 2012
+    date_effet: "2012-05-17"        # art. 5 sans date d'effet propre : date du BO (17 mai 2012) ; LF 2011 (BO 5904 bis, art. 5) : tableau C seul (texte OCR)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      La loi de finances 2012, publiée au Bulletin officiel du 17 mai 2012, réécrit le tableau G de l'article
+      9 : les cigarettes y sont taxées par une seule quotité ad valorem de 61 % du prix de vente public hors
+      taxe sur la valeur ajoutée, hors coût du marquage fiscal, sans quotité spécifique ni minimum de
+      perception (35 % pour les cigares et cigarillos, 65 % pour les autres tabacs manufacturés). Le même
+      article abroge l'article 14 du dahir portant loi n° 1-77-340. L'article 5 ne fixe pas de date d'effet.
+      Les valeurs antérieures ne sont pas relues ; la loi de finances 2011 ne modifie que le tableau C.
+    traductions:
+      ar:
+        periode: "من 17 ماي 2012 إلى 31 دجنبر 2012"
+        nature: "يغير قانون المالية 2012، المنشور بالجريدة الرسمية بتاريخ 17 ماي 2012، الجدول «ط» من الفصل 9: تخضع فيه السجائر لمقدار قيمي واحد قدره 61 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة، دون كلفة العلامة الجبائية، بلا مقدار عيني ولا مبلغ أدنى للتحصيل (35 في المائة بالنسبة للسيكار الكبير والسيكار الصغير، و65 في المائة بالنسبة للتبغ المصنع الآخر). وتنسخ المادة نفسها أحكام الفصل 14 من الظهير الشريف بمثابة قانون رقم 1.77.340. ولا تحدد المادة 5 تاريخا للعمل بها. ولم تُقرأ القيم السابقة؛ ولا يغير قانون المالية 2011 إلا الجدول «ت»."
+    textes:
+      - titre: "Loi de finances n° 22-12 pour l'année budgétaire 2012 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 22.12 للسنة المالية 2012"
+            article: "المادة 5 (الفصل 9، الجدول «ط»)، ص. 1992 (النشرة الفرنسية)"
+        article: "art. 5 (art. 9, tableau G), p. 1992"
+        jo: "BO n° 6048 du 25 joumada II 1433 (17 mai 2012), édition en langue française, p. 1992"
+        lecture: "image, p. 6 du PDF (lu le 2026-12-31)"
+        cle: bo-6048-2012
+      - titre: "Loi de finances n° 22-12 pour l'année budgétaire 2012 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5 (art. 9, tableau G imprimé « ط »), p. 3156-3157"
+        jo: "BO (édition générale, en arabe) n° 6048 du 25 joumada II 1433 (17 mai 2012), p. 3156-3157"
+        lecture: "image, p. 7 du PDF (lu le 2026-12-31) ; chiffres identiques au français ; renvoi « * دون كلفة العلامة الجبائية »"
+        cle: bo-6048-2012-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 22.12 للسنة المالية 2012"
+            article: "المادة 5 (الفصل 9، الجدول «ط»)، ص. 3156-3157"
+
   - id: lf-2013
     periode: du 1er janvier 2013 au 31 décembre 2013
     date_effet: "2013-01-01"        # art. 5-I : « A compter du 1er janvier 2013 » (p. 3021)

@@ -1157,3 +1157,27 @@ citations:
   verifie_le: '2026-12-31'
   note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 9 du PDF (p. 3463)"
   note: Ajouté le 2026-12-31 (cigarettes 2013-2018), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO n° 6048 du 17 mai 2012
+  texte_cite: Loi de finances n° 22-12 pour l'année budgétaire 2012, art. 5 (TIC, tableau G, cigarettes)
+  url: https://www.sgg.gov.ma/BO/bo_fr/2012/BO_6048_Fr.pdf
+  cle: bo-6048-2012
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2012/BO_6048_Fr.pdf
+  sha256: cdf149d11b2622b57b5f9b809a34b5dfad87ec77f212442eb1efa34bdef84dbb
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 6 du PDF (p. 1992)"
+  note: Ajouté le 2026-12-31 (cigarettes 2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: "BO (édition générale, en arabe) n° 6048 du 17/05/2012"
+  texte_cite: "Loi de finances n° 22-12 pour 2012, art. 5 (TIC, tableau « ط », cigarettes) (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2012/BO_6048_Ar.pdf
+  cle: bo-6048-2012-ar
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2012/BO_6048_Ar.pdf
+  sha256: 8557c866fa9f97698d40ab6a01feb209b3a5f25e62eb212532b21207d55f337a
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 7 du PDF (p. 3156-3157)"
+  note: Ajouté le 2026-12-31 (cigarettes 2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
