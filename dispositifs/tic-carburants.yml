@@ -34,6 +34,9 @@ etapes:
         nature: "يضيف قانون المالية 2024 إلى ظهير 1977 الفصل 42 مكررا: لا يمكن طرح الغازوال والوقود الممتاز المنصوص عليهما في الجدول C من المادة 9 للاستهلاك إلا إذا وسما وفق مساطر معتمدة من الإدارة؛ ولا يمكن إنتاج أو توريد مواد الوسم إلا للصناعيين ومقدمي الخدمات المعتمدين من الإدارة الخاضعين لمراقبتها (المادة 5-II). ويجب طرح الغازوال والوقود الممتاز للاستهلاك وفق هذه الشروط ابتداء من فاتح يناير 2025 (المادة 5-III-2)."
     textes:
       - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
         article: "art. 5-II (art. 42 bis) et III-2 (date), p. 2927"
         jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2927"
         lecture: "image, p. 17 du PDF (lu le 2026-12-31)"
@@ -59,6 +62,9 @@ etapes:
         nature: "يتمم قانون المالية 2026، ابتداء من فاتح يناير 2026، الفصل 42 مكررا: يشمل الوسم من الآن الغازوال والوقود الممتاز والكيروزين الخاص بالطائرات والفيول والبروبان المسيل التجاري والبوتان المسيل التجاري الواردة في الجدول C. ولا يطرح الغازوال والوقود الممتاز للاستهلاك موسومين إلا ابتداء من فاتح يناير 2028، وكذا الكيروزين والفيول والبروبان والبوتان المسيلان التجاريان (المادة 5-II-1)؛ وتسري أحكام الفصل 56-1 من الظهير ابتداء من فاتح يناير 2028 (المادة 5-II-2). وقد قدم قانون المالية 2027 هذه الآجال (المراحل أدناه)."
     textes:
       - titre: "Loi de finances n° 50-25 pour l'année budgétaire 2026 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 50.25 للسنة المالية 2026"
         article: "art. 5-I (art. 42 bis) et II (dates d'effet), p. 3830"
         jo: "BO n° 7465 bis du 25 joumada II 1447 (16 décembre 2025), édition en langue française, p. 3830"
         lecture: "image, p. 22 du PDF (lu le 2026-12-31)"
@@ -80,6 +86,9 @@ etapes:
         nature: "يغير قانون المالية 2027 البند II من المادة 5 من قانون المالية 2026: يقدم الطرح للاستهلاك موسوما للغازوال والوقود الممتاز إلى فاتح يوليوز 2027 (بدل فاتح يناير 2028)، وكذا تطبيق الفصل 56-1 من ظهير 1977 على هذين المنتوجين."
     textes:
       - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition en langue arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
         article: "art. 5-II-2, p. 9539-9540"
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539-9540"
         lecture: "image, p. 11 et 12 du PDF du corpus national-sources (lu le 2026-12-31)"
@@ -101,6 +110,9 @@ etapes:
         nature: "يقدم قانون المالية 2027 إلى فاتح أكتوبر 2027 الطرح للاستهلاك موسوما بالنسبة للفيول (بدل فاتح يناير 2028). ولا يحدد النص المقروء في لائحته مصير الكيروزين الخاص بالطائرات والبروبان والبوتان المسيلين التجاريين."
     textes:
       - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition en langue arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
         article: "art. 5-II-2, p. 9539-9540"
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539-9540"
         lecture: "image, p. 11 et 12 du PDF du corpus national-sources (lu le 2026-12-31)"

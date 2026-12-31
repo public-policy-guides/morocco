@@ -582,3 +582,10 @@ BO ar 3389 bis p. 3007 (1.77.216, « باحداث » sans hamza, tel qu'imprimé
 BO 5210 est l'édition de traduction) ; 6495 bis p. 6442, 6445, 6446 (1.16.109, 1.16.110, 1.16.112) ; 6632 p. 7224 (1.17.109). Lecture : /tmp/retr-ar/note.md (juriste),
 titres recontrôlés sur l'image par la session ; une coquille de transcription du juriste corrigée (« المحدث بموجبه نظام للمعاشات المدنية », 60.03). Le titre de la clé
 bo-6495bis-2016-ar est rectifié (« المغير والمتمم بموجبه الظهير الشريف … الصادر في 20 من شوال 1397 »). Rien de forgé dans ce lot.
+
+## Titres ar des lois de finances (TVA/TIC) et des textes CNSS (2026-12-31, relais 124)
+
+`traductions.ar.titre` posé sur 36 entrées (tva, tic-*, cotisations-cnss) : titres **lus sur l'image** des éditions ar (LF : titre de la loi, « قانون المالية رقم … للسنة
+المالية … » ; CNSS : titre du décret ou du dahir), relevé du juriste (/tmp/titres-ar/note.md), trois titres recontrôlés par la session (1.18.104, 2.07.234, 2.14.14).
+Variantes imprimées gardées telles quelles (« يقضي » / « القاضي » ; « الصادر » / « بتاريخ ») ; « قانون الماليةرقم » sans espace dans les dahirs 2026 et 2027 n'est pas repris
+(seul le titre de la loi, correctement espacé, est cité). Rien de forgé.
