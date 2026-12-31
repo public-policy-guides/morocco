@@ -4,7 +4,7 @@
 
 هذا الجزء مسودّة. يقدّم بنية الأنظمة، ومقاييس نظام المعاشات المدنية بعد إصلاح 2016، وقواعد احتساب معاشات الصندوق الوطني للضمان الاجتماعي وإصلاح 2025، ثم الإسقاطات التي نشرها المجلس الأعلى للحسابات سنة 2013 وهيئة المراقبة سنة 2023. أما اشتراكات وتَعويضات [الأنظمة الأساسية](#g-regimes-base)، سنةً بسنة، فتوجد في الجزء المخصص للصناديق.
 
-<!-- TODO : modificatifs du dahir 1-77-216 et du décret 2-77-551 (RCAR) non relus au BO (liste dans docs/notes/note-rcar-modificatifs.md) ; paramètres de la CIMR et des régimes internes ; hypothèses des horizons de l'ACAPS. -->
+<!-- TODO : paramètres de la CIMR et des régimes internes ; hypothèses des horizons de l'ACAPS. -->
 <!-- Dispositif : dispositifs/retraites.yml (dispositions datées du chapitre, niveau 2 de vérification). -->
 
 {{< include _gen/overview-policies.md >}}
