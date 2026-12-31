@@ -90,11 +90,11 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         LF 2008 art. 5 bis cigares 25 %, BO fr 5591 bis p. 1748 / ar 5591 p. 4608 ; LF 2005-2007, 2009-2011 sans tableau G ; aucun
         décret tabacs ratifié par les LF 2005-2013. ATTENTION : les BO fr 5487 bis, 5591 bis, 5695 bis ont une couche texte chiffrée
         (décalage de 29 : chr(ord(c)+29)) ; un grep direct n'y trouve rien) ; [ ] avant 2003 : redevance de 65 % du chiffre d'affaires
-        de la Régie des tabacs (rapport BAM 2003, BO 5292 bis p. 234 ; texte primaire à trouver) ; [~] contenu de
+        de la Régie des tabacs (rapport BAM 2003, BO 5292 bis p. 234 ; texte primaire à trouver) ; [x] contenu de
         l'art. 14 abrogé (relais 128 : rédaction de 1977 = complément de taxe sur la transformation des vins ordinaires, BO fr
         3389 bis, PDF p. 11, OCR ; la LF 2010 récrit les art. 10-12 et 15 (marques fiscales) et abroge 13 et 54 bis sans toucher
         14, BO 5800 bis p. 1740 ; reste à voir si l'art. 14 a été récrit entre 1977 et 2012 ; puis préciser dans la nature de
-        lf-2012 de tic-tabacs que cette abrogation ne vise pas les tabacs) ; [ ] affectation de 1,6 % du prix au Fonds d'appui à la cohésion sociale, LF 2012 p. 2000-2001, non versée) ; [x] plancher de recettes (LF 2013 art. 5-III 53,6 %, p. 3022 / ar 6692 ;
+        lf-2012 de tic-tabacs que cette abrogation ne vise pas les tabacs ; FAIT relais 129, nature fr + ar) ; [x] affectation de 1,6 % au Fonds d'appui à la cohésion sociale : LF 2012 art. 18-II, BO fr 6048 p. 2001 / ar p. 3167-3168, images ; versée au chapitre fiscalité fr + ar, à la nature de lf-2012 et citée au volume prestations (relais 129) ; [ ] sort de l'affectation de 1,6 % après 2012 (LF ultérieures, LF 2021 art. 15 qui renomme le compte) non lu) ; [x] plancher de recettes (LF 2013 art. 5-III 53,6 %, p. 3022 / ar 6692 ;
         LF 2019 art. 5-II 58 %, p. 1968 / ar 9617 ; LF 2021 art. 5-II, p. 2045 / ar 8370 ; abrogé LF 2022 art. 5-II, p. 2617 / ar 10496 ; images)
         versé au chapitre fr + ar (relais 126) ; [x] décret 2-96-629
         (relais 123 : BO fr 4400 p. 443 / ar p. 1450 ; gasoil seul 242,2 DH/hl, pas de date d'effet ; versé fr + ar) ; [x] dahir
