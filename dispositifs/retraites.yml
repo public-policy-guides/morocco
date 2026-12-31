@@ -100,8 +100,17 @@ etapes:
         cle: bo-3389bis-1977
         traductions:
           ar:
-            titre: "Dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de retraite"
+            titre: "ظهير شريف بمثابة قانون رقم 1.77.216 بتاريخ 20 شوال 1397 (4 أكتوبر 1977) يتعلق باحداث نظام جماعي لمنح رواتب التقاعد"
             article: "الفصلان 1 و2، ص. 1246 ؛ الفصول 15 إلى 17 و19 و20، ص. 1247 (النشرة الفرنسية) ؛ الفصل 63، ص. 1251"
+      - titre: "Dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de retraite (texte du BO en arabe)"
+        article: "art. 1 et 2, p. 3007 (titre p. 3007)"
+        jo: "BO (édition générale, en arabe) n° 3389 bis du 29 chaoual 1397 (13 octobre 1977), p. 3007-3012"
+        lecture: "image, p. 31 du PDF (titre et art. 1-2 relus le 2026-12-31) ; autres articles cités d'après l'édition française"
+        cle: bo-3389bis-1977-ar
+        traductions:
+          ar:
+            titre: "ظهير شريف بمثابة قانون رقم 1.77.216 بتاريخ 20 شوال 1397 (4 أكتوبر 1977) يتعلق باحداث نظام جماعي لمنح رواتب التقاعد"
+            article: "الفصلان 1 و2، ص. 3007"
 
   - id: loi-18-96-decret-2-96-318
     periode: "depuis janvier 1996 (minimum des pensions de la CNSS)"
@@ -126,7 +135,7 @@ etapes:
         cle: bo-4432-1996
         traductions:
           ar:
-            titre: "Loi n° 18-96 instituant un montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale"
+            titre: "قانون رقم 18.96 يتعلق بالمبلغ الأدنى لرواتب الزمانة أو الشيخوخة التي يصرفها الصندوق الوطني للضمان الاجتماعي"
             article: "مادة فريدة، ص. 750 (النشرة الفرنسية)"
       - titre: Décret n° 2-96-318 du 1er joumada II 1417 (14 octobre 1996) fixant le montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale
         article: art. 1 et 2, p. 750
@@ -135,8 +144,26 @@ etapes:
         cle: bo-4432-1996
         traductions:
           ar:
-            titre: "Décret n° 2-96-318 du 1er joumada II 1417 (14 octobre 1996) fixant le montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale"
+            titre: "مرسوم رقم 2.96.318 صادر في فاتح جمادى الآخرة 1417 (14 أكتوبر 1996) بتحديد المبلغ الأدنى لرواتب الزمانة أو الشيخوخة التي يصرفها الصندوق الوطني للضمان الاجتماعي"
             article: "المادتان 1 و2، ص. 750 (النشرة الفرنسية)"
+      - titre: "Loi n° 18-96 instituant un montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale (texte du BO en arabe)"
+        article: "article unique, p. 2559"
+        jo: "BO (édition générale, en arabe) n° 4432 du 9 rejeb 1417 (21 novembre 1996), p. 2559-2560"
+        lecture: "image, p. 5 du PDF (lu le 2026-12-31) ; dahir de promulgation n° 1.96.104 du 21 rabii I 1417 (7 août 1996), même page"
+        cle: bo-4432-1996-ar
+        traductions:
+          ar:
+            titre: "قانون رقم 18.96 يتعلق بالمبلغ الأدنى لرواتب الزمانة أو الشيخوخة التي يصرفها الصندوق الوطني للضمان الاجتماعي"
+            article: "مادة فريدة، ص. 2559"
+      - titre: "Décret n° 2-96-318 du 1er joumada II 1417 (14 octobre 1996) fixant le montant minimum des pensions d'invalidité ou de vieillesse servies par la Caisse nationale de sécurité sociale (texte du BO en arabe)"
+        article: "art. 1 et 2, p. 2559-2560"
+        jo: "BO (édition générale, en arabe) n° 4432 du 9 rejeb 1417 (21 novembre 1996), p. 2559-2560"
+        lecture: "image, p. 5-6 du PDF (lu le 2026-12-31) ; 500 DH par mois (art. 1), à compter du 1er janvier 1996 (art. 2)"
+        cle: bo-4432-1996-ar
+        traductions:
+          ar:
+            titre: "مرسوم رقم 2.96.318 صادر في فاتح جمادى الآخرة 1417 (14 أكتوبر 1996) بتحديد المبلغ الأدنى لرواتب الزمانة أو الشيخوخة التي يصرفها الصندوق الوطني للضمان الاجتماعي"
+            article: "المادتان 1 و2، ص. 2559-2560"
 
   - id: loi-19-97
     periode: "depuis juin 1997 (loi n° 19-97, contribution de l'État de 7 %)"
@@ -163,8 +190,17 @@ etapes:
         cle: bo-4518-1997
         traductions:
           ar:
-            titre: "Loi n° 19-97 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles"
+            titre: "ظهير شريف رقم 1.97.167 صادر في 27 من ربيع الأول 1418 (2 أغسطس 1997) بتنفيذ القانون رقم 19.97 القاضي بتغيير وتتميم القانون رقم 011.71 بتاريخ 12 من ذي القعدة 1391 (30 ديسمبر 1971) المحدث بموجبه نظام المعاشات المدنية"
             article: "المادة 1 (الفصل 24 مكررا)، ص. 891-892 ؛ المادتان 3 و4، ص. 892 (النشرة الفرنسية)"
+      - titre: "Loi n° 19-97 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles (texte du BO en arabe)"
+        article: "art. 1, 3 et 4, p. 3743-3745"
+        jo: "BO (édition générale, en arabe) n° 4518 du 15 joumada I 1418 (18 septembre 1997), p. 3743-3745"
+        lecture: "image, p. 25-27 du PDF (lu le 2026-12-30)"
+        cle: bo-4518-1997-ar
+        traductions:
+          ar:
+            titre: "ظهير شريف رقم 1.97.167 صادر في 27 من ربيع الأول 1418 (2 أغسطس 1997) بتنفيذ القانون رقم 19.97 القاضي بتغيير وتتميم القانون رقم 011.71 بتاريخ 12 من ذي القعدة 1391 (30 ديسمبر 1971) المحدث بموجبه نظام المعاشات المدنية"
+            article: "المواد 1 و3 و4، ص. 3743-3745"
 
   - id: loi-60-03
     periode: "depuis janvier 2004 (loi n° 60-03, relèvement progressif de la retenue et de la contribution à 10 %)"
@@ -189,8 +225,17 @@ etapes:
         cle: bo-5210-2004-cmr
         traductions:
           ar:
-            titre: "Loi n° 60-03 modifiant les articles 16, 19 et 24 bis de la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles"
+            titre: "قانون رقم 60.03 يقضي بتغيير الفصول 16 و19 و24 مكرر من القانون رقم 011.71 بتاريخ 12 من ذي القعدة 1391 (30 ديسمبر 1971) المحدث بموجبه نظام للمعاشات المدنية"
             article: "المادتان 1 و2، ص. 716 (النشرة الفرنسية)"
+      - titre: "Loi n° 60-03 modifiant les articles 16, 19 et 24 bis de la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles (texte du BO en arabe)"
+        article: "art. 1 et 2, p. 1877"
+        jo: "BO (édition générale, en arabe) n° 5207 du 6 rabii I 1425 (26 avril 2004), p. 1877"
+        lecture: "image, p. 55 du PDF (lu le 2026-12-31) ; le texte n'est pas au BO ar 5210 : le BO 5210 est l'édition de traduction officielle ; 8, 9 et 10 % au 1er janvier 2004, 2005 et 2006 comme en français ; dahir de promulgation n° 1.04.14 (Tanger, 21 avril 2004)"
+        cle: bo-5207-2004-ar
+        traductions:
+          ar:
+            titre: "قانون رقم 60.03 يقضي بتغيير الفصول 16 و19 و24 مكرر من القانون رقم 011.71 بتاريخ 12 من ذي القعدة 1391 (30 ديسمبر 1971) المحدث بموجبه نظام للمعاشات المدنية"
+            article: "المادتان 1 و2، ص. 1877"
 
   - id: decret-2-08-360
     periode: "depuis juillet 2008 (minimum de pension de la CNSS : 600 DH)"
@@ -306,7 +351,7 @@ etapes:
         cle: bo-6496-2016
         traductions:
           ar:
-            titre: "Dahir n° 1-16-109 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 71-14 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles"
+            titre: "ظهير شريف رقم 1.16.109 صادر في 16 من ذي القعدة 1437 (20 أغسطس 2016) بتنفيذ القانون رقم 71.14 المغير والمتمم بموجبه القانون رقم 011.71 بتاريخ 12 من ذي القعدة 1391 (30 ديسمبر 1971) المحدث بموجبه نظام المعاشات المدنية"
             article: "المادة 1 (الفصل 12، ص. 1380 ؛ الفصول 16 و19 و24 مكررا، ص. 1381) ؛ المادة 2 (الفصل 12 ثالثا، ص. 1381-1382) ؛ المادة 4، ص. 1382 (النشرة الفرنسية)"
       - titre: Dahir n° 1-16-110 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 72-14 fixant la limite d'âge des fonctionnaires et personnels affiliés au régime de pensions civiles
         article: art. 1, p. 1383
@@ -315,8 +360,26 @@ etapes:
         cle: bo-6496-2016
         traductions:
           ar:
-            titre: "Dahir n° 1-16-110 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 72-14 fixant la limite d'âge des fonctionnaires et personnels affiliés au régime de pensions civiles"
+            titre: "ظهير شريف رقم 1.16.110 صادر في 16 من ذي القعدة 1437 (20 أغسطس 2016) بتنفيذ القانون رقم 72.14 المحددة بموجبه السن التي يجب أن يحال فيها على التقاعد الموظفون والمستخدمون المنخرطون في نظام المعاشات المدنية"
             article: "المادة الأولى، ص. 1383 (النشرة الفرنسية)"
+      - titre: "Dahir n° 1-16-109 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 71-14 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles (texte du BO en arabe)"
+        article: "loi 71-14, art. 1 (art. 12, 12 ter, 13, 16), 3 et 4, p. 6442-6445"
+        jo: "BO (édition générale, en arabe) n° 6495 bis du 26 kaada 1437 (30 août 2016), p. 6442-6445"
+        lecture: "image, p. 2-5 du PDF (lu le 2026-12-31) ; « 12 ter » se dit « الفصل 12 المكرر مرتين » ; annuité 2,5 % avant et 2 % à compter du 1er janvier 2017 ; minimum transitoire 1 200 puis 1 350 DH (art. 3), retenue transitoire 11, 12 et 13 % (art. 4)"
+        cle: bo-6495bis-2016-pc-ar
+        traductions:
+          ar:
+            titre: "ظهير شريف رقم 1.16.109 صادر في 16 من ذي القعدة 1437 (20 أغسطس 2016) بتنفيذ القانون رقم 71.14 المغير والمتمم بموجبه القانون رقم 011.71 بتاريخ 12 من ذي القعدة 1391 (30 ديسمبر 1971) المحدث بموجبه نظام المعاشات المدنية"
+            article: "القانون رقم 71.14، المادة الأولى (الفصول 12 و12 المكرر مرتين و13 و16) والمادتان 3 و4، ص. 6442-6445"
+      - titre: "Dahir n° 1-16-110 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 72-14 fixant la limite d'âge des fonctionnaires et personnels affiliés au régime de pensions civiles (texte du BO en arabe)"
+        article: "loi 72-14, art. 1, p. 6445"
+        jo: "BO (édition générale, en arabe) n° 6495 bis du 26 kaada 1437 (30 août 2016), p. 6445"
+        lecture: "image, p. 5 du PDF (lu le 2026-12-31) ; limite d'âge 63 ans ; 60 ans pour les nés avant 1957, puis six mois de plus par année de naissance jusqu'à 62 ans et 6 mois (nés en 1961) ; 65 ans pour les enseignants-chercheurs et les ambassadeurs"
+        cle: bo-6495bis-2016-pc-ar
+        traductions:
+          ar:
+            titre: "ظهير شريف رقم 1.16.110 صادر في 16 من ذي القعدة 1437 (20 أغسطس 2016) بتنفيذ القانون رقم 72.14 المحددة بموجبه السن التي يجب أن يحال فيها على التقاعد الموظفون والمستخدمون المنخرطون في نظام المعاشات المدنية"
+            article: "القانون رقم 72.14، المادة الأولى، ص. 6445"
 
   - id: loi-99-15
     periode: "depuis décembre 2017 (loi n° 99-15, régime de pensions des travailleurs non salariés)"
@@ -345,8 +408,17 @@ etapes:
         cle: bo-6632-2017
         traductions:
           ar:
-            titre: "Dahir n° 1-17-109 du 16 rabii I 1439 (5 décembre 2017) portant promulgation de la loi n° 99-15 instituant un régime de pensions pour les catégories des professionnels, des travailleurs indépendants et des personnes non salariées exerçant une activité libérale"
+            titre: "ظهير شريف رقم 1.17.109 صادر في 16 من ربيع الأول 1439 (5 ديسمبر 2017) بتنفيذ القانون رقم 99.15 بإحداث نظام للمعاشات لفائدة فئات المهنيين والعمال المستقلين والأشخاص غير الأجراء الذين يزاولون نشاطا خاصا"
             article: "المواد 1 إلى 5 و8، ص. 1354 ؛ المواد 12 إلى 16، ص. 1355 ؛ المادة 54، ص. 1359 (النشرة الفرنسية)"
+      - titre: "Dahir n° 1-17-109 du 16 rabii I 1439 (5 décembre 2017) portant promulgation de la loi n° 99-15 instituant un régime de pensions pour les catégories des professionnels, des travailleurs indépendants et des personnes non salariées exerçant une activité libérale (texte du BO en arabe)"
+        article: "art. 1, 8, 12, 14 à 16, 20 à 26 et 54, p. 7224-7231"
+        jo: "BO (édition générale, en arabe) n° 6632 du 2 rabii II 1439 (21 décembre 2017), p. 7224-7231"
+        lecture: "image, p. 4-11 du PDF (lu le 2026-12-31) ; titre et art. 1 p. 7224"
+        cle: bo-6632-2017-ar
+        traductions:
+          ar:
+            titre: "ظهير شريف رقم 1.17.109 صادر في 16 من ربيع الأول 1439 (5 ديسمبر 2017) بتنفيذ القانون رقم 99.15 بإحداث نظام للمعاشات لفائدة فئات المهنيين والعمال المستقلين والأشخاص غير الأجراء الذين يزاولون نشاطا خاصا"
+            article: "المواد 1 و8 و12 و14 إلى 16 و20 إلى 26 و54، ص. 7224-7231"
 
   - id: pension-minimale-1500-2018
     periode: "depuis janvier 2018 (pension minimale de 1 500 DH : pensions civiles, pensions militaires et RCAR)"
@@ -373,7 +445,7 @@ etapes:
         cle: bo-6496-2016
         traductions:
           ar:
-            titre: "Dahir n° 1-16-109 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 71-14 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles"
+            titre: "ظهير شريف رقم 1.16.109 صادر في 16 من ذي القعدة 1437 (20 أغسطس 2016) بتنفيذ القانون رقم 71.14 المغير والمتمم بموجبه القانون رقم 011.71 بتاريخ 12 من ذي القعدة 1391 (30 ديسمبر 1971) المحدث بموجبه نظام المعاشات المدنية"
             article: "المادة 1 (الفصل 13)، ص. 1380-1381 ؛ المادة 3، ص. 1382 (النشرة الفرنسية)"
       - titre: Dahir n° 1-16-112 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 96-15 modifiant et complétant le dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de retraite
         article: "art. 1 (art. 35 bis) et art. 2, p. 1384 (même page : loi n° 95-15, art. 15, pensions militaires)"
@@ -382,8 +454,17 @@ etapes:
         cle: bo-6496-2016
         traductions:
           ar:
-            titre: "Dahir n° 1-16-112 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 96-15 modifiant et complétant le dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de retraite"
+            titre: "ظهير شريف رقم 1.16.112 صادر في 16 من ذي القعدة 1437 (20 أغسطس 2016) بتنفيذ القانون رقم 96.15 المغير والمتمم بموجبه الظهير الشريف بمثابة قانون رقم 1.77.216 الصادر في 20 من شوال 1397 (4 أكتوبر 1977) المتعلق بإحداث نظام جماعي لمنح رواتب التقاعد"
             article: "المادة 1 (الفصل 35 المكرر) والمادة 2، ص. 1384 (النشرة الفرنسية)"
+      - titre: "Dahir n° 1-16-112 du 16 kaada 1437 (20 août 2016) portant promulgation de la loi n° 96-15 modifiant et complétant le dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de retraite (texte du BO en arabe)"
+        article: "art. 1 (art. 35 bis) et 2, p. 6446-6447"
+        jo: "BO (édition générale, en arabe) n° 6495 bis du 26 kaada 1437 (30 août 2016), p. 6446-6447"
+        lecture: "image, p. 6-7 du PDF (lu le 2026-12-27 ; titre relu le 2026-12-31)"
+        cle: bo-6495bis-2016-ar
+        traductions:
+          ar:
+            titre: "ظهير شريف رقم 1.16.112 صادر في 16 من ذي القعدة 1437 (20 أغسطس 2016) بتنفيذ القانون رقم 96.15 المغير والمتمم بموجبه الظهير الشريف بمثابة قانون رقم 1.77.216 الصادر في 20 من شوال 1397 (4 أكتوبر 1977) المتعلق بإحداث نظام جماعي لمنح رواتب التقاعد"
+            article: "المادة الأولى (الفصل 35 مكرر) والمادة 2، ص. 6446-6447"
 
   - id: decret-2-20-935
     periode: "depuis août 2021 (RCAR : revalorisation, anticipation, ajournement)"
