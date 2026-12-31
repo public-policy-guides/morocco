@@ -8800,5 +8800,61 @@
     },
     "note": "BO ar n° 6577 du 17 ramadan 1438 (12 juin 2017), PDF image (imprimé = PDF + 3454) : loi de finances à partir de la p. 3457 ; art. 5-I et II (tableau « ط », السطر I-أ), p. 3463 ; lus sur l'image le 2026-12-31. L'édition ar paraît au numéro ordinaire.",
     "title-short": "BO 6577 ar (2017)"
+  },
+  {
+    "id": "bo-6048-2012",
+    "type": "legislation",
+    "title": "Loi de finances n° 22-12 pour l'année budgétaire 2012",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "6048",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2012/BO_6048_Fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          5,
+          17
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "BO n° 6048 du 25 joumada II 1433 (17 mai 2012), PDF image (imprimé = PDF + 1986) : art. 5 (TIC, tableau G : cigarettes 61 % du prix de vente public hors TVA, hors coût du marquage fiscal ; abrogation de l'art. 14 du dahir portant loi n° 1-77-340), p. 1991-1992 ; lu sur l'image le 2026-12-31.",
+    "title-short": "BO 6048 (2012)"
+  },
+  {
+    "id": "bo-6048-2012-ar",
+    "type": "legislation",
+    "title": "قانون المالية رقم 22.12 للسنة المالية 2012",
+    "container-title": "الجريدة الرسمية",
+    "number": "6048",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/2012/BO_6048_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          5,
+          17
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "BO ar n° 6048 du 25 joumada II 1433 (17 mai 2012), PDF image (imprimé = PDF + 3150) : art. 5 (tableau « ط »), p. 3156-3157 ; lu sur l'image le 2026-12-31.",
+    "title-short": "BO 6048 ar (2012)"
   }
 ]

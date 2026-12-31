@@ -81,8 +81,11 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         [x] cigarettes 2013-2018 (relais 126) : LF 2013 (BO fr 6113 bis p. 3021 / ar 6113 p. 6692, image : I-A tabac brun 217/25 %/265,
         I-B autres 214/50 %/500, calendrier I-B 2014 332/40 %/533 et 2015 462/25 %/567) ; LF 2017 (BO fr 6577 bis p. 679 / ar 6577 p. 3463,
         image : I-A 315/25 %/386 au 12/6/2017, date du BO faute de date d'effet ; 2018 388/476 ; 2019 prévu 462/567, remplacé par la ligne
-        unique de la LF 2019 à 630) ; LF 2014-2016 et 2018 sans changement de la ligne I (texte OCR) ; [ ] cigarettes avant 2013 (LF 2012
-        et antérieures : LF 2010 BO 5800 bis sans OCR ; LF 2011 et LF 2012 absentes du corpus, capture SGG à faire ; à reprendre après le lot) ; [x] plancher de recettes (LF 2013 art. 5-III 53,6 %, p. 3022 / ar 6692 ;
+        unique de la LF 2019 à 630) ; LF 2014-2016 et 2018 sans changement de la ligne I (texte OCR) ; [x] LF 2012 (relais 127 : BO fr 6048
+        p. 1992 / ar 6048 p. 3157, images : cigarettes 61 % ad valorem seul, cigares 35 %, autres 65 % ; art. 14 du dahir abrogé ;
+        effet au BO, 17/5/2012 ; étape lf-2012 + chapitre) ; LF 2011 (BO 5904 bis) : tableau C seul ; [ ] cigarettes avant le
+        17/5/2012 (LF 2010 BO 5800 bis sans OCR ; décrets de l'art. 2 des LF, qui autorisent à modifier les TIC ; contenu de
+        l'art. 14 abrogé ; affectation de 1,6 % du prix au Fonds d'appui à la cohésion sociale, LF 2012 p. 2000-2001, non versée) ; [x] plancher de recettes (LF 2013 art. 5-III 53,6 %, p. 3022 / ar 6692 ;
         LF 2019 art. 5-II 58 %, p. 1968 / ar 9617 ; LF 2021 art. 5-II, p. 2045 / ar 8370 ; abrogé LF 2022 art. 5-II, p. 2617 / ar 10496 ; images)
         versé au chapitre fr + ar (relais 126) ; [x] décret 2-96-629
         (relais 123 : BO fr 4400 p. 443 / ar p. 1450 ; gasoil seul 242,2 DH/hl, pas de date d'effet ; versé fr + ar) ; [x] dahir
