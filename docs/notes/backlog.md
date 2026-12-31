@@ -50,7 +50,9 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     retraites.yml : 15 étapes (1971-2025) lues sur l'image ; 14 entrées au registre. Niveaux du noyau : 5/5 au niveau 3
     (fr + ar) ; avant : cotisations 2, fiscalité 1, prestations 1, compensation 1, retraites 1. Style du noyau 18 → 9.
     [ ] Retraites : éditions ar non ouvertes (BO 3389 bis, 4432, 4518, 5210, 6495 bis, 6632, 7014) ; natures ar à relire
-        (relecture-ar.md) ; dates d'effet non lues (loi 011-71, dahir-loi 1972, décret 2-20-935) ; décrets non relus
+        (relecture-ar.md) ; [x] dates d'effet (relais 123) : loi 011-71 art. 61 → 1/1/1972 (BO ar 3087 bis p. 3403) ;
+        dahir-loi 1-72-184 art. 87 → 1/10/1972 (BO ar 3121 p. 2188 ; texte fr au BO 3119 du 9/8/1972, non ouvert) ;
+        décret 2-20-935 sans clause (art. 4 = exécution, BO ar 7014 p. 6286 ; titre ar repris, clé au registre) ; décrets non relus
         (2-77-551, 2-92-926, 2-12-359, 2-18-625, forfaits 2021-2023, revalorisations CNSS) ; chapitre : art. 41 RCAR
         à la p. 1249 (non 1246/1248).
     [x] TVA/TIC (relais 121) : dispositifs tva, tic-boissons, tic-sucre, tic-tabacs, tic-carburants (marquage) ; étapes lues
