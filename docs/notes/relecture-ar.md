@@ -546,3 +546,15 @@ Où : `dispositifs/retraites.yml`, champs `traductions.ar` (periode, nature, tit
   « المبلغ الأدنى »، « الفصل 35 المكرر »). Forgé, à relire : « القسط السنوي القابل للتصفية » (repris de l'art. 9 de la loi 011.71), « أجرة المرجع » (pour « salaire de référence »),
   « الدخل الجزافي » (pour « revenu forfaitaire »), « نظام المعاشات للعاملين غير الأجراء ».
 Question au relecteur : confirmer ces termes et remplacer les titres fr par les titres des éditions ar listées.
+
+## Dispositifs TVA et TIC (dispositifs/tva.yml, tic-boissons.yml, tic-sucre.yml, tic-tabacs.yml, tic-carburants.yml, GUI-69, 2026-12-31)
+
+Où : champs `traductions.ar` (titre du dispositif, periode, nature) de chaque étape ; **aucun titre ar de texte** (`textes[].traductions`) : les textes sont lus sur les éditions fr
+(BO 5487 bis, 6736 bis, 6838 bis, 6944 bis, 7049 bis, 7154 bis, 7259 bis, 7465 bis), sauf la loi de finances 2027 (BO 7568 bis, édition ar, p. 9538-9540), dont le titre ar
+(« قانون المالية رقم 60.26 للسنة المالية 2027 ») n'a pas été relu sur l'image. Les éditions ar de 6736 bis, 6838 bis, 6944 bis, 7049 bis, 7154 bis, 7259 bis, 7465 bis sont à ouvrir.
+- **Périodes et natures en arabe : rédigées pour ce dossier**, à partir des textes fr (sauf TIC 2027, lu sur l'image ar). Termes forgés à relire : « الوكلاء المحصلون » (agents démarcheurs),
+  « التصفية الذاتية » (autoliquidation), « المقدار القيمي / النوعي » (quotité ad valorem / spécifique, termes lus au BO ar 7568 bis), « مشروب مستخلص الشعير » (boisson aux extraits de malt),
+  « الكيروزين الخاص بالطائرات » (carburéacteur), « الوسم » (marquage), « العلامات الجبائية » (marques fiscales), « الأشربة » (sirops), « معجون الدهن » (pâte à tartiner),
+  « الحلويات الصناعية والبسكويت », « حبوب الفطور » (céréales de petit déjeuner), « المربى والمرملاد ».
+- Les lettres des lignes (أ…ح) de l'article 247-XXXXI en arabe sont celles de l'ordre A à H du texte fr, non relues dans l'édition ar.
+Question au relecteur : confirmer ces termes et fournir les titres des éditions ar.

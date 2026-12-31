@@ -379,11 +379,12 @@ citations:
   cle: bo-5487bis-2007
   fichiers:
   - dispositifs/impot-revenu.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2007/bo_5487-bis_fr.pdf
   sha256: 3e08e24d70228d92f2fbf5cefa41265d547a387256e0e4401180d7e2cef663e9
   verifie_le: '2026-12-31'
-  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : texte décodé, page lue'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : texte décodé, page lue; TVA : lecture sur image, p. 49-50 et 5-6 du PDF (2026-12-31)'
   note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
 - jo: BO (en arabe) n° 5695 bis du 31 décembre 2008
   texte_cite: Loi de finances n° 40-08 pour l'année budgétaire 2009 (dahir n° 1-08-147 du 30 décembre 2008)
@@ -415,11 +416,13 @@ citations:
   cle: bo-7154bis-2022
   fichiers:
   - dispositifs/impot-revenu.yml
+  - dispositifs/tic-boissons.yml
+  - dispositifs/tic-sucre.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2022/BO_7154-bis_Fr.pdf
   sha256: fbef899c8dd5ebf2a500ffbcad10e1469f8efc5918c2e7e6528ba0be28753d70
   verifie_le: '2026-12-31'
-  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte; TIC : lecture sur image, p. 22-23 du PDF (2026-12-31)'
   note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
 - jo: BO n° 7362 du 19 décembre 2024
   texte_cite: Loi de finances n° 60-24 pour l'année budgétaire 2025 (dahir n° 1-24-65 du 13 décembre 2024)
@@ -439,22 +442,27 @@ citations:
   cle: bo-7465bis-2025
   fichiers:
   - dispositifs/impot-revenu.yml
+  - dispositifs/tva.yml
+  - dispositifs/tic-carburants.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2025/BO_7465-bis_fr.pdf
   sha256: 053a070a4026b69ab963b72514e4d7347f5a541ebe31cb14a7cd7a738cf3fe2f
   verifie_le: '2026-12-31'
-  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte; TVA et TIC : lecture sur image, p. 22, 23, 25 et 26 du PDF (2026-12-31)'
   note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
 - jo: BO (en arabe) n° 7568 bis du 11 décembre 2026
   texte_cite: Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026)
   cle: bo-7568bis-2026
   fichiers:
   - dispositifs/impot-revenu.yml
+  - dispositifs/tic-boissons.yml
+  - dispositifs/tic-tabacs.yml
+  - dispositifs/tic-carburants.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/bo-7568-bis-ar-2026-lf2027.pdf
   sha256: 4f6f50ac15c783bbe062c6ce9792c6ea0e9e8ca315c8981382781a208c070246
   verifie_le: '2026-12-31'
-  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte; TIC : lecture sur image, p. 10 à 12 du PDF (2026-12-31)'
   note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
 - jo: "BO (édition française) n° 1480 du 7 mars 1941"
   texte_cite: "Dahir du 25 février 1941 (28 moharrem 1360) instituant une caisse de compensation"
@@ -735,3 +743,66 @@ citations:
   note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 3 du PDF (lu le 2026-12-31)'
   note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
     analogie avec les entrées existantes (non rouverte).
+- jo: BO n° 7259 bis du 25 décembre 2023
+  texte_cite: Loi de finances n° 55-23 pour l'année budgétaire 2024 (dahir n° 1-23-91 du 14 décembre 2023)
+  url: https://www.sgg.gov.ma/BO/FR/2873/2023/BO_7259-bis_fr.pdf
+  cle: bo-7259bis-2023
+  fichiers:
+  - dispositifs/tva.yml
+  - dispositifs/tic-boissons.yml
+  - dispositifs/tic-sucre.yml
+  - dispositifs/tic-carburants.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2023/BO_7259-bis_fr.pdf
+  sha256: 4f9ea84f48a31b862a95089476a8ca4d06265f4d2ac7e0197ba558f3b102ab92
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositifs TVA/TIC, champ lecture) : image, p. 16, 17, 18, 21, 22, 28, 29 et 30 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, TVA/TIC), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: BO n° 6736 bis du 21 décembre 2018
+  texte_cite: Loi de finances n° 80-18 pour l'année budgétaire 2019
+  url: https://www.sgg.gov.ma/BO/bo_fr/2018/BO_6736-bis_Fr.pdf
+  cle: bo-6736bis-2018
+  fichiers:
+  - dispositifs/tic-boissons.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2018/BO_6736%20bis_fr.pdf
+  sha256: 4790a0d5c5eb68e4ce819dfcce8b3d2b714ee8bfa1436364b9f99b9d5fbd2d5d
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositifs TVA/TIC, champ lecture) : image, p. 9 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, TVA/TIC), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: BO n° 6838 bis du 14 décembre 2019
+  texte_cite: Loi de finances n° 70-19 pour l'année budgétaire 2020
+  url: https://www.sgg.gov.ma/BO/bo_fr/2019/BO_6838-bis_Fr.pdf
+  cle: bo-6838bis-2019
+  fichiers:
+  - dispositifs/tic-boissons.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2019/BO_6838-bis_Fr.pdf
+  sha256: 4995be8c540ea52a5dd8025b6555fbd3b14d19a09da83b7472cce1b37eaaad65
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositifs TVA/TIC, champ lecture) : image, p. 7 et 8 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, TVA/TIC), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: BO n° 6944 bis du 18 décembre 2020
+  texte_cite: Loi de finances n° 65-20 pour l'année budgétaire 2021 (dahir n° 1-20-90 du 16 décembre 2020)
+  url: https://www.sgg.gov.ma/BO/bo_fr/2020/BO_6944-bis_Fr.pdf
+  cle: bo-6944bis-2020
+  fichiers:
+  - dispositifs/tic-boissons.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2020/BO_6944-bis_Fr.pdf
+  sha256: e545bd22f23b3f3237e78ec0f5b3c674995d1c9cb478301c12882ce58fc673d2
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositifs TVA/TIC, champ lecture) : image, p. 20 et 21 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, TVA/TIC), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: BO n° 7049 bis du 20 décembre 2021
+  texte_cite: Loi de finances n° 76-21 pour l'année budgétaire 2022
+  url: https://www.sgg.gov.ma/BO/FR/2873/2021/BO_7049-bis_Fr.pdf
+  cle: bo-7049bis-2021
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2021/BO_7049-bis_Fr.pdf
+  sha256: f8f56f710e93f7349087b57e243fa8fd564174d7a4deadd5b82e9578170f7c33
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositifs TVA/TIC, champ lecture) : image, p. 13 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, TVA/TIC), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).

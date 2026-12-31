@@ -1,0 +1,181 @@
+# Dispositif « TVA : taux » (Maroc).
+# Chapitre : site/fr|ar/fiscalite/index.qmd (sec-fiscalite-tva, -taux, -calendrier) ; niveau 2 de vérification.
+# Sources : toutes les étapes ci-dessous sont lues sur l'IMAGE du Bulletin officiel (BO) conservé au corpus
+# (fascicules fr : BO 5487 bis de 2007, 7259 bis de 2023, 7465 bis de 2025 ; lecture du 2026-12-31).
+# Série ouverte au code général des impôts de 2007 (premier texte relu) ; la TVA existait avant le code.
+# Non repris (non relu sur l'image dans cette session) : loi de finances 2027 (articles 91-I-A-6°, 92-I-57°, 99-B-1°,
+# BO 7568 bis, édition arabe), lois de finances 2008 à 2023 (listes d'opérations de chaque taux). Textes de loi non recopiés.
+
+id: tva
+titre: Taxe sur la valeur ajoutée, taux (code général des impôts)
+traductions:
+  ar: {titre: 'الضريبة على القيمة المضافة: الأسعار (المدونة العامة للضرائب)'}
+etapes:
+  - id: cgi-2007
+    periode: du 1er janvier 2007 au 31 décembre 2023
+    date_effet: "2007-01-01"        # date du BO (publication de la loi de finances 2007) ; la date d'effet du code n'a pas été relue (le texte de la loi, p. 1 à 6, ne la porte pas à l'article 5)
+    portee: rupture
+    statut: verifie
+    population: assujettis à la taxe sur la valeur ajoutée
+    nature: >
+      Le code général des impôts, institué par l'article 5 de la loi de finances 2007, fixe le taux normal de la
+      taxe sur la valeur ajoutée à 20 % (art. 98) et trois taux réduits (art. 99). Taux de 7 % avec droit à
+      déduction : notamment l'eau livrée aux réseaux de distribution publique, la location de compteurs d'eau et
+      d'électricité, le gaz de pétrole, les huiles de pétrole, les produits pharmaceutiques, les fournitures
+      scolaires, les aliments du bétail et le sucre raffiné. Taux de 10 % avec droit à déduction : notamment les
+      ventes de denrées ou de boissons à consommer sur place, les huiles fluides alimentaires, le sel de cuisine,
+      le riz usiné, les pâtes alimentaires et les opérations de banque et de crédit. Taux de 14 % : avec droit à
+      déduction, notamment le beurre, le thé, les travaux immobiliers, le transport de voyageurs et de
+      marchandises et l'énergie électrique ; sans droit à déduction, les services des agents démarcheurs ou
+      courtiers d'assurances.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2007 إلى 31 دجنبر 2023"
+        nature: "تحدث المدونة العامة للضرائب بموجب المادة 5 من قانون المالية 2007 وتحدد السعر العادي للضريبة على القيمة المضافة في 20 في المائة (المادة 98) وثلاثة أسعار مخفضة (المادة 99): 7 في المائة مع الحق في الخصم، منها الماء الموزع على شبكات التوزيع العمومية وكراء عدادات الماء والكهرباء والغاز البترولي والزيوت البترولية والمنتجات الصيدلية واللوازم المدرسية وأغذية الماشية والسكر المكرر؛ و10 في المائة مع الحق في الخصم، منها بيع المواد الغذائية أو المشروبات لاستهلاكها في عين المكان والزيوت الغذائية السائلة وملح الطبخ والأرز المبيض والعجائن الغذائية والعمليات البنكية وعمليات القرض؛ و14 في المائة، مع الحق في الخصم، منها الزبدة والشاي وأشغال الأعمال العقارية ونقل المسافرين والبضائع والطاقة الكهربائية، وبدون حق في الخصم خدمات الوكلاء المحصلين أو سماسرة التأمين."
+    textes:
+      - titre: "Loi de finances n° 43-06 pour l'année budgétaire 2007 (article 5 : code général des impôts)"
+        article: "art. 98 (taux normal) et 99 (taux réduits), p. 49-50 ; art. 5 de la loi, p. 6"
+        jo: "BO n° 5487 bis du 11 hija 1427 (1er janvier 2007), édition en langue française"
+        lecture: "image, p. 49 et 50 du PDF (= pages imprimées 49 et 50) ; p. 5 et 6 (loi, art. 5) lues aussi (lu le 2026-12-31)"
+        cle: bo-5487bis-2007
+
+  - id: lf-2024-deux-taux
+    periode: depuis le 1er janvier 2024
+    date_effet: "2024-01-01"        # art. 6-I de la loi : « A compter du 1er janvier 2024 » (p. 2928)
+    portee: rupture
+    statut: verifie
+    population: assujettis à la taxe sur la valeur ajoutée
+    nature: >
+      La loi de finances 2024 réécrit, à compter du 1er janvier 2024, les articles du code général des impôts
+      relatifs à la taxe (art. 6-I). L'article 98 est abrogé (art. 6-III). L'article 99, intitulé « Taux normal de
+      la taxe », fixe le taux à 20 % (A) et à 10 % (B), ce dernier avec droit à déduction pour une liste
+      d'opérations (hébergement, eau livrée aux réseaux publics hors exonération, énergie renouvelable des
+      producteurs, voiture économique, sucre raffiné, transport urbain et routier, etc.) et sans droit à
+      déduction pour les services des agents démarcheurs ou courtiers d'assurances. Les articles 247-XXXXI
+      fixent à titre transitoire des taux annuels dérogatoires (étapes ci-dessous). L'article 115 bis soumet les
+      fournisseurs non résidents de services à distance (art. 6-II).
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2024"
+        nature: "يعيد قانون المالية 2024 كتابة مواد المدونة العامة للضرائب المتعلقة بالضريبة ابتداء من فاتح يناير 2024 (المادة 6-I). وتنسخ المادة 98 (المادة 6-III). وتحدد المادة 99 المعنونة «السعر العادي للضريبة» السعر في 20 في المائة (أ) و10 في المائة (ب)، هذا الأخير مع الحق في الخصم بالنسبة للائحة من العمليات وبدون حق في الخصم بالنسبة لخدمات الوكلاء المحصلين أو سماسرة التأمين. وتحدد المادة 247-XXXXI أسعارا سنوية انتقالية استثنائية (المراحل أدناه). وتخضع المادة 115 مكررا مقدمي الخدمات عن بعد غير المقيمين للضريبة (المادة 6-II)."
+    textes:
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 6 : code général des impôts)"
+        article: "art. 6-I (art. 99, p. 2931-2932), art. 6-III (abrogation de l'art. 98, p. 2939), art. 6-II (art. 115 bis, p. 2939)"
+        jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2928, 2931-2932 et 2939"
+        lecture: "image, p. 18, 21, 22 et 29 du PDF (lu le 2026-12-31)"
+        cle: bo-7259bis-2023
+
+  - id: transition-2024
+    periode: du 1er janvier 2024 au 31 décembre 2024
+    date_effet: "2024-01-01"
+    portee: rupture
+    statut: verifie
+    population: assujettis (eau, électricité, sucre, transport, courtage d'assurances)
+    nature: >
+      Taux transitoires de l'article 247-XXXXI du code général des impôts, par dérogation aux articles 99 et 121,
+      en 2024 : eau livrée aux réseaux de distribution publique, assainissement et location du compteur d'eau,
+      10 % (A) ; énergie électrique 16 % (B, au lieu de 14 %) ; location du compteur d'électricité 11 % (C, au
+      lieu de 7 %) ; électricité de source renouvelable vendue par les producteurs 12 % (D) ; sucre raffiné ou
+      aggloméré 8 % (E) ; transport de voyageurs et de marchandises hors transport urbain et routier 16 % (F) ;
+      transport urbain et routier 13 % (G) ; services des agents démarcheurs et courtiers d'assurances 12 % (H).
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2024 إلى 31 دجنبر 2024"
+        nature: "الأسعار الانتقالية للمادة 247-XXXXI من المدونة العامة للضرائب، استثناء من المادتين 99 و121، برسم سنة 2024: الماء الموزع على شبكات التوزيع العمومية والتطهير وكراء عداد الماء 10 في المائة (أ)؛ الطاقة الكهربائية 16 في المائة (ب، بدل 14 في المائة)؛ كراء عداد الكهرباء 11 في المائة (ج، بدل 7 في المائة)؛ الكهرباء من مصدر متجدد التي يبيعها المنتجون 12 في المائة (د)؛ السكر المكرر أو المصنع على شكل قوالب 8 في المائة (هـ)؛ نقل المسافرين والبضائع باستثناء النقل الحضري والنقل الطرقي 16 في المائة (و)؛ النقل الحضري والنقل الطرقي 13 في المائة (ز)؛ خدمات الوكلاء المحصلين وسماسرة التأمين 12 في المائة (ح)."
+    textes:
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 6 : code général des impôts, art. 247-XXXXI)"
+        article: "art. 6-I (art. 247-XXXXI, A à H), p. 2938-2939"
+        jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2938-2939"
+        lecture: "image, p. 28 et 29 du PDF (lu le 2026-12-31)"
+        cle: bo-7259bis-2023
+
+  - id: transition-2025
+    periode: du 1er janvier 2025 au 31 décembre 2025
+    date_effet: "2025-01-01"
+    portee: rupture
+    statut: verifie
+    population: assujettis (eau, électricité, sucre, transport, courtage d'assurances)
+    nature: >
+      Deuxième année des taux transitoires de l'article 247-XXXXI : énergie électrique 18 % (B) ; location du
+      compteur d'électricité 15 % (C) ; électricité de source renouvelable 10 % (D, taux final) ; sucre raffiné
+      9 % (E) ; transport hors transport urbain et routier 18 % (F) ; transport urbain et routier 12 % (G) ;
+      services des agents démarcheurs et courtiers d'assurances 10 % (H, taux final).
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2025 إلى 31 دجنبر 2025"
+        nature: "السنة الثانية من الأسعار الانتقالية للمادة 247-XXXXI: الطاقة الكهربائية 18 في المائة (ب)؛ كراء عداد الكهرباء 15 في المائة (ج)؛ الكهرباء من مصدر متجدد 10 في المائة (د، السعر النهائي)؛ السكر المكرر 9 في المائة (هـ)؛ النقل باستثناء النقل الحضري والنقل الطرقي 18 في المائة (و)؛ النقل الحضري والنقل الطرقي 12 في المائة (ز)؛ خدمات الوكلاء المحصلين وسماسرة التأمين 10 في المائة (ح، السعر النهائي)."
+    textes:
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 6 : code général des impôts, art. 247-XXXXI)"
+        article: "art. 6-I (art. 247-XXXXI, B à H), p. 2938-2939"
+        jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2938-2939"
+        lecture: "image, p. 28 et 29 du PDF (lu le 2026-12-31)"
+        cle: bo-7259bis-2023
+
+  - id: autoliquidation-2024
+    periode: depuis le 1er juillet 2024
+    date_effet: "2024-07-01"        # art. 6-IV-4 : « applicables aux opérations réalisées à compter du 1er juillet 2024 » (p. 2939)
+    portee: rupture
+    statut: verifie
+    population: clients assujettis achetant à des fournisseurs établis hors du champ de la taxe
+    nature: >
+      L'article 125 quinquies du code général des impôts, ajouté par la loi de finances 2024, institue un régime
+      particulier d'autoliquidation : le client assujetti déclare et acquitte lui-même la taxe sur les achats de
+      biens et de services faits auprès de fournisseurs situés hors champ d'application de la taxe ou qui en sont
+      exonérés sans droit à déduction (terrains et produits agricoles exclus), et en déduit le montant dans les
+      conditions de l'article 101. Il s'applique aux opérations réalisées à compter du 1er juillet 2024
+      (art. 6-IV-4).
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يوليوز 2024"
+        nature: "تحدث المادة 125 مكررا من المدونة العامة للضرائب، المضافة بقانون المالية 2024، نظاما خاصا للتصفية الذاتية: يصرح الزبون الخاضع للضريبة بالضريبة على المشتريات من السلع والخدمات المقتناة لدى موردين موجودين خارج مجال تطبيق الضريبة أو معفيين منها بدون حق في الخصم (باستثناء الأراضي والمنتجات الفلاحية) ويؤديها بنفسه ويخصمها وفق شروط المادة 101. ويسري على العمليات المنجزة ابتداء من فاتح يوليوز 2024 (المادة 6-IV-4)."
+    textes:
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 6 : code général des impôts, art. 125 quinquies)"
+        article: "art. 6-II (art. 125 quinquies), p. 2939 ; art. 6-IV-4 (date d'effet), p. 2939"
+        jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2939"
+        lecture: "image, p. 29 du PDF (lu le 2026-12-31)"
+        cle: bo-7259bis-2023
+
+  - id: transition-2026
+    periode: depuis le 1er janvier 2026
+    date_effet: "2026-01-01"
+    portee: rupture
+    statut: verifie
+    population: assujettis (eau, électricité, sucre, transport, courtage d'assurances)
+    nature: >
+      Troisième année des taux transitoires de l'article 247-XXXXI, avec convergence vers 10 % et 20 % :
+      énergie électrique 20 % (B) ; location du compteur d'électricité 20 % (C) ; sucre raffiné 10 % (E) ;
+      transport hors transport urbain et routier 20 % (F) ; transport urbain et routier 10 % (G). L'eau (A),
+      l'électricité renouvelable (D) et le courtage d'assurances (H) sont déjà à 10 %.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2026"
+        nature: "السنة الثالثة من الأسعار الانتقالية للمادة 247-XXXXI مع التقارب نحو 10 و20 في المائة: الطاقة الكهربائية 20 في المائة (ب)؛ كراء عداد الكهرباء 20 في المائة (ج)؛ السكر المكرر 10 في المائة (هـ)؛ النقل باستثناء النقل الحضري والنقل الطرقي 20 في المائة (و)؛ النقل الحضري والنقل الطرقي 10 في المائة (ز). وتوجد أسعار الماء (أ) والكهرباء المتجددة (د) وسمسرة التأمين (ح) في 10 في المائة منذ مدة."
+    textes:
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 6 : code général des impôts, art. 247-XXXXI)"
+        article: "art. 6-I (art. 247-XXXXI, B à G), p. 2938-2939"
+        jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2938-2939"
+        lecture: "image, p. 28 et 29 du PDF (lu le 2026-12-31)"
+        cle: bo-7259bis-2023
+
+  - id: lf-2026-pain-pates
+    periode: depuis le 1er janvier 2026 (pain, couscous, semoules, pâtes courtes)
+    date_effet: "2026-01-01"        # art. 7-I : « A compter du 1er janvier 2026 » (p. 3831)
+    portee: rupture
+    statut: verifie
+    population: producteurs et vendeurs de pain, couscous, semoules et pâtes alimentaires
+    nature: >
+      La loi de finances 2026 ajoute, à compter du 1er janvier 2026, aux ventes exonérées de la taxe sans droit à
+      déduction (art. 91-I-A-1°) le pain, le couscous, les semoules, les pâtes alimentaires courtes non cuites et
+      non farcies et les farines servant à leur fabrication. À l'article 99-B-1° (taux de 10 % avec droit à
+      déduction), seules restent visées les pâtes alimentaires autres que celles de l'article 91-I-A-1°. Le texte
+      lu laisse en pointillés les autres lignes des articles 91 et 99.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2026 (الخبز والكسكس والسميد والعجائن القصيرة)"
+        nature: "يضيف قانون المالية 2026، ابتداء من فاتح يناير 2026، إلى المبيعات المعفاة من الضريبة بدون حق في الخصم (المادة 91-I-أ-1°) الخبز والكسكس والسميد والعجائن الغذائية القصيرة غير المطهوة وغير المحشوة والدقيق المستعمل في صنعها. وفي المادة 99-ب-1° (سعر 10 في المائة مع الحق في الخصم) لا تبقى مشمولة إلا العجائن الغذائية غير المنصوص عليها في المادة 91-I-أ-1°."
+    textes:
+      - titre: "Loi de finances n° 50-25 pour l'année budgétaire 2026 (article 7 : code général des impôts, art. 91-I-A-1° et 99-B-1°)"
+        article: "art. 7-I (art. 91-I-A-1°, p. 3833 ; art. 99-B-1°, p. 3834) ; date d'effet : art. 7-I, p. 3831"
+        jo: "BO n° 7465 bis du 25 joumada II 1447 (16 décembre 2025), édition en langue française, p. 3831, 3833 et 3834"
+        lecture: "image, p. 23, 25 et 26 du PDF (lu le 2026-12-31)"
+        cle: bo-7465bis-2025
