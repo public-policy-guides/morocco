@@ -64,7 +64,7 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         1-77-340 d'origine (BO 3389 bis fr p. 1229 / ar p. 2986 : gasoil 16,40, supercarburant 47,00 DH/hl ; le « une seule
         modification » du Conseil ne tient pas, dit au chapitre) ; [ ] textes intermédiaires 1977-1996 (16,40 → 222,2 ; 47,00 →
         376,4) : LF et décrets à repérer (sommaires OCR après le lot) ; divergence fr 3,65 / ar 3,55 (huiles brutes « autres ») ; date d'effet du CGI 2007 (dispositions transitoires) ; chapitre :
-        LF 2026 art. 5 à la p. 3830 seule (non 3830-3831) ; LF 2027 carburéacteur/propane/butane non dits au BO ar.
+        [x] LF 2026 art. 5 à la p. 3830 seule (corrigé, relais 124) ; LF 2027 carburéacteur/propane/butane non dits au BO ar.
     [ ] Source_checks : SSA SSPTW (403 / Wayback 429) non capturé ; un relecteur par chapitre reste à trouver (relations).
     [ ] Reports MOD-19 (réseau) : rapport Tayssir historique ; AF CNSS versées 2014 ; RAMED 2014 (CST PLF 2016, Wayback 429) ;
     loi de règlement 2014.
