@@ -33,14 +33,15 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
 (relais 118) ceq-maroc#16 FUSIONNÉE par l'auteur ; /tmp/ceq-maroc-comp16 retiré. CST PLF 2016 (RAMED 2014) : Wayback 429 encore.
 (relais 118, 31/12) MOD-19 : #15, #17 (auteur), #18, #19 (roadmap, approuvées) FUSIONNÉES ; Q408-Q411, Q413-Q416 tranchées (reco) ;
 (relais 119, 31/12) [x] ceq-maroc#20 FUSIONNÉE par l'auteur (07 h 56 UTC) ; worktree retiré. Q423 a, Q424 a, Q428 a tranchées.
-    [ ] Q428 a : benjello/ceq-maroc#22 (prestations AMO 2014 CNSS 2 447,9 + CNOPS 4 009,9 MDH, ACAPS 2023 ; docs/amo-2014-sources.md)
+    [x] Q428 a : benjello/ceq-maroc#22 FUSIONNÉE (auteur) (prestations AMO 2014 CNSS 2 447,9 + CNOPS 4 009,9 MDH, ACAPS 2023 ; docs/amo-2014-sources.md)
     « À relire », CI verte, NE PAS fusionner (Q339 a) ; Gini final 0,3504 → 0,3534 ; bénéficiaires CNSS × 2,1 → Q430 (reco a).
-    Worktree /tmp/ceq-maroc-amo à retirer après fusion. Restent ouvertes : Q422, Q425, Q426, Q427, Q430.
+    #23 (doc : Q422-Q426, Q430 tranchées a) fusionnée ; #21 fusionnée (auteur) ; worktrees retirés. [ ] Seule Q427 reste ouverte
+    (si b : variante base des salaires sans rubrique 311).
     worktrees retirés. [x] Pt 8 : benjello/ceq-maroc#20 (tableaux CEQ 2014, docs/tableaux-ceq-2014.md) « À relire », CI verte,
     assignée, NE PAS fusionner (Q339 a) ; questions Q422-Q426 (publiées) ; disponible = DAM, note HCP ENCDM 2014 reproduite
     (pauvreté 4,78/4,8 %, Gini 0,3955/39,5 %) ; source versée sources-morocco#15 (hcp.ma/file/229769). Worktree
     /tmp/ceq-maroc-tableaux à retirer après fusion. Suite possible : contributions marginales, dominance, scénario 2024 (lot 7).
-    [ ] Notes demandées par l'auteur (31/12) : benjello/ceq-maroc#21 (docs/note-damp-revenu-disponible.md : DAM, loyer imputé 13,7 %,
+    [x] Notes demandées par l'auteur (31/12) : benjello/ceq-maroc#21 (FUSIONNÉE) (docs/note-damp-revenu-disponible.md : DAM, loyer imputé 13,7 %,
     convention CEQ ; docs/etudes-anterieures-comparaison.md : DEPF-ONDH-AFD 2020 sur panel ONDH 2017, ERF 2023) « À relire », CI verte ;
     Q427 (loyer imputé hors base des salaires ?) et Q428 (AMO : prestations en nature ?) publiées ; sources-morocco#16 (AFD PR193, ERF)
     fusionnée. Worktree /tmp/ceq-maroc-notes à retirer après fusion. Pistes si l'auteur les retient : TIC, effets indirects (MCS),
