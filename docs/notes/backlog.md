@@ -23,6 +23,10 @@ main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche p
     fusionnée), listes lot2-candidats-strict.txt (BO cités, langue de la clé : 161 PDF, 8 440 p.) et
     lot2-candidats-autre-edition.txt (autre édition des mêmes numéros : 79 PDF, 4 064 p.). [ ] Lancer lot2.sh après le lot 1
     (commande en tête du script) ; reste du (c) : années des dispositifs, puis BO ar anciens.
+    (relais 133, 31/12 21 h 10) PAUSE roadmap (l'auteur suspend tout hors chantier « qualité des données et humains dans la
+    boucle ») : lot 1 ARRÊTÉ à 367/500 OK, 0 erreur (lot.sh tué avant l'indexation ; log copié dans
+    ~/rendus-brouillons/ocr-maroc/lot1-copie.log). À la levée de la pause : relancer lot.sh (les ocr/*.txt écrits sont
+    sautés ; vérifier que le dernier PDF en cours, bo_5522_fr suivant, n'a pas laissé de .txt partiel), puis l'indexation.
     Décision roadmap 30/12 (a) : l'OCR de fond ne compte pas comme « le » calcul lourd ; les rendus du guide passent à côté
     sous ppg-long (--wait si refus ou swap > 85 %) ; pas de --jobs 2 avant le chiffre du lot 1 ; BO > 400 p. plus tard.
 DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : paliers de fusion openfisca/openfisca-morocco.
