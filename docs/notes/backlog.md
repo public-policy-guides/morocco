@@ -35,8 +35,10 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
 (relais 119, 31/12) [x] ceq-maroc#20 FUSIONNÉE par l'auteur (07 h 56 UTC) ; worktree retiré. Q423 a, Q424 a, Q428 a tranchées.
     [x] Q428 a : benjello/ceq-maroc#22 FUSIONNÉE (auteur) (prestations AMO 2014 CNSS 2 447,9 + CNOPS 4 009,9 MDH, ACAPS 2023 ; docs/amo-2014-sources.md)
     « À relire », CI verte, NE PAS fusionner (Q339 a) ; Gini final 0,3504 → 0,3534 ; bénéficiaires CNSS × 2,1 → Q430 (reco a).
-    #23 (doc : Q422-Q426, Q430 tranchées a) fusionnée ; #21 fusionnée (auteur) ; worktrees retirés. [ ] Seule Q427 reste ouverte
-    (si b : variante base des salaires sans rubrique 311).
+    #23 (doc : Q422-Q426, Q430 tranchées a) fusionnée ; #21 fusionnée (auteur) ; worktrees retirés. [x] Q427 a (auteur, 31/12 : loyer imputé gardé dans la
+    base ; pas de variante b). MOD-19 « fait » au tableau roadmap (31/12).
+    [ ] Reports MOD-19 (réseau) : rapport Tayssir historique ; AF CNSS versées 2014 ; RAMED 2014 (CST PLF 2016, Wayback 429) ;
+    loi de règlement 2014.
     worktrees retirés. [x] Pt 8 : benjello/ceq-maroc#20 (tableaux CEQ 2014, docs/tableaux-ceq-2014.md) « À relire », CI verte,
     assignée, NE PAS fusionner (Q339 a) ; questions Q422-Q426 (publiées) ; disponible = DAM, note HCP ENCDM 2014 reproduite
     (pauvreté 4,78/4,8 %, Gini 0,3955/39,5 %) ; source versée sources-morocco#15 (hcp.ma/file/229769). Worktree
