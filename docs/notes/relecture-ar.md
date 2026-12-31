@@ -614,3 +614,8 @@ Forgé (à relire) : « نشرة الترجمة الرسمية بالفرنسي�
 § des conducteurs professionnels (chapitre ar des cotisations). Termes **repris du BO ar** 6586 p. 3965 (image) : « تنسخ ابتداء من تاريخ دخول هذا القانون حيز
 التنفيذ »، « حسب كل صنف »، « ابتداء من فاتح الشهر الموالي للشهر الذي تنشر فيه بالجريدة الرسمية، النصوص التنظيمية اللازمة لتطبيقه ». Forgé (à relire) :
 « الخاص بالعمال غير الأجراء » (raccourci du titre de la loi) ; « (جزء التقاعد) ».
+
+## TVA, LF 2021 : art. 91-I-جيم-7° et 8° (2026-12-31, relais 131)
+
+Lu sur l'image (BO ar 6944 bis p. 8374) : « الألواح الشمسية (Panneaux photovoltaïques) » et « السخانات الشمسية » (et non « المسخنات », forme des lois de
+2014-2015 reprise pour l'alinéa abrogé du taux de 10 %). Nature ar de lf-2021-listes et puce 2021 du § sec-fiscalite-tva-taux alignées. Forgé : « يخرج بند … ».
