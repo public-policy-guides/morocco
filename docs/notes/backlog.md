@@ -36,6 +36,11 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     assignée, NE PAS fusionner (Q339 a) ; questions Q422-Q426 (publiées) ; disponible = DAM, note HCP ENCDM 2014 reproduite
     (pauvreté 4,78/4,8 %, Gini 0,3955/39,5 %) ; source versée sources-morocco#15 (hcp.ma/file/229769). Worktree
     /tmp/ceq-maroc-tableaux à retirer après fusion. Suite possible : contributions marginales, dominance, scénario 2024 (lot 7).
+    [ ] Notes demandées par l'auteur (31/12) : benjello/ceq-maroc#21 (docs/note-damp-revenu-disponible.md : DAM, loyer imputé 13,7 %,
+    convention CEQ ; docs/etudes-anterieures-comparaison.md : DEPF-ONDH-AFD 2020 sur panel ONDH 2017, ERF 2023) « À relire », CI verte ;
+    Q427 (loyer imputé hors base des salaires ?) et Q428 (AMO : prestations en nature ?) publiées ; sources-morocco#16 (AFD PR193, ERF)
+    fusionnée. Worktree /tmp/ceq-maroc-notes à retirer après fusion. Pistes si l'auteur les retient : TIC, effets indirects (MCS),
+    transferts scolaires, dépenses AMO 2014 (Q428 a). Document BM « capacités » non retrouvé.
 [ ] (relais 117 bis, 30/12 nuit) MOD-19, trois PR ceq-maroc « À relire », CI verte, assignées, NE PAS fusionner (Q339 a) :
     #17 étape 3 transferts (Q405 a tranchée : calage Tayssir sur 490 MDH) ; #18 étape 4 en nature (crédits LF 2014, BO 6217 bis
     tableau B p. 2951 / C p. 2954 lus sur l'image ; questions Q408-Q411) ; #19 vieillissement 2014 → 2022 → 2024 (ENNVM EV 1 / Inég 2,
