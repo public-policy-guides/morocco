@@ -5,6 +5,7 @@ Les taux, les assiettes et le produit des cotisations des régimes de sécurité
 Ce volume est une ébauche. Il donne les taux de cotisation du régime général de la CNSS, puis le produit des cotisations, reçues par les administrations publiques et versées par les ménages, vu par les comptes nationaux.
 
 <!-- TODO (documentaliste) : décret 2-01-2723 lu sur l'image du BO 4988 fr (rédaction de 2002) ; édition arabe non lue ; décrets modificatifs 2-07-234 (6 %) et 2-08-359 (6,40 % au 1/1/2009) lus au BO ar le 27/12 ; perte d'emploi citée sur le recueil consolidé de la CNSS ; taux CMR (28 %) et RCAR sur les textes du BO ; formation professionnelle : BO du décret 2-86-820 non ouvert ; produit par régime (ACAPS, volume « caisses »). -->
+<!-- Dispositif : dispositifs/cotisations-cnss.yml (dispositions datées du chapitre, niveau 2 de vérification). -->
 
 {{< include _gen/overview-policies.md >}}
 

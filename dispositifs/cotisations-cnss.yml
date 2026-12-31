@@ -15,20 +15,22 @@ traductions:
   ar: {titre: 'اشتراكات النظام العام للصندوق الوطني للضمان الاجتماعي (باستثناء التأمين الإجباري الأساسي عن المرض)'}
 etapes:
   - id: dahir-1-59-148
-    periode: depuis 1959
-    date_effet: "1959-12-31"        # date de l'acte ; date d'effet non relevée
+    periode: depuis avril 1961 (dahir du 31 décembre 1959)
+    date_effet: "1961-04-01"        # art. 85 : premier jour du trimestre suivant un an après la publication (BO du 22/1/1960) ; date calculée, comme allocations-familiales.yml
     portee: rupture
-    statut: a_reconstituer
+    statut: verifie
     population: salariés de l'industrie, du commerce et des professions libérales
     nature: >
-      Un dahir du 31 décembre 1959 institue le régime de sécurité sociale que le dahir portant loi
-      1-72-184 reprend ensuite ; il est connu par le renvoi de l'art. 1 du dahir de 1972.
+      Le dahir du 31 décembre 1959 institue le régime de sécurité sociale et crée la Caisse nationale
+      de sécurité sociale (art. 1) ; la cotisation des allocations familiales et de maternité est à la
+      charge exclusive de l'employeur (art. 20) ; il entre en vigueur au 1er avril 1961 (art. 85). Le
+      dahir portant loi 1-72-184 le reprend ensuite.
     textes:
-      - titre: Dahir n° 1-59-148 du 30 joumada II 1379 (31 décembre 1959) instituant le régime de sécurité sociale
-        jo: Bulletin officiel non identifié ici
-        # RECHERCHE (23/12/2026) : à chercher dans les BO de janvier 1960.
-        lecture: cité à l'art. 1 du consolidé ACAPS du dahir de 1972 (couche texte, lue le 2026-12-15) ; texte non ouvert ; articles non lus
-        cle: acaps-dahir-1-72-184
+      - titre: Dahir n° 1-59-148 du 30 joumada II 1379 (31 décembre 1959) instituant un régime de sécurité sociale
+        article: art. 1, p. 170 ; art. 20, p. 171-172 ; art. 85, p. 175
+        jo: BO (édition française) n° 2465 du 22 janvier 1960
+        lecture: image, PDF p. 4, 5-6 et 9, lu les 2026-12-25 et 27 (même lecture que allocations-familiales.yml)
+        cle: bo-2465-1960
 
   - id: dahir-loi-1-72-184
     periode: depuis 1972
@@ -81,19 +83,19 @@ etapes:
         cle: bo-4988-2002
 
   - id: decret-2-05-741
-    periode: depuis 2005
-    date_effet: "2005-08-18"        # publication retenue ; clause d'effet du décret non lue
+    periode: depuis septembre 2005
+    date_effet: "2005-09-01"        # art. 2 : premier jour du mois qui suit la publication (BO du 18/8/2005) ; date calculée
     portee: ajustement
-    statut: a_reconstituer
+    statut: verifie
     nature: >
-      Le décret 2-05-741 réécrit l'art. 1 : les allocations familiales passent à 6,50 % de la
-      rémunération brute mensuelle, à la charge de l'employeur (valeur relevée dans le registre
-      sources-mena d'après le recueil CNSS ; non relue sur l'image du BO 5344).
+      Le décret 2-05-741 réécrit l'art. 1 du décret 2-01-2723 : la cotisation des allocations
+      familiales, à la charge de l'employeur, est fixée à 6,50 % de la rémunération brute mensuelle
+      du salarié (art. 1). Il entre en vigueur le premier jour du mois qui suit sa publication (art. 2).
     textes:
-      - titre: Décret n° 2-05-741 du 11 joumada II 1426 (18 juillet 2005) modifiant le décret 2-01-2723
-        article: art. 1
-        jo: BO n° 5344 du 12 rajab 1426 (18 août 2005) (numéro et date lus dans la note du recueil CNSS, p. 73)
-        lecture: note du recueil CNSS lue ; image du BO 5344 non relue pour ce décret
+      - titre: Décret n° 2-05-741 du 11 joumada II 1426 (18 juillet 2005) modifiant le décret n° 2-01-2723
+        article: art. 1 et 2, p. 616
+        jo: BO (édition de traduction officielle, en français) n° 5344 du 12 rajab 1426 (18 août 2005)
+        lecture: image, PDF p. 12, lu le 2026-12-31
         cle: bo-5344-2005
 
   - id: decret-2-07-234

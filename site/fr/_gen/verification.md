@@ -8,7 +8,7 @@
 | Les caisses de sécurité sociale | [Présentation](caisses/index.html) | premier jet |
 | La compensation | [Présentation](compensation/index.html) | premier jet |
 | La consommation et le niveau de vie | [Présentation](consommation/index.html) | premier jet |
-| Les cotisations sociales | [Présentation](cotisations_sociales/index.html) | premier jet |
+| Les cotisations sociales | [Présentation](cotisations_sociales/index.html) | premier jet, comparé automatiquement aux textes (8/8) — concordance non mesurée |
 | Les finances locales | [Présentation](finances_locales/index.html) | premier jet |
 | La fiscalité | [Présentation](fiscalite/index.html) | premier jet — 7/7 dispositions datées prouvées par un texte conservé |
 | Les prestations sociales | [Présentation](prestations_sociales/index.html) | premier jet — 17/17 dispositions datées prouvées par un texte conservé |
