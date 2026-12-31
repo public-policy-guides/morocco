@@ -58,8 +58,11 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     [x] TVA/TIC (relais 121) : dispositifs tva, tic-boissons, tic-sucre, tic-tabacs, tic-carburants (marquage) ; étapes lues
         sur l'image (BO 5487 bis, 6736 bis, 6838 bis, 6944 bis, 7049 bis, 7154 bis, 7259 bis, 7465 bis, 7568 bis ar) ;
         fiscalité 37/37, niveau 3. [ ] Restes : titres ar (éditions ar de 6736 bis … 7465 bis à ouvrir) ; LF 2027 TVA
-        (art. 91, 92, 99) ; LF 2008-2023 (listes par taux) ; LF 2022 boissons ; tabacs 2020-2022 ; quotités carburants
-        (décret 2-96-629, BO 1996) ; dahir 1-77-340 ; date d'effet du CGI 2007 (dispositions transitoires) ; chapitre :
+        (art. 91, 92, 99) ; LF 2008-2023 (listes par taux) ; LF 2022 boissons ; tabacs 2020-2022 ; [x] décret 2-96-629
+        (relais 123 : BO fr 4400 p. 443 / ar p. 1450 ; gasoil seul 242,2 DH/hl, pas de date d'effet ; versé fr + ar) ; [x] dahir
+        1-77-340 d'origine (BO 3389 bis fr p. 1229 / ar p. 2986 : gasoil 16,40, supercarburant 47,00 DH/hl ; le « une seule
+        modification » du Conseil ne tient pas, dit au chapitre) ; [ ] textes intermédiaires 1977-1996 (16,40 → 222,2 ; 47,00 →
+        376,4) : LF et décrets à repérer (sommaires OCR après le lot) ; divergence fr 3,65 / ar 3,55 (huiles brutes « autres ») ; date d'effet du CGI 2007 (dispositions transitoires) ; chapitre :
         LF 2026 art. 5 à la p. 3830 seule (non 3830-3831) ; LF 2027 carburéacteur/propane/butane non dits au BO ar.
     [ ] Source_checks : SSA SSPTW (403 / Wayback 429) non capturé ; un relecteur par chapitre reste à trouver (relations).
     [ ] Reports MOD-19 (réseau) : rapport Tayssir historique ; AF CNSS versées 2014 ; RAMED 2014 (CST PLF 2016, Wayback 429) ;

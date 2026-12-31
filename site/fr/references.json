@@ -8461,5 +8461,121 @@
     },
     "note": "BO ar n° 7259 (numéro ordinaire) du 11 joumada II 1445 (25 décembre 2023), art. 5 : tableau « أ » (boissons), p. 11396 ; tableau « ض » (produits contenant du sucre), p. 11397 ; dates d'effet, p. 11398. Lu sur l'image le 2026-12-30. Corpus sources-morocco, official-gazettes/pdf/ar/2023/BO_7259_Ar.pdf (PDF p. 18-20).",
     "title-short": "قانون المالية لسنة 2024 (BO 7259)"
+  },
+  {
+    "id": "bo-4400-1996",
+    "type": "legislation",
+    "title": "Décret n° 2-96-629 du 14 rabii I 1417 (31 juillet 1996) modifiant les quotités des taxes intérieures de consommation applicables à certains produits pétroliers figurant au tableau C de l'article 9 du dahir portant loi n° 1-77-340 du 25 chaoual 1397 (9 octobre 1977)",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "4400",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1996/bo_4400_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1996,
+          8,
+          1
+        ]
+      ]
+    },
+    "page": "443",
+    "note": "BO n° 4400 du 1er août 1996, p. 443 (PDF p. 3) : art. 1 (tableau C modifié selon l'annexe) ; annexe : une seule ligne chiffrée, huiles lourdes, gasoil, 242,2 DH par hectolitre ; aucune ligne pour l'essence ; art. 2 : exécution, sans date d'effet propre. PDF image, lu sur l'image le 2026-12-31.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "title-short": "BO 4400 (1996)"
+  },
+  {
+    "id": "bo-4400-1996-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.96.629 صادر في 14 من ربيع الأول 1417 (31 يوليو 1996) بتغيير مقادير الضرائب الداخلية على الاستهلاك المفروضة على بعض المنتجات البترولية المبينة في الجدول « ت » من الفصل 9 من الظهير الشريف المعتبر بمثابة قانون رقم 1.77.340 بتاريخ 25 من شوال 1397 (9 أكتوبر 1977)",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "4400",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1996/BO_4400_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1996,
+          8,
+          1
+        ]
+      ]
+    },
+    "page": "1450",
+    "note": "BO ar n° 4400 du 15 rabii I 1417 (1er août 1996), p. 1450 (PDF p. 4) : art. 1 et annexe (« المكوس الداخلية على الاستهلاك المفروضة على بعض منتجات الطاقة والزفت » ; زيوت ثقيلة، غازوال، هكتولتر، 242,2) ; art. 2 : exécution. PDF image, lu sur l'image le 2026-12-31. URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "title-short": "BO ar 4400 (1996)"
+  },
+  {
+    "id": "bo-3389bis-1977-tic",
+    "type": "legislation",
+    "title": "Dahir portant loi n° 1-77-340 du 25 chaoual 1397 (9 octobre 1977) déterminant les quotités applicables aux marchandises, ouvrages et spectacles soumis à taxes intérieures de consommation ainsi que les dispositions spécifiques à ces marchandises, ouvrages et spectacles",
+    "container-title": "Bulletin officiel (édition en langue française)",
+    "number": "3389 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1977/BO_3389-bis_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1977,
+          10,
+          13
+        ]
+      ]
+    },
+    "page": "1226-1229",
+    "note": "BO n° 3389 bis du 13 octobre 1977, p. 1226 (titre) et p. 1229 (PDF p. 9), tableau C de l'article 9 : gasoil 16,40 DH par hectolitre ; supercarburants 47,00 ; essences d'aviation 33,50 ; pétrole lampant 16,75 ; huiles brutes « autres » 3,65 DH les 100 kg. PDF image, lu sur l'image le 2026-12-31.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "title-short": "BO 3389 bis (1977), TIC"
+  },
+  {
+    "id": "bo-3389bis-1977-tic-ar",
+    "type": "legislation",
+    "title": "ظهير شريف بمثابة قانون رقم 1.77.340 بتاريخ 25 شوال 1397 (9 أكتوبر 1977) بتحديد المقادير المطبقة على البضائع والمصنوعات والفرجات المفروضة عليها ضريبة الاستهلاك الداخلي وكذا المقتضيات الخاصة بهذه البضائع والمصنوعات والفرجات",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3389 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1977/BO_3389-bis_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1977,
+          10,
+          13
+        ]
+      ]
+    },
+    "page": "2983-2986",
+    "note": "BO ar n° 3389 bis du 29 chaoual 1397 (13 octobre 1977), p. 2983 (titre, PDF p. 7) et p. 2986 (PDF p. 10), tableau « ت » : غازوال 16,40 ; وقود ممتاز 47,00 ; بنزين الطيران 33,50. Divergence : huiles brutes « غيرها » 3,55 (fr 3,65). PDF image, lu sur l'image le 2026-12-31 ; fin du titre lue au sommaire. URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "title-short": "BO ar 3389 bis (1977), TIC"
   }
 ]
