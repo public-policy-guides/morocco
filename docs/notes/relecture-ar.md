@@ -608,3 +608,9 @@ code de 2007 (BO ar 5487 p. 57-58, image : « عمليات الإيجار الت
 « النساخ المشتغلين بمراكز القضاة المقيمين » / « بالمحاكم الابتدائية » (2.21.368, BO 6991 p. 3744) ; « التراجمة المقبولين لدى المحاكم » (2.21.369, p. 3746).
 Forgé (à relire) : « نشرة الترجمة الرسمية بالفرنسية » pour l'édition de traduction officielle ; « تُحتسب الأقدمية … من الحصول على الإذن » (l'édition fr dit
 « autorisation prévue à l'article 4 », l'édition ar « الشهادة ») ; « ومددت مراسيم أخرى، من 2021 إلى 2023، النظام إلى أصناف جديدة ».
+
+## Abrogation de la loi 84.11 par la loi 98.15 (2026-12-31, relais 131)
+
+§ des conducteurs professionnels (chapitre ar des cotisations). Termes **repris du BO ar** 6586 p. 3965 (image) : « تنسخ ابتداء من تاريخ دخول هذا القانون حيز
+التنفيذ »، « حسب كل صنف »، « ابتداء من فاتح الشهر الموالي للشهر الذي تنشر فيه بالجريدة الرسمية، النصوص التنظيمية اللازمة لتطبيقه ». Forgé (à relire) :
+« الخاص بالعمال غير الأجراء » (raccourci du titre de la loi) ; « (جزء التقاعد) ».

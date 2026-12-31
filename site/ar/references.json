@@ -788,7 +788,7 @@
     "container-title": "Bulletin officiel (édition générale, en arabe)",
     "number": "6586",
     "URL": "https://web.archive.org/web/20170808223222id_/http://www.sgg.gov.ma:80/BO/Ar/2017/BO_6586_ar.pdf",
-    "note": "BO du 13 juillet 2017, p. 3960.",
+    "note": "BO du 13 juillet 2017, p. 3960 ; art. 36 (abrogation des art. 1 à 8 de la loi n° 03-07 et de la loi n° 84-11) et art. 37 (entrée en vigueur par catégorie), p. 3965, lus sur l'image le 2026-12-31.",
     "title-short": "BO 6586 (2017)"
   },
   {
@@ -9487,5 +9487,33 @@
     },
     "note": "BO ar n° 6991 du 19 chaoual 1442 (31 mai 2021) : 2-21-368 (النساخ) art. 5 (1,2 fois aux centres des juges résidents ; 1,6 aux tribunaux de première instance), p. 3744 ; 2-21-369 (التراجمة المقبولون لدى المحاكم) art. 5 (1,75 fois), p. 3745-3746 ; lus sur l'image.",
     "title-short": "BO 6991 (2021)"
+  },
+  {
+    "id": "bo-6662-2018",
+    "type": "legislation",
+    "title": "Loi n° 98-15 relative au régime de l'assurance maladie obligatoire de base pour les catégories des professionnels, des travailleurs indépendants et des personnes non salariées exerçant une activité libérale, promulguée par le dahir n° 1-17-15 du 23 juin 2017",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "6662",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/2018/BO_6662_Fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          4,
+          5
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "BO n° 6662 du 18 rejeb 1439 (5 avril 2018), traduction officielle (texte arabe au BO n° 6586 du 13 juillet 2017) : art. 36 et 37, p. 684, lus sur l'image.",
+    "title-short": "BO 6662 (2018)"
   }
 ]
