@@ -154,12 +154,16 @@ etapes:
       9 : les cigarettes y sont taxées par une seule quotité ad valorem de 61 % du prix de vente public hors
       taxe sur la valeur ajoutée, hors coût du marquage fiscal, sans quotité spécifique ni minimum de
       perception (35 % pour les cigares et cigarillos, 65 % pour les autres tabacs manufacturés). Le même
-      article abroge l'article 14 du dahir portant loi n° 1-77-340. L'article 5 ne fixe pas de date d'effet.
+      article abroge l'article 14 du dahir portant loi n° 1-77-340, qui, dans sa rédaction de 1977, porte sur
+      le complément de taxe dû lors de la transformation des vins ordinaires et ne vise pas les tabacs. L'article 5
+      ne fixe pas de date d'effet. L'article 18 de la même loi crée le compte d'affectation spéciale « Fonds
+      d'appui à la cohésion sociale », qui reçoit 1,6 % du prix de vente public hors taxe sur la valeur ajoutée
+      servant au calcul de la quotité de taxe sur les cigarettes.
       Jusque-là, les cigarettes relevaient des autres tabacs manufacturés, à 59,4 % (étape précédente).
     traductions:
       ar:
         periode: "من 17 ماي 2012 إلى 31 دجنبر 2012"
-        nature: "يغير قانون المالية 2012، المنشور بالجريدة الرسمية بتاريخ 17 ماي 2012، الجدول «ط» من الفصل 9: تخضع فيه السجائر لمقدار قيمي واحد قدره 61 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة، دون كلفة العلامة الجبائية، بلا مقدار عيني ولا مبلغ أدنى للتحصيل (35 في المائة بالنسبة للسيكار الكبير والسيكار الصغير، و65 في المائة بالنسبة للتبغ المصنع الآخر). وتنسخ المادة نفسها أحكام الفصل 14 من الظهير الشريف بمثابة قانون رقم 1.77.340. ولا تحدد المادة 5 تاريخا للعمل بها. وكانت السجائر تندرج قبل ذلك ضمن التبغ المصنع الآخر، بمقدار 59,4 في المائة (المرحلة السابقة)."
+        nature: "يغير قانون المالية 2012، المنشور بالجريدة الرسمية بتاريخ 17 ماي 2012، الجدول «ط» من الفصل 9: تخضع فيه السجائر لمقدار قيمي واحد قدره 61 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة، دون كلفة العلامة الجبائية، بلا مقدار عيني ولا مبلغ أدنى للتحصيل (35 في المائة بالنسبة للسيكار الكبير والسيكار الصغير، و65 في المائة بالنسبة للتبغ المصنع الآخر). وتنسخ المادة نفسها أحكام الفصل 14 من الظهير الشريف بمثابة قانون رقم 1.77.340، الذي يتعلق، في صيغته لسنة 1977، بتكملة الضريبة المستحقة عند تحويل الخمور العادية، ولا يهم التبغ. ولا تحدد المادة 5 تاريخا للعمل بها. وتحدث المادة 18 من القانون نفسه حسابا مرصدا لأمور خصوصية يسمى «صندوق دعم التماسك الاجتماعي»، تُرصد له نسبة 1,6 في المائة من ثمن البيع للعموم، دون احتساب الضريبة على القيمة المضافة، المستعمل لاحتساب مقدار الضريبة الداخلية على الاستهلاك المطبقة على السجائر. وكانت السجائر تندرج قبل ذلك ضمن التبغ المصنع الآخر، بمقدار 59,4 في المائة (المرحلة السابقة)."
     textes:
       - titre: "Loi de finances n° 22-12 pour l'année budgétaire 2012 (article 5 : taxes intérieures de consommation)"
         traductions:
@@ -174,6 +178,19 @@ etapes:
         article: "art. 5 (art. 9, tableau G imprimé « ط »), p. 3156-3157"
         jo: "BO (édition générale, en arabe) n° 6048 du 25 joumada II 1433 (17 mai 2012), p. 3156-3157"
         lecture: "image, p. 7 du PDF (lu le 2026-12-31) ; chiffres identiques au français ; renvoi « * دون كلفة العلامة الجبائية »"
+      - titre: "Loi de finances n° 22-12 pour l'année budgétaire 2012 (article 18 : Fonds d'appui à la cohésion sociale)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 22.12 للسنة المالية 2012 (المادة 18: صندوق دعم التماسك الاجتماعي)"
+            article: "المادة 18-II، ص. 2001 (النشرة الفرنسية)"
+        article: "art. 18-II, p. 2001"
+        jo: "BO n° 6048 du 25 joumada II 1433 (17 mai 2012), édition en langue française, p. 2001"
+        lecture: "image, p. 15 du PDF (lu le 2026-12-31)"
+        cle: bo-6048-2012
+      - titre: "Loi de finances n° 22-12 pour l'année budgétaire 2012 (article 18 : Fonds d'appui à la cohésion sociale) (texte du BO en arabe)"
+        article: "art. 18-II, p. 3167-3168"
+        jo: "BO (édition générale, en arabe) n° 6048 du 25 joumada II 1433 (17 mai 2012), p. 3167-3168"
+        lecture: "image, p. 17-18 du PDF (lu le 2026-12-31) ; « 1,6% من ثمن البيع للعموم، دون احتساب الضريبة على القيمة المضافة »"
         cle: bo-6048-2012-ar
         traductions:
           ar:
