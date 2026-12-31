@@ -175,6 +175,15 @@ etapes:
           ar:
             titre: "قانون المالية رقم 60-26 للسنة المالية 2027"
             article: "المادة 7 (المواد 59-I و73-I و74-I و247-XXXXVII من المدونة العامة للضرائب)، ص. 9544-9545، 9554-9555، 9567"
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026) (édition de traduction officielle)"
+        article: "art. 7 (art. 59-I, 73-I, 74-I et 247-XXXXVII du CGI), p. 2013, 2021-2022 et 2033"
+        jo: "BO n° 7568 bis du 1er rejeb 1448 (11 décembre 2026), édition de traduction officielle, p. 2013, 2021-2022 et 2033"
+        lecture: "image et couche texte, p. 13, 21-22 et 33 du PDF (lu le 2026-12-31) ; chiffres et dates identiques à l'édition arabe"
+        cle: bo-7568bis-2026-fr
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 7 (المواد 59-I و73-I و74-I و247-XXXXVII من المدونة العامة للضرائب)، ص. 2013 و2021-2022 و2033 (النشرة الفرنسية)"
 
 parametres:
   - id: bareme

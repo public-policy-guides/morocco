@@ -334,11 +334,11 @@
    ]
   },
   "ar/fiscalite/index.html": {
-   "empreinte": "fbe30df037b1269a21fd3aef90299e81195d0a52",
-   "empreinte_cellules": "2bf045833027a05677e0de31f3f491133af49cf6",
+   "empreinte": "cf3a13d5a48165d9590bae66ad8a7002045221c4",
+   "empreinte_cellules": "2ef5b2ab191055c1b4bff3ef28c2687340593798",
    "empreinte_titres": "bed959905cb76476668f6603c043a6d436e1818f",
    "figures": 2,
-   "mots_prose": 12444,
+   "mots_prose": 12804,
    "n_cellules": 650,
    "titres": [
     "المحتويات",
@@ -907,11 +907,11 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "b4ddee2e936727bb2f178df04bc9a06e79041dd8",
-   "empreinte_cellules": "d83286e7650406eb73246b650a68b5b1769e9623",
+   "empreinte": "110b49eed1af8102c93e6fe29c2a59af1a35cb2d",
+   "empreinte_cellules": "e32a330c9cf7478cac74d1d46bde50c883e0509a",
    "empreinte_titres": "fd06d4dca108d38bbbfb12599bb78430a88cddc7",
    "figures": 2,
-   "mots_prose": 14574,
+   "mots_prose": 14923,
    "n_cellules": 650,
    "titres": [
     "Table des matières",
