@@ -31,16 +31,26 @@ etapes:
     traductions:
       ar:
         periode: "من فاتح يناير 2025 إلى 31 دجنبر 2025"
-        nature: "يضيف قانون المالية 2024 إلى ظهير 1977 الفصل 42 مكررا: لا يمكن طرح الغازوال والوقود الممتاز المنصوص عليهما في الجدول C من المادة 9 للاستهلاك إلا إذا وسما وفق مساطر معتمدة من الإدارة؛ ولا يمكن إنتاج أو توريد مواد الوسم إلا للصناعيين ومقدمي الخدمات المعتمدين من الإدارة الخاضعين لمراقبتها (المادة 5-II). ويجب طرح الغازوال والوقود الممتاز للاستهلاك وفق هذه الشروط ابتداء من فاتح يناير 2025 (المادة 5-III-2)."
+        nature: "يضيف قانون المالية 2024 إلى ظهير 1977 الفصل 42 مكررا: لا يمكن طرح الغازوال والوقود الممتاز المنصوص عليهما في الجدول «ت» من الفصل 9 للاستهلاك إلا إذا وسما وفق مساطر معتمدة من الإدارة؛ ولا يمكن إنتاج أو توريد مواد الوسم إلا للصناعيين ومقدمي الخدمات المعتمدين من الإدارة الخاضعين لمراقبتها (المادة 5-II). ويجب طرح الغازوال والوقود الممتاز للاستهلاك وفق هذه الشروط ابتداء من فاتح يناير 2025 (المادة 5-III-2)."
     textes:
       - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 5 : taxes intérieures de consommation)"
         traductions:
           ar:
             titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 5-II (الفصل 42 المكرر) و5-III-2 (التاريخ)، ص. 2927 (النشرة الفرنسية)"
         article: "art. 5-II (art. 42 bis) et III-2 (date), p. 2927"
         jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2927"
         lecture: "image, p. 17 du PDF (lu le 2026-12-31)"
         cle: bo-7259bis-2023
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-II (art. 42 bis) et III-2 (date), p. 11398"
+        jo: "BO (édition générale, en arabe) n° 7259 du 11 joumada II 1445 (25 décembre 2023), p. 11398"
+        lecture: "image, p. 20 du PDF (lu le 2026-12-31) ; date identique (1er janvier 2025)"
+        cle: bo-7259-2023-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 5-II (الفصل 42 المكرر) و5-III-2 (التاريخ)، ص. 11398"
 
   - id: extension-2026
     periode: du 1er janvier 2026 au 30 juin 2027
@@ -59,16 +69,26 @@ etapes:
     traductions:
       ar:
         periode: "من فاتح يناير 2026 إلى 30 يونيو 2027"
-        nature: "يتمم قانون المالية 2026، ابتداء من فاتح يناير 2026، الفصل 42 مكررا: يشمل الوسم من الآن الغازوال والوقود الممتاز والكيروزين الخاص بالطائرات والفيول والبروبان المسيل التجاري والبوتان المسيل التجاري الواردة في الجدول C. ولا يطرح الغازوال والوقود الممتاز للاستهلاك موسومين إلا ابتداء من فاتح يناير 2028، وكذا الكيروزين والفيول والبروبان والبوتان المسيلان التجاريان (المادة 5-II-1)؛ وتسري أحكام الفصل 56-1 من الظهير ابتداء من فاتح يناير 2028 (المادة 5-II-2). وقد قدم قانون المالية 2027 هذه الآجال (المراحل أدناه)."
+        nature: "يتمم قانون المالية 2026، ابتداء من فاتح يناير 2026، الفصل 42 مكررا: يشمل الوسم من الآن الغازوال والوقود الممتاز والكيروزين الخاص بالطائرات والفيول والبروبان المسيل التجاري والبوتان المسيل التجاري الواردة في الجدول «ت». ولا يطرح الغازوال والوقود الممتاز للاستهلاك موسومين إلا ابتداء من فاتح يناير 2028، وكذا الكيروزين والفيول والبروبان والبوتان المسيلان التجاريان (المادة 5-II-1)؛ وتسري أحكام الفصل 56-1 من الظهير ابتداء من فاتح يناير 2028 (المادة 5-II-2). وقد قدم قانون المالية 2027 هذه الآجال (المراحل أدناه)."
     textes:
       - titre: "Loi de finances n° 50-25 pour l'année budgétaire 2026 (article 5 : taxes intérieures de consommation)"
         traductions:
           ar:
             titre: "قانون المالية رقم 50.25 للسنة المالية 2026"
+            article: "المادة 5-I (الفصل 42 المكرر) و5-II (تواريخ السريان)، ص. 3830 (النشرة الفرنسية)"
         article: "art. 5-I (art. 42 bis) et II (dates d'effet), p. 3830"
         jo: "BO n° 7465 bis du 25 joumada II 1447 (16 décembre 2025), édition en langue française, p. 3830"
         lecture: "image, p. 22 du PDF (lu le 2026-12-31)"
         cle: bo-7465bis-2025
+      - titre: "Loi de finances n° 50-25 pour l'année budgétaire 2026 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-I (art. 42 bis) et II (dates d'effet), p. 9671"
+        jo: "BO (édition générale, en arabe) n° 7465 bis du 25 joumada II 1447 (16 décembre 2025), p. 9671"
+        lecture: "image, p. 25 du PDF (lu le 2026-12-31) ; dates identiques (1er janvier 2028)"
+        cle: bo-7465bis-2025-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 50.25 للسنة المالية 2026"
+            article: "المادة 5-I (الفصل 42 المكرر) و5-II (تواريخ السريان)، ص. 9671"
 
   - id: lf-2027-gasoil-supercarburant
     periode: depuis le 1er juillet 2027 (gasoil et supercarburant)
@@ -89,6 +109,7 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-II-2، ص. 9539-9540"
         article: "art. 5-II-2, p. 9539-9540"
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539-9540"
         lecture: "image, p. 11 et 12 du PDF du corpus national-sources (lu le 2026-12-31)"
@@ -113,6 +134,7 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-II-2، ص. 9539-9540"
         article: "art. 5-II-2, p. 9539-9540"
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539-9540"
         lecture: "image, p. 11 et 12 du PDF du corpus national-sources (lu le 2026-12-31)"

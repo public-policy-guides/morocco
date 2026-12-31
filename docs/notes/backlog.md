@@ -65,8 +65,12 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     [x] TVA/TIC (relais 121) : dispositifs tva, tic-boissons, tic-sucre, tic-tabacs, tic-carburants (marquage) ; étapes lues
         sur l'image (BO 5487 bis, 6736 bis, 6838 bis, 6944 bis, 7049 bis, 7154 bis, 7259 bis, 7465 bis, 7568 bis ar) ;
         fiscalité 37/37, niveau 3. [x] titres ar des LF lus sur l'image (relais 124 ; ar au n° ordinaire pour 2007 — 5487 — et 2024 — 7259 ;
-        note /tmp/titres-ar/note.md ; 7568 bis ar absent de official-gazettes/pdf/ar/2026, seulement sous national-sources) ; [ ] articles ar
-        (traductions.ar.article) des entrées LF et CNSS ; entrées « texte du BO en arabe » des LF ; LF 2027 TVA
+        note /tmp/titres-ar/note.md ; 7568 bis ar absent de official-gazettes/pdf/ar/2026, seulement sous national-sources) ; [x] articles ar
+        (traductions.ar.article) des 36 entrées LF et CNSS et entrées « texte du BO en arabe » des LF (relais 125 : pages ar lues sur l'image,
+        chiffres concordants 2019-2026 ; clé bo-5487-2007-ar ; 8 clés ar au registre ; note /tmp/lf-ar/note.md) ; lettres des tableaux du
+        dahir 1-77-340 à la forme du BO ar dans les champs ar (A = « أ », C = « ت », G = « ط », L = « ض » ; « الفصل » pour ses articles) ;
+        [ ] restes : LF 2020 tableau H (liquides) à comparer au fr ; BO fr 7568 bis (LF 2027) non ouvert — la numérotation « 2 - »
+        apparaît deux fois à l'art. 5-II (p. 9539 et 9540 de l'ar), coquille probable à confirmer au fr ; LF 2027 TVA
         (art. 91, 92, 99) ; LF 2008-2023 (listes par taux) ; LF 2022 boissons ; tabacs 2020-2022 ; [x] décret 2-96-629
         (relais 123 : BO fr 4400 p. 443 / ar p. 1450 ; gasoil seul 242,2 DH/hl, pas de date d'effet ; versé fr + ar) ; [x] dahir
         1-77-340 d'origine (BO 3389 bis fr p. 1229 / ar p. 2986 : gasoil 16,40, supercarburant 47,00 DH/hl ; le « une seule

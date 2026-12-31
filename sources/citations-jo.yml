@@ -987,3 +987,104 @@ citations:
   verifie_le: '2026-12-31'
   note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 4-11 du PDF (p. 7224-7231)"
   note: Ajouté le 2026-12-31 (édition arabe des textes de retraite), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 5487 du 01/01/2007"
+  texte_cite: "Loi de finances n° 43-06 pour 2007, art. 5 (code général des impôts, art. 98 et 99) (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2007/BO_5487_AR.pdf
+  cle: bo-5487-2007-ar
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2007/BO_5487_AR.pdf
+  sha256: 6b92268fdd2c39d4a81512cc3bb6276883f213aa0a05b8433f10604e5dabd3d7
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 7, 56 et 57 du PDF (p. 7, 56-57)"
+  note: Ajouté le 2026-12-31 (édition arabe des lois de finances, TVA et TIC), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 6736 bis du 21/12/2018"
+  texte_cite: "Loi de finances n° 80-18 pour 2019, art. 5 (TIC, tableau « أ ») (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2018/BO_6736-bis_Ar.pdf
+  cle: bo-6736bis-2018-ar
+  fichiers:
+  - dispositifs/tic-boissons.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2018/BO_6736-bis_Ar.pdf
+  sha256: 6e5df070c26102141e6dc4cc29c56f90b0b84ab929b46a7434018171b7dfc16c
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 10 du PDF (p. 9616)"
+  note: Ajouté le 2026-12-31 (édition arabe des lois de finances, TVA et TIC), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 6838 bis du 14/12/2019"
+  texte_cite: "Loi de finances n° 70-19 pour 2020, art. 5 (TIC, tableau « أ ») (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2019/BO_6838-bis_Ar.pdf
+  cle: bo-6838bis-2019-ar
+  fichiers:
+  - dispositifs/tic-boissons.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2019/BO_6838-bis_Ar.pdf
+  sha256: d36923e7b150c2da77836dddd62ac8ec836be55b6602332594b1022c29f9a5b1
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 9 du PDF (p. 11093)"
+  note: Ajouté le 2026-12-31 (édition arabe des lois de finances, TVA et TIC), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 6944 bis du 18/12/2020"
+  texte_cite: "Loi de finances n° 65-20 pour 2021, art. 5-I (TIC, tableau « أ ») (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2020/BO_6944-bis_Ar.pdf
+  cle: bo-6944bis-2020-ar
+  fichiers:
+  - dispositifs/tic-boissons.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2020/BO_6944-bis_Ar.pdf
+  sha256: 35585c6662fe66ad43d3054e016c7426dcafdabe2588e82c1703696651767b33
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 23 du PDF (p. 8369)"
+  note: Ajouté le 2026-12-31 (édition arabe des lois de finances, TVA et TIC), lecture sur image du BO conservé.
+- jo: "BO (édition générale, en arabe) n° 7049 bis du 20/12/2021"
+  texte_cite: "Loi de finances n° 76-21 pour 2022, art. 5-III (cigarettes 2023-2026) (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2021/BO_7049-bis_Ar.pdf
+  cle: bo-7049bis-2021-ar
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2021/BO_7049-bis_Ar.pdf
+  sha256: 2c85d1bb208ef2f5bac7f3a3e1c8c27293495c7c2839aa3e05101130a6313283
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 13-14 du PDF (p. 10495-10496)"
+  note: Ajouté le 2026-12-31 (édition arabe des lois de finances, TVA et TIC), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 7154 bis du 23/12/2022"
+  texte_cite: "Loi de finances n° 50-22 pour 2023, art. 5-I et 5-II (TIC, tableaux « أ » et « ض ») (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/AR/3111/2022/BO_7154-bis_Ar.pdf
+  cle: bo-7154bis-2022-ar
+  fichiers:
+  - dispositifs/tic-boissons.yml
+  - dispositifs/tic-sucre.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2022/BO_7154-bis_Ar.pdf
+  sha256: 31cb4c415f2ff6cc5c3e275284a8d04b989a62c3322862d8d89c56d966e798b6
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 26-27 du PDF (p. 8214-8215)"
+  note: Ajouté le 2026-12-31 (édition arabe des lois de finances, TVA et TIC), lecture sur image du BO conservé.
+- jo: "BO (édition générale, en arabe) n° 7259 du 25/12/2023"
+  texte_cite: "Loi de finances n° 55-23 pour 2024, art. 5 (TIC) et 6 (code général des impôts, TVA) (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/AR/3111/2023/BO_7259_Ar.pdf
+  cle: bo-7259-2023-ar
+  fichiers:
+  - dispositifs/tva.yml
+  - dispositifs/tic-boissons.yml
+  - dispositifs/tic-sucre.yml
+  - dispositifs/tic-carburants.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2023/BO_7259_Ar.pdf
+  sha256: 698711d9695542ea7f860e711decb0e74cd18638ab6c7ec8d7ec7419a11e29d4
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 18-20, 25-27, 35-36 du PDF (p. 11396-11398, 11403-11405, 11413-11414)"
+  note: Ajouté le 2026-12-31 (édition arabe des lois de finances, TVA et TIC), lecture sur image du BO conservé.
+- jo: "BO (édition générale, en arabe) n° 7465 bis du 16/12/2025"
+  texte_cite: "Loi de finances n° 50-25 pour 2026, art. 5 (TIC, art. 42 bis) et 7 (code général des impôts, TVA) (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2025/BO_7465-bis_Ar.pdf
+  cle: bo-7465bis-2025-ar
+  fichiers:
+  - dispositifs/tva.yml
+  - dispositifs/tic-carburants.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2025/BO_7465-bis_Ar.pdf
+  sha256: c1e690e796aaccefce545760d59461fb5172726efbd4945c1d37d172500a2e31
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 25, 26 et 30 du PDF (p. 9671, 9672, 9676)"
+  note: Ajouté le 2026-12-31 (édition arabe des lois de finances, TVA et TIC), lecture sur image du BO conservé.

@@ -37,10 +37,20 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 43.06 للسنة المالية 2007"
+            article: "المادتان 98 (السعر العادي) و99 (الأسعار المخفضة)، ص. 49-50؛ المادة 5 من القانون، ص. 6 (النشرة الفرنسية)"
         article: "art. 98 (taux normal) et 99 (taux réduits), p. 49-50 ; art. 5 de la loi, p. 6"
         jo: "BO n° 5487 bis du 11 hija 1427 (1er janvier 2007), édition en langue française"
         lecture: "image, p. 49 et 50 du PDF (= pages imprimées 49 et 50) ; p. 5 et 6 (loi, art. 5) lues aussi (lu le 2026-12-31)"
         cle: bo-5487bis-2007
+      - titre: "Loi de finances n° 43-06 pour l'année budgétaire 2007 (article 5 : code général des impôts) (texte du BO en arabe)"
+        article: "art. 98 (taux normal) et 99 (taux réduits), p. 56-57 ; art. 5 de la loi, p. 7"
+        jo: "BO (édition générale, en arabe) n° 5487 du 11 hija 1427 (1er janvier 2007), p. 7 et 56-57"
+        lecture: "image, p. 7 et 56-57 du PDF (lu le 2026-12-31) ; 20 % à l'art. 98, 7 % p. 56, 10 et 14 % p. 57 ; édition arabe au numéro ordinaire 5487 (pas de bis)"
+        cle: bo-5487-2007-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 43.06 للسنة المالية 2007"
+            article: "المادتان 98 (السعر العادي) و99 (الأسعار المخفضة)، ص. 56-57؛ المادة 5 من القانون، ص. 7"
 
   - id: lf-2024-deux-taux
     periode: depuis le 1er janvier 2024
@@ -66,10 +76,20 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 6-I (المادة 99، ص. 2931-2932)، المادة 6-III (نسخ المادة 98، ص. 2939)، المادة 6-II (المادة 115 المكررة، ص. 2939) (النشرة الفرنسية)"
         article: "art. 6-I (art. 99, p. 2931-2932), art. 6-III (abrogation de l'art. 98, p. 2939), art. 6-II (art. 115 bis, p. 2939)"
         jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2928, 2931-2932 et 2939"
         lecture: "image, p. 18, 21, 22 et 29 du PDF (lu le 2026-12-31)"
         cle: bo-7259bis-2023
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 6 : code général des impôts) (texte du BO en arabe)"
+        article: "art. 6-I (date, p. 11398 ; art. 99, p. 11403-11405), art. 6-III (abrogation de l'art. 98) et 6-II (art. 115 bis), p. 11414"
+        jo: "BO (édition générale, en arabe) n° 7259 du 11 joumada II 1445 (25 décembre 2023), p. 11398, 11403-11405 et 11414"
+        lecture: "image, p. 20, 25-27 et 36 du PDF (lu le 2026-12-31) ; « ألف - 20 % ; باء - 10 % » ; listes d'opérations de l'art. 99 en colonnes ar/fr"
+        cle: bo-7259-2023-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 6-I (تاريخ السريان، ص. 11398؛ المادة 99، ص. 11403-11405)، المادة 6-III (نسخ المادة 98) والمادة 6-II (المادة 115 المكررة)، ص. 11414"
 
   - id: transition-2024
     periode: du 1er janvier 2024 au 31 décembre 2024
@@ -93,10 +113,20 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 6-I (المادة 247-XXXXI، من ألف إلى حاء)، ص. 2938-2939 (النشرة الفرنسية)"
         article: "art. 6-I (art. 247-XXXXI, A à H), p. 2938-2939"
         jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2938-2939"
         lecture: "image, p. 28 et 29 du PDF (lu le 2026-12-31)"
         cle: bo-7259bis-2023
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 6 : code général des impôts, art. 247-XXXXI) (texte du BO en arabe)"
+        article: "art. 6-I (art. 247-XXXXI, A à H), p. 11413"
+        jo: "BO (édition générale, en arabe) n° 7259 du 11 joumada II 1445 (25 décembre 2023), p. 11413"
+        lecture: "image, p. 35 du PDF (lu le 2026-12-31) ; lettres A à H imprimées ألف à حاء ; taux identiques au français"
+        cle: bo-7259-2023-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 6-I (المادة 247-XXXXI، من ألف إلى حاء)، ص. 11413"
 
   - id: transition-2025
     periode: du 1er janvier 2025 au 31 décembre 2025
@@ -118,10 +148,20 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 6-I (المادة 247-XXXXI، من باء إلى حاء)، ص. 2938-2939 (النشرة الفرنسية)"
         article: "art. 6-I (art. 247-XXXXI, B à H), p. 2938-2939"
         jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2938-2939"
         lecture: "image, p. 28 et 29 du PDF (lu le 2026-12-31)"
         cle: bo-7259bis-2023
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 6 : code général des impôts, art. 247-XXXXI) (texte du BO en arabe)"
+        article: "art. 6-I (art. 247-XXXXI, B à H), p. 11413"
+        jo: "BO (édition générale, en arabe) n° 7259 du 11 joumada II 1445 (25 décembre 2023), p. 11413"
+        lecture: "image, p. 35 du PDF (lu le 2026-12-31) ; taux identiques au français"
+        cle: bo-7259-2023-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 6-I (المادة 247-XXXXI، من باء إلى حاء)، ص. 11413"
 
   - id: autoliquidation-2024
     periode: depuis le 1er juillet 2024
@@ -145,10 +185,20 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 6-II (المادة 125 المكررة أربع مرات)، ص. 2939؛ المادة 6-IV-4 (تاريخ السريان)، ص. 2939 (النشرة الفرنسية)"
         article: "art. 6-II (art. 125 quinquies), p. 2939 ; art. 6-IV-4 (date d'effet), p. 2939"
         jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2939"
         lecture: "image, p. 29 du PDF (lu le 2026-12-31)"
         cle: bo-7259bis-2023
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 6 : code général des impôts, art. 125 quinquies) (texte du BO en arabe)"
+        article: "art. 6-II (art. 125 quinquies) et 6-IV-4 (date d'effet), p. 11414"
+        jo: "BO (édition générale, en arabe) n° 7259 du 11 joumada II 1445 (25 décembre 2023), p. 11414"
+        lecture: "image, p. 36 du PDF (lu le 2026-12-31) ; « فاتح يوليو 2024 » comme en français"
+        cle: bo-7259-2023-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 6-II (المادة 125 المكررة أربع مرات) والمادة 6-IV-4 (تاريخ السريان)، ص. 11414"
 
   - id: transition-2026
     periode: depuis le 1er janvier 2026
@@ -170,10 +220,20 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 6-I (المادة 247-XXXXI، من باء إلى زاي)، ص. 2938-2939 (النشرة الفرنسية)"
         article: "art. 6-I (art. 247-XXXXI, B à G), p. 2938-2939"
         jo: "BO n° 7259 bis du 11 joumada II 1445 (25 décembre 2023), édition en langue française, p. 2938-2939"
         lecture: "image, p. 28 et 29 du PDF (lu le 2026-12-31)"
         cle: bo-7259bis-2023
+      - titre: "Loi de finances n° 55-23 pour l'année budgétaire 2024 (article 6 : code général des impôts, art. 247-XXXXI) (texte du BO en arabe)"
+        article: "art. 6-I (art. 247-XXXXI, B à G), p. 11413"
+        jo: "BO (édition générale, en arabe) n° 7259 du 11 joumada II 1445 (25 décembre 2023), p. 11413"
+        lecture: "image, p. 35 du PDF (lu le 2026-12-31) ; taux identiques au français"
+        cle: bo-7259-2023-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 55.23 للسنة المالية 2024"
+            article: "المادة 6-I (المادة 247-XXXXI، من باء إلى زاي)، ص. 11413"
 
   - id: lf-2026-pain-pates
     periode: depuis le 1er janvier 2026 (pain, couscous, semoules, pâtes courtes)
@@ -196,7 +256,17 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 50.25 للسنة المالية 2026"
+            article: "المادة 7-I (المادة 91-I-ألف-1°، ص. 3833؛ المادة 99-باء-1°، ص. 3834)؛ تاريخ السريان: المادة 7-I، ص. 3831 (النشرة الفرنسية)"
         article: "art. 7-I (art. 91-I-A-1°, p. 3833 ; art. 99-B-1°, p. 3834) ; date d'effet : art. 7-I, p. 3831"
         jo: "BO n° 7465 bis du 25 joumada II 1447 (16 décembre 2025), édition en langue française, p. 3831, 3833 et 3834"
         lecture: "image, p. 23, 25 et 26 du PDF (lu le 2026-12-31)"
         cle: bo-7465bis-2025
+      - titre: "Loi de finances n° 50-25 pour l'année budgétaire 2026 (article 7 : code général des impôts, art. 91-I-A-1° et 99-B-1°) (texte du BO en arabe)"
+        article: "art. 7-I (art. 91-I-A-1° et 99-B-1°), p. 9676 ; date d'effet : art. 7-I, p. 9672"
+        jo: "BO (édition générale, en arabe) n° 7465 bis du 25 joumada II 1447 (16 décembre 2025), p. 9672 et 9676"
+        lecture: "image, p. 26 et 30 du PDF (lu le 2026-12-31)"
+        cle: bo-7465bis-2025-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 50.25 للسنة المالية 2026"
+            article: "المادة 7-I (المادة 91-I-ألف-1° والمادة 99-باء-1°)، ص. 9676؛ تاريخ السريان: المادة 7-I، ص. 9672"
