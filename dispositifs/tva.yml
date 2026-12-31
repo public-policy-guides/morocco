@@ -382,7 +382,7 @@ etapes:
     traductions:
       ar:
         periode: "ابتداء من فاتح يناير 2021 (المسخنات الشمسية)"
-        nature: "ينسخ قانون المالية 2021 بند المسخنات الشمسية من قائمة سعر 10 في المائة، ويعفي الألواح الشمسية والمسخنات الشمسية من الضريبة دون الحق في الخصم (المادة 91-I-جيم-7° و8°)."
+        nature: "ينسخ قانون المالية 2021 بند المسخنات الشمسية من قائمة سعر 10 في المائة، ويعفي الألواح الشمسية والسخانات الشمسية من الضريبة دون الحق في الخصم (المادة 91-I-جيم-7° و8°)."
     textes:
       - titre: "Loi de finances n° 65-20 pour l'année budgétaire 2021 (article 6-I : code général des impôts, art. 91-I-C et 99-2°)"
         traductions:
@@ -393,14 +393,14 @@ etapes:
         jo: "BO n° 6944 bis du 3 joumada I 1442 (18 décembre 2020), édition de traduction officielle, p. 2046 et 2049"
         lecture: "image, p. 25 du PDF (lu le 2026-12-31) ; l'alinéa abrogé est identifié par sa place, entre les pâtes alimentaires et les aliments du bétail"
         cle: bo-6944bis-2020
-      - titre: "Loi de finances n° 65-20 pour l'année budgétaire 2021 (article 6-I : code général des impôts, art. 99-2°) (texte du BO en arabe)"
+      - titre: "Loi de finances n° 65-20 pour l'année budgétaire 2021 (article 6-I : code général des impôts, art. 91-I-C et 99-2°) (texte du BO en arabe)"
         traductions:
           ar:
             titre: "قانون المالية رقم 65.20 للسنة المالية 2021"
-            article: "المادة 6-I (المادة 99)، ص. 8375؛ مطلع المادة 6-I، ص. 8370"
-        article: "art. 6-I (art. 99), p. 8375 ; en-tête de l'art. 6-I, p. 8370"
-        jo: "BO (édition générale, en arabe) n° 6944 bis du 3 joumada I 1442 (18 décembre 2020), p. 8370 et 8375"
-        lecture: "image, p. 29 du PDF (lu le 2026-12-31) ; l'article 91-I-C de l'édition arabe n'a pas été relu"
+            article: "المادة 6-I (المادة 91-I-جيم-7° و8°، المادة 99)، ص. 8374-8375؛ مطلع المادة 6-I، ص. 8370"
+        article: "art. 6-I (art. 91-I-C-7° et 8°, art. 99), p. 8374-8375 ; en-tête de l'art. 6-I, p. 8370"
+        jo: "BO (édition générale, en arabe) n° 6944 bis du 3 joumada I 1442 (18 décembre 2020), p. 8370 et 8374-8375"
+        lecture: "image, p. 29 du PDF (lu le 2026-12-31) ; art. 91-I-جيم-7° « الألواح الشمسية (Panneaux photovoltaïques) » et 8° « السخانات الشمسية » : image, p. 28 du PDF (lu le 2026-12-31)"
         cle: bo-6944bis-2020-ar
 
   - id: lf-2022-listes
