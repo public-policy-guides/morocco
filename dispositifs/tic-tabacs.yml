@@ -9,7 +9,7 @@
 id: tic-tabacs
 titre: Taxes intérieures de consommation sur les cigarettes (tableau G, ligne I)
 traductions:
-  ar: {titre: 'الضرائب الداخلية على الاستهلاك المفروضة على السجائر (الجدول G، السطر I)'}
+  ar: {titre: 'الضرائب الداخلية على الاستهلاك المفروضة على السجائر (الجدول «ط»، السطر I)'}
 etapes:
   - id: lf-2022-2023
     periode: du 1er janvier 2023 au 31 décembre 2023
@@ -25,16 +25,26 @@ etapes:
     traductions:
       ar:
         periode: "من فاتح يناير 2023 إلى 31 دجنبر 2023"
-        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول G): ابتداء من فاتح يناير 2023، مقدار نوعي قدره 175 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 66 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 782,1 درهما لكل 1000 سيجارة."
+        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول «ط»): ابتداء من فاتح يناير 2023، مقدار نوعي قدره 175 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 66 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 782,1 درهما لكل 1000 سيجارة."
     textes:
       - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation)"
         traductions:
           ar:
             titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 5-III (جدول المقادير والحد الأدنى للتحصيل)، ص. 2617 (النشرة الفرنسية)"
         article: "art. 5-III (tableau des quotités et du minimum de perception), p. 2617"
         jo: "BO n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), édition en langue française, p. 2617"
         lecture: "image, p. 13 du PDF (lu le 2026-12-31)"
         cle: bo-7049bis-2021
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-III (tableau des quotités et du minimum de perception ; tableau G imprimé « ط »), p. 10496 (art. 5 à partir de la p. 10495)"
+        jo: "BO (édition générale, en arabe) n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), p. 10495-10496"
+        lecture: "image, p. 13-14 du PDF (lu le 2026-12-31) ; quotités et minimums 2023-2026 identiques au français"
+        cle: bo-7049bis-2021-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 5-III (جدول المقادير والحد الأدنى للتحصيل)، ص. 10496"
 
   - id: lf-2022-2024
     periode: du 1er janvier 2024 au 31 décembre 2024
@@ -50,16 +60,26 @@ etapes:
     traductions:
       ar:
         periode: "من فاتح يناير 2024 إلى 31 دجنبر 2024"
-        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول G): ابتداء من فاتح يناير 2024، مقدار نوعي قدره 275 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 64 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 826,7 درهما لكل 1000 سيجارة."
+        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول «ط»): ابتداء من فاتح يناير 2024، مقدار نوعي قدره 275 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 64 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 826,7 درهما لكل 1000 سيجارة."
     textes:
       - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation)"
         traductions:
           ar:
             titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 5-III (جدول المقادير والحد الأدنى للتحصيل)، ص. 2617 (النشرة الفرنسية)"
         article: "art. 5-III (tableau des quotités et du minimum de perception), p. 2617"
         jo: "BO n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), édition en langue française, p. 2617"
         lecture: "image, p. 13 du PDF (lu le 2026-12-31)"
         cle: bo-7049bis-2021
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-III (tableau des quotités et du minimum de perception ; tableau G imprimé « ط »), p. 10496 (art. 5 à partir de la p. 10495)"
+        jo: "BO (édition générale, en arabe) n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), p. 10495-10496"
+        lecture: "image, p. 13-14 du PDF (lu le 2026-12-31) ; quotités et minimums 2023-2026 identiques au français"
+        cle: bo-7049bis-2021-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 5-III (جدول المقادير والحد الأدنى للتحصيل)، ص. 10496"
 
   - id: lf-2022-2025
     periode: du 1er janvier 2025 au 31 décembre 2025
@@ -75,16 +95,26 @@ etapes:
     traductions:
       ar:
         periode: "من فاتح يناير 2025 إلى 31 دجنبر 2025"
-        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول G): ابتداء من فاتح يناير 2025، مقدار نوعي قدره 400 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 61 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 900,9 درهما لكل 1000 سيجارة."
+        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول «ط»): ابتداء من فاتح يناير 2025، مقدار نوعي قدره 400 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 61 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 900,9 درهما لكل 1000 سيجارة."
     textes:
       - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation)"
         traductions:
           ar:
             titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 5-III (جدول المقادير والحد الأدنى للتحصيل)، ص. 2617 (النشرة الفرنسية)"
         article: "art. 5-III (tableau des quotités et du minimum de perception), p. 2617"
         jo: "BO n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), édition en langue française, p. 2617"
         lecture: "image, p. 13 du PDF (lu le 2026-12-31)"
         cle: bo-7049bis-2021
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-III (tableau des quotités et du minimum de perception ; tableau G imprimé « ط »), p. 10496 (art. 5 à partir de la p. 10495)"
+        jo: "BO (édition générale, en arabe) n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), p. 10495-10496"
+        lecture: "image, p. 13-14 du PDF (lu le 2026-12-31) ; quotités et minimums 2023-2026 identiques au français"
+        cle: bo-7049bis-2021-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 5-III (جدول المقادير والحد الأدنى للتحصيل)، ص. 10496"
 
   - id: lf-2022-2026
     periode: du 1er janvier 2026 au 31 décembre 2026
@@ -100,16 +130,26 @@ etapes:
     traductions:
       ar:
         periode: "من فاتح يناير 2026 إلى 31 دجنبر 2026"
-        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول G): ابتداء من فاتح يناير 2026، مقدار نوعي قدره 550 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 56,5 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 953,0 درهما لكل 1000 سيجارة."
+        nature: "جدول قانون المالية 2022 بالنسبة للسجائر (السطر I من الجدول «ط»): ابتداء من فاتح يناير 2026، مقدار نوعي قدره 550 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 56,5 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج الضريبة الداخلية على الاستهلاك النوعية، وحد أدنى للتحصيل قدره 953,0 درهما لكل 1000 سيجارة."
     textes:
       - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation)"
         traductions:
           ar:
             titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 5-III (جدول المقادير والحد الأدنى للتحصيل)، ص. 2617 (النشرة الفرنسية)"
         article: "art. 5-III (tableau des quotités et du minimum de perception), p. 2617"
         jo: "BO n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), édition en langue française, p. 2617"
         lecture: "image, p. 13 du PDF (lu le 2026-12-31)"
         cle: bo-7049bis-2021
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-III (tableau des quotités et du minimum de perception ; tableau G imprimé « ط »), p. 10496 (art. 5 à partir de la p. 10495)"
+        jo: "BO (édition générale, en arabe) n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), p. 10495-10496"
+        lecture: "image, p. 13-14 du PDF (lu le 2026-12-31) ; quotités et minimums 2023-2026 identiques au français"
+        cle: bo-7049bis-2021-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 5-III (جدول المقادير والحد الأدنى للتحصيل)، ص. 10496"
 
   - id: lf-2027-2027
     periode: du 1er janvier 2027 au 31 décembre 2027
@@ -130,6 +170,7 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-I (الفصل 9، الجدول «ط»، السطر I)، ص. 9539"
         article: "art. 5-I (art. 9, tableau G, ligne I), p. 9539"
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9538-9539"
         lecture: "image, p. 10 et 11 du PDF du corpus national-sources (lu le 2026-12-31)"
@@ -154,6 +195,7 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-II-1 (الجدول الزمني 2028-2031)، ص. 9539"
         article: "art. 5-II-1 (calendrier 2028-2031), p. 9539"
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
         lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
@@ -178,6 +220,7 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-II-1 (الجدول الزمني 2028-2031)، ص. 9539"
         article: "art. 5-II-1 (calendrier 2028-2031), p. 9539"
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
         lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
@@ -202,6 +245,7 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-II-1 (الجدول الزمني 2028-2031)، ص. 9539"
         article: "art. 5-II-1 (calendrier 2028-2031), p. 9539"
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
         lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
@@ -226,6 +270,7 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-II-1 (الجدول الزمني 2028-2031)، ص. 9539"
         article: "art. 5-II-1 (calendrier 2028-2031), p. 9539"
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
         lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
