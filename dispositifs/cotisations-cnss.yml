@@ -31,6 +31,10 @@ etapes:
         jo: BO (édition française) n° 2465 du 22 janvier 1960
         lecture: image, PDF p. 4, 5-6 et 9, lu les 2026-12-25 et 27 (même lecture que allocations-familiales.yml)
         cle: bo-2465-1960
+        traductions:
+          ar:
+            titre: "ظهير شريف رقم 1.59.148 في إحداث نظام للضمان الاجتماعي (30 جمادى الثانية 1379، 31 دجنبر 1959)"
+            article: "الفصل الأول، ص. 170؛ الفصل 20، ص. 171-172؛ الفصل 85، ص. 175"
 
   - id: dahir-loi-1-72-184
     periode: depuis 1972
