@@ -140,6 +140,7 @@ citations:
   fichiers:
   - dispositifs/allocations-familiales.yml
   - dispositifs/cotisations-cnss.yml
+  - dispositifs/retraites.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2008/BO_5649_Ar.pdf
   sha256: 7f56a043787f572daeb8978f608f87523057679b84c08a8bbc716fc3fd395e19
@@ -455,3 +456,282 @@ citations:
   verifie_le: '2026-12-31'
   note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : couche texte'
   note: Registre amorcé le 2026-12-31 (GUI-69) depuis les clés BO des étapes verifie
+- jo: "BO (édition française) n° 1480 du 7 mars 1941"
+  texte_cite: "Dahir du 25 février 1941 (28 moharrem 1360) instituant une caisse de compensation"
+  url: https://www.sgg.gov.ma/BO/bo_fr/1941/bo_1480_fr.pdf
+  cle: bo-1480-1941
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/1941/bo_1480_fr.pdf
+  sha256: 8fa287322104037d67c149fe6db33af7d5f9548d587beb9a225b623ef81ed65f
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 9 du PDF (p. 241) ; sommaire p. 1 (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (GUI-69, compensation), lecture sur image du BO conservé
+- jo: "BO (édition en langue française) n° 3388 bis du 26 chaoual 1397 (10 octobre 1977)"
+  texte_cite: "Dahir portant loi n° 1-74-403 du 5 chaoual 1397 (19 septembre 1977) réorganisant la Caisse de compensation"
+  url: https://www.sgg.gov.ma/BO/bo_fr/1977/bo_3388-bis_fr.pdf
+  cle: bo-3388bis-1977
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/1977/bo_3388-bis_fr.pdf
+  sha256: d66da01625482747042190a8a0ac0afa9d0cc195f4dca99529fdad0c4e4329d1
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 10-11 du PDF (p. 1114-1115) (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (GUI-69, compensation), lecture sur image du BO conservé
+- jo: "BO (édition de traduction officielle) n° 6184 du 28 chaoual 1434 (5 septembre 2013)"
+  texte_cite: "Arrêté du Chef du gouvernement n° 3-69-13 du 11 chaoual 1434 (19 août 2013) instituant un système d'indexation partielle des prix de certains combustibles liquides"
+  url: https://www.sgg.gov.ma/BO/bo_fr/2013/BO_6184_Fr.pdf
+  cle: bo-6184-2013
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2013/BO_6184_Fr.pdf
+  sha256: cf4422bdad9916b5de5810d75368d1f2909375b4ffb1a4774ee7a70d1deb41a7
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 15-16 du PDF (p. 2293-2294) (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (GUI-69, compensation), lecture sur image du BO conservé
+- jo: "BO (édition de traduction officielle) n° 6222 du 14 rabii I 1435 (16 janvier 2014)"
+  texte_cite: "Arrêtés du 13 rabii I 1435 (15 janvier 2014) : n° 3-01-14 (système d'indexation des prix de certains combustibles liquides), n° 31-14 (subvention unitaire du gasoil pour 2014), n° 98-14 (prix de vente de certains combustibles liquides)"
+  url: https://www.sgg.gov.ma/BO/bo_fr/2014/BO_6222_Fr.pdf
+  cle: bo-6222-2014
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2014/BO_6222_Fr.pdf
+  sha256: 57041c81e2e4e4f4ee77c9a9a60338e1cdf4ca36d2e490c491ae5bb81b250bc4
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 20 et 23 du PDF (p. 270 et 273) (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (GUI-69, compensation), lecture sur image du BO conservé
+- jo: "BO (édition de traduction officielle) n° 6280 du 10 chaoual 1435 (7 août 2014)"
+  texte_cite: "Dahir n° 1-14-116 du 2 ramadan 1435 (30 juin 2014) portant promulgation de la loi n° 104-12 relative à la liberté des prix et de la concurrence"
+  url: https://www.sgg.gov.ma/BO/bo_fr/2014/BO_6280_Fr.pdf
+  cle: bo-6280-2014
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2014/BO_6280_Fr.pdf
+  sha256: a23eb4275f5cb334aebb475eb21fbe78167ea713c3b2decce679e739e732b7e2
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 5 et 19 du PDF (p. 3731 et 3745) (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (GUI-69, compensation), lecture sur image du BO conservé
+- jo: "BO (édition de traduction officielle) n° 6314 du 11 safar 1436 (4 décembre 2014)"
+  texte_cite: "Décret n° 2-14-652 du 8 safar 1436 (1er décembre 2014) pris pour l'application de la loi n° 104-12 relative à la liberté des prix et de la concurrence"
+  url: https://www.sgg.gov.ma/BO/bo_fr/2014/BO_6314_Fr.pdf
+  cle: bo-6314-2014
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2014/BO_6314_Fr.pdf
+  sha256: 72361073d55445bf79c905f1001cf4418cd9fd6769ce7f63757de83843ec7a4f
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 19 et 25 du PDF (p. 4771 et 4777) (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (GUI-69, compensation), lecture sur image du BO conservé
+- jo: "BO (édition de traduction officielle) n° 6322 du 9 rabii I 1436 (1er janvier 2015)"
+  texte_cite: "Arrêtés du 6 rabii I 1436 (29 décembre 2014) : n° 3-471-14 (abrogeant l'arrêté 3-01-14), n° 4554-14 (prix de reprise en raffinerie et de vente des combustibles liquides), n° 3086-14 (liste des biens, produits et services dont les prix sont réglementés)"
+  url: https://www.sgg.gov.ma/BO/bo_fr/2015/BO_6322_Fr.pdf
+  cle: bo-6322-2015
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2015/BO_6322_Fr.pdf
+  sha256: fc2fa18801efee3f64c9d54755e489f142cd2b160243259540c11047e82679b8
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 113, 114 et 216 du PDF (même numérotation imprimée) (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (GUI-69, compensation), lecture sur image du BO conservé
+- jo: BO (édition générale, en arabe) n° 3087 bis du 13 kaada 1391 (31 décembre 1971)
+  texte_cite: Loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime de pensions civiles
+  url: https://www.sgg.gov.ma/BO/AR/3111/1971/BO_3087-bis_Ar.pdf
+  cle: bo-3087bis-1971-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/1971/BO_3087-bis_ar.PDF
+  sha256: 90514903e767697539199e403c602ae37bdd76be82ff9636569cf861dbd57c74
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 6, 7 et 8 du PDF (lu le
+    2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition générale, en arabe) n° 3121 du 13 rejeb 1392 (23 août 1972)
+  texte_cite: Dahir portant loi n° 1-72-184 du 15 joumada II 1392 (27 juillet 1972) relatif au régime de sécurité sociale
+    (texte en arabe), art. 53 à 56
+  url: https://www.sgg.gov.ma/BO/AR/3111/1972/BO_3121_Ar.pdf
+  cle: bo-3121-1972-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/1972/BO_3121_ar.PDF
+  sha256: 9afa7390c2476a4385d4ccb0c2883759f686d1a2a0a3a12f513459b4b2b0ea45
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 9 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition de traduction officielle) n° 3389 bis du 29 chaoual 1397 (13 octobre 1977)
+  texte_cite: Dahir portant loi n° 1-77-216 du 20 chaoual 1397 (4 octobre 1977) créant un Régime collectif d'allocation de
+    retraite
+  url: https://www.sgg.gov.ma/BO/FR/2873/1977/BO_3389-bis_Fr.pdf
+  cle: bo-3389bis-1977
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/1977/bo_3389-bis_fr.pdf
+  sha256: 94bfb9375cb48bb77e6567b24873fb91c5c0575a400f6354f1afeece6a6d4ffe
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 26, 27, 28 et 31 du PDF
+    (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition de traduction officielle) n° 4432 du 9 rejeb 1417 (21 novembre 1996)
+  texte_cite: Loi n° 18-96 instituant un montant minimum des pensions d'invalidité ou de vieillesse servies par la CNSS ;
+    décret n° 2-96-318 du 14 octobre 1996
+  url: https://www.sgg.gov.ma/BO/FR/2873/1996/BO_4432_Fr.pdf
+  cle: bo-4432-1996
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/1996/bo_4432_fr.pdf
+  sha256: abdaf9768cd4416b98190cd949fbe468ae2145bbf9ce5cdbe5c74ee55a3e7ea5
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 4 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition de traduction officielle) n° 4518 du 15 joumada I 1418 (18 septembre 1997)
+  texte_cite: Loi n° 19-97 modifiant et complétant la loi n° 011-71 du 12 kaada 1391 (30 décembre 1971) instituant un régime
+    de pensions civiles
+  url: https://www.sgg.gov.ma/BO/FR/2873/1997/BO_4518_Fr.pdf
+  cle: bo-4518-1997
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/1997/bo_4518_fr.pdf
+  sha256: ddb6abc2c4ff9e559b1a76df1bdbb19f9efb2cd58601fa2fa2bc4cfbf8b03d8f
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 47 et 48 du PDF (lu le
+    2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition de traduction officielle) n° 5210 du 16 rabii I 1425 (6 mai 2004)
+  texte_cite: Loi n° 60-03 modifiant les articles 16, 19 et 24 bis de la loi n° 011-71 instituant un régime de pensions civiles
+  url: https://www.sgg.gov.ma/BO/FR/2873/2004/BO_5210_Fr.pdf
+  cle: bo-5210-2004-cmr
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2004/bo_5210_fr.pdf
+  sha256: 5067c01cf0659d639e4513c798a43ca9386663ca66170a92ff0804941acd2c0f
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 120 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition générale, en arabe) n° 5959 du 9 chaabane 1432 (11 juillet 2011)
+  texte_cite: 'Décret n° 2-11-342 du 29 juin 2011 modifiant le décret n° 2-96-318 (minimum des pensions de la CNSS : 1 000
+    DH)'
+  url: https://www.sgg.gov.ma/BO/AR/3111/2011/BO_5959_Ar.pdf
+  cle: bo-5959-2011
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2011/BO_5959_Ar.pdf
+  sha256: 41733119347b28c6ad4d90fa6f8492a56c6186273d782ee43427b0dd20c98f71
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 4 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition générale, en arabe) n° 6156 du 19 rejeb 1434 (30 mai 2013)
+  texte_cite: Loi n° 91-12 modifiant et complétant le dahir portant loi n° 1-77-216 (RCAR), art. 35 bis
+  url: https://www.sgg.gov.ma/BO/AR/3111/2013/BO_6156_Ar.pdf
+  cle: bo-6156-2013-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2013/BO_6156_AR.pdf
+  sha256: 74f019b4c98b06e49d992ae4a3c005754daf8c10fa666cc1a953115117e180f3
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 32 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition générale, en arabe) n° 6176 du 30 ramadan 1434 (8 août 2013)
+  texte_cite: Décret n° 2-13-437 du 1er juillet 2013 complétant le décret n° 2-77-551 (RCAR), art. 37 bis
+  url: https://www.sgg.gov.ma/BO/AR/3111/2013/BO_6176_Ar.pdf
+  cle: bo-6176-2013-ar
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2013/BO_6176_Ar.pdf
+  sha256: 25f9055d0e0fe8f82a75adc2388bc0074be36246a9261e9acc3ec9744038a78f
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 38 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition de traduction officielle) n° 6496 du 28 kaada 1437 (1er septembre 2016)
+  texte_cite: Lois n° 71-14, 72-14, 95-15 et 96-15 (dahirs n° 1-16-109 à 1-16-112)
+  url: https://www.sgg.gov.ma/BO/FR/2873/2016/BO_6496_Fr.pdf
+  cle: bo-6496-2016
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2016/BO_6496_Fr.pdf
+  sha256: 5a9c0fcb34621f53a786b4ad64fb1d6d5fcead507ea0213ede0cbea578ec5434
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 28 à 32 du PDF (lu le
+    2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition de traduction officielle) n° 6632 du 2 rabii II 1439 (21 décembre 2017)
+  texte_cite: Loi n° 99-15 instituant un régime de pensions pour les professionnels, travailleurs indépendants et personnes
+    non salariées (dahir n° 1-17-109)
+  url: https://www.sgg.gov.ma/BO/FR/2873/2017/BO_6632_Fr.pdf
+  cle: bo-6632-2017
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2017/BO_6632_Fr.pdf
+  sha256: 1d1e8afcd07b9adf7639d6735dbc65dca21ae4e9771723358ec504e09d707dd0
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 18, 19 et 23 du PDF (lu
+    le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition de traduction officielle) n° 7036 du 28 rabii I 1443 (4 novembre 2021)
+  texte_cite: Décret n° 2-20-935 du 27 juillet 2021 modifiant et complétant le décret n° 2-77-551 (RCAR, régime général)
+  url: https://www.sgg.gov.ma/BO/FR/2873/2021/BO_7036_Fr.pdf
+  cle: bo-7036-2021
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2021/BO_7036_fr.pdf
+  sha256: 188cd2e82d2da7da834f3d497a23c9fe74bdddbde387a8b0aeac83fa16f27cd7
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 59 et 60 du PDF (lu le
+    2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition générale, en arabe) n° 7383 du 2 ramadan 1446 (3 mars 2025)
+  texte_cite: Loi n° 02-24 modifiant et complétant le dahir portant loi n° 1-72-184 (régime de sécurité sociale)
+  url: https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7383_Ar.pdf
+  cle: bo-7383-2025
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2025/BO_7383_Ar.pdf
+  sha256: 848ad2468e071006e6e866ff4fa847fa327adef44c4cfa4a7a8781e29fe8dee2
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 6, 8 et 13 du PDF (lu
+    le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).
+- jo: BO (édition générale, en arabe) n° 7399 du 29 chaoual 1446 (28 avril 2025)
+  texte_cite: Décret n° 2-25-265 du 24 avril 2025 relatif aux pensions d'invalidité et de vieillesse servies par la CNSS
+  url: https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7399_Ar.pdf
+  cle: bo-7399-2025
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2025/BO_7399_Ar.pdf
+  sha256: 3c73fd006f3f6ca3e52a3c7730b282e55abc0bff0818160490ab5353c22bf2c5
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif retraites, champ lecture) : image, p. 3 du PDF (lu le 2026-12-31)'
+  note: Ajouté le 2026-12-31 (GUI-69, retraites), lecture sur image du BO conservé de dispositifs/retraites.yml ; URL par
+    analogie avec les entrées existantes (non rouverte).

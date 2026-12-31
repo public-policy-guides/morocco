@@ -1,6 +1,6 @@
 {
  "index.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (8/8). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (8/8) · 2 chiffres concordants avec une source officielle (ACAPS (Autorité de contrôle des assurances et de la prévoyance sociale)). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  }
 }

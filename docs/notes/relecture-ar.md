@@ -532,3 +532,17 @@ le BO 7568 مكرر écrit « يوليو », harmonisé en « يوليوز »). 
 Relais 116 (fiscalité, LF 2027 tableau « أ ») : repris du BO ar 7568 مكرر p. 9538 sur l'image — « شراب (أشربة) ومركزات مسماة post-mix »،
 « المقدار القيمي »، « المبلغ الأدنى للتحصيل »، « القيمة في الجمرك »، « الثمن المطبق … عند الخروج من المعمل »، « مياه الحياة ». Forgé, à relire :
 « غيّر … طريقة الفرض »، « أصبح المقدار قيميًا »، « وتركتهما صيغة سنة 2024 منقوطين ». LF 2025 : BO ar 7362 p. 9779 (clé bo-7362-2024-ar).
+
+## Dispositif retraites (dispositifs/retraites.yml, GUI-69, 2026-12-31)
+
+Où : `dispositifs/retraites.yml`, champs `traductions.ar` (periode, nature, titre, article) des 15 étapes.
+- **Titres lus sur l'édition arabe, sur l'image** : loi 011.71 (BO 3087 مكرر, p. 3396), décrets 2.08.360 (BO 5649, p. 2236), 2.11.342 (BO 5959, p. 3306),
+  2.13.437 (BO 6176, p. 5720), 2.25.265 (BO 7399, p. 2389), loi 91.12 (BO 6156, p. 4390), loi 02.24 (BO 7383, p. 1522), dahir-loi 1.72.184 (BO 3121 ; titre repris de cotisations-cnss.yml).
+  Le BO 6156 imprime « 1.03.52 » pour le dahir de la loi 91.12 (apparente coquille pour 1.13.52) : reproduit tel quel avec « [كذا] ».
+- **Titres non lus en arabe** (la source conservée est l'édition fr de traduction officielle ; l'édition ar existe, non ouverte) : dahir-loi 1-77-216 (BO 3389 bis), loi 18-96 et décret 2-96-318 (BO 4432),
+  loi 19-97 (BO 4518), loi 60-03 (BO 5210), lois 71-14, 72-14, 96-15 (BO 6496), loi 99-15 (BO 6632), décret 2-20-935 (BO 7036). Le titre fr est gardé dans `traductions.ar.titre`, à remplacer par le titre ar
+  (éditions ar à ouvrir : BO 3389 bis ar, 4432 ar, 4518 ar, 5207 ar, 6495 مكرر ar, 6632 ar, 7014 ar).
+- **Périodes et natures en arabe : rédigées pour ce dossier** (traduction du texte français des étapes, avec les termes lus dans les BO ar quand ils y figurent : « راتب الزمانة أو الشيخوخة »,
+  « المبلغ الأدنى »، « الفصل 35 المكرر »). Forgé, à relire : « القسط السنوي القابل للتصفية » (repris de l'art. 9 de la loi 011.71), « أجرة المرجع » (pour « salaire de référence »),
+  « الدخل الجزافي » (pour « revenu forfaitaire »), « نظام المعاشات للعاملين غير الأجراء ».
+Question au relecteur : confirmer ces termes et remplacer les titres fr par les titres des éditions ar listées.

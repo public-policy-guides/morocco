@@ -5,6 +5,7 @@ Les régimes de retraite : conditions d'ouverture, calcul de la pension, réform
 Ce volume est une ébauche. Il présente l'architecture des régimes, les paramètres du régime des pensions civiles après la réforme de 2016, les règles de calcul des pensions de la Caisse nationale de sécurité sociale (CNSS) et la réforme de 2025, puis les projections publiées par la Cour des comptes en 2013 et par l'autorité de contrôle en 2023. Les cotisations et les prestations des [régimes de base](#g-regimes-base), année par année, sont dans le volume sur les caisses.
 
 <!-- TODO : modificatifs du dahir 1-77-216 et du décret 2-77-551 (RCAR) non relus au BO (liste dans docs/notes/note-rcar-modificatifs.md) ; paramètres de la CIMR et des régimes internes ; hypothèses des horizons de l'ACAPS. -->
+<!-- Dispositif : dispositifs/retraites.yml (dispositions datées du chapitre, niveau 2 de vérification). -->
 
 {{< include _gen/overview-policies.md >}}
 
@@ -81,7 +82,7 @@ tm.riche(t, "ma.acaps_effectifs_retraite", slug="retraites-couverture", decimale
 
 ### Les régimes complémentaires {#sec-retraites-complementaires}
 
-Le même cahier statistique suit deux des trois régimes complémentaires, la CIMR et le régime complémentaire du RCAR (RCAR-RC) ; ATTAKMILI n'y figure pas [@acaps-ps-2023, tableaux 5 et 6, p. 25 du PDF]. Les cotisants sont passés de 315 574 en 2012 à 460 233 en 2023, soit moins d'un dixième des cotisants des régimes de base. La CIMR en porte l'essentiel : 297 817 cotisants en 2012, 430 265 en 2023, en hausse chaque année, y compris en 2020. Le RCAR-RC est passé de 17 757 à 29 968 cotisants ; il en a perdu entre 2018 (23 653) et 2020 (21 123), puis en a compté 27 257 en 2021.
+Le même cahier statistique suit deux des trois régimes complémentaires, la CIMR et le régime complémentaire du RCAR (RCAR-RC) ; ATTAKMILI n'y figure pas [@acaps-ps-2023, tableaux 5 et 6, p. 25 du PDF]. Les cotisants sont passés de 315 574 en 2012 à 460 233 en 2023, soit moins d'un dixième des cotisants des régimes de base. La CIMR en porte la plus grande part : 297 817 cotisants en 2012, 430 265 en 2023, en hausse chaque année, y compris en 2020. Le RCAR-RC est passé de 17 757 à 29 968 cotisants ; il en a perdu entre 2018 (23 653) et 2020 (21 123), puis en a compté 27 257 en 2021.
 
 ```{python}
 #| output: asis

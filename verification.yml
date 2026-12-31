@@ -1,2 +1,95 @@
 version: 1
-chapters: {}
+# Niveau 3 en attendant un relecteur (Q435 b, 31/12/2026) : chiffres du chapitre concordants avec une source
+# secondaire officielle et indépendante (administration). Copies conservées au dépôt de sources du pays.
+chapters:
+  fiscalite/index.qmd:
+    source_checks:
+      - id: ir-taux-marginal-2026
+        claim: "taux marginal de l'impôt sur le revenu ramené de 38 % à 37 %"
+        value: "37 % pour le surplus (barème de l'article 73-I)"
+        source: "DGI, Code général des impôts, édition 2026, art. 73-I, p. 118 du PDF"
+        issuer: Direction générale des impôts
+        copy: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/dgi-cgi-2026-fr.pdf
+        sha256: 28f85c69b2601f98c968895bc904c0978af39a946e60699311040823a3b03022
+        date: 2026-12-31
+        anchor: sec-fiscalite-ir-bareme
+      - id: tva-taux-2026
+        claim: "TVA : 20 % et 10 % (art. 99)"
+        value: "A.- 20 % ; B.- 10 % (art. 99, taux normal de la taxe)"
+        source: "DGI, Code général des impôts, édition 2026, art. 99, p. 178 du PDF"
+        issuer: Direction générale des impôts
+        copy: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/dgi-cgi-2026-fr.pdf
+        sha256: 28f85c69b2601f98c968895bc904c0978af39a946e60699311040823a3b03022
+        date: 2026-12-31
+        anchor: sec-fiscalite-2026
+  cotisations_sociales/index.qmd:
+    source_checks:
+      - id: cnss-long-terme-11-89
+        claim: "prestations à long terme : 11,89 % du salaire plafonné à 6 000 DH par mois"
+        value: "11,89 % du salaire plafonné à 6000 dirhams/mois"
+        source: "ACAPS, Fiche synthétique du régime de la CNSS, 2025, p. 2"
+        issuer: ACAPS (Autorité de contrôle des assurances et de la prévoyance sociale)
+        copy: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/acaps-fiche-synthetique-cnss-2025-fr.pdf
+        sha256: cc0b7fd971619483c2b27fe1eff77d9dece7816a67b3777240778ae8284276e8
+        date: 2026-12-31
+        anchor: sec-cotisations-sociales-taux-cnss
+      - id: cnss-af-6-40
+        claim: "prestations familiales : 6,40 % du salaire brut mensuel total, à la charge de l'employeur"
+        value: "6,40 % du salaire réel, à la charge exclusive des employeurs"
+        source: "ACAPS, Fiche synthétique du régime de la CNSS, 2025, p. 2"
+        issuer: ACAPS (Autorité de contrôle des assurances et de la prévoyance sociale)
+        copy: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/acaps-fiche-synthetique-cnss-2025-fr.pdf
+        sha256: cc0b7fd971619483c2b27fe1eff77d9dece7816a67b3777240778ae8284276e8
+        date: 2026-12-31
+        anchor: sec-cotisations-sociales-taux-cnss
+  prestations_sociales/index.qmd:
+    source_checks:
+      - id: asd-prime-naissance
+        claim: "prime de naissance de 2 000 DH pour la première naissance et de 1 000 DH pour la deuxième"
+        value: "primes de naissance de 2.000 dirhams pour la première naissance et de 1.000 dirhams pour la deuxième"
+        source: "Ministère de l'Économie et des Finances, note de présentation du PLF 2027, p. 50 du PDF"
+        issuer: Ministère de l'Économie et des Finances
+        copy: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/plf2027-note-presentation-fr.pdf
+        sha256: 8b5653939c7f0ad6ffebd2e7f697b9a2620ec0f03598aae64828c53ceabc2459
+        date: 2026-12-31
+        anchor: sec-prestations-sociales-asd
+      - id: asd-plancher-500
+        claim: "montant versé au chef de famille d'au moins 500 DH par mois"
+        value: "montant plancher de 500 dirhams par ménage"
+        source: "Ministère de l'Économie et des Finances, note de présentation du PLF 2027, p. 50 du PDF"
+        issuer: Ministère de l'Économie et des Finances
+        copy: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/plf2027-note-presentation-fr.pdf
+        sha256: 8b5653939c7f0ad6ffebd2e7f697b9a2620ec0f03598aae64828c53ceabc2459
+        date: 2026-12-31
+        anchor: sec-prestations-sociales-asd
+  compensation/index.qmd:
+    source_checks:
+      - id: compensation-2024-scrt
+        claim: "charge de compensation de 25 470 millions de dirhams en 2024"
+        value: "Compensation : 25 470 millions de dirhams, cumul à fin décembre 2024"
+        source: "Bank Al-Maghrib, Bulletin trimestriel n° 1 2025, tableau VI-2 (recettes, dépenses du Trésor), p. 29 du PDF"
+        issuer: Bank Al-Maghrib
+        copy: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/bam-bulletin-trim-t1-2025-fr.pdf
+        sha256: 9321e0e4c8b099e9fb43eac64487794084b18c325e29db6f2e5801f098e869d3
+        date: 2026-12-31
+        anchor: sec-compensation-scrt
+  retraites/index.qmd:
+    source_checks:
+      - id: cmr-pension-minimale-1500
+        claim: "pension minimale de 1 500 DH par mois à compter du 1er janvier 2018"
+        value: "pension minimum servie mensuellement : 1.500,00 dhs"
+        source: "ACAPS, Fiche synthétique de la CMR, 2025, p. 3"
+        issuer: ACAPS (Autorité de contrôle des assurances et de la prévoyance sociale)
+        copy: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/acaps-fiche-synthetique-cmr-2025-fr.pdf
+        sha256: a4a5af0c41b37234f858868f279187ee80a17f583ad0969e1ff4f176b416250e
+        date: 2026-12-31
+        anchor: sec-retraites-cmr
+      - id: cmr-annuite-2
+        claim: "annuité de 2,5 % pour les services avant le 1er janvier 2017, 2 % après"
+        value: "2 % du salaire de référence par année de service ; 2,5 % pour les années de service effectué jusqu'au 31 décembre 2016"
+        source: "ACAPS, Fiche synthétique de la CMR, 2025, p. 3"
+        issuer: ACAPS (Autorité de contrôle des assurances et de la prévoyance sociale)
+        copy: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/acaps-fiche-synthetique-cmr-2025-fr.pdf
+        sha256: a4a5af0c41b37234f858868f279187ee80a17f583ad0969e1ff4f176b416250e
+        date: 2026-12-31
+        anchor: sec-retraites-cmr

@@ -1,6 +1,6 @@
 {
  "index.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
-  "level": 1
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (7/7) · 2 chiffres concordants avec une source officielle (Direction générale des impôts). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  }
 }
