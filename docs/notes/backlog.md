@@ -84,9 +84,14 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         unique de la LF 2019 à 630) ; LF 2014-2016 et 2018 sans changement de la ligne I (texte OCR) ; [x] LF 2012 (relais 127 : BO fr 6048
         p. 1992 / ar 6048 p. 3157, images : cigarettes 61 % ad valorem seul, cigares 35 %, autres 65 % ; art. 14 du dahir abrogé ;
         effet au BO, 17/5/2012 ; étape lf-2012 + chapitre) ; LF 2011 (BO 5904 bis) : tableau C seul ; LF 2010 (BO 5800 bis p. 1739-1740,
-        image) : art. 9 A et C seuls, plus marques fiscales des tabacs (art. 10-15) au 1/1/2011 ; [ ] cigarettes avant le
-        17/5/2012 (LF 2009 et antérieures ; décrets de l'art. 2 des LF, qui autorisent à modifier les TIC ; contenu de
-        l'art. 14 abrogé ; affectation de 1,6 % du prix au Fonds d'appui à la cohésion sociale, LF 2012 p. 2000-2001, non versée) ; [x] plancher de recettes (LF 2013 art. 5-III 53,6 %, p. 3022 / ar 6692 ;
+        image) : art. 9 A et C seuls, plus marques fiscales des tabacs (art. 10-15) au 1/1/2011 ; [x] cigarettes avant le
+        17/5/2012 (relais 128, #295 : LF 2003 art. 4-I crée le tableau G, 52 %, BO fr 5069 bis p. 6 / ar p. 6-7 ; décret 2-03-138,
+        59,4 % HT, BO fr 5096 p. 268 / ar 5095 p. 1055, effet 31/3/2003 ; LF 2004 art. 5 cigares 15 %, autres 59,4 %, BO 5174 p. 6 ;
+        LF 2008 art. 5 bis cigares 25 %, BO fr 5591 bis p. 1748 / ar 5591 p. 4608 ; LF 2005-2007, 2009-2011 sans tableau G ; aucun
+        décret tabacs ratifié par les LF 2005-2013. ATTENTION : les BO fr 5487 bis, 5591 bis, 5695 bis ont une couche texte chiffrée
+        (décalage de 29 : chr(ord(c)+29)) ; un grep direct n'y trouve rien) ; [ ] avant 2003 : redevance de 65 % du chiffre d'affaires
+        de la Régie des tabacs (rapport BAM 2003, BO 5292 bis p. 234 ; texte primaire à trouver) ; [ ] contenu de
+        l'art. 14 abrogé ; [ ] affectation de 1,6 % du prix au Fonds d'appui à la cohésion sociale, LF 2012 p. 2000-2001, non versée) ; [x] plancher de recettes (LF 2013 art. 5-III 53,6 %, p. 3022 / ar 6692 ;
         LF 2019 art. 5-II 58 %, p. 1968 / ar 9617 ; LF 2021 art. 5-II, p. 2045 / ar 8370 ; abrogé LF 2022 art. 5-II, p. 2617 / ar 10496 ; images)
         versé au chapitre fr + ar (relais 126) ; [x] décret 2-96-629
         (relais 123 : BO fr 4400 p. 443 / ar p. 1450 ; gasoil seul 242,2 DH/hl, pas de date d'effet ; versé fr + ar) ; [x] dahir

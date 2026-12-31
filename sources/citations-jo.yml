@@ -1181,3 +1181,99 @@ citations:
   verifie_le: '2026-12-31'
   note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 7 du PDF (p. 3156-3157)"
   note: Ajouté le 2026-12-31 (cigarettes 2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO n° 5069 bis du 1er janvier 2003
+  texte_cite: Loi de finances n° 45-02 pour 2003, art. 4-I (TIC, tableau G, tabacs manufacturés)
+  url: https://www.sgg.gov.ma/BO/bo_fr/2003/bo_5069-bis_fr.pdf
+  cle: bo-5069bis-2003
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2003/bo_5069-bis_fr.pdf
+  sha256: b395e99e6d48353e356425e8996a10006ecaa8bf4ed1df1d02bb0b0cb7795305
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 6-7 du PDF (p. 6-7)"
+  note: Ajouté le 2026-12-31 (cigarettes 2003-2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: "BO (édition générale, en arabe) n° 5069 bis du 01/01/2003"
+  texte_cite: "Loi de finances n° 45-02 pour 2003, art. 4-I (tableau « ط ») (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2003/BO_5069-bis_ar.PDF
+  cle: bo-5069bis-2003-ar
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2003/BO_5069-bis_ar.PDF
+  sha256: dc973f4a5174e36a18e22c8bd7a68f50250644c3c617ffa748e68b3df38242c2
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 6-7 du PDF (p. 6-7)"
+  note: Ajouté le 2026-12-31 (cigarettes 2003-2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO n° 5096 du 3 avril 2003
+  texte_cite: Décret n° 2-03-138 du 26 mars 2003 (TIC, tableau G, tabacs manufacturés 59,4 %)
+  url: https://www.sgg.gov.ma/BO/bo_fr/2003/bo_5096_fr.pdf
+  cle: bo-5096-2003
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2003/bo_5096_fr.pdf
+  sha256: 46af199b71b76a0b258c3ba4562ab912784f46e03c9b3474d72928e73dfd7028
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 28 du PDF (p. 268)"
+  note: Ajouté le 2026-12-31 (cigarettes 2003-2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: "BO (édition générale, en arabe) n° 5095 du 31/03/2003"
+  texte_cite: "Décret n° 2-03-138 du 26 mars 2003 (tableau « ط ») (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2003/BO_5095_ar.pdf
+  cle: bo-5095-2003-ar
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2003/BO_5095_ar.pdf
+  sha256: 877e8072543fb41f9fb558d0dc70b19b0e0096d676a849c9245993a934b8d414
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 11 du PDF (p. 1055)"
+  note: Ajouté le 2026-12-31 (cigarettes 2003-2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO n° 5174 du 1er janvier 2004
+  texte_cite: Loi de finances n° 48-03 pour 2004, art. 5 (TIC, tableau G, tabacs manufacturés)
+  url: https://www.sgg.gov.ma/BO/bo_fr/2004/bo_5174_fr.pdf
+  cle: bo-5174-2004
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2004/bo_5174_fr.pdf
+  sha256: a149b2aa5691d8d0965260c478232a0a1a2f40daa658c9057af2576fe1430d01
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 6 du PDF (p. 6)"
+  note: Ajouté le 2026-12-31 (cigarettes 2003-2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: "BO (édition générale, en arabe) n° 5174 du 01/01/2004"
+  texte_cite: "Loi de finances n° 48-03 pour 2004, art. 5 (tableau « ط ») (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2004/BO_5174_ar.pdf
+  cle: bo-5174-2004-ar
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2004/BO_5174_ar.pdf
+  sha256: 81ed9c626784aa23ffe46ee9001c9b0bc2b0c31178bd212c267ffb23a54e7dc6
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 6 du PDF (p. 6)"
+  note: Ajouté le 2026-12-31 (cigarettes 2003-2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO n° 5591 bis du 31 décembre 2007
+  texte_cite: Loi de finances n° 38-07 pour 2008, art. 5 bis (TIC, tableau G, cigares)
+  url: https://www.sgg.gov.ma/BO/bo_fr/2007/bo_5591-bis_fr.pdf
+  cle: bo-5591bis-2007-lf
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2007/bo_5591-bis_fr.pdf
+  sha256: 1dfddf3030d3d7b956bea149ed2c5cd5c57a198dfc189b0d32ea5ab7700dd60e
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 4 du PDF (p. 1748)"
+  note: Ajouté le 2026-12-31 (cigarettes 2003-2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: "BO (édition générale, en arabe) n° 5591 du 31/12/2007"
+  texte_cite: "Loi de finances n° 38-07 pour 2008, art. 5 bis (tableau « ط ») (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2007/BO_5591_Ar.pdf
+  cle: bo-5591-2007-lf-ar
+  fichiers:
+  - dispositifs/tic-tabacs.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2007/BO_5591_Ar.pdf
+  sha256: 82c5b80c42ed32d35e09551975fb520c68af3c1fcea83648a98ca6317cf14b63
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 6 du PDF (p. 4608)"
+  note: Ajouté le 2026-12-31 (cigarettes 2003-2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
