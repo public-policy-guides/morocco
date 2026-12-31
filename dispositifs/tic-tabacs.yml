@@ -3,14 +3,201 @@
 # Chapitre : site/fr|ar/fiscalite/index.qmd (sec-fiscalite-autres-tic) ; niveau 2 de vérification.
 # Sources : étapes lues sur l'IMAGE du Bulletin officiel (BO) conservé au corpus (BO fr 7049 bis, calendrier 2023-2026 ;
 # BO ar 7568 bis, calendrier 2027-2031 ; BO fr et ar 6736 bis, 6838 bis, 6944 bis pour 2019-2021 et 7049 bis pour 2022 ;
-# lecture du 2026-12-31). Série ouverte à la loi de finances 2019 (premier texte relu) ; la loi de finances 2018 (BO 6633 bis)
-# ne touche que le tableau C ; valeurs antérieures non cherchées. Textes de loi non recopiés.
+# lecture du 2026-12-31). Série ouverte à la loi de finances 2013 (BO fr 6113 bis p. 3021, ar 6113 p. 6692 : lignes I-A tabac
+# brun et I-B autres tabacs, calendrier I-B 2014-2015) ; loi de finances 2017 (BO fr 6577 bis p. 679, ar 6577 p. 3463 : ligne I-A,
+# calendrier 2018-2019) ; lois de finances 2014-2016 et 2018 sans changement de la ligne I (texte OCR du BO : 2014 tableau A,
+# 2015 sans TIC, 2016 ligne III, 2018 tableau C). Valeurs antérieures à 2013 non cherchées. Textes de loi non recopiés.
 
 id: tic-tabacs
 titre: Taxes intérieures de consommation sur les cigarettes (tableau G, ligne I)
 traductions:
   ar: {titre: 'الضرائب الداخلية على الاستهلاك المفروضة على السجائر (الجدول «ط»، السطر I)'}
 etapes:
+  - id: lf-2013
+    periode: du 1er janvier 2013 au 31 décembre 2013
+    date_effet: "2013-01-01"        # art. 5-I : « A compter du 1er janvier 2013 » (p. 3021)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      La loi de finances 2013 réécrit, à compter du 1er janvier 2013, le tableau G de l'article 9. La ligne I
+      distingue deux catégories : les cigarettes fabriquées avec du tabac brun (I-A), avec une quotité
+      spécifique de 217 dirhams pour 1 000 cigarettes, une quotité ad valorem de 25 % du prix de vente public
+      hors taxe sur la valeur ajoutée et hors taxe intérieure spécifique et un minimum de perception de 265
+      dirhams pour 1 000 cigarettes ; les cigarettes fabriquées avec d'autres tabacs (I-B), avec 214 dirhams,
+      50 % et un minimum de 500 dirhams. Son article 5-II fixe le calendrier de la ligne I-B pour 2014 et 2015
+      (étapes suivantes).
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2013 إلى 31 دجنبر 2013"
+        nature: "يغير قانون المالية 2013، ابتداء من فاتح يناير 2013، الجدول «ط» من الفصل 9. ويميز السطر I بين صنفين: السجائر المصنعة من التبغ الداكن (I-أ)، بمقدار عيني قدره 217 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 25 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار العيني، ومبلغ أدنى للتحصيل قدره 265 درهما لكل 1000 سيجارة؛ والسجائر المصنعة من تبغ آخر (I-ب)، بـ214 درهما و50 في المائة ومبلغ أدنى قدره 500 درهم. ويحدد البند II من مادته 5 الجدول الزمني للسطر I-ب لسنتي 2014 و2015 (المرحلتان التاليتان)."
+    textes:
+      - titre: "Loi de finances n° 115-12 pour l'année budgétaire 2013 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 115.12 للسنة المالية 2013"
+            article: "المادة 5-I (الفصل 9، الجدول «ط»، السطران I-أ وI-ب)، ص. 3021 (النشرة الفرنسية)"
+        article: "art. 5-I (art. 9, tableau G, lignes I-A et I-B), p. 3021"
+        jo: "BO n° 6113 bis du 17 safar 1434 (31 décembre 2012), édition en langue française, p. 3021"
+        lecture: "image, p. 59 du PDF (lu le 2026-12-31)"
+        cle: bo-6113bis-2012
+      - titre: "Loi de finances n° 115-12 pour l'année budgétaire 2013 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-I (art. 9, tableau G imprimé « ط », lignes I-أ et I-ب), p. 6692"
+        jo: "BO (édition générale, en arabe) n° 6113 du 17 safar 1434 (31 décembre 2012), p. 6692"
+        lecture: "image, p. 60 du PDF (lu le 2026-12-31) ; chiffres identiques au français"
+        cle: bo-6113-2012-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 115.12 للسنة المالية 2013"
+            article: "المادة 5-I (الفصل 9، الجدول «ط»، السطران I-أ وI-ب)، ص. 6692"
+
+  - id: lf-2013-2014
+    periode: du 1er janvier 2014 au 31 décembre 2014
+    date_effet: "2014-01-01"        # art. 5-II : « Au 1er janvier 2014 » (p. 3021) ; LF 2014 (BO 6217 bis, art. 3 quater) : tableau A seul (texte OCR)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Calendrier de la loi de finances 2013 pour les cigarettes fabriquées avec d'autres tabacs (ligne I-B du
+      tableau G) : au 1er janvier 2014, quotité spécifique de 332 dirhams pour 1 000 cigarettes, quotité ad
+      valorem de 40 % du prix de vente public hors taxe sur la valeur ajoutée et hors taxe intérieure
+      spécifique, minimum de perception de 533 dirhams pour 1 000 cigarettes. La ligne I-A (tabac brun) n'est
+      pas modifiée.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2014 إلى 31 دجنبر 2014"
+        nature: "جدول قانون المالية 2013 بالنسبة للسجائر المصنعة من تبغ آخر (السطر I-ب من الجدول «ط»): ابتداء من فاتح يناير 2014، مقدار عيني قدره 332 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 40 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار العيني، ومبلغ أدنى للتحصيل قدره 533 درهما لكل 1000 سيجارة. ولا يتغير السطر I-أ (التبغ الداكن)."
+    textes:
+      - titre: "Loi de finances n° 115-12 pour l'année budgétaire 2013 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 115.12 للسنة المالية 2013"
+            article: "المادة 5-II (الجدول الزمني للسطر I-ب)، ص. 3021 (النشرة الفرنسية)"
+        article: "art. 5-II (calendrier de la ligne I-B), p. 3021"
+        jo: "BO n° 6113 bis du 17 safar 1434 (31 décembre 2012), édition en langue française, p. 3021"
+        lecture: "image, p. 59 du PDF (lu le 2026-12-31)"
+        cle: bo-6113bis-2012
+      - titre: "Loi de finances n° 115-12 pour l'année budgétaire 2013 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-II (calendrier de la ligne I-ب), p. 6692"
+        jo: "BO (édition générale, en arabe) n° 6113 du 17 safar 1434 (31 décembre 2012), p. 6692"
+        lecture: "image, p. 60 du PDF (lu le 2026-12-31) ; chiffres identiques au français"
+        cle: bo-6113-2012-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 115.12 للسنة المالية 2013"
+            article: "المادة 5-II (الجدول الزمني للسطر I-ب)، ص. 6692"
+
+  - id: lf-2013-2015
+    periode: du 1er janvier 2015 au 11 juin 2017
+    date_effet: "2015-01-01"        # art. 5-II : « Au 1er janvier 2015 » (p. 3021) ; LF 2015 (BO 6320 bis) sans TIC, LF 2016 (BO 6423 bis, art. 6) : ligne III seule (texte OCR)
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Calendrier de la loi de finances 2013 pour les cigarettes fabriquées avec d'autres tabacs (ligne I-B du
+      tableau G) : au 1er janvier 2015, quotité spécifique de 462 dirhams pour 1 000 cigarettes, quotité ad
+      valorem de 25 % du prix de vente public hors taxe sur la valeur ajoutée et hors taxe intérieure
+      spécifique, minimum de perception de 567 dirhams pour 1 000 cigarettes. La ligne I-A (tabac brun) reste
+      à 217 dirhams, 25 % et 265 dirhams jusqu'à la loi de finances 2017.
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2015 إلى 11 يونيو 2017"
+        nature: "جدول قانون المالية 2013 بالنسبة للسجائر المصنعة من تبغ آخر (السطر I-ب من الجدول «ط»): ابتداء من فاتح يناير 2015، مقدار عيني قدره 462 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 25 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار العيني، ومبلغ أدنى للتحصيل قدره 567 درهما لكل 1000 سيجارة. ويبقى السطر I-أ (التبغ الداكن) في 217 درهما و25 في المائة و265 درهما إلى غاية قانون المالية 2017."
+    textes:
+      - titre: "Loi de finances n° 115-12 pour l'année budgétaire 2013 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 115.12 للسنة المالية 2013"
+            article: "المادة 5-II (الجدول الزمني للسطر I-ب)، ص. 3021 (النشرة الفرنسية)"
+        article: "art. 5-II (calendrier de la ligne I-B), p. 3021"
+        jo: "BO n° 6113 bis du 17 safar 1434 (31 décembre 2012), édition en langue française, p. 3021"
+        lecture: "image, p. 59 du PDF (lu le 2026-12-31)"
+        cle: bo-6113bis-2012
+      - titre: "Loi de finances n° 115-12 pour l'année budgétaire 2013 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-II (calendrier de la ligne I-ب), p. 6692"
+        jo: "BO (édition générale, en arabe) n° 6113 du 17 safar 1434 (31 décembre 2012), p. 6692"
+        lecture: "image, p. 60 du PDF (lu le 2026-12-31) ; chiffres identiques au français"
+        cle: bo-6113-2012-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 115.12 للسنة المالية 2013"
+            article: "المادة 5-II (الجدول الزمني للسطر I-ب)، ص. 6692"
+
+  - id: lf-2017
+    periode: du 12 juin 2017 au 31 décembre 2017
+    date_effet: "2017-06-12"        # art. 5-I sans date d'effet propre : date du BO (12 juin 2017) ; Bank Al-Maghrib (BO 6738 bis) : hausse « entrée en vigueur en juin »
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      La loi de finances 2017, publiée au Bulletin officiel du 12 juin 2017, réécrit la ligne I-A du tableau G
+      (cigarettes fabriquées avec du tabac brun, c'est-à-dire contenant au moins 80 % de tabac brun selon
+      l'article 2 complété) : quotité spécifique de 315 dirhams pour 1 000 cigarettes, quotité ad valorem de
+      25 % du prix de vente public hors taxe sur la valeur ajoutée et hors taxe intérieure spécifique, minimum
+      de perception de 386 dirhams pour 1 000 cigarettes. La ligne I-B est laissée en pointillés (462 dirhams,
+      25 %, 567 dirhams). L'article 5 ne fixe pas de date d'effet ; son article 5-II fixe le calendrier de la
+      ligne I-A pour 2018 et 2019.
+    traductions:
+      ar:
+        periode: "من 12 يونيو 2017 إلى 31 دجنبر 2017"
+        nature: "يعيد قانون المالية 2017، المنشور بالجريدة الرسمية بتاريخ 12 يونيو 2017، صياغة السطر I-أ من الجدول «ط» (السجائر المصنعة من صنف التبغ الداكن، أي التي تحتوي على 80 في المائة من التبغ الداكن على الأقل حسب الفصل 2 كما تم تتميمه): مقدار عيني قدره 315 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 25 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار العيني، ومبلغ أدنى للتحصيل قدره 386 درهما لكل 1000 سيجارة. ويترك السطر I-ب بنقط متتابعة (462 درهما و25 في المائة و567 درهما). ولا تحدد المادة 5 تاريخا للعمل بها؛ ويحدد البند II منها الجدول الزمني للسطر I-أ لسنتي 2018 و2019."
+    textes:
+      - titre: "Loi de finances n° 73-16 pour l'année budgétaire 2017 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 73.16 للسنة المالية 2017"
+            article: "المادة 5-I (الفصل 2 والفصل 9، الجدول «ط»، السطر I-أ)، ص. 679 (النشرة الفرنسية)"
+        article: "art. 5-I (art. 2 et art. 9, tableau G, ligne I-A), p. 679"
+        jo: "BO n° 6577 bis du 17 ramadan 1438 (12 juin 2017), édition en langue française, p. 679"
+        lecture: "image, p. 7 du PDF (lu le 2026-12-31)"
+        cle: bo-6577bis-2017
+      - titre: "Loi de finances n° 73-16 pour l'année budgétaire 2017 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-I (art. 2 et art. 9, tableau G imprimé « ط », ligne I-أ), p. 3463"
+        jo: "BO (édition générale, en arabe) n° 6577 du 17 ramadan 1438 (12 juin 2017), p. 3463"
+        lecture: "image, p. 9 du PDF (lu le 2026-12-31) ; chiffres identiques au français"
+        cle: bo-6577-2017-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 73.16 للسنة المالية 2017"
+            article: "المادة 5-I (الفصل 2 والفصل 9، الجدول «ط»، السطر I-أ)، ص. 3463"
+
+  - id: lf-2017-2018
+    periode: du 1er janvier 2018 au 31 décembre 2018
+    date_effet: "2018-01-01"        # art. 5-II : « A compter du 1er janvier 2018 » (p. 679) ; LF 2018 (BO 6633 bis) : tableau C seul
+    portee: rupture
+    statut: verifie
+    population: fabricants et importateurs de cigarettes
+    nature: >
+      Calendrier de la loi de finances 2017 pour les cigarettes fabriquées avec du tabac brun (ligne I-A du
+      tableau G) : au 1er janvier 2018, quotité spécifique de 388 dirhams pour 1 000 cigarettes, quotité ad
+      valorem de 25 % du prix de vente public hors taxe sur la valeur ajoutée et hors taxe intérieure
+      spécifique, minimum de perception de 476 dirhams pour 1 000 cigarettes. Le même calendrier prévoyait au
+      1er janvier 2019 462 dirhams, 25 % et 567 dirhams, soit les valeurs de la ligne I-B ; la loi de finances
+      2019 remplace les deux lignes par une seule (étape suivante).
+    traductions:
+      ar:
+        periode: "من فاتح يناير 2018 إلى 31 دجنبر 2018"
+        nature: "جدول قانون المالية 2017 بالنسبة للسجائر المصنعة من صنف التبغ الداكن (السطر I-أ من الجدول «ط»): ابتداء من فاتح يناير 2018، مقدار عيني قدره 388 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 25 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار العيني، ومبلغ أدنى للتحصيل قدره 476 درهما لكل 1000 سيجارة. وكان الجدول نفسه ينص ابتداء من فاتح يناير 2019 على 462 درهما و25 في المائة و567 درهما، وهي قيم السطر I-ب؛ ثم عوض قانون المالية 2019 السطرين بسطر واحد (المرحلة التالية)."
+    textes:
+      - titre: "Loi de finances n° 73-16 pour l'année budgétaire 2017 (article 5 : taxes intérieures de consommation)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 73.16 للسنة المالية 2017"
+            article: "المادة 5-II (الجدول الزمني للسطر I-أ)، ص. 679 (النشرة الفرنسية)"
+        article: "art. 5-II (calendrier de la ligne I-A), p. 679"
+        jo: "BO n° 6577 bis du 17 ramadan 1438 (12 juin 2017), édition en langue française, p. 679"
+        lecture: "image, p. 7 du PDF (lu le 2026-12-31)"
+        cle: bo-6577bis-2017
+      - titre: "Loi de finances n° 73-16 pour l'année budgétaire 2017 (article 5 : taxes intérieures de consommation) (texte du BO en arabe)"
+        article: "art. 5-II (calendrier de la ligne I-أ), p. 3463"
+        jo: "BO (édition générale, en arabe) n° 6577 du 17 ramadan 1438 (12 juin 2017), p. 3463"
+        lecture: "image, p. 9 du PDF (lu le 2026-12-31) ; chiffres identiques au français"
+        cle: bo-6577-2017-ar
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 73.16 للسنة المالية 2017"
+            article: "المادة 5-II (الجدول الزمني للسطر I-أ)، ص. 3463"
+
   - id: lf-2019
     periode: du 1er janvier 2019 au 31 décembre 2021
     date_effet: "2019-01-01"        # art. 5-I : « À compter du 1er janvier 2019 » (p. 1967) ; LF 2020 et 2021 sans changement de la ligne I
@@ -18,7 +205,8 @@ etapes:
     statut: verifie
     population: fabricants et importateurs de cigarettes
     nature: >
-      La loi de finances 2019 réécrit le tableau G de l'article 9 : pour les cigarettes (ligne I), quotité
+      La loi de finances 2019 réécrit le tableau G de l'article 9 : pour les cigarettes (ligne I, qui remplace
+      les lignes I-A et I-B), quotité
       spécifique de 462 dirhams pour 1 000 cigarettes, quotité ad valorem de 25 % du prix de vente public hors
       taxe sur la valeur ajoutée et hors taxe intérieure spécifique, minimum de perception de 630 dirhams pour
       1 000 cigarettes. Les lois de finances 2020 (art. 5 : tableaux A, F et H seulement) et 2021 (art. 5-I :
@@ -26,7 +214,7 @@ etapes:
     traductions:
       ar:
         periode: "من فاتح يناير 2019 إلى 31 دجنبر 2021"
-        nature: "يعيد قانون المالية 2019 صياغة الجدول «ط» من الفصل 9: بالنسبة للسجائر (السطر I)، مقدار عيني قدره 462 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 25 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار العيني، ومبلغ أدنى للتحصيل قدره 630 درهما لكل 1000 سيجارة. ولا يغير قانونا المالية 2020 (المادة 5: الجداول «أ» و«ح» و«ظ» وحدها) و2021 (المادة 5-I: السطر I من الجدول «ط» بنقط متتابعة) هذا السطر."
+        nature: "يعيد قانون المالية 2019 صياغة الجدول «ط» من الفصل 9: بالنسبة للسجائر (السطر I، الذي حل محل السطرين I-أ وI-ب)، مقدار عيني قدره 462 درهما لكل 1000 سيجارة، ومقدار قيمي قدره 25 في المائة من ثمن البيع للعموم خارج الضريبة على القيمة المضافة وخارج المقدار العيني، ومبلغ أدنى للتحصيل قدره 630 درهما لكل 1000 سيجارة. ولا يغير قانونا المالية 2020 (المادة 5: الجداول «أ» و«ح» و«ظ» وحدها) و2021 (المادة 5-I: السطر I من الجدول «ط» بنقط متتابعة) هذا السطر."
     textes:
       - titre: "Loi de finances n° 80-18 pour l'année budgétaire 2019 (article 5 : taxes intérieures de consommation)"
         traductions:
