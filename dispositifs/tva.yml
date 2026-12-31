@@ -160,7 +160,7 @@ etapes:
 
   - id: lf-2013-listes
     periode: à compter du 1er janvier 2013 (tourteaux)
-    date_effet: "2013-01-01"        # l'art. 9-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date d'application de la loi de finances 2013 (année budgétaire ; BO du 31/12/2012) ; en-tête sans date aussi dans l'édition française (p. 3023, image)
+    date_effet: "2013-01-01"        # l'art. 9-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date d'application de la loi de finances 2013 (année budgétaire ; BO du 31/12/2012) ; en-tête sans date aussi dans l'édition française (p. 3023, image) et dans l'édition arabe (p. 6693 ; art. 9-IV p. 6708-6709, image)
     portee: ajustement
     statut: verifie
     population: fabricants et vendeurs d'aliments du bétail
@@ -186,15 +186,15 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 115.12 للسنة المالية 2013"
-            article: "المادة 9-I (المادة 99)، ص. 6698-6699"
-        article: "art. 9-I (art. 99), p. 6698-6699"
-        jo: "BO (édition générale, en arabe) n° 6113 du 17 safar 1434 (31 décembre 2012), p. 6698-6699"
-        lecture: "image, p. 66-67 du PDF (lu le 2026-12-31)"
+            article: "المادة 9-I (المادة 99)، ص. 6698-6699؛ مطلع المادة 9-I، ص. 6693؛ المادة 9-IV (دخول حيز التطبيق)، ص. 6708-6709"
+        article: "art. 9-I (art. 99), p. 6698-6699 ; en-tête de l'art. 9-I, p. 6693 ; art. 9-IV (entrée en vigueur), p. 6708-6709"
+        jo: "BO (édition générale, en arabe) n° 6113 du 17 safar 1434 (31 décembre 2012), p. 6693, 6698-6699 et 6708-6709"
+        lecture: "image, p. 66-67 du PDF (lu le 2026-12-31) ; en-tête de l'art. 9-I (sans date) : image, p. 61 du PDF ; art. 9-IV « دخول حيز التطبيق » (20 points, aucun ne vise l'art. 99) : image, p. 76-77 du PDF (lus le 2026-12-31)"
         cle: bo-6113-2012-ar
 
   - id: lf-2014-listes
     periode: à compter du 1er janvier 2014 (aliments du bétail, matériels agricoles, bois, graisses, véhicules économiques)
-    date_effet: "2014-01-01"        # l'art. 4-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date d'application de la loi de finances 2014 (année budgétaire ; BO du 31/12/2013) ; en-tête sans date aussi dans l'édition française (p. 2898, image)
+    date_effet: "2014-01-01"        # l'art. 4-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date d'application de la loi de finances 2014 (année budgétaire ; BO du 31/12/2013) ; en-tête sans date aussi dans l'édition française (p. 2898, image) et dans l'édition arabe (p. 8062 ; art. 4-IV p. 8078, image)
     portee: ajustement
     statut: verifie
     population: éleveurs, agriculteurs, vendeurs de bois, entreprises de restauration collective
@@ -224,10 +224,10 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 110.13 للسنة المالية 2014"
-            article: "المادة 4-I (المادة 99)، ص. 8066-8067"
-        article: "art. 4-I (art. 99), p. 8066-8067"
-        jo: "BO (édition générale, en arabe) n° 6217 bis du 27 safar 1435 (31 décembre 2013), p. 8066-8067"
-        lecture: "image, p. 10-11 du PDF (lu le 2026-12-31)"
+            article: "المادة 4-I (المادة 99)، ص. 8066-8067؛ مطلع المادة 4-I، ص. 8062؛ المادة 4-IV (دخول حيز التطبيق)، ص. 8078"
+        article: "art. 4-I (art. 99), p. 8066-8067 ; en-tête de l'art. 4-I, p. 8062 ; art. 4-IV (entrée en vigueur), p. 8078"
+        jo: "BO (édition générale, en arabe) n° 6217 bis du 27 safar 1435 (31 décembre 2013), p. 8062, 8066-8067 et 8078"
+        lecture: "image, p. 10-11 du PDF (lu le 2026-12-31) ; en-tête de l'art. 4-I (sans date) : image, p. 6 du PDF ; art. 4-IV « دخول حيز التطبيق » (10 points, aucun ne vise l'art. 99) : image, p. 22 du PDF (lus le 2026-12-31)"
         cle: bo-6217bis-2013-ar
 
   - id: lf-2015-listes
@@ -303,7 +303,7 @@ etapes:
 
   - id: lf-2017-listes
     periode: à compter du 12 juin 2017 (hébergement et restauration)
-    date_effet: "2017-06-12"        # l'art. 6-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date du BO, comme pour les autres mesures de cette loi publiée en cours d'année ; en-tête sans date aussi dans l'édition française (p. 680, image)
+    date_effet: "2017-06-12"        # l'art. 6-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date du BO, comme pour les autres mesures de cette loi publiée en cours d'année ; en-tête sans date aussi dans l'édition française (p. 680, image) et dans l'édition arabe (p. 3463 ; art. 6-V p. 3497-3499, image)
     portee: ajustement
     statut: verifie
     population: hôtels, restaurants
@@ -329,10 +329,10 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 73.16 للسنة المالية 2017"
-            article: "المادة 6-I (المادة 99)، ص. 3474"
-        article: "art. 6-I (art. 99), p. 3474"
-        jo: "BO (édition générale, en arabe) n° 6577 du 17 ramadan 1438 (12 juin 2017), p. 3474"
-        lecture: "image, p. 20 du PDF (lu le 2026-12-31)"
+            article: "المادة 6-I (المادة 99)، ص. 3474؛ مطلع المادة 6-I، ص. 3463؛ المادة 6-V (دخول حيز التطبيق)، ص. 3497-3499"
+        article: "art. 6-I (art. 99), p. 3474 ; en-tête de l'art. 6-I, p. 3463 ; art. 6-V (entrée en vigueur), p. 3497-3499"
+        jo: "BO (édition générale, en arabe) n° 6577 du 17 ramadan 1438 (12 juin 2017), p. 3463, 3474 et 3497-3499"
+        lecture: "image, p. 20 du PDF (lu le 2026-12-31) ; en-tête de l'art. 6-I (sans date) : image, p. 9 du PDF ; art. 6-V « دخول حيز التطبيق » (28 points, aucun ne vise l'art. 99) : image, p. 43-45 du PDF (lus le 2026-12-31)"
         cle: bo-6577-2017-ar
 
   - id: lf-2020-listes
