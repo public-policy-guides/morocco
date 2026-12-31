@@ -558,3 +558,7 @@ Où : champs `traductions.ar` (titre du dispositif, periode, nature) de chaque �
   « الحلويات الصناعية والبسكويت », « حبوب الفطور » (céréales de petit déjeuner), « المربى والمرملاد ».
 - Les lettres des lignes (أ…ح) de l'article 247-XXXXI en arabe sont celles de l'ordre A à H du texte fr, non relues dans l'édition ar.
 Question au relecteur : confirmer ces termes et fournir les titres des éditions ar.
+
+Ajout (2026-12-31, fiscalité, § sec-fiscalite-autres-tic) : décret 2.96.629 lu sur l'image du BO ar 4400, p. 1450. Le titre dit
+« مقادير الضرائب الداخلية على الاستهلاك », l'intitulé de l'annexe « المكوس الداخلية على الاستهلاك المفروضة على بعض منتجات الطاقة والزفت » :
+les deux termes coexistent dans le même texte (pièce pour le choix « الضرائب » / « الرسوم » en attente). Lus aussi : « زيوت ثقيلة »، « غازوال »، « هكتولتر ».
