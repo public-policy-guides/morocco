@@ -48,7 +48,8 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         6222, 6276, 6314, 6321 bis/2014 ; note /tmp/comp-ar/note.md) ; titres ar des 11 textes, 11 entrées « texte du BO en arabe »,
         traductions ar des 6 étapes ; 7 clés au registre ; bo-6280/6314/6322 aux adresses officielles. Constats : 1941 ar = « صندوق تعديل
         الأسعار » ; BO fr 6314 renvoie à tort au BO ar 6310 ; visa « 28 safar » dans 4554.14 ar. [ ] Restes : vérifier au fr l'erratum
-        du BO ar 6189 (art. 3 de 3-69-13) et le visa de 4554-14 ; annexe 2 de 3086-14 (complète ?) ; annexes de prix (3-01-14, 4554-14) ;
+        du BO ar 6189 (art. 3 de 3-69-13 ; BO fr 2013 sans couche texte, sommaires à lire) ; [x] visa de 4554-14 : le fr (BO 6322
+        p. 114, image) dit « 8 safar 1436 », le « 28 » est propre à l'édition ar ; marges de l'art. 3 identiques ; annexe 2 de 3086-14 (complète ?) ; annexes de prix (3-01-14, 4554-14) ;
         texte du 1/12/2015 (libéralisation, extrait de rapport seul) ; TODO de compensation/index.qmd à rafraîchir ;
         [x] bo-6280-2014, bo-6314-2014, bo-6322-2015 : adresses officielles (relais 124).
     retraites.yml : 15 étapes (1971-2025) lues sur l'image ; 14 entrées au registre. Niveaux du noyau : 5/5 au niveau 3
