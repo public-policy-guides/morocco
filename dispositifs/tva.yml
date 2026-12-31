@@ -55,7 +55,7 @@ etapes:
 
   - id: lf-2008-listes
     periode: à compter du 1er janvier 2008 (crédit-bail, travaux immobiliers)
-    date_effet: "2008-01-01"        # art. 8-I : « A compter du 1er janvier 2008 » (en-tête lu sur l'image de l'édition arabe, p. 4608 : « ابتداء من فاتح يناير 2008 »)
+    date_effet: "2008-01-01"        # art. 8-I : « A compter du 1er janvier 2008 » (en-tête lu sur l'image de l'édition arabe, p. 4608 : « ابتداء من فاتح يناير 2008 » ; édition française, p. 1749, image)
     portee: ajustement
     statut: verifie
     population: entreprises de crédit-bail et de travaux immobiliers
@@ -73,10 +73,10 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 38.07 للسنة المالية 2008"
-            article: "المادة 8-I (المادة 99)، ص. 1755 (النشرة الفرنسية)"
-        article: "art. 8-I (art. 99), p. 1755"
-        jo: "BO n° 5591 bis du 20 hija 1428 (31 décembre 2007), édition en langue française, p. 1755"
-        lecture: "image, p. 11 du PDF (lu le 2026-12-31) ; alinéas abrogés identifiés par leur place dans la liste du code de 2007 (BO 5487 bis, p. 50, image)"
+            article: "المادة 8-I (المادة 99)، ص. 1755؛ مطلع المادة 8-I، ص. 1749 (النشرة الفرنسية)"
+        article: "art. 8-I (art. 99), p. 1755 ; en-tête de l'art. 8-I, p. 1749"
+        jo: "BO n° 5591 bis du 20 hija 1428 (31 décembre 2007), édition en langue française, p. 1749 et 1755"
+        lecture: "image, p. 11 du PDF (lu le 2026-12-31) ; alinéas abrogés identifiés par leur place dans la liste du code de 2007 (BO 5487 bis, p. 50, image) ; en-tête de l'art. 8-I (« A compter du 1er janvier 2008 ») : image, p. 5 du PDF (lu le 2026-12-31)"
         cle: bo-5591bis-2007-lf
       - titre: "Loi de finances n° 38-07 pour l'année budgétaire 2008 (article 8-I : code général des impôts, art. 99-2° et 3°-a) (texte du BO en arabe)"
         traductions:
@@ -90,7 +90,7 @@ etapes:
 
   - id: lf-2009-listes
     periode: à compter du 1er janvier 2009 (péage autoroutier, tourteaux)
-    date_effet: "2009-01-01"        # art. 7-I : « A compter du 1er janvier 2009 » (édition arabe, p. 4560, image)
+    date_effet: "2009-01-01"        # art. 7-I : « A compter du 1er janvier 2009 » (édition arabe, p. 4560, image ; édition française, p. 1693, image)
     portee: ajustement
     statut: verifie
     population: sociétés concessionnaires d'autoroutes, fabricants et vendeurs de tourteaux
@@ -107,10 +107,10 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 40.08 للسنة المالية 2009"
-            article: "المادة 7-I (المادة 99)، ص. 1696 (النشرة الفرنسية)"
-        article: "art. 7-I (art. 99), p. 1696"
-        jo: "BO n° 5695 bis du 3 moharrem 1430 (31 décembre 2008), édition en langue française, p. 1696"
-        lecture: "image, p. 8 du PDF (lu le 2026-12-31)"
+            article: "المادة 7-I (المادة 99)، ص. 1696؛ مطلع المادة 7-I، ص. 1693 (النشرة الفرنسية)"
+        article: "art. 7-I (art. 99), p. 1696 ; en-tête de l'art. 7-I, p. 1693"
+        jo: "BO n° 5695 bis du 3 moharrem 1430 (31 décembre 2008), édition en langue française, p. 1693 et 1696"
+        lecture: "image, p. 8 du PDF (lu le 2026-12-31) ; en-tête de l'art. 7-I (« A compter du 1er janvier 2009 ») : image, p. 5 du PDF (lu le 2026-12-31)"
         cle: bo-5695bis-2008-fr
       - titre: "Loi de finances n° 40-08 pour l'année budgétaire 2009 (article 7-I : code général des impôts, art. 99-1° et 2°) (texte du BO en arabe)"
         traductions:
@@ -124,7 +124,7 @@ etapes:
 
   - id: lf-2010-listes
     periode: à compter du 1er janvier 2010 (gaz et huiles de pétrole, banque et crédit)
-    date_effet: "2010-01-01"        # art. 7-I : « A compter du 1er janvier 2010 » (édition arabe, p. 6101, image)
+    date_effet: "2010-01-01"        # art. 7-I : « A compter du 1er janvier 2010 » (édition arabe, p. 6101, image ; édition française, p. 1740, image)
     portee: ajustement
     statut: verifie
     population: vendeurs de gaz et d'huiles de pétrole, établissements de crédit
@@ -143,10 +143,10 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 48.09 للسنة المالية 2010"
-            article: "المادة 7-I (المادة 99)، ص. 1744 (النشرة الفرنسية)"
-        article: "art. 7-I (art. 99), p. 1744"
-        jo: "BO n° 5800 bis du 14 moharrem 1431 (31 décembre 2009), édition en langue française, p. 1744"
-        lecture: "image, p. 12 du PDF (lu le 2026-12-31) ; la fin de la liste du taux de 10 %, des tourteaux au péage, est énumérée sans points de suite"
+            article: "المادة 7-I (المادة 99)، ص. 1744؛ مطلع المادة 7-I، ص. 1740 (النشرة الفرنسية)"
+        article: "art. 7-I (art. 99), p. 1744 ; en-tête de l'art. 7-I, p. 1740"
+        jo: "BO n° 5800 bis du 14 moharrem 1431 (31 décembre 2009), édition en langue française, p. 1740 et 1744"
+        lecture: "image, p. 12 du PDF (lu le 2026-12-31) ; la fin de la liste du taux de 10 %, des tourteaux au péage, est énumérée sans points de suite ; en-tête de l'art. 7-I (« A compter du 1er janvier 2010 ») : image, p. 8 du PDF (lu le 2026-12-31)"
         cle: bo-5800bis-2009
       - titre: "Loi de finances n° 48-09 pour l'année budgétaire 2010 (article 7-I : code général des impôts, art. 99-1° et 2°) (texte du BO en arabe)"
         traductions:
@@ -160,7 +160,7 @@ etapes:
 
   - id: lf-2013-listes
     periode: à compter du 1er janvier 2013 (tourteaux)
-    date_effet: "2013-01-01"        # l'art. 9-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date d'application de la loi de finances 2013 (année budgétaire ; BO du 31/12/2012)
+    date_effet: "2013-01-01"        # l'art. 9-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date d'application de la loi de finances 2013 (année budgétaire ; BO du 31/12/2012) ; en-tête sans date aussi dans l'édition française (p. 3023, image)
     portee: ajustement
     statut: verifie
     population: fabricants et vendeurs d'aliments du bétail
@@ -177,10 +177,10 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 115.12 للسنة المالية 2013"
-            article: "المادة 9-I (المادة 99)، ص. 3027 (النشرة الفرنسية)"
-        article: "art. 9-I (art. 99), p. 3027"
-        jo: "BO n° 6113 bis du 17 safar 1434 (31 décembre 2012), édition en langue française, p. 3027"
-        lecture: "image, p. 65 du PDF (lu le 2026-12-31)"
+            article: "المادة 9-I (المادة 99)، ص. 3027؛ مطلع المادة 9-I، ص. 3023 (النشرة الفرنسية)"
+        article: "art. 9-I (art. 99), p. 3027 ; en-tête de l'art. 9-I, p. 3023"
+        jo: "BO n° 6113 bis du 17 safar 1434 (31 décembre 2012), édition en langue française, p. 3023 et 3027"
+        lecture: "image, p. 65 du PDF (lu le 2026-12-31) ; en-tête de l'art. 9-I (sans date) : image, p. 61 du PDF (lu le 2026-12-31)"
         cle: bo-6113bis-2012
       - titre: "Loi de finances n° 115-12 pour l'année budgétaire 2013 (article 9-I : code général des impôts, art. 99) (texte du BO en arabe)"
         traductions:
@@ -194,7 +194,7 @@ etapes:
 
   - id: lf-2014-listes
     periode: à compter du 1er janvier 2014 (aliments du bétail, matériels agricoles, bois, graisses, véhicules économiques)
-    date_effet: "2014-01-01"        # l'art. 4-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date d'application de la loi de finances 2014 (année budgétaire ; BO du 31/12/2013)
+    date_effet: "2014-01-01"        # l'art. 4-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date d'application de la loi de finances 2014 (année budgétaire ; BO du 31/12/2013) ; en-tête sans date aussi dans l'édition française (p. 2898, image)
     portee: ajustement
     statut: verifie
     population: éleveurs, agriculteurs, vendeurs de bois, entreprises de restauration collective
@@ -215,10 +215,10 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 110.13 للسنة المالية 2014"
-            article: "المادة 4-I (المادة 99)، ص. 2901 (النشرة الفرنسية)"
-        article: "art. 4-I (art. 99), p. 2901"
-        jo: "BO n° 6217 bis du 27 safar 1435 (31 décembre 2013), édition en langue française, p. 2901"
-        lecture: "image, p. 9-10 du PDF (lu le 2026-12-31) ; les deux « (abrogé) » du taux de 14 % identifiés par leur place (graisses alimentaires ; véhicule utilitaire et cyclomoteur économiques)"
+            article: "المادة 4-I (المادة 99)، ص. 2901؛ مطلع المادة 4-I، ص. 2898 (النشرة الفرنسية)"
+        article: "art. 4-I (art. 99), p. 2901 ; en-tête de l'art. 4-I, p. 2898"
+        jo: "BO n° 6217 bis du 27 safar 1435 (31 décembre 2013), édition en langue française, p. 2898 et 2901"
+        lecture: "image, p. 9-10 du PDF (lu le 2026-12-31) ; les deux « (abrogé) » du taux de 14 % identifiés par leur place (graisses alimentaires ; véhicule utilitaire et cyclomoteur économiques) ; en-tête de l'art. 4-I (sans date) : image, p. 6 du PDF (lu le 2026-12-31)"
         cle: bo-6217bis-2013
       - titre: "Loi de finances n° 110-13 pour l'année budgétaire 2014 (article 4-I : code général des impôts, art. 99) (texte du BO en arabe)"
         traductions:
@@ -232,7 +232,7 @@ etapes:
 
   - id: lf-2015-listes
     periode: à compter du 1er janvier 2015 (objets d'art, chauffe-eau solaires, engins de pêche, péage, thé)
-    date_effet: "2015-01-01"        # art. 6-I : « A compter du 1er janvier 2015 » (édition arabe, p. 8644, image)
+    date_effet: "2015-01-01"        # art. 6-I : « A compter du 1er janvier 2015 » (édition arabe, p. 8644, image ; édition française, p. 4861, image)
     portee: ajustement
     statut: verifie
     population: vendeurs d'œuvres d'art, de chauffe-eau solaires, d'engins de pêche et de thé ; sociétés d'autoroutes
@@ -251,10 +251,10 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 100.14 للسنة المالية 2015"
-            article: "المادة 6-I (المادة 99)، ص. 4864-4865 (النشرة الفرنسية)"
-        article: "art. 6-I (art. 99), p. 4864-4865"
-        jo: "BO n° 6320 bis du 2 rabii I 1436 (25 décembre 2014), édition de traduction officielle, p. 4864-4865"
-        lecture: "image, p. 10-11 du PDF (lu le 2026-12-31)"
+            article: "المادة 6-I (المادة 99)، ص. 4864-4865؛ مطلع المادة 6-I، ص. 4861 (النشرة الفرنسية)"
+        article: "art. 6-I (art. 99), p. 4864-4865 ; en-tête de l'art. 6-I, p. 4861"
+        jo: "BO n° 6320 bis du 2 rabii I 1436 (25 décembre 2014), édition de traduction officielle, p. 4861 et 4864-4865"
+        lecture: "image, p. 10-11 du PDF (lu le 2026-12-31) ; en-tête de l'art. 6-I (« A compter du 1er janvier 2015 ») : image, p. 7 du PDF (lu le 2026-12-31)"
         cle: bo-6320bis-2014
       - titre: "Loi de finances n° 100-14 pour l'année budgétaire 2015 (article 6-I : code général des impôts, art. 99) (texte du BO en arabe)"
         traductions:
@@ -268,7 +268,7 @@ etapes:
 
   - id: lf-2016-listes
     periode: à compter du 1er janvier 2016 (Mourabaha, Ijara Mountahia Bitamlik, transport ferroviaire)
-    date_effet: "2016-01-01"        # art. 8-I : « A compter du 1er janvier 2016 » (édition arabe, p. 10084, image)
+    date_effet: "2016-01-01"        # art. 8-I : « A compter du 1er janvier 2016 » (édition arabe, p. 10084, image ; édition française, p. 4830, image)
     portee: ajustement
     statut: verifie
     population: établissements de financement participatif, transporteurs ferroviaires
@@ -286,10 +286,10 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 70.15 للسنة المالية 2016"
-            article: "المادة 8-I (المادة 99)، ص. 4834 (النشرة الفرنسية)"
-        article: "art. 8-I (art. 99), p. 4834"
-        jo: "BO n° 6423 bis du 9 rabii I 1437 (21 décembre 2015), édition de traduction officielle, p. 4834"
-        lecture: "image, p. 10 du PDF (lu le 2026-12-31)"
+            article: "المادة 8-I (المادة 99)، ص. 4834؛ مطلع المادة 8-I، ص. 4830 (النشرة الفرنسية)"
+        article: "art. 8-I (art. 99), p. 4834 ; en-tête de l'art. 8-I, p. 4830"
+        jo: "BO n° 6423 bis du 9 rabii I 1437 (21 décembre 2015), édition de traduction officielle, p. 4830 et 4834"
+        lecture: "image, p. 10 du PDF (lu le 2026-12-31) ; en-tête de l'art. 8-I (« A compter du 1er janvier 2016 ») : image, p. 6 du PDF (lu le 2026-12-31)"
         cle: bo-6423bis-2015
       - titre: "Loi de finances n° 70-15 pour l'année budgétaire 2016 (article 8-I : code général des impôts, art. 99) (texte du BO en arabe)"
         traductions:
@@ -303,7 +303,7 @@ etapes:
 
   - id: lf-2017-listes
     periode: à compter du 12 juin 2017 (hébergement et restauration)
-    date_effet: "2017-06-12"        # l'art. 6-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date du BO, comme pour les autres mesures de cette loi publiée en cours d'année
+    date_effet: "2017-06-12"        # l'art. 6-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date du BO, comme pour les autres mesures de cette loi publiée en cours d'année ; en-tête sans date aussi dans l'édition française (p. 680, image)
     portee: ajustement
     statut: verifie
     population: hôtels, restaurants
@@ -320,10 +320,10 @@ etapes:
         traductions:
           ar:
             titre: "قانون المالية رقم 73.16 للسنة المالية 2017"
-            article: "المادة 6-I (المادة 99)، ص. 689-690 (النشرة الفرنسية)"
-        article: "art. 6-I (art. 99), p. 689-690"
-        jo: "BO n° 6577 bis du 17 ramadan 1438 (12 juin 2017), édition de traduction officielle, p. 689-690"
-        lecture: "image, p. 17-18 du PDF (lu le 2026-12-31)"
+            article: "المادة 6-I (المادة 99)، ص. 689-690؛ مطلع المادة 6-I، ص. 680 (النشرة الفرنسية)"
+        article: "art. 6-I (art. 99), p. 689-690 ; en-tête de l'art. 6-I, p. 680"
+        jo: "BO n° 6577 bis du 17 ramadan 1438 (12 juin 2017), édition de traduction officielle, p. 680 et 689-690"
+        lecture: "image, p. 17-18 du PDF (lu le 2026-12-31) ; en-tête de l'art. 6-I (sans date) : image, p. 8 du PDF (lu le 2026-12-31)"
         cle: bo-6577bis-2017
       - titre: "Loi de finances n° 73-16 pour l'année budgétaire 2017 (article 6-I : code général des impôts, art. 99-2°) (texte du BO en arabe)"
         traductions:
