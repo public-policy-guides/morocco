@@ -73,7 +73,7 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         corpus (sources-morocco#17) et cité à côté de l'ar dans les deux chapitres et 6 dispositifs (clé bo-7568bis-2026-fr ; relais 125 ;
         note /tmp/lf27fr/note.md) : 36 citations concordantes ; « 2 - » doublé de l'art. 5-II = coquille de l'ar (le fr n'a que 1 et 2) ;
         enregistrement cité à la mauvaise page ar (9555-9556 → 9548) corrigé ; 99-B-1° « matériels et engins de pêche » ; « abattement » ;
-        [ ] art. 56-1 appliqué aux fuel oils au 1/10/2027 (fr p. 2009) non repris au dispositif tic-carburants ; [x] LF 2027 TVA
+        [x] art. 56-1 appliqué aux fuel oils au 1/10/2027 : lu aux deux éditions (fr p. 2009 ; ar p. 9540, point 2, image), repris à l'étape lf-2027-fuel-oils de tic-carburants et au chapitre fr + ar (relais 126) ; [x] LF 2027 TVA
         (art. 7 : 91-I-A-6°, 92-I-57°, 99-B-1°, étape lf-2027-listes de tva.yml, BO ar 7568 bis p. 9546-9547 lus sur l'image, relais 125 ;
         subdivisions du code à la forme du BO ar dans le chapitre ar : ألف، باء، جيم، زاي) ; [ ] LF 2008-2023 (listes par taux) ; LF 2022 boissons ; [x] cigarettes 2019-2022 (relais 125 : étapes lf-2019 — 462 DH / 25 % / 630, LF 2019 art. 5-I, BO 6736 bis fr p. 1967 /
         ar p. 9616, inchangé par les LF 2020 et 2021 — et lf-2022-2022 — 100 DH / 67 % / 710,2 au 1/1/2022, LF 2022 art. 5-I, BO 7049 bis fr p. 2616 /

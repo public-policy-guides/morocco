@@ -126,18 +126,19 @@ etapes:
 
   - id: lf-2027-fuel-oils
     periode: depuis le 1er octobre 2027 (fuel oils)
-    date_effet: "2027-10-01"        # art. 5-II-2 (p. 9539-9540) : « ابتداء من فاتح أكتوبر 2027 » pour le fuel ; l'édition de traduction officielle (p. 2009) ne vise que le gasoil, le supercarburant et les fuel oils, et applique aussi l'art. 56-1 aux fuel oils au 1er octobre 2027 (non repris ici)
+    date_effet: "2027-10-01"        # art. 5-II-2 (p. 9539-9540) : « ابتداء من فاتح أكتوبر 2027 » pour le fuel ; même date pour l'art. 56-1 (ar p. 9540, point 2 ; fr p. 2009, relus le 2026-12-31) ; l'édition de traduction officielle ne vise que le gasoil, le supercarburant et les fuel oils
     portee: rupture
     statut: verifie
     population: producteurs, importateurs et distributeurs de fuel oils
     nature: >
       La loi de finances 2027, lue dans son édition arabe, avance au 1er octobre 2027 la mise à la consommation
-      des fuel oils marqués (au lieu du 1er janvier 2028). Le texte lu ne précise pas, dans sa liste, le sort du
-      carburéacteur, du propane et du butane liquéfiés commerciaux.
+      des fuel oils marqués (au lieu du 1er janvier 2028), ainsi que l'application à ces produits de l'article
+      56-1 du dahir de 1977, dans sa rédaction issue de l'article 5-I de la loi de finances 2025. Le texte lu ne
+      précise pas, dans sa liste, le sort du carburéacteur, du propane et du butane liquéfiés commerciaux.
     traductions:
       ar:
         periode: "ابتداء من فاتح أكتوبر 2027 (الفيول)"
-        nature: "يقدم قانون المالية 2027 إلى فاتح أكتوبر 2027 الطرح للاستهلاك موسوما بالنسبة للفيول (بدل فاتح يناير 2028). ولا يحدد النص المقروء في لائحته مصير الكيروزين الخاص بالطائرات والبروبان والبوتان المسيلين التجاريين."
+        nature: "يقدم قانون المالية 2027 إلى فاتح أكتوبر 2027 الطرح للاستهلاك موسوما بالنسبة للفيول (بدل فاتح يناير 2028)، وكذا سريان أحكام الفصل 56-1 من ظهير 1977، كما تم تغييره بالبند I من المادة 5 من قانون المالية 2025، على هذا المنتوج. ولا يحدد النص المقروء في لائحته مصير الكيروزين الخاص بالطائرات والبروبان والبوتان المسيلين التجاريين."
     textes:
       - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition en langue arabe)"
         traductions:
