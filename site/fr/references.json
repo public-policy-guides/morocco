@@ -8519,5 +8519,63 @@
       ]
     },
     "title-short": "BO ar 4400 (1996)"
+  },
+  {
+    "id": "bo-3389bis-1977-tic",
+    "type": "legislation",
+    "title": "Dahir portant loi n° 1-77-340 du 25 chaoual 1397 (9 octobre 1977) déterminant les quotités applicables aux marchandises, ouvrages et spectacles soumis à taxes intérieures de consommation ainsi que les dispositions spécifiques à ces marchandises, ouvrages et spectacles",
+    "container-title": "Bulletin officiel (édition en langue française)",
+    "number": "3389 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_fr/1977/BO_3389-bis_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1977,
+          10,
+          13
+        ]
+      ]
+    },
+    "page": "1226-1229",
+    "note": "BO n° 3389 bis du 13 octobre 1977, p. 1226 (titre) et p. 1229 (PDF p. 9), tableau C de l'article 9 : gasoil 16,40 DH par hectolitre ; supercarburants 47,00 ; essences d'aviation 33,50 ; pétrole lampant 16,75 ; huiles brutes « autres » 3,65 DH les 100 kg. PDF image, lu sur l'image le 2026-12-31.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "title-short": "BO 3389 bis (1977), TIC"
+  },
+  {
+    "id": "bo-3389bis-1977-tic-ar",
+    "type": "legislation",
+    "title": "ظهير شريف بمثابة قانون رقم 1.77.340 بتاريخ 25 شوال 1397 (9 أكتوبر 1977) بتحديد المقادير المطبقة على البضائع والمصنوعات والفرجات المفروضة عليها ضريبة الاستهلاك الداخلي وكذا المقتضيات الخاصة بهذه البضائع والمصنوعات والفرجات",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3389 bis",
+    "URL": "http://www.sgg.gov.ma/BO/bo_ar/1977/BO_3389-bis_ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1977,
+          10,
+          13
+        ]
+      ]
+    },
+    "page": "2983-2986",
+    "note": "BO ar n° 3389 bis du 29 chaoual 1397 (13 octobre 1977), p. 2983 (titre, PDF p. 7) et p. 2986 (PDF p. 10), tableau « ت » : غازوال 16,40 ; وقود ممتاز 47,00 ; بنزين الطيران 33,50. Divergence : huiles brutes « غيرها » 3,55 (fr 3,65). PDF image, lu sur l'image le 2026-12-31 ; fin du titre lue au sommaire. URL sur le motif des autres BO ar, non testée.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "title-short": "BO ar 3389 bis (1977), TIC"
   }
 ]
