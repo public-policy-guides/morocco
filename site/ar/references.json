@@ -3689,11 +3689,11 @@
   {
     "id": "bo-6823-2019",
     "type": "legislation",
-    "title": "Décret n° 2-19-763 du 4 safar 1441 (3 octobre 2019) modifiant et complétant le décret n° 2-18-622 pris pour l'application des lois n° 98-15 et 99-15",
+    "title": "Décrets n° 2-19-763 (modifiant et complétant le décret n° 2-18-622), n° 2-19-719 (sages-femmes et kinésithérapeutes) et n° 2-19-769 (adouls) du 4 safar 1441 (3 octobre 2019), pris pour l'application des lois n° 98-15 et 99-15",
     "container-title": "Bulletin officiel (édition générale, en arabe)",
     "number": "6823",
     "URL": "http://www.sgg.gov.ma/BO/bo_ar/2019/BO_6823_Ar.pdf",
-    "note": "BO n° 6823 du 21 octobre 2019, p. 10026-10027 (PDF p. 4-5), lu sur l'image.",
+    "note": "BO n° 6823 du 21 octobre 2019 : 2-19-763, p. 10026-10027 (PDF p. 4-5) ; 2-19-719 (القوابل والمروضون الطبيون), p. 10032-10033, art. 3 (1,75 fois jusqu'à cinq ans d'exercice ; 2,75 au-delà), p. 10033 ; 2-19-769 (العدول), p. 10034-10035, art. 4 (1,9 fois), p. 10034 ; lus sur l'image (scan sans couche texte).",
     "accessed": {
       "date-parts": [
         [
@@ -9319,5 +9319,173 @@
     },
     "note": "BO ar n° 7080 du 5 ramadan 1443 (7 avril 2022), p. 2374-2375 : art. 4 (1 fois pour le chauffeur non propriétaire ; 1,3 pour le propriétaire), p. 2375 (PDF p. 7), lu sur l'image le 2026-12-31. Titre lu sur l'image, p. 2374 (PDF p. 6) ; effet de l'immatriculation : art. 3 (1er mai 2022 pour les chauffeurs en exercice). Édition française : BO 7358, p. 2927-2928.",
     "title-short": "BO 7080 ar (2022)"
+  },
+  {
+    "id": "bo-7336-2024",
+    "type": "legislation",
+    "title": "Décrets n° 2-19-769 du 3 octobre 2019 (adouls) et n° 2-20-658 du 18 septembre 2020 (huissiers de justice), pris pour l'application des lois n° 98-15 et 99-15",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "7336",
+    "URL": "https://www.sgg.gov.ma/BO/FR/2873/2024/BO_7336_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          19
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "BO n° 7336 du 19 septembre 2024, édition de traduction officielle (textes arabes aux BO 6823 et 6919) : 2-19-769 art. 4 (1,9 fois), p. 2313 ; 2-20-658 art. 5 (1,9 fois), p. 2314. PDF natif, couche texte lue le 2026-12-31 (multiples identiques à l'édition arabe).",
+    "title-short": "BO 7336 (2024)"
+  },
+  {
+    "id": "bo-7344-2024",
+    "type": "legislation",
+    "title": "Décrets n° 2-21-528 du 29 novembre 2021 (sages-femmes, rééducateurs et professions voisines, au titre des lois n° 98-15 et 99-15) et n° 2-22-910 du 25 novembre 2022 (augmentation des pensions de la CNSS)",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "7344",
+    "URL": "https://www.sgg.gov.ma/BO/FR/2873/2024/BO_7344_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          17
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "BO n° 7344 du 17 octobre 2024, édition de traduction officielle (textes arabes aux BO 7043 bis et 7147 bis) : 2-21-528 art. 4 (2 fois), p. 2497-2498 ; 2-22-910 art. 1 (5 %, au moins 100 DH, au 1er janvier 2020), p. 2501. PDF natif, couche texte lue le 2026-12-31.",
+    "title-short": "BO 7344 (2024)"
+  },
+  {
+    "id": "bo-7350-2024",
+    "type": "legislation",
+    "title": "Décrets n° 2-19-719 (3 octobre 2019), 2-20-659 (18 septembre 2020), 2-20-803 (4 mai 2021), 2-21-368 et 2-21-369 (27 mai 2021), 2-21-290, 2-21-529 et 2-21-530 (29 novembre 2021), pris pour l'application des lois n° 98-15 et 99-15 (catégories de non-salariés)",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "7350",
+    "URL": "https://www.sgg.gov.ma/BO/FR/2873/2024/BO_7350_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          7
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "BO n° 7350 du 7 novembre 2024, édition de traduction officielle (textes arabes aux BO 6823, 6846, 6919, 6985, 6991 et 7043 bis) : 2-19-719 art. 3 (1,75 ; 2,75), p. 2586 ; 2-19-1023 et 2-19-1024 (article premier bis : demande d'immatriculation), p. 2587 ; 2-20-659 art. 4 et 5 (1,5 fois jusqu'en juillet 2021), p. 2588 ; 2-20-803 art. 5 (3 ; 5,5 ; 4), p. 2589-2590 ; 2-21-368 art. 5 (1,2 ; 1,6), p. 2590-2591 ; 2-21-369 art. 5 (1,75), p. 2592 ; 2-21-290 art. 4 (4 ; 5,5), p. 2593 ; 2-21-529 art. 4 (3 ; 4 ; 3), p. 2594 ; 2-21-530 art. 4 (3 ; 5,5), p. 2595. PDF natif, couche texte lue le 2026-12-31 (multiples identiques à l'édition arabe).",
+    "title-short": "BO 7350 (2024)"
+  },
+  {
+    "id": "bo-7376-2025",
+    "type": "legislation",
+    "title": "Décrets n° 2-22-208 (1er avril 2022), 2-22-337 et 2-22-338 (8 juin 2022), 2-22-858, 2-22-859, 2-22-860, 2-22-861 et 2-22-911 (25 novembre 2022) et 2-23-562 (21 décembre 2023), pris pour l'application des lois n° 98-15 et 99-15 (catégories de non-salariés)",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "7376",
+    "URL": "https://www.sgg.gov.ma/BO/FR/2873/2025/BO_7376_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          6
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "BO n° 7376 du 6 février 2025, édition de traduction officielle (textes arabes aux BO 7082, 7102, 7147 bis et 7260) : 2-22-208, p. 218 ; 2-22-337 art. 4 (0,75), p. 219 ; 2-22-338 art. 1, p. 220 ; 2-22-858 art. 4 (1 ; 2 à 6), p. 221 ; 2-22-859 art. 1 et 2, p. 222 ; 2-22-860 art. 4 (1), p. 224 ; 2-22-861 art. 4 (2), p. 225 ; 2-22-911 art. 4 (1), p. 226 ; 2-23-562 art. 4 (1), p. 227. PDF natif, couche texte lue le 2026-12-31 (multiples identiques à l'édition arabe).",
+    "title-short": "BO 7376 (2025)"
+  },
+  {
+    "id": "bo-6985-2021-ar",
+    "type": "legislation",
+    "title": "مرسوم رقم 2.20.803 صادر في 21 من رمضان 1442 (4 ماي 2021) بتطبيق القانون رقم 98.15 المتعلق بنظام التأمين الإجباري الأساسي عن المرض والقانون رقم 99.15 بإحداث نظام للمعاشات الخاصين بفئات المهنيين والعمال المستقلين والأشخاص غير الأجراء الذين يزاولون نشاطا خاصا، فيما يتعلق بالمهندسين المعماريين",
+    "container-title": "الجريدة الرسمية",
+    "number": "6985",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/2021/BO_6985_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          5,
+          10
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "BO ar n° 6985 du 27 ramadan 1442 (10 mai 2021), p. 3330-3331 (PDF p. 10-11) : art. 5 (3 fois avant 13 ans ; 5,5 de 13 à 37 ans ; 4 au-delà ; ancienneté comptée de l'obtention du diplôme visé à l'art. 4 de la loi 016-89, quand l'édition fr dit « autorisation »), p. 3331 ; lu sur l'image.",
+    "title-short": "BO 6985 (2021)"
+  },
+  {
+    "id": "bo-6991-2021-ar",
+    "type": "legislation",
+    "title": "Décrets n° 2-21-368 (copistes) et n° 2-21-369 (traducteurs agréés près les juridictions) du 15 chaoual 1442 (27 mai 2021), pris pour l'application des lois n° 98-15 et 99-15",
+    "container-title": "Bulletin officiel (édition générale, en arabe)",
+    "number": "6991",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/2021/BO_6991_Ar.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          5,
+          31
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "BO ar n° 6991 du 19 chaoual 1442 (31 mai 2021) : 2-21-368 (النساخ) art. 5 (1,2 fois aux centres des juges résidents ; 1,6 aux tribunaux de première instance), p. 3744 ; 2-21-369 (التراجمة المقبولون لدى المحاكم) art. 5 (1,75 fois), p. 3745-3746 ; lus sur l'image.",
+    "title-short": "BO 6991 (2021)"
   }
 ]
