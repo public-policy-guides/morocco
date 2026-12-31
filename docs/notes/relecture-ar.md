@@ -562,3 +562,15 @@ Question au relecteur : confirmer ces termes et fournir les titres des éditions
 Ajout (2026-12-31, fiscalité, § sec-fiscalite-autres-tic) : décret 2.96.629 lu sur l'image du BO ar 4400, p. 1450. Le titre dit
 « مقادير الضرائب الداخلية على الاستهلاك », l'intitulé de l'annexe « المكوس الداخلية على الاستهلاك المفروضة على بعض منتجات الطاقة والزفت » :
 les deux termes coexistent dans le même texte (pièce pour le choix « الضرائب » / « الرسوم » en attente). Lus aussi : « زيوت ثقيلة »، « غازوال »، « هكتولتر ».
+
+## Dispositif compensation (dispositifs/compensation.yml, 2026-12-31, relais 124)
+
+Où : `traductions.ar` (periode, nature) des six étapes ; titres ar des onze textes (`textes[].traductions.ar.titre`), **recopiés de l'image** des éditions ar
+(BO ar 1483/1941 p. 507 ; 3388 bis/1977 p. 2849 ; 6182/2013 p. 5874 ; 6222/2014 p. 184 et 188 ; 6276/2014 p. 6077 ; 6314/2014 p. 8230 ; 6321 bis/2014 p. 8777, 8778, 8789).
+Lecture : /tmp/comp-ar/note.md (juriste), trois pages recontrôlées par la session (507, 188, 8777).
+- **Titre de l'institution en 1941** : l'édition ar dit « صندوق تعديل الأسعار » (non « صندوق المقاصة ») ; le dahir de 1977 (art. 17) l'appelle « صندوق للمقاصة ». La nature ar le dit.
+- **Termes lus au BO** (non forgés) : « نظام المقايسة (الجزئية) »، « الدعم الأحادي »، « الأسعار القصوى للشراء / للبيع »، « الوقود الممتاز »، « الغازوال »، « الفيول رقم 2 »،
+  « هوامش التوزيع بالجملة »، « هوامش البيع بالتقسيط »، « المحروقات السائلة والغازية »، « الدقيق الوطني للقمح الطري »، « لجنة الأسعار المشتركة بين الوزارات »، « تثبيت الأثمان ».
+- **Rédigé pour ce dossier**, à relire : les natures elles-mêmes (traduction des natures fr) ; « عتبة قدرها 2,5 % » ; « مصدر ميزانياتي لا قانوني » ; « التحرير الكلي لأسعار المحروقات ».
+- Graphie : les titres gardent l'orthographe imprimée (« احداث »، « الاسعار » sans hamza en 1941 et 1977 ; « سبتمبر » au titre de 1977, « شتنبر » au sommaire).
+Question au relecteur : confirmer les termes rédigés.

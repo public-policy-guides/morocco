@@ -44,9 +44,13 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     11,89 % / 6,40 % ; CMR minimum 1 500 DH, annuité 2 %), note PLF 2027 (ASD naissance 2 000/1 000, plancher 500),
     BAM bulletin T1 2025 (compensation 25 470 MDH 2024). compensation.yml : 6 étapes lues au BO (1480/1941, 3388 bis/1977
     — effet 9/11/1977 —, 6184, 6222 dont arrêté conjoint 31-14 et arrêté 98-14, 6280, 6314, 6322) ; 7 entrées au registre.
-    [ ] Compensation : éditions ar des 7 BO ; traductions ar des étapes (aucune) ; annexes de prix (3-01-14, 4554-14) ;
+    [x] Compensation (relais 124) : éditions ar des 7 BO lues sur l'image (1483/1941, 3388 bis/1977, 6182/2013 + erratum 6189,
+        6222, 6276, 6314, 6321 bis/2014 ; note /tmp/comp-ar/note.md) ; titres ar des 11 textes, 11 entrées « texte du BO en arabe »,
+        traductions ar des 6 étapes ; 7 clés au registre ; bo-6280/6314/6322 aux adresses officielles. Constats : 1941 ar = « صندوق تعديل
+        الأسعار » ; BO fr 6314 renvoie à tort au BO ar 6310 ; visa « 28 safar » dans 4554.14 ar. [ ] Restes : vérifier au fr l'erratum
+        du BO ar 6189 (art. 3 de 3-69-13) et le visa de 4554-14 ; annexe 2 de 3086-14 (complète ?) ; annexes de prix (3-01-14, 4554-14) ;
         texte du 1/12/2015 (libéralisation, extrait de rapport seul) ; TODO de compensation/index.qmd à rafraîchir ;
-        site/*/references.json : bo-6280-2014, bo-6314-2014, bo-6322-2015 portent des adresses non officielles.
+        [x] bo-6280-2014, bo-6314-2014, bo-6322-2015 : adresses officielles (relais 124).
     retraites.yml : 15 étapes (1971-2025) lues sur l'image ; 14 entrées au registre. Niveaux du noyau : 5/5 au niveau 3
     (fr + ar) ; avant : cotisations 2, fiscalité 1, prestations 1, compensation 1, retraites 1. Style du noyau 18 → 9.
     [ ] Retraites : éditions ar non ouvertes (BO 3389 bis, 4432, 4518, 5210, 6495 bis, 6632, 7014) ; natures ar à relire

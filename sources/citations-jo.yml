@@ -819,3 +819,87 @@ citations:
   verifie_le: '2026-12-31'
   note_verification: 'texte lu au BO par le guide (dispositifs TVA/TIC, champ lecture) : image, p. 13 du PDF (lu le 2026-12-31)'
   note: Ajouté le 2026-12-31 (GUI-69, TVA/TIC), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 1483 du 28/03/1941"
+  texte_cite: "Dahir du 25 février 1941 instituant une caisse de compensation (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/1941/BO_1483_ar.PDF
+  cle: bo-1483-1941-ar
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/1941/BO_1483_ar.PDF
+  sha256: 22acad173824c93d212d67186fd1cb53420b51eb484d4de4fbc46a3fcbb37ef9
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 507-508 (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de la compensation), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 3388 bis du 10/10/1977"
+  texte_cite: "Dahir portant loi n° 1-74-403 réorganisant la Caisse de compensation (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/1977/BO_3388-bis_ar.PDF
+  cle: bo-3388bis-1977-ar
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/1977/BO_3388-bis_ar.PDF
+  sha256: 6dee06a5d19e4e65d04f50e8481da358392fdddeaa1869b73f1824ad20fb1fc8
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 2849-2852 (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de la compensation), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 6182 du 29/08/2013"
+  texte_cite: "Arrêté du Chef du gouvernement n° 3-69-13 (indexation partielle, texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2013/BO_6182_Ar.pdf
+  cle: bo-6182-2013-ar
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2013/BO_6182_Ar.pdf
+  sha256: 24421141f0fb0ee8f19dfc41d4cc49db3633aa1a8f04bb53bc7b84e33c8b43c1
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 5874 (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de la compensation), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 6222 du 16/01/2014"
+  texte_cite: "Arrêtés 3-01-14, 31-14 et 98-14 du 15 janvier 2014 (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6222_Ar.pdf
+  cle: bo-6222-2014-ar
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2014/BO_6222_Ar.pdf
+  sha256: 1ba031890ff579312c833c4974c6befe8358fc42015c2505969cb4d8853e6d63
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 184-188 (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de la compensation), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 6276 du 24/07/2014"
+  texte_cite: "Dahir n° 1-14-116, loi n° 104-12 relative à la liberté des prix et de la concurrence (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6276_Ar.pdf
+  cle: bo-6276-2014-ar
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2014/BO_6276_Ar.pdf
+  sha256: e7bfbc9bea64ca9b122a9aadf56fa69113f072f257806935a645e64007ec2e58
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 6077, 6094 (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de la compensation), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 6314 du 04/12/2014"
+  texte_cite: "Décret n° 2-14-652 pris pour l'application de la loi n° 104-12 (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6314_Ar.pdf
+  cle: bo-6314-2014-ar
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2014/BO_6314_Ar.pdf
+  sha256: a8b184a1fc4a4b19530d68052aaecf6facff28e0f89e62f4acc539b9fd073cc2
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 8230, 8238 (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de la compensation), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
+- jo: "BO (édition générale, en arabe) n° 6321 bis du 30/12/2014"
+  texte_cite: "Arrêtés 3-471-14, 4554-14 et 3086-14 du 29 décembre 2014 (texte arabe)"
+  url: https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6321-bis_Ar.pdf
+  cle: bo-6321bis-2014-ar
+  fichiers:
+  - dispositifs/compensation.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2014/BO_6321-bis_Ar.pdf
+  sha256: 09cae6f2eae1f76cfa657a7defb260dda81b9b00e7edde951847b46845a02753
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 8777-8789 (lu le 2026-12-31)"
+  note: Ajouté le 2026-12-31 (édition arabe des textes de la compensation), lecture sur image du BO conservé ; URL par analogie avec les entrées existantes (non rouverte).
