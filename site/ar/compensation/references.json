@@ -34,7 +34,7 @@
   "container-title": "Bulletin officiel (édition française)",
   "number": "3388 bis",
   "URL": "https://www.sgg.gov.ma/BO/bo_fr/1977/bo_3388-bis_fr.pdf",
-  "note": "BO du 10 octobre 1977, p. 1114-1115 (PDF p. 10-11), lu sur l'image le 2026-12-31 ; édition arabe (BO 3388 du 5 octobre 1977) non lue.",
+  "note": "BO du 10 octobre 1977, p. 1114-1115 (PDF p. 10-11), lu sur l'image le 2026-12-31 ; édition arabe au BO 3388 bis (bo-3388bis-1977-ar), et non au BO 3388.",
   "accessed": {
    "date-parts": [
     [
@@ -110,5 +110,215 @@
    ]
   },
   "title-short": "BO 6222 (2014)"
+ },
+ {
+  "id": "bo-1483-1941-ar",
+  "type": "legislation",
+  "title": "ظهير شريف في احداث صندوق تعديل الاسعار (28 محرم 1360 - 25 فبراير 1941)",
+  "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+  "number": "1483",
+  "URL": "https://www.sgg.gov.ma/BO/bo_ar/1941/BO_1483_ar.PDF",
+  "page": "507-508",
+  "note": "BO ar n° 1483 du 28 mars 1941, p. 507-508 (PDF p. 19-20), lu sur l'image le 2026-12-31 ; la caisse de compensation y est nommée « صندوق تعديل الأسعار ».",
+  "language": "ar",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     31
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1941,
+     3,
+     28
+    ]
+   ]
+  },
+  "title-short": "BO ar 1483 (1941)"
+ },
+ {
+  "id": "bo-3388bis-1977-ar",
+  "type": "legislation",
+  "title": "ظهير شريف بمثابة قانون رقم 1.74.403 بتاريخ 5 شوال 1397 (19 سبتمبر 1977) يتعلق باعادة تنظيم صندوق المقاصة",
+  "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+  "number": "3388 bis",
+  "URL": "https://www.sgg.gov.ma/BO/bo_ar/1977/BO_3388-bis_ar.PDF",
+  "page": "2849-2852",
+  "note": "BO ar n° 3388 bis du 26 chaoual 1397 (10 octobre 1977), p. 2849-2852 (PDF p. 13-16), lu sur l'image le 2026-12-31 ; le texte n'est pas au BO ar 3388 du 5 octobre 1977.",
+  "language": "ar",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     31
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1977,
+     10,
+     10
+    ]
+   ]
+  },
+  "title-short": "BO ar 3388 bis (1977)"
+ },
+ {
+  "id": "bo-6182-2013-ar",
+  "type": "legislation",
+  "title": "قرار لرئيس الحكومة رقم 3.69.13 صادر في 11 من شوال 1434 (19 أغسطس 2013) بإحداث نظام للمقايسة الجزئية لأسعار بعض المحروقات السائلة",
+  "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+  "number": "6182",
+  "URL": "https://www.sgg.gov.ma/BO/bo_ar/2013/BO_6182_Ar.pdf",
+  "page": "5874",
+  "note": "BO ar n° 6182 du 29 août 2013, p. 5874 (PDF p. 4), lu sur l'image le 2026-12-31 ; erratum (art. 3 : « الساعة الأولى من اليوم السادس عشر ») au BO ar n° 6189 du 23 septembre 2013, p. 6163 (PDF p. 7).",
+  "language": "ar",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     31
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     8,
+     29
+    ]
+   ]
+  },
+  "title-short": "BO ar 6182 (2013)"
+ },
+ {
+  "id": "bo-6222-2014-ar",
+  "type": "legislation",
+  "title": "قرارات 3.01.14 و31.14 و98.14 الصادرة في 13 من ربيع الأول 1435 (15 يناير 2014) (نظام المقايسة، الدعم الأحادي للغازوال، أسعار بيع بعض المحروقات السائلة)",
+  "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+  "number": "6222",
+  "URL": "https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6222_Ar.pdf",
+  "page": "184-188",
+  "note": "BO ar n° 6222 du 16 janvier 2014 : arrêté 3.01.14 p. 184-185 (PDF p. 2-3), arrêté conjoint 31.14 et arrêté 98.14 p. 188 (PDF p. 6), lus sur l'image le 2026-12-31.",
+  "language": "ar",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     31
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     1,
+     16
+    ]
+   ]
+  },
+  "title-short": "BO ar 6222 (2014)"
+ },
+ {
+  "id": "bo-6276-2014-ar",
+  "type": "legislation",
+  "title": "ظهير شريف رقم 1.14.116 صادر في 2 رمضان 1435 (30 يونيو 2014) بتنفيذ القانون رقم 104.12 المتعلق بحرية الأسعار والمنافسة",
+  "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+  "number": "6276",
+  "URL": "https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6276_Ar.pdf",
+  "page": "6077, 6094",
+  "note": "BO ar n° 6276 du 24 juillet 2014, p. 6077 (titre, art. 2 à 5 ; PDF p. 3) et 6094 (art. 111 ; PDF p. 20), lu sur l'image le 2026-12-31.",
+  "language": "ar",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     31
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     7,
+     24
+    ]
+   ]
+  },
+  "title-short": "BO ar 6276 (2014)"
+ },
+ {
+  "id": "bo-6314-2014-ar",
+  "type": "legislation",
+  "title": "مرسوم رقم 2.14.652 صادر في 8 صفر 1436 (فاتح ديسمبر 2014) بتطبيق القانون رقم 104.12 المتعلق بحرية الأسعار والمنافسة",
+  "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+  "number": "6314",
+  "URL": "https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6314_Ar.pdf",
+  "page": "8230, 8238",
+  "note": "BO ar n° 6314 du 4 décembre 2014, p. 8230 (titre, art. 1 et 2 ; PDF p. 6) et 8238 (art. 45 ; PDF p. 14), lu sur l'image le 2026-12-31 ; le BO ar 6310 du 20 novembre 2014, auquel renvoie l'édition française, ne le porte pas.",
+  "language": "ar",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     31
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     12,
+     4
+    ]
+   ]
+  },
+  "title-short": "BO ar 6314 (2014)"
+ },
+ {
+  "id": "bo-6321bis-2014-ar",
+  "type": "legislation",
+  "title": "قرارات 3.471.14 و4554.14 و3086.14 الصادرة في 6 ربيع الأول 1436 (29 ديسمبر 2014) (نسخ نظام المقايسة، أسعار بيع المحروقات السائلة، قائمة السلع والمنتوجات والخدمات المنظمة أسعارها)",
+  "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+  "number": "6321 bis",
+  "URL": "https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6321-bis_Ar.pdf",
+  "page": "8777-8789",
+  "note": "BO ar n° 6321 bis du 30 décembre 2014 : arrêté 3.471.14 p. 8777 (PDF p. 3), arrêté 4554.14 p. 8778 (PDF p. 4), arrêté 3086.14 p. 8789 (PDF p. 15), lus sur l'image le 2026-12-31.",
+  "language": "ar",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     31
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     12,
+     30
+    ]
+   ]
+  },
+  "title-short": "BO ar 6321 bis (2014)"
  }
 ]

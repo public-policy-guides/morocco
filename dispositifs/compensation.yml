@@ -29,12 +29,29 @@ etapes:
       assujetties à des « taxes de licence », fixées par décision du secrétaire général du Protectorat et
       centralisées pour être reversées à la caisse (art. 6 et 7). Un arrêté résidentiel fixe les modalités
       d'administration (art. 10 ; arrêté publié p. 242, non lu).
+    traductions:
+      ar:
+        periode: "من 25 فبراير 1941 إلى 8 نونبر 1977"
+        nature: "يحدث ظهير شريف «صندوق تعديل الأسعار» (هذه تسمية النشرة العربية للجريدة الرسمية، والنشرة الفرنسية تقول caisse de compensation) لأجل ضبط الأثمان وعلى الإطلاق لأجل المشاركة في تموين البلاد (الفصل الأول). ويمكن للصندوق أن يمنح سلفات أو إعانات مالية (الفصل الثاني). ويدير شؤونه مجلس إداري يرأسه الكاتب العام (الفصل الثالث). ويحدد قرار للمقيم العام كيفيات تسييره (الفصل العاشر)."
     textes:
       - titre: "Dahir du 25 février 1941 (28 moharrem 1360) instituant une caisse de compensation"
         article: "art. 1 à 10"
         jo: "BO n° 1480 du 7 mars 1941, p. 241"
         lecture: "image, p. 9 du PDF (lu le 2026-12-31) ; sommaire (p. 1) lu aussi ; arrêté résidentiel p. 242 non lu"
         cle: bo-1480-1941
+        traductions:
+          ar:
+            titre: "ظهير شريف في احداث صندوق تعديل الاسعار"
+            article: "الفصول 1 إلى 10 (النشرة الفرنسية، ص. 241)"
+      - titre: "Dahir du 25 février 1941 (28 moharrem 1360) instituant une caisse de compensation (texte du BO en arabe)"
+        article: "art. 1 à 10, p. 507-508"
+        jo: "BO (édition générale, en arabe) n° 1483 du 28 mars 1941, p. 507-508"
+        lecture: "image, p. 19-20 du PDF (lu le 2026-12-31) ; titre au sommaire (p. 1) ; texte daté du 28 moharrem 1360 (25 février 1941), publié trois semaines après l'édition française (BO 1480) ; la caisse y est nommée « صندوق تعديل الأسعار » ; absent des BO ar 1479 à 1482 (sommaires lus)"
+        cle: bo-1483-1941-ar
+        traductions:
+          ar:
+            titre: "ظهير شريف في احداث صندوق تعديل الاسعار"
+            article: "الفصول 1 إلى 10، ص. 507-508"
 
   - id: dahir-loi-1977
     periode: depuis le 9 novembre 1977
@@ -52,12 +69,29 @@ etapes:
       Ses ressources comprennent les prélèvements à son profit et les subventions de l'État (art. 8). Les
       dispositions du dahir de 1941 et des textes pris pour son application sont abrogées à compter du 30e
       jour suivant la publication (art. 17). Le texte ne nomme aucun produit.
+    traductions:
+      ar:
+        periode: "منذ 9 نونبر 1977"
+        nature: "يعيد الظهير الشريف بمثابة قانون رقم 1.74.403 تنظيم صندوق المقاصة، وهو مؤسسة تتمتع بالشخصية المعنوية والاستقلال المالي وتوضع تحت وصاية الوزير الأول (الفصل 1)، ويتولى تنفيذ السياسة الحكومية لتثبيت الأثمان (الفصل 2). ويرأس الوزير الأول مجلس إدارته (الفصل 3). وتتألف موارده من الاقتطاعات المقررة لفائدته ومن إعانات الدولة المالية (الفصل 8). وتلغى مقتضيات ظهير 28 محرم 1360 (25 فبراير 1941) والنصوص الصادرة لتطبيقه ابتداء من اليوم الثلاثين الموالي لنشر الظهير بالجريدة الرسمية (الفصل 17). ولا يسمي النص أي مادة."
     textes:
       - titre: "Dahir portant loi n° 1-74-403 du 5 chaoual 1397 (19 septembre 1977) réorganisant la Caisse de compensation"
         article: "art. 1 à 3, 5, 8 et 17"
         jo: "BO n° 3388 bis du 26 chaoual 1397 (10 octobre 1977), édition en langue française, p. 1114-1115"
-        lecture: "image, p. 10-11 du PDF (lu le 2026-12-31) ; édition arabe (BO 3388, du 21 chaoual 1397, 5 octobre 1977) non lue"
+        lecture: "image, p. 10-11 du PDF (lu le 2026-12-31) ; l'édition arabe est au BO 3388 bis du même jour, et non au BO 3388 du 5 octobre 1977 (sommaire lu) : entrée suivante"
         cle: bo-3388bis-1977
+        traductions:
+          ar:
+            titre: "ظهير شريف بمثابة قانون رقم 1.74.403 بتاريخ 5 شوال 1397 (19 سبتمبر 1977) يتعلق باعادة تنظيم صندوق المقاصة"
+            article: "الفصول 1 إلى 3 و5 و8 و17 (النشرة الفرنسية، ص. 1114-1115)"
+      - titre: "Dahir portant loi n° 1-74-403 du 5 chaoual 1397 (19 septembre 1977) réorganisant la Caisse de compensation (texte du BO en arabe)"
+        article: "art. 1 à 3, 5 et 8, p. 2850-2851 ; art. 17, p. 2852 (titre p. 2849)"
+        jo: "BO (édition générale, en arabe) n° 3388 bis du 26 chaoual 1397 (10 octobre 1977), p. 2849-2852"
+        lecture: "image, p. 13-16 du PDF (lu le 2026-12-31) ; à l'art. 1, le jour de la date du dahir de 1941 est mal imprimé (l'art. 17 donne bien 28 moharrem 1360) ; l'art. 17 appelle l'institution de 1941 « صندوق للمقاصة »"
+        cle: bo-3388bis-1977-ar
+        traductions:
+          ar:
+            titre: "ظهير شريف بمثابة قانون رقم 1.74.403 بتاريخ 5 شوال 1397 (19 سبتمبر 1977) يتعلق باعادة تنظيم صندوق المقاصة"
+            article: "الفصول 1 إلى 3 و5 و8، ص. 2850-2851 ؛ الفصل 17، ص. 2852"
 
   - id: indexation-2013
     periode: du 16 septembre 2013 au 15 janvier 2014
@@ -73,12 +107,29 @@ etapes:
       dépasse 2,5 %. Pour l'année 2013, la subvention unitaire est fixée à 2,6 DH le litre de gasoil,
       0,8 DH le litre de supercarburant et 930 DH la tonne de fuel-oil n° 2 (art. 4). Le texte est abrogé
       par l'arrêté 3-01-14 (art. 6), à compter du 16 janvier 2014.
+    traductions:
+      ar:
+        periode: "من 16 شتنبر 2013 إلى 15 يناير 2014"
+        nature: "يحدث القرار رقم 3.69.13 نظاما للمقايسة الجزئية لأسعار الوقود الممتاز والغازوال والفيول رقم 2: تحدد الأسعار القصوى للشراء في اليوم الأول والسادس عشر من كل شهر (المادة 1)، وتحدد الأسعار القصوى للبيع للعموم (المادة 2) وتراجع في اليوم السادس عشر من كل شهر (المادة 3)، مع عتبة قدرها 2,5 %. وتحدد مستويات الدعم الأحادي بالنسبة إلى سنة 2013 في 2,6 درهم للتر بالنسبة إلى الغازوال، و0,8 درهم للتر بالنسبة إلى الوقود الممتاز، و930 درهما للطن بالنسبة إلى الفيول رقم 2 (المادة 4). وينسخه القرار رقم 3.01.14 (المادة 6) ابتداء من 16 يناير 2014."
     textes:
       - titre: "Arrêté du Chef du gouvernement n° 3-69-13 du 11 chaoual 1434 (19 août 2013) instituant un système d'indexation partielle des prix de certains combustibles liquides"
         article: "art. 1 à 5"
         jo: "BO n° 6184 du 28 chaoual 1434 (5 septembre 2013), édition de traduction officielle, p. 2293-2294"
         lecture: "image, p. 15-16 du PDF (lu le 2026-12-31) ; sommaire lu p. 1. Correction de l'incohérence de date relevée précédemment (28 chaoual 1434 = date du BO, 5 septembre 2013 ; l'arrêté est du 11 chaoual 1434, 19 août 2013)"
         cle: bo-6184-2013
+        traductions:
+          ar:
+            titre: "قرار لرئيس الحكومة رقم 3.69.13 صادر في 11 من شوال 1434 (19 أغسطس 2013) بإحداث نظام للمقايسة الجزئية لأسعار بعض المحروقات السائلة"
+            article: "المواد 1 إلى 5 (النشرة الفرنسية، ص. 2293-2294)"
+      - titre: "Arrêté du Chef du gouvernement n° 3-69-13 du 11 chaoual 1434 (19 août 2013) instituant un système d'indexation partielle des prix de certains combustibles liquides (texte du BO en arabe)"
+        article: "art. 1 à 5, p. 5874"
+        jo: "BO (édition générale, en arabe) n° 6182 du 21 chaoual 1434 (29 août 2013), p. 5874 ; erratum au BO ar n° 6189 du 16 kaada 1434 (23 septembre 2013), p. 6163"
+        lecture: "image, p. 4 du PDF (lu le 2026-12-31) ; montants identiques à l'édition française ; l'erratum (p. 7 du PDF du BO 6189) remplace à l'art. 3 « à minuit » le 16 par « à la première heure du 16 » de chaque mois ; l'édition arabe paraît une semaine avant la française"
+        cle: bo-6182-2013-ar
+        traductions:
+          ar:
+            titre: "قرار لرئيس الحكومة رقم 3.69.13 صادر في 11 من شوال 1434 (19 أغسطس 2013) بإحداث نظام للمقايسة الجزئية لأسعار بعض المحروقات السائلة"
+            article: "المواد 1 إلى 5، ص. 5874 ؛ استدراك خطأ، الجريدة الرسمية عدد 6189، ص. 6163"
 
   - id: decompensation-2014
     periode: du 16 janvier au 31 décembre 2014
@@ -97,22 +148,65 @@ etapes:
       1,70 à partir du 16 avril, 1,25 à partir du 16 juillet, 0,80 à partir du 16 octobre. L'arrêté 98-14
       fixe les prix de vente maxima : supercarburant 1 202,00 DH/hl, gasoil 854,00 DH/hl, fuel-oil n° 2
       4 944,42 DH/t, à compter du 16 janvier 2014 à zéro heure.
+    traductions:
+      ar:
+        periode: "من 16 يناير إلى 31 دجنبر 2014"
+        nature: "يحدث القرار رقم 3.01.14 نظاما للمقايسة لأسعار الوقود الممتاز والغازوال والفيول رقم 2 (المادتان 1 و2)، ولا ينص على الدعم الأحادي إلا لفائدة الغازوال، ويحدد بقرار مشترك للوزراء المكلفين بالمالية والطاقة والشؤون العامة على أساس الاعتمادات المفتوحة برسم قانون المالية (المادة 4). وينسخ القرار رقم 3.69.13 (المادة 6)، ويعمل به ابتداء من الساعة الأولى ليوم 16 يناير 2014. ويحدد القرار المشترك رقم 31.14 الدعم الأحادي الموجه لفائدة الغازوال بالنسبة لسنة 2014 في 2,15 درهم للتر ابتداء من 16 يناير، و1,70 ابتداء من 16 أبريل، و1,25 ابتداء من 16 يوليو، و0,80 ابتداء من 16 أكتوبر. ويحدد القرار رقم 98.14 أسعار البيع القصوى: الوقود الممتاز 1202,00 درهما للهكتولتر، والغازوال 854,00 درهما للهكتولتر، والفيول رقم 2 4944,42 درهما للطن، ابتداء من الساعة الأولى من يوم 16 يناير 2014."
     textes:
       - titre: "Arrêté du Chef du gouvernement n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides"
         article: "art. 1 à 6"
         jo: "BO n° 6222 du 14 rabii I 1435 (16 janvier 2014), édition de traduction officielle, p. 270"
         lecture: "image, p. 20 du PDF (lu le 2026-12-31) ; annexes des structures de prix (p. 271-272) non lues"
         cle: bo-6222-2014
+        traductions:
+          ar:
+            titre: "قرار لرئيس الحكومة رقم 3.01.14 صادر في 13 من ربيع الأول 1435 (15 يناير 2014) بإحداث نظام للمقايسة لأسعار بعض المحروقات السائلة"
+            article: "المواد 1 إلى 6 (النشرة الفرنسية، ص. 270)"
       - titre: "Arrêté conjoint du ministre de l'économie et des finances, du ministre de l'énergie, des mines, de l'eau et de l'environnement et du ministre délégué auprès du Chef du gouvernement, chargé des affaires générales et de la gouvernance n° 31-14 du 13 rabii I 1435 (15 janvier 2014) fixant la subvention unitaire allouée au profit du gasoil au titre de l'année 2014"
         article: "art. 1"
         jo: "BO n° 6222 du 14 rabii I 1435 (16 janvier 2014), édition de traduction officielle, p. 273"
         lecture: "image, p. 23 du PDF (lu le 2026-12-31)"
         cle: bo-6222-2014
+        traductions:
+          ar:
+            titre: "قرار مشترك لوزير الاقتصاد والمالية ووزير الطاقة والمعادن والماء والبيئة والوزير المنتدب لدى رئيس الحكومة المكلف بالشؤون العامة والحكامة رقم 31.14 صادر في 13 من ربيع الأول 1435 (15 يناير 2014) بتحديد الدعم الأحادي الموجه لفائدة الغازوال بالنسبة لسنة 2014"
+            article: "المادة 1 (النشرة الفرنسية، ص. 273)"
       - titre: "Arrêté du ministre délégué auprès du Chef du gouvernement, chargé des affaires générales et de la gouvernance n° 98-14 du 13 rabii I 1435 (15 janvier 2014) portant fixation des prix de vente de certains combustibles liquides"
         article: "art. 1 et 2"
         jo: "BO n° 6222 du 14 rabii I 1435 (16 janvier 2014), édition de traduction officielle, p. 273"
         lecture: "image, p. 23 du PDF (lu le 2026-12-31)"
         cle: bo-6222-2014
+        traductions:
+          ar:
+            titre: "قرار للوزير المنتدب لدى رئيس الحكومة المكلف بالشؤون العامة والحكامة رقم 98.14 الصادر في 13 من ربيع الأول 1435 (15 يناير 2014) بتحديد أسعار بيع بعض المحروقات السائلة"
+            article: "المادتان 1 و2 (النشرة الفرنسية، ص. 273)"
+      - titre: "Arrêté du Chef du gouvernement n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides (texte du BO en arabe)"
+        article: "art. 1 à 6, p. 184-185"
+        jo: "BO (édition générale, en arabe) n° 6222 du 14 rabii I 1435 (16 janvier 2014), p. 184-185"
+        lecture: "image, p. 2-3 du PDF (lu le 2026-12-31) ; le fascicule numérisé ne compte que 7 pages (p. 184-189) ; annexes p. 186-187 non transcrites"
+        cle: bo-6222-2014-ar
+        traductions:
+          ar:
+            titre: "قرار لرئيس الحكومة رقم 3.01.14 صادر في 13 من ربيع الأول 1435 (15 يناير 2014) بإحداث نظام للمقايسة لأسعار بعض المحروقات السائلة"
+            article: "المواد 1 إلى 6، ص. 184-185"
+      - titre: "Arrêté conjoint n° 31-14 du 13 rabii I 1435 (15 janvier 2014) fixant la subvention unitaire allouée au profit du gasoil au titre de l'année 2014 (texte du BO en arabe)"
+        article: "art. 1, p. 188"
+        jo: "BO (édition générale, en arabe) n° 6222 du 14 rabii I 1435 (16 janvier 2014), p. 188"
+        lecture: "image, p. 6 du PDF (lu le 2026-12-31) ; 2,15, 1,70, 1,25 et 0,80 DH le litre, comme l'édition française"
+        cle: bo-6222-2014-ar
+        traductions:
+          ar:
+            titre: "قرار مشترك لوزير الاقتصاد والمالية ووزير الطاقة والمعادن والماء والبيئة والوزير المنتدب لدى رئيس الحكومة المكلف بالشؤون العامة والحكامة رقم 31.14 صادر في 13 من ربيع الأول 1435 (15 يناير 2014) بتحديد الدعم الأحادي الموجه لفائدة الغازوال بالنسبة لسنة 2014"
+            article: "المادة 1، ص. 188"
+      - titre: "Arrêté n° 98-14 du 13 rabii I 1435 (15 janvier 2014) portant fixation des prix de vente de certains combustibles liquides (texte du BO en arabe)"
+        article: "art. 1 et 2, p. 188"
+        jo: "BO (édition générale, en arabe) n° 6222 du 14 rabii I 1435 (16 janvier 2014), p. 188"
+        lecture: "image, p. 6 du PDF (lu le 2026-12-31) ; 1 202,00 et 854,00 DH/hl, 4 944,42 DH/t, comme l'édition française ; l'art. 1 rattache ces prix au système d'indexation partielle de l'arrêté 3.69.13 (visa)"
+        cle: bo-6222-2014-ar
+        traductions:
+          ar:
+            titre: "قرار للوزير المنتدب لدى رئيس الحكومة المكلف بالشؤون العامة والحكامة رقم 98.14 الصادر في 13 من ربيع الأول 1435 (15 يناير 2014) بتحديد أسعار بيع بعض المحروقات السائلة"
+            article: "المادتان 1 و2، ص. 188"
 
   - id: loi-104-12
     periode: depuis le 4 décembre 2014
@@ -131,17 +225,47 @@ etapes:
       (art. 1), et les prix des biens visés à l'article 3 de la loi au même arrêté (art. 2) ; il abroge le
       décret 2-00-854 pris pour l'application de la loi 06-99 (art. 45). La liste des biens visés est
       fixée par l'arrêté 3086-14 (étape suivante).
+    traductions:
+      ar:
+        periode: "منذ 4 دجنبر 2014"
+        nature: "يقرر القانون رقم 104.12 مبدأ حرية الأسعار (المادة 2)، ويسمح بتنظيم أسعار قائمة من السلع والمنتوجات والخدمات تحدد بنص تنظيمي بعد استشارة مجلس المنافسة (المادة 2، الفقرة 2)، وتنظيم الأسعار حيث تكون المنافسة محدودة (المادة 3)، واتخاذ تدابير مؤقتة ضد الارتفاع أو الانخفاض الفاحش للأسعار لمدة لا تتجاوز ستة أشهر قابلة للتمديد مرة واحدة (المادة 4). ويدخل حيز التنفيذ ابتداء من تاريخ سريان مفعول النصوص التنظيمية اللازمة لتطبيقه الكامل (المادة 111). ويسند المرسوم رقم 2.14.652 تحديد القائمة إلى قرار لرئيس الحكومة بعد استشارة مجلس المنافسة واستطلاع رأي لجنة الأسعار المشتركة بين الوزارات (المادة 1)، وكذا أسعار السلع المشار إليها في المادة 3 من القانون (المادة 2)، وينسخ المرسوم رقم 2.00.854 المتخذ لتطبيق القانون رقم 06.99 (المادة 45). وتحدد القرار رقم 3086.14 قائمة السلع المعنية (المرحلة الموالية)."
     textes:
       - titre: "Dahir n° 1-14-116 du 2 ramadan 1435 (30 juin 2014) portant promulgation de la loi n° 104-12 relative à la liberté des prix et de la concurrence"
         article: "art. 2 à 4 et 111"
         jo: "BO n° 6280 du 10 chaoual 1435 (7 août 2014), édition de traduction officielle, p. 3731 et 3745 ; texte arabe au BO 6276 du 24 juillet 2014"
-        lecture: "image, p. 5 et 19 du PDF (lu le 2026-12-31) ; édition arabe non lue"
+        lecture: "image, p. 5 et 19 du PDF (lu le 2026-12-31) ; édition arabe lue : entrée suivante"
         cle: bo-6280-2014
+        traductions:
+          ar:
+            titre: "ظهير شريف رقم 1.14.116 صادر في 2 رمضان 1435 (30 يونيو 2014) بتنفيذ القانون رقم 104.12 المتعلق بحرية الأسعار والمنافسة"
+            article: "المواد 2 إلى 4 و111 (النشرة الفرنسية، ص. 3731 و3745)"
+      - titre: "Dahir n° 1-14-116 du 2 ramadan 1435 (30 juin 2014) portant promulgation de la loi n° 104-12 relative à la liberté des prix et de la concurrence (texte du BO en arabe)"
+        article: "art. 2 à 4, p. 6077 ; art. 111, p. 6094"
+        jo: "BO (édition générale, en arabe) n° 6276 du 26 ramadan 1435 (24 juillet 2014), p. 6077 et 6094"
+        lecture: "image, p. 3 et 20 du PDF (lu le 2026-12-31)"
+        cle: bo-6276-2014-ar
+        traductions:
+          ar:
+            titre: "ظهير شريف رقم 1.14.116 صادر في 2 رمضان 1435 (30 يونيو 2014) بتنفيذ القانون رقم 104.12 المتعلق بحرية الأسعار والمنافسة"
+            article: "المواد 2 إلى 4، ص. 6077 ؛ المادة 111، ص. 6094"
       - titre: "Décret n° 2-14-652 du 8 safar 1436 (1er décembre 2014) pris pour l'application de la loi n° 104-12 relative à la liberté des prix et de la concurrence"
         article: "art. 1, 2 et 45 (correction : l'art. 3, cité précédemment, n'a pas été retenu)"
-        jo: "BO n° 6314 du 11 safar 1436 (4 décembre 2014), édition de traduction officielle, p. 4771 et 4777 ; texte arabe au BO 6310 du 20 novembre 2014 (selon la note du BO)"
+        jo: "BO n° 6314 du 11 safar 1436 (4 décembre 2014), édition de traduction officielle, p. 4771 et 4777 ; la note du BO renvoie le texte arabe au BO 6310 du 20 novembre 2014, antérieur au décret : il est en fait au BO ar 6314 (entrée suivante)"
         lecture: "image, p. 19 et 25 du PDF (lu le 2026-12-31) ; art. 3 à 44 non lus"
         cle: bo-6314-2014
+        traductions:
+          ar:
+            titre: "مرسوم رقم 2.14.652 صادر في 8 صفر 1436 (فاتح ديسمبر 2014) بتطبيق القانون رقم 104.12 المتعلق بحرية الأسعار والمنافسة"
+            article: "المواد 1 و2 و45 (النشرة الفرنسية، ص. 4771 و4777)"
+      - titre: "Décret n° 2-14-652 du 8 safar 1436 (1er décembre 2014) pris pour l'application de la loi n° 104-12 relative à la liberté des prix et de la concurrence (texte du BO en arabe)"
+        article: "art. 1 et 2, p. 8230 ; art. 45, p. 8238"
+        jo: "BO (édition générale, en arabe) n° 6314 du 11 safar 1436 (4 décembre 2014), p. 8230 et 8238"
+        lecture: "image, p. 6 et 14 du PDF (lu le 2026-12-31) ; le BO ar 6310 du 20 novembre 2014 ne le porte pas (sommaire lu, p. 1-2 du PDF)"
+        cle: bo-6314-2014-ar
+        traductions:
+          ar:
+            titre: "مرسوم رقم 2.14.652 صادر في 8 صفر 1436 (فاتح ديسمبر 2014) بتطبيق القانون رقم 104.12 المتعلق بحرية الأسعار والمنافسة"
+            article: "المادتان 1 و2، ص. 8230 ؛ المادة 45، ص. 8238"
 
   - id: fin-subvention-2015
     periode: depuis le 1er janvier 2015
@@ -164,19 +288,62 @@ etapes:
       prouvée par un texte lu ; (a) arrête l'indexation, (b) arrêterait l'homologation des prix. Après cela,
       la Caisse ne soutient plus que le gaz butane, le sucre et la farine nationale de blé tendre
       (PLF 2026-2027, source budgétaire, non juridique).
+    traductions:
+      ar:
+        periode: "منذ فاتح يناير 2015"
+        nature: "ينسخ القرار رقم 3.471.14 القرار رقم 3.01.14 (المادة 1)، ويعمل به ابتداء من الساعة الأولى من يوم فاتح يناير 2015 (المادة 2). ويحدد القرار رقم 4554.14، بناء على الاتفاقية الموقعة بين الحكومة ومهنيي القطاع النفطي بتاريخ 26 دجنبر 2014، الأسعار القصوى للشراء وأسعار البيع القصوى للعموم في اليوم الأول والسادس عشر من كل شهر (المادتان 1 و2)، ومصاريف وهوامش التوزيع بالجملة وهوامش البيع بالتقسيط (المادة 3)، ويعمل به ابتداء من الساعة الأولى من فاتح يناير 2015 (المادة 5). ولا يذكر هذان النصان أي دعم أحادي، ولم تُقرأ ملاحق بنية الأسعار. ويحدد القرار رقم 3086.14 قائمة السلع والمنتوجات والخدمات المنظمة أسعارها (الملحق 1)، ومنها الدقيق الوطني للقمح الطري والسكر و«المحروقات السائلة والغازية»، ولا يسمى فيها غاز البوتان. أما التحرير الكلي لأسعار المحروقات في فاتح دجنبر 2015، الوارد في تقرير لوزارة الاقتصاد والمالية (مشروع قانون المالية 2017)، فلا يثبته نص مقروء. وبعد ذلك لم يعد الصندوق يدعم إلا غاز البوتان والسكر والدقيق الوطني للقمح الطري (مشروعا قانوني المالية 2026 و2027، مصدر ميزانياتي لا قانوني)."
     textes:
       - titre: "Arrêté du Chef du gouvernement n° 3-471-14 du 6 rabii I 1436 (29 décembre 2014) abrogeant l'arrêté n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides"
         article: "art. 1 et 2"
         jo: "BO n° 6322 du 9 rabii I 1436 (1er janvier 2015), édition de traduction officielle, p. 113 ; texte arabe au BO 6321 bis du 30 décembre 2014 (selon la note du BO)"
         lecture: "image, p. 113 du PDF (lu le 2026-12-31)"
         cle: bo-6322-2015
+        traductions:
+          ar:
+            titre: "قرار لرئيس الحكومة رقم 3.471.14 صادر في 6 ربيع الأول 1436 (29 ديسمبر 2014) بنسخ القرار رقم 3.01.14 الصادر في 13 من ربيع الأول 1435 (15 يناير 2014) بإحداث نظام للمقايسة لأسعار بعض المحروقات السائلة"
+            article: "المادتان 1 و2 (النشرة الفرنسية، ص. 113)"
       - titre: "Arrêté du ministre délégué auprès du Chef du gouvernement chargé des affaires générales et de la gouvernance n° 4554-14 du 6 rabii I 1436 (29 décembre 2014) relatif à la fixation des prix de reprise en raffinerie et de vente des combustibles liquides"
         article: "art. 1 à 5"
         jo: "BO n° 6322 du 1er janvier 2015, édition de traduction officielle, p. 114"
         lecture: "image, p. 114 du PDF (lu le 2026-12-31) ; annexes (p. 115 et suivantes) non lues"
         cle: bo-6322-2015
+        traductions:
+          ar:
+            titre: "قرار للوزير المنتدب لدى رئيس الحكومة المكلف بالشؤون العامة والحكامة رقم 4554.14 صادر في 6 ربيع الأول 1436 (29 ديسمبر 2014) بتحديد أسعار بيع المحروقات السائلة"
+            article: "المواد 1 إلى 5 (النشرة الفرنسية، ص. 114)"
       - titre: "Arrêté du ministre délégué auprès du Chef du gouvernement chargé des affaires générales et de la gouvernance n° 3086-14 du 6 rabii I 1436 (29 décembre 2014) fixant la liste des biens, produits et services dont les prix sont réglementés"
         article: "art. 1 et 2, annexes 1 et 2"
         jo: "BO n° 6322 du 1er janvier 2015, édition de traduction officielle, p. 216 (le visa de l'arrêté 4554-14, p. 114, date l'arrêté « du 16 rabii I 1436 (29 décembre 2014) » : la date juste est le 6 rabii I = 29 décembre 2014, comme l'intitulé p. 216)"
         lecture: "image, p. 216 du PDF (lu le 2026-12-31)"
         cle: bo-6322-2015
+        traductions:
+          ar:
+            titre: "قرار للوزير المنتدب لدى رئيس الحكومة المكلف بالشؤون العامة والحكامة رقم 3086.14 صادر في 6 ربيع الأول 1436 (29 ديسمبر 2014) بتحديد قائمة السلع والمنتوجات والخدمات المنظمة أسعارها"
+            article: "المادتان 1 و2، الملحقان 1 و2 (النشرة الفرنسية، ص. 216)"
+      - titre: "Arrêté du Chef du gouvernement n° 3-471-14 du 6 rabii I 1436 (29 décembre 2014) abrogeant l'arrêté n° 3-01-14 (texte du BO en arabe)"
+        article: "art. 1 et 2, p. 8777"
+        jo: "BO (édition générale, en arabe) n° 6321 bis du 7 rabii I 1436 (30 décembre 2014), p. 8777"
+        lecture: "image, p. 3 du PDF (lu le 2026-12-31)"
+        cle: bo-6321bis-2014-ar
+        traductions:
+          ar:
+            titre: "قرار لرئيس الحكومة رقم 3.471.14 صادر في 6 ربيع الأول 1436 (29 ديسمبر 2014) بنسخ القرار رقم 3.01.14 الصادر في 13 من ربيع الأول 1435 (15 يناير 2014) بإحداث نظام للمقايسة لأسعار بعض المحروقات السائلة"
+            article: "المادتان 1 و2، ص. 8777"
+      - titre: "Arrêté n° 4554-14 du 6 rabii I 1436 (29 décembre 2014) relatif à la fixation des prix des combustibles liquides (texte du BO en arabe)"
+        article: "art. 1 à 5, p. 8778"
+        jo: "BO (édition générale, en arabe) n° 6321 bis du 7 rabii I 1436 (30 décembre 2014), p. 8778"
+        lecture: "image, p. 4 du PDF (lu le 2026-12-31) ; le titre arabe ne parle que des prix de vente (« بتحديد أسعار بيع المحروقات السائلة ») ; le visa date le décret 2.14.652 du « 28 » safar 1436 au lieu du 8 ; marges de l'art. 3 : 37,60 et 28,40 DH/hl (gros), 31,60 et 26,40 DH/hl (détail), 90,00 DH/t (fuel-oils) ; annexes (p. 8779-8788) non lues"
+        cle: bo-6321bis-2014-ar
+        traductions:
+          ar:
+            titre: "قرار للوزير المنتدب لدى رئيس الحكومة المكلف بالشؤون العامة والحكامة رقم 4554.14 صادر في 6 ربيع الأول 1436 (29 ديسمبر 2014) بتحديد أسعار بيع المحروقات السائلة"
+            article: "المواد 1 إلى 5، ص. 8778"
+      - titre: "Arrêté n° 3086-14 du 6 rabii I 1436 (29 décembre 2014) fixant la liste des biens, produits et services dont les prix sont réglementés (texte du BO en arabe)"
+        article: "art. 1 et 2, annexes 1 et 2, p. 8789"
+        jo: "BO (édition générale, en arabe) n° 6321 bis du 7 rabii I 1436 (30 décembre 2014), p. 8789"
+        lecture: "image, p. 15 du PDF (lu le 2026-12-31) ; annexe 1 : « المحروقات السائلة والغازية », sans mention du butane"
+        cle: bo-6321bis-2014-ar
+        traductions:
+          ar:
+            titre: "قرار للوزير المنتدب لدى رئيس الحكومة المكلف بالشؤون العامة والحكامة رقم 3086.14 صادر في 6 ربيع الأول 1436 (29 ديسمبر 2014) بتحديد قائمة السلع والمنتوجات والخدمات المنظمة أسعارها"
+            article: "المادتان 1 و2، الملحقان 1 و2، ص. 8789"
