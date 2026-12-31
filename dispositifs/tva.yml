@@ -3,8 +3,8 @@
 # Sources : toutes les étapes ci-dessous sont lues sur l'IMAGE du Bulletin officiel (BO) conservé au corpus
 # (fascicules fr : BO 5487 bis de 2007, 7259 bis de 2023, 7465 bis de 2025 ; lecture du 2026-12-31).
 # Série ouverte au code général des impôts de 2007 (premier texte relu) ; la TVA existait avant le code.
-# Non repris (non relu sur l'image dans cette session) : loi de finances 2027 (articles 91-I-A-6°, 92-I-57°, 99-B-1°,
-# BO 7568 bis, édition arabe), lois de finances 2008 à 2023 (listes d'opérations de chaque taux). Textes de loi non recopiés.
+# Loi de finances 2027 (art. 7 : art. 91-I-A-6°, 92-I-57°, 99-B-1°) lue sur l'image de l'édition arabe (BO 7568 bis, p. 9546-9547).
+# Non repris : lois de finances 2008 à 2023 (listes d'opérations de chaque taux). Textes de loi non recopiés.
 
 id: tva
 titre: Taxe sur la valeur ajoutée, taux (code général des impôts)
@@ -250,7 +250,7 @@ etapes:
     traductions:
       ar:
         periode: "ابتداء من فاتح يناير 2026 (الخبز والكسكس والسميد والعجائن القصيرة)"
-        nature: "يضيف قانون المالية 2026، ابتداء من فاتح يناير 2026، إلى المبيعات المعفاة من الضريبة بدون حق في الخصم (المادة 91-I-أ-1°) الخبز والكسكس والسميد والعجائن الغذائية القصيرة غير المطهوة وغير المحشوة والدقيق المستعمل في صنعها. وفي المادة 99-ب-1° (سعر 10 في المائة مع الحق في الخصم) لا تبقى مشمولة إلا العجائن الغذائية غير المنصوص عليها في المادة 91-I-أ-1°."
+        nature: "يضيف قانون المالية 2026، ابتداء من فاتح يناير 2026، إلى المبيعات المعفاة من الضريبة بدون حق في الخصم (المادة 91-I-ألف-1°) الخبز والكسكس والسميد والعجائن الغذائية القصيرة غير المطهوة وغير المحشوة والدقيق المستعمل في صنعها. وفي المادة 99-باء-1° (سعر 10 في المائة مع الحق في الخصم) لا تبقى مشمولة إلا العجائن الغذائية غير المنصوص عليها في المادة 91-I-ألف-1°."
     textes:
       - titre: "Loi de finances n° 50-25 pour l'année budgétaire 2026 (article 7 : code général des impôts, art. 91-I-A-1° et 99-B-1°)"
         traductions:
@@ -270,3 +270,32 @@ etapes:
           ar:
             titre: "قانون المالية رقم 50.25 للسنة المالية 2026"
             article: "المادة 7-I (المادة 91-I-ألف-1° والمادة 99-باء-1°)، ص. 9676؛ تاريخ السريان: المادة 7-I، ص. 9672"
+
+  - id: lf-2027-listes
+    periode: depuis le 1er janvier 2027 (viande préparée, Fonds d'Héritage, engins de pêche importés)
+    date_effet: "2027-01-01"        # la section des dates d'effet (art. 7, p. 9566-9567) ne fixe pas de date propre à ces trois mesures : date d'application de la loi de finances 2027 (année budgétaire)
+    portee: ajustement
+    statut: verifie
+    population: vendeurs de viande, Fonds d'Héritage, importateurs d'engins et filets de pêche
+    nature: >
+      La loi de finances 2027 ne change pas les taux ; son article 7 retouche trois listes du code. L'exonération
+      sans droit à déduction de l'article 91-I-A-6° (viande fraîche ou congelée, assaisonnée ou non) s'étend aux
+      préparations à base de cette viande qui ne sont ni cuites, ni fumées, ni séchées. L'article 92-I reçoit un
+      57° : sont exonérés avec droit à déduction les biens, matériels, marchandises et services acquis et les
+      opérations réalisées par le « Fonds d'Héritage » (صندوق الإرث). L'article 99-B-1° subordonne le taux de 10 %
+      à l'importation des engins et filets destinés exclusivement à la pêche maritime, lorsqu'ils sont importés par
+      des commerçants qui ne sont pas des professionnels de la pêche, à des formalités fixées par voie réglementaire.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2027 (تحضيرات اللحم، صندوق الإرث، معدات الصيد المستوردة)"
+        nature: "لا يغير قانون المالية 2027 الأسعار؛ بل تعدل مادته 7 ثلاث قوائم من المدونة. فالإعفاء دون الحق في الخصم المنصوص عليه في المادة 91-I-ألف-6° (اللحم الطري أو المجمد، المتبل أو غير المتبل) يمتد إلى التحضيرات المكونة من هذا اللحم غير المطبوخة أو المدخنة أو المجففة. وتضاف إلى المادة 92-I فقرة 57°: تعفى مع الحق في الخصم السلع والمعدات والبضائع والخدمات المقتناة وكذا العمليات المنجزة من طرف «صندوق الإرث». وتشترط المادة 99-باء-1° لتطبيق سعر 10 في المائة حين استيراد المعدات وآليات الصيد المخصصة حصريا للصيد البحري المستوردة من طرف التجار غير المهنيين المزاولين لنشاط الصيد البحري القيام بالإجراءات المحددة بنص تنظيمي."
+    textes:
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 7 : code général des impôts, art. 91-I-A-6°, 92-I-57° et 99-B-1° (édition en langue arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 7 (المادة 91-I-ألف-6° والمادة 92-I-57° والمادة 99-باء-1°)، ص. 9546-9547؛ تعريف «صندوق الإرث»، ص. 9564"
+        article: "art. 7 (art. 91-I-A-6°, 92-I-57° et 99-B-1°), p. 9546-9547 ; définition du « Fonds d'Héritage », p. 9564"
+        jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9546-9547 et 9564"
+        lecture: "image, p. 18-19 du PDF du corpus national-sources (lu le 2026-12-31) ; art. 7 à partir de la p. 9541 ; p. 9564 et dates d'effet p. 9566-9567 relues pour le chapitre"
+        cle: bo-7568bis-2026

@@ -70,8 +70,9 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         chiffres concordants 2019-2026 ; clé bo-5487-2007-ar ; 8 clés ar au registre ; note /tmp/lf-ar/note.md) ; lettres des tableaux du
         dahir 1-77-340 à la forme du BO ar dans les champs ar (A = « أ », C = « ت », G = « ط », L = « ض » ; « الفصل » pour ses articles) ;
         [ ] restes : LF 2020 tableau H (liquides) à comparer au fr ; BO fr 7568 bis (LF 2027) non ouvert — la numérotation « 2 - »
-        apparaît deux fois à l'art. 5-II (p. 9539 et 9540 de l'ar), coquille probable à confirmer au fr ; LF 2027 TVA
-        (art. 91, 92, 99) ; LF 2008-2023 (listes par taux) ; LF 2022 boissons ; tabacs 2020-2022 ; [x] décret 2-96-629
+        apparaît deux fois à l'art. 5-II (p. 9539 et 9540 de l'ar), coquille probable à confirmer au fr ; [x] LF 2027 TVA
+        (art. 7 : 91-I-A-6°, 92-I-57°, 99-B-1°, étape lf-2027-listes de tva.yml, BO ar 7568 bis p. 9546-9547 lus sur l'image, relais 125 ;
+        subdivisions du code à la forme du BO ar dans le chapitre ar : ألف، باء، جيم، زاي) ; [ ] LF 2008-2023 (listes par taux) ; LF 2022 boissons ; tabacs 2020-2022 ; [x] décret 2-96-629
         (relais 123 : BO fr 4400 p. 443 / ar p. 1450 ; gasoil seul 242,2 DH/hl, pas de date d'effet ; versé fr + ar) ; [x] dahir
         1-77-340 d'origine (BO 3389 bis fr p. 1229 / ar p. 2986 : gasoil 16,40, supercarburant 47,00 DH/hl ; le « une seule
         modification » du Conseil ne tient pas, dit au chapitre) ; [ ] textes intermédiaires 1977-1996 (16,40 → 222,2 ; 47,00 →

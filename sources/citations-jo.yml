@@ -454,6 +454,7 @@ citations:
   texte_cite: Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026)
   cle: bo-7568bis-2026
   fichiers:
+  - dispositifs/tva.yml
   - dispositifs/impot-revenu.yml
   - dispositifs/tic-boissons.yml
   - dispositifs/tic-tabacs.yml
