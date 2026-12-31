@@ -82,8 +82,9 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         I-B autres 214/50 %/500, calendrier I-B 2014 332/40 %/533 et 2015 462/25 %/567) ; LF 2017 (BO fr 6577 bis p. 679 / ar 6577 p. 3463,
         image : I-A 315/25 %/386 au 12/6/2017, date du BO faute de date d'effet ; 2018 388/476 ; 2019 prévu 462/567, remplacé par la ligne
         unique de la LF 2019 à 630) ; LF 2014-2016 et 2018 sans changement de la ligne I (texte OCR) ; [ ] cigarettes avant 2013 (LF 2012
-        et antérieures : OCR des BO fr 2008-2011 incomplet, à reprendre après le lot) ; [ ] art. 5-III de la LF 2013 (plancher de recettes
-        53,6 % du prix TTC, modifié par la LF 2019 art. 5-II, « 58 % » LF 2021) non repris ; [x] décret 2-96-629
+        et antérieures : OCR des BO fr 2008-2011 incomplet, à reprendre après le lot) ; [x] plancher de recettes (LF 2013 art. 5-III 53,6 %, p. 3022 / ar 6692 ;
+        LF 2019 art. 5-II 58 %, p. 1968 / ar 9617 ; LF 2021 art. 5-II, p. 2045 / ar 8370 ; abrogé LF 2022 art. 5-II, p. 2617 / ar 10496 ; images)
+        versé au chapitre fr + ar (relais 126) ; [x] décret 2-96-629
         (relais 123 : BO fr 4400 p. 443 / ar p. 1450 ; gasoil seul 242,2 DH/hl, pas de date d'effet ; versé fr + ar) ; [x] dahir
         1-77-340 d'origine (BO 3389 bis fr p. 1229 / ar p. 2986 : gasoil 16,40, supercarburant 47,00 DH/hl ; le « une seule
         modification » du Conseil ne tient pas, dit au chapitre) ; [ ] textes intermédiaires 1977-1996 (16,40 → 222,2 ; 47,00 →
