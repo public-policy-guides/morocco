@@ -264,6 +264,15 @@ etapes:
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9538-9539"
         lecture: "image, p. 10 et 11 du PDF du corpus national-sources (lu le 2026-12-31)"
         cle: bo-7568bis-2026
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition de traduction officielle)"
+        article: "art. 5-I (art. 9, tableau G, ligne I), p. 2008"
+        jo: "BO n° 7568 bis du 1er rejeb 1448 (11 décembre 2026), édition de traduction officielle, p. 2008"
+        lecture: "image et couche texte, p. 8 du PDF (lu le 2026-12-31) ; chiffres et dates identiques à l'édition arabe"
+        cle: bo-7568bis-2026-fr
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-I (الفصل 9، الجدول «ط»، السطر I)، ص. 2008 (النشرة الفرنسية)"
 
   - id: lf-2027-2028
     periode: du 1er janvier 2028 au 31 décembre 2028
@@ -289,6 +298,15 @@ etapes:
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
         lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
         cle: bo-7568bis-2026
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition de traduction officielle)"
+        article: "art. 5-II-1 (calendrier 2028-2031), p. 2009"
+        jo: "BO n° 7568 bis du 1er rejeb 1448 (11 décembre 2026), édition de traduction officielle, p. 2009"
+        lecture: "image et couche texte, p. 9 du PDF (lu le 2026-12-31) ; chiffres et dates identiques à l'édition arabe"
+        cle: bo-7568bis-2026-fr
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-II-1 (الجدول الزمني 2028-2031)، ص. 2009 (النشرة الفرنسية)"
 
   - id: lf-2027-2029
     periode: du 1er janvier 2029 au 31 décembre 2029
@@ -314,6 +332,15 @@ etapes:
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
         lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
         cle: bo-7568bis-2026
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition de traduction officielle)"
+        article: "art. 5-II-1 (calendrier 2028-2031), p. 2009"
+        jo: "BO n° 7568 bis du 1er rejeb 1448 (11 décembre 2026), édition de traduction officielle, p. 2009"
+        lecture: "image et couche texte, p. 9 du PDF (lu le 2026-12-31) ; chiffres et dates identiques à l'édition arabe"
+        cle: bo-7568bis-2026-fr
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-II-1 (الجدول الزمني 2028-2031)، ص. 2009 (النشرة الفرنسية)"
 
   - id: lf-2027-2030
     periode: du 1er janvier 2030 au 31 décembre 2030
@@ -339,6 +366,15 @@ etapes:
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
         lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
         cle: bo-7568bis-2026
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition de traduction officielle)"
+        article: "art. 5-II-1 (calendrier 2028-2031), p. 2009"
+        jo: "BO n° 7568 bis du 1er rejeb 1448 (11 décembre 2026), édition de traduction officielle, p. 2009"
+        lecture: "image et couche texte, p. 9 du PDF (lu le 2026-12-31) ; chiffres et dates identiques à l'édition arabe"
+        cle: bo-7568bis-2026-fr
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-II-1 (الجدول الزمني 2028-2031)، ص. 2009 (النشرة الفرنسية)"
 
   - id: lf-2027-2031
     periode: du 1er janvier 2031 au 31 décembre 2031
@@ -364,3 +400,12 @@ etapes:
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9539"
         lecture: "image, p. 11 du PDF du corpus national-sources (lu le 2026-12-31)"
         cle: bo-7568bis-2026
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 5 : taxes intérieures de consommation (édition de traduction officielle)"
+        article: "art. 5-II-1 (calendrier 2028-2031), p. 2009"
+        jo: "BO n° 7568 bis du 1er rejeb 1448 (11 décembre 2026), édition de traduction officielle, p. 2009"
+        lecture: "image et couche texte, p. 9 du PDF (lu le 2026-12-31) ; chiffres et dates identiques à l'édition arabe"
+        cle: bo-7568bis-2026-fr
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 5-II-1 (الجدول الزمني 2028-2031)، ص. 2009 (النشرة الفرنسية)"

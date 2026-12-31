@@ -69,8 +69,11 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         (traductions.ar.article) des 36 entrées LF et CNSS et entrées « texte du BO en arabe » des LF (relais 125 : pages ar lues sur l'image,
         chiffres concordants 2019-2026 ; clé bo-5487-2007-ar ; 8 clés ar au registre ; note /tmp/lf-ar/note.md) ; lettres des tableaux du
         dahir 1-77-340 à la forme du BO ar dans les champs ar (A = « أ », C = « ت », G = « ط », L = « ض » ; « الفصل » pour ses articles) ;
-        [ ] restes : LF 2020 tableau H (liquides) à comparer au fr ; BO fr 7568 bis (LF 2027) non ouvert — la numérotation « 2 - »
-        apparaît deux fois à l'art. 5-II (p. 9539 et 9540 de l'ar), coquille probable à confirmer au fr ; [x] LF 2027 TVA
+        [ ] reste : LF 2020 tableau H (liquides ; non cité au guide, facultatif) ; [x] BO fr 7568 bis (LF 2027, traduction officielle) versé au
+        corpus (sources-morocco#17) et cité à côté de l'ar dans les deux chapitres et 6 dispositifs (clé bo-7568bis-2026-fr ; relais 125 ;
+        note /tmp/lf27fr/note.md) : 36 citations concordantes ; « 2 - » doublé de l'art. 5-II = coquille de l'ar (le fr n'a que 1 et 2) ;
+        enregistrement cité à la mauvaise page ar (9555-9556 → 9548) corrigé ; 99-B-1° « matériels et engins de pêche » ; « abattement » ;
+        [ ] art. 56-1 appliqué aux fuel oils au 1/10/2027 (fr p. 2009) non repris au dispositif tic-carburants ; [x] LF 2027 TVA
         (art. 7 : 91-I-A-6°, 92-I-57°, 99-B-1°, étape lf-2027-listes de tva.yml, BO ar 7568 bis p. 9546-9547 lus sur l'image, relais 125 ;
         subdivisions du code à la forme du BO ar dans le chapitre ar : ألف، باء، جيم، زاي) ; [ ] LF 2008-2023 (listes par taux) ; LF 2022 boissons ; [x] cigarettes 2019-2022 (relais 125 : étapes lf-2019 — 462 DH / 25 % / 630, LF 2019 art. 5-I, BO 6736 bis fr p. 1967 /
         ar p. 9616, inchangé par les LF 2020 et 2021 — et lf-2022-2022 — 100 DH / 67 % / 710,2 au 1/1/2022, LF 2022 art. 5-I, BO 7049 bis fr p. 2616 /

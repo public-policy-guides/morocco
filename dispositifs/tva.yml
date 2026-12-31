@@ -276,14 +276,14 @@ etapes:
     date_effet: "2027-01-01"        # la section des dates d'effet (art. 7, p. 9566-9567) ne fixe pas de date propre à ces trois mesures : date d'application de la loi de finances 2027 (année budgétaire)
     portee: ajustement
     statut: verifie
-    population: vendeurs de viande, Fonds d'Héritage, importateurs d'engins et filets de pêche
+    population: vendeurs de viande, Fonds d'Héritage, importateurs de matériels et engins de pêche
     nature: >
       La loi de finances 2027 ne change pas les taux ; son article 7 retouche trois listes du code. L'exonération
       sans droit à déduction de l'article 91-I-A-6° (viande fraîche ou congelée, assaisonnée ou non) s'étend aux
       préparations à base de cette viande qui ne sont ni cuites, ni fumées, ni séchées. L'article 92-I reçoit un
       57° : sont exonérés avec droit à déduction les biens, matériels, marchandises et services acquis et les
       opérations réalisées par le « Fonds d'Héritage » (صندوق الإرث). L'article 99-B-1° subordonne le taux de 10 %
-      à l'importation des engins et filets destinés exclusivement à la pêche maritime, lorsqu'ils sont importés par
+      à l'importation des matériels et engins de pêche exclusivement destinés à la pêche maritime, lorsqu'ils sont importés par
       des commerçants qui ne sont pas des professionnels de la pêche, à des formalités fixées par voie réglementaire.
     traductions:
       ar:
@@ -299,3 +299,12 @@ etapes:
         jo: "BO n° 7568 bis du 1er rajab 1448 (11 décembre 2026), édition en langue arabe, p. 9546-9547 et 9564"
         lecture: "image, p. 18-19 du PDF du corpus national-sources (lu le 2026-12-31) ; art. 7 à partir de la p. 9541 ; p. 9564 et dates d'effet p. 9566-9567 relues pour le chapitre"
         cle: bo-7568bis-2026
+      - titre: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), article 7 : code général des impôts, art. 91-I-A-6°, 92-I-57° et 99-B-1° (édition de traduction officielle)"
+        article: "art. 7 (art. 91-I-A-6°, 92-I-57° et 99-B-1°), p. 2014-2015 ; définition du « Fonds d'Héritage » (art. 247 quinquies), p. 2030"
+        jo: "BO n° 7568 bis du 1er rejeb 1448 (11 décembre 2026), édition de traduction officielle, p. 2014-2015 et 2030"
+        lecture: "image et couche texte, p. 14-15 et 30 du PDF (lu le 2026-12-31) ; chiffres et dates identiques à l'édition arabe"
+        cle: bo-7568bis-2026-fr
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 60.26 للسنة المالية 2027"
+            article: "المادة 7 (المادة 91-I-ألف-6° والمادة 92-I-57° والمادة 99-باء-1°)، ص. 2014-2015؛ تعريف «صندوق الإرث» (المادة 247 المكررة أربع مرات)، ص. 2030 (النشرة الفرنسية)"

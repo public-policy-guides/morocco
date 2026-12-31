@@ -1093,3 +1093,19 @@ citations:
   verifie_le: '2026-12-31'
   note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 25, 26 et 30 du PDF (p. 9671, 9672, 9676)"
   note: Ajouté le 2026-12-31 (édition arabe des lois de finances, TVA et TIC), lecture sur image du BO conservé.
+- jo: "BO (édition de traduction officielle) n° 7568 bis du 11/12/2026"
+  texte_cite: "Loi de finances n° 60-26 pour l'année budgétaire 2027 (dahir n° 1-26-95 du 10 décembre 2026), art. 5 et 7"
+  url: https://www.sgg.gov.ma/BO/FR/2873/2026/BO_7568-bis_Fr.pdf
+  cle: bo-7568bis-2026-fr
+  fichiers:
+  - dispositifs/tva.yml
+  - dispositifs/impot-revenu.yml
+  - dispositifs/tic-boissons.yml
+  - dispositifs/tic-tabacs.yml
+  - dispositifs/tic-carburants.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2026/BO_7568-bis_Fr.pdf
+  sha256: 3cab1164a8df19144910ec6eb009142e31258feafde1d3df28450c5e29e63115
+  verifie_le: '2026-12-31'
+  note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image et couche texte, p. 8-9, 13-15, 21-22, 30, 32-33 du PDF"
+  note: Ajouté le 2026-12-31 (édition de traduction officielle de la loi de finances 2027, versée au corpus par sources-morocco#17).
