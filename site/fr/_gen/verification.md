@@ -10,7 +10,7 @@
 | La consommation et le niveau de vie | [Présentation](consommation/index.html) | *En préparation* — premier jet |
 | Les cotisations sociales | [Présentation](cotisations_sociales/index.html) | premier jet, comparé automatiquement aux textes (8/8) · 2 chiffres concordants avec une source officielle (ACAPS (Autorité de contrôle des assurances et de la prévoyance sociale)) — concordance non mesurée |
 | Les finances locales | [Présentation](finances_locales/index.html) | *En préparation* — premier jet |
-| La fiscalité | [Présentation](fiscalite/index.html) | premier jet, comparé automatiquement aux textes (49/49) · 2 chiffres concordants avec une source officielle (Direction générale des impôts) |
+| La fiscalité | [Présentation](fiscalite/index.html) | premier jet, comparé automatiquement aux textes (61/61) · 2 chiffres concordants avec une source officielle (Direction générale des impôts) |
 | Les prestations sociales | [Présentation](prestations_sociales/index.html) | premier jet, comparé automatiquement aux textes (17/17) · 2 chiffres concordants avec une source officielle (Ministère de l'Économie et des Finances) |
 | Les retraites | [Présentation](retraites/index.html) | premier jet, comparé automatiquement aux textes (15/15) · 2 chiffres concordants avec une source officielle (ACAPS (Autorité de contrôle des assurances et de la prévoyance sociale)) — concordance non mesurée |
 | La santé | [Présentation](sante/index.html) | *En préparation* — premier jet, comparé automatiquement aux textes (11/11) — concordance non mesurée |

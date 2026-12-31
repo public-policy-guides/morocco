@@ -392,6 +392,7 @@ citations:
   cle: bo-5695bis-2008
   fichiers:
   - dispositifs/impot-revenu.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2008/BO_5695-bis_Ar.pdf
   sha256: a417d89931fca788936e14d7a88338b0dbf5187fee88420c1378059b2f1a5ffc
@@ -404,6 +405,7 @@ citations:
   cle: bo-5800bis-2009
   fichiers:
   - dispositifs/impot-revenu.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2009/bo_5800-bis_fr.pdf
   sha256: 2493e36fc446b41ff9df4756885a235257d70b4b565c3b859c088835dac2973a
@@ -418,6 +420,7 @@ citations:
   - dispositifs/impot-revenu.yml
   - dispositifs/tic-boissons.yml
   - dispositifs/tic-sucre.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2022/BO_7154-bis_Fr.pdf
   sha256: fbef899c8dd5ebf2a500ffbcad10e1469f8efc5918c2e7e6528ba0be28753d70
@@ -792,6 +795,7 @@ citations:
   fichiers:
   - dispositifs/tic-boissons.yml
   - dispositifs/tic-tabacs.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2019/BO_6838-bis_Fr.pdf
   sha256: 4995be8c540ea52a5dd8025b6555fbd3b14d19a09da83b7472cce1b37eaaad65
@@ -805,6 +809,7 @@ citations:
   fichiers:
   - dispositifs/tic-boissons.yml
   - dispositifs/tic-tabacs.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2020/BO_6944-bis_Fr.pdf
   sha256: e545bd22f23b3f3237e78ec0f5b3c674995d1c9cb478301c12882ce58fc673d2
@@ -817,6 +822,7 @@ citations:
   cle: bo-7049bis-2021
   fichiers:
   - dispositifs/tic-tabacs.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2021/BO_7049-bis_Fr.pdf
   sha256: f8f56f710e93f7349087b57e243fa8fd564174d7a4deadd5b82e9578170f7c33
@@ -1022,6 +1028,7 @@ citations:
   cle: bo-6838bis-2019-ar
   fichiers:
   - dispositifs/tic-boissons.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2019/BO_6838-bis_Ar.pdf
   sha256: d36923e7b150c2da77836dddd62ac8ec836be55b6602332594b1022c29f9a5b1
@@ -1034,6 +1041,7 @@ citations:
   cle: bo-6944bis-2020-ar
   fichiers:
   - dispositifs/tic-boissons.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2020/BO_6944-bis_Ar.pdf
   sha256: 35585c6662fe66ad43d3054e016c7426dcafdabe2588e82c1703696651767b33
@@ -1046,6 +1054,7 @@ citations:
   cle: bo-7049bis-2021-ar
   fichiers:
   - dispositifs/tic-tabacs.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2021/BO_7049-bis_Ar.pdf
   sha256: 2c85d1bb208ef2f5bac7f3a3e1c8c27293495c7c2839aa3e05101130a6313283
@@ -1059,6 +1068,7 @@ citations:
   fichiers:
   - dispositifs/tic-boissons.yml
   - dispositifs/tic-sucre.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2022/BO_7154-bis_Ar.pdf
   sha256: 31cb4c415f2ff6cc5c3e275284a8d04b989a62c3322862d8d89c56d966e798b6
@@ -1115,6 +1125,7 @@ citations:
   cle: bo-6113bis-2012
   fichiers:
   - dispositifs/tic-tabacs.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2012/BO_6113-bis_Fr.pdf
   sha256: 54d5844eee86818d06ef3c2c7843b937b150b7fed4893191ac387159823bb430
@@ -1127,6 +1138,7 @@ citations:
   cle: bo-6113-2012-ar
   fichiers:
   - dispositifs/tic-tabacs.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2012/BO_6113_Ar.pdf
   sha256: c355de040b22f03b264c3d076b216e4a60b9033035b6da52fcb659662b1d042d
@@ -1139,6 +1151,7 @@ citations:
   cle: bo-6577bis-2017
   fichiers:
   - dispositifs/tic-tabacs.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2017/BO_6577-bis_Fr.pdf
   sha256: 97a8699284111e463bbd45672865772345ddd57fc1da1cb13391bb446c4d7c05
@@ -1151,6 +1164,7 @@ citations:
   cle: bo-6577-2017-ar
   fichiers:
   - dispositifs/tic-tabacs.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2017/BO_6577_ar.pdf
   sha256: 192520598d1765ac84d5fb83d789da0168c8d507130940837da0118f2f2d8915
@@ -1259,6 +1273,7 @@ citations:
   cle: bo-5591bis-2007-lf
   fichiers:
   - dispositifs/tic-tabacs.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2007/bo_5591-bis_fr.pdf
   sha256: 1dfddf3030d3d7b956bea149ed2c5cd5c57a198dfc189b0d32ea5ab7700dd60e
@@ -1271,9 +1286,106 @@ citations:
   cle: bo-5591-2007-lf-ar
   fichiers:
   - dispositifs/tic-tabacs.yml
+  - dispositifs/tva.yml
   statut: verifie
   fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2007/BO_5591_Ar.pdf
   sha256: 82c5b80c42ed32d35e09551975fb520c68af3c1fcea83648a98ca6317cf14b63
   verifie_le: '2026-12-31'
   note_verification: "texte lu au BO par le guide (dispositif, champ lecture) : image, p. 6 du PDF (p. 4608)"
   note: Ajouté le 2026-12-31 (cigarettes 2003-2012), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO n° 5695 bis du 31 décembre 2008 (édition en langue française)
+  texte_cite: Loi de finances n° 40-08 pour l'année budgétaire 2009, art. 7-I (CGI, art. 99)
+  url: https://www.sgg.gov.ma/BO/bo_fr/2008/bo_5695-bis_fr.pdf
+  cle: bo-5695bis-2008-fr
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2008/bo_5695-bis_fr.pdf
+  sha256: c0cd9fd3750ef1310f38b1aa0c3cd9ee9726dacd54794027c9e5273d2585add5
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 8 du PDF (p. 1696)'
+  note: Ajouté le 2026-12-31 (listes de TVA 2008-2023), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO (édition générale, en arabe) n° 5800 du 31 décembre 2009
+  texte_cite: Loi de finances n° 48-09 pour l'année budgétaire 2010, art. 7-I (CGI, art. 99)
+  url: https://www.sgg.gov.ma/BO/bo_ar/2009/BO_5800_Ar.pdf
+  cle: bo-5800-2009-ar
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2009/BO_5800_Ar.pdf
+  sha256: c944060c3960a1e08a6aaca305487e8e86d6ef78aa4a611ad152d952c4d27d8b
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 13 du PDF (p. 6105)'
+  note: Ajouté le 2026-12-31 (listes de TVA 2008-2023), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO n° 6320 bis du 25 décembre 2014
+  texte_cite: Loi de finances n° 100-14 pour l'année budgétaire 2015, art. 6-I (CGI, art. 99)
+  url: https://www.sgg.gov.ma/BO/bo_fr/2014/BO_6320-bis_Fr.pdf
+  cle: bo-6320bis-2014
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2014/BO_6320-bis_Fr.pdf
+  sha256: 5140a34cbf31bb418592746b086528f8728fde6058b8af79b06c0143169bf97e
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 10-11 du PDF (p. 4864-4865)'
+  note: Ajouté le 2026-12-31 (listes de TVA 2008-2023), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO (édition générale, en arabe) n° 6320 du 25 décembre 2014
+  texte_cite: Loi de finances n° 100-14 pour l'année budgétaire 2015, art. 6-I (CGI, art. 99)
+  url: https://www.sgg.gov.ma/BO/bo_ar/2014/BO_6320_Ar.pdf
+  cle: bo-6320-2014-ar
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2014/BO_6320_Ar.pdf
+  sha256: 9b18aedff8515f11ea9055e4faf04eaaeee283c9d98f528352d5b3073a0899b7
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 11-12 du PDF (p. 8647-8648)'
+  note: Ajouté le 2026-12-31 (listes de TVA 2008-2023), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO n° 6217 bis du 31 décembre 2013
+  texte_cite: Loi de finances n° 110-13 pour l'année budgétaire 2014, art. 4-I (CGI, art. 99)
+  url: https://www.sgg.gov.ma/BO/bo_fr/2013/BO_6217-bis_Fr.pdf
+  cle: bo-6217bis-2013
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2013/BO_6217-bis_Fr.pdf
+  sha256: a9e46d0015bdca1275e4c81123a13f507654f88734861f29ae5ed2912cc8d9a3
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 9-10 du PDF (p. 2901)'
+  note: Ajouté le 2026-12-31 (listes de TVA 2008-2023), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO (édition générale, en arabe) n° 6217 bis du 31 décembre 2013
+  texte_cite: Loi de finances n° 110-13 pour l'année budgétaire 2014, art. 4-I (CGI, art. 99)
+  url: https://www.sgg.gov.ma/BO/bo_ar/2013/BO_6217-bis_Ar.pdf
+  cle: bo-6217bis-2013-ar
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2013/BO_6217-bis_Ar.pdf
+  sha256: a6ff2f1756db559ede3cced777e6aceb05898ab4ed9b19a0eec960f3c5c1c843
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 10-11 du PDF (p. 8066-8067)'
+  note: Ajouté le 2026-12-31 (listes de TVA 2008-2023), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO n° 6423 bis du 21 décembre 2015
+  texte_cite: Loi de finances n° 70-15 pour l'année budgétaire 2016, art. 8-I (CGI, art. 99)
+  url: https://www.sgg.gov.ma/BO/bo_fr/2015/BO_6423-bis_Fr.pdf
+  cle: bo-6423bis-2015
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/fr/2015/BO_6423-bis_Fr.pdf
+  sha256: 47b96a317d01928571d8422a6d2b6ea6707e96d57bc401d7357c7f016c2fcedf
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 10 du PDF (p. 4834)'
+  note: Ajouté le 2026-12-31 (listes de TVA 2008-2023), lecture sur image du BO conservé ; URL de la provenance du corpus.
+- jo: BO (édition générale, en arabe) n° 6423 du 21 décembre 2015
+  texte_cite: Loi de finances n° 70-15 pour l'année budgétaire 2016, art. 8-I (CGI, art. 99)
+  url: https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6423_AR.pdf
+  cle: bo-6423-2015-ar
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/morocco/corpus/official-gazettes/pdf/ar/2015/BO_6423_AR.pdf
+  sha256: 4742cec29c5d88a5460c60b6159d02d8cd6b322cb2df15ad6da56f4f1160570f
+  verifie_le: '2026-12-31'
+  note_verification: 'texte lu au BO par le guide (dispositif, champ lecture) : image, p. 11 du PDF (p. 10089)'
+  note: Ajouté le 2026-12-31 (listes de TVA 2008-2023), lecture sur image du BO conservé ; URL de la provenance du corpus.

@@ -4,7 +4,8 @@
 # (fascicules fr : BO 5487 bis de 2007, 7259 bis de 2023, 7465 bis de 2025 ; lecture du 2026-12-31).
 # Série ouverte au code général des impôts de 2007 (premier texte relu) ; la TVA existait avant le code.
 # Loi de finances 2027 (art. 7 : art. 91-I-A-6°, 92-I-57°, 99-B-1°) lue sur l'image de l'édition arabe (BO 7568 bis, p. 9546-9547).
-# Non repris : lois de finances 2008 à 2023 (listes d'opérations de chaque taux). Textes de loi non recopiés.
+# Lois de finances 2008 à 2023 : retouches des listes de l'article 99 (étapes lf-AAAA-listes), lues sur l'image des deux éditions
+# (relais 130, 2026-12-31) ; les lois 2011, 2012, 2018 et 2019 ne touchent pas l'article 99. Textes de loi non recopiés.
 
 id: tva
 titre: Taxe sur la valeur ajoutée, taux (code général des impôts)
@@ -31,7 +32,7 @@ etapes:
     traductions:
       ar:
         periode: "من فاتح يناير 2007 إلى 31 دجنبر 2023"
-        nature: "تحدث المدونة العامة للضرائب بموجب المادة 5 من قانون المالية 2007 وتحدد السعر العادي للضريبة على القيمة المضافة في 20 في المائة (المادة 98) وثلاثة أسعار مخفضة (المادة 99): 7 في المائة مع الحق في الخصم، منها الماء الموزع على شبكات التوزيع العمومية وكراء عدادات الماء والكهرباء والغاز البترولي والزيوت البترولية والمنتجات الصيدلية واللوازم المدرسية وأغذية الماشية والسكر المكرر؛ و10 في المائة مع الحق في الخصم، منها بيع المواد الغذائية أو المشروبات لاستهلاكها في عين المكان والزيوت الغذائية السائلة وملح الطبخ والأرز المبيض والعجائن الغذائية والعمليات البنكية وعمليات القرض؛ و14 في المائة، مع الحق في الخصم، منها الزبدة والشاي وأشغال الأعمال العقارية ونقل المسافرين والبضائع والطاقة الكهربائية، وبدون حق في الخصم خدمات الوكلاء المحصلين أو سماسرة التأمين."
+        nature: "تحدث المدونة العامة للضرائب بموجب المادة 5 من قانون المالية 2007 وتحدد السعر العادي للضريبة على القيمة المضافة في 20 في المائة (المادة 98) وثلاثة أسعار مخفضة (المادة 99): 7 في المائة مع الحق في الخصم، منها الماء الموزع على شبكات التوزيع العمومية وكراء عدادات الماء والكهرباء والغاز البترولي والزيوت البترولية والمنتجات الصيدلية واللوازم المدرسية وأغذية الماشية والسكر المكرر؛ و10 في المائة مع الحق في الخصم، منها بيع المواد الغذائية أو المشروبات لاستهلاكها في عين المكان والزيوت الغذائية السائلة وملح الطبخ والأرز المبيض والعجائن الغذائية والعمليات البنكية وعمليات القرض؛ و14 في المائة، مع الحق في الخصم، منها الزبدة والشاي وعمليات مقاولات الأشغال العقارية ونقل المسافرين والبضائع والطاقة الكهربائية، وبدون حق في الخصم خدمات الوكلاء المحصلين أو سماسرة التأمين."
     textes:
       - titre: "Loi de finances n° 43-06 pour l'année budgétaire 2007 (article 5 : code général des impôts)"
         traductions:
@@ -52,6 +53,423 @@ etapes:
             titre: "قانون المالية رقم 43.06 للسنة المالية 2007"
             article: "المادتان 98 (السعر العادي) و99 (الأسعار المخفضة)، ص. 56-57؛ المادة 5 من القانون، ص. 7"
 
+  - id: lf-2008-listes
+    periode: à compter du 1er janvier 2008 (crédit-bail, travaux immobiliers)
+    date_effet: "2008-01-01"        # art. 8-I : « A compter du 1er janvier 2008 » (en-tête lu sur l'image de l'édition arabe, p. 4608 : « ابتداء من فاتح يناير 2008 »)
+    portee: ajustement
+    statut: verifie
+    population: entreprises de crédit-bail et de travaux immobiliers
+    nature: >
+      La loi de finances 2008 abroge deux alinéas de l'article 99 : au taux de 10 %, les opérations de crédit-bail
+      (leasing) et, au taux de 14 %, les opérations d'entreprises de travaux immobiliers. Le texte ne les nomme pas :
+      il écrit « (abrogé) » à leur place dans la liste du code de 2007. Ces opérations relèvent dès lors du taux
+      normal de 20 %.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2008 (الإيجار التمويلي، الأشغال العقارية)"
+        nature: "ينسخ قانون المالية 2008 بندين من المادة 99: عمليات الإيجار التمويلي من قائمة سعر 10 في المائة، وعمليات مقاولات الأشغال العقارية من قائمة سعر 14 في المائة. ولا يسميهما النص، بل يكتب «(تنسخ)» في موضعهما من قائمة مدونة 2007. فتخضع هذه العمليات منذئذ للسعر العادي البالغ 20 في المائة."
+    textes:
+      - titre: "Loi de finances n° 38-07 pour l'année budgétaire 2008 (article 8-I : code général des impôts, art. 99-2° et 3°-a)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 38.07 للسنة المالية 2008"
+            article: "المادة 8-I (المادة 99)، ص. 1755 (النشرة الفرنسية)"
+        article: "art. 8-I (art. 99), p. 1755"
+        jo: "BO n° 5591 bis du 20 hija 1428 (31 décembre 2007), édition en langue française, p. 1755"
+        lecture: "image, p. 11 du PDF (lu le 2026-12-31) ; alinéas abrogés identifiés par leur place dans la liste du code de 2007 (BO 5487 bis, p. 50, image)"
+        cle: bo-5591bis-2007-lf
+      - titre: "Loi de finances n° 38-07 pour l'année budgétaire 2008 (article 8-I : code général des impôts, art. 99-2° et 3°-a) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 38.07 للسنة المالية 2008"
+            article: "المادة 8-I (المادة 99)، ص. 4616؛ مطلع المادة 8-I، ص. 4608"
+        article: "art. 8-I (art. 99), p. 4616 ; en-tête de l'art. 8-I, p. 4608"
+        jo: "BO (édition générale, en arabe) n° 5591 du 20 hija 1428 (31 décembre 2007), p. 4608 et 4616"
+        lecture: "image, p. 14 du PDF (lu le 2026-12-31) ; « (تنسخ) » aux mêmes places que l'édition française"
+        cle: bo-5591-2007-lf-ar
+
+  - id: lf-2009-listes
+    periode: à compter du 1er janvier 2009 (péage autoroutier, tourteaux)
+    date_effet: "2009-01-01"        # art. 7-I : « A compter du 1er janvier 2009 » (édition arabe, p. 4560, image)
+    portee: ajustement
+    statut: verifie
+    population: sociétés concessionnaires d'autoroutes, fabricants et vendeurs de tourteaux
+    nature: >
+      La loi de finances 2009 fait passer du taux de 7 % à celui de 10 % le péage dû pour emprunter les autoroutes
+      exploitées par les sociétés concessionnaires, et ajoute au taux de 10 % les tourteaux servant à la fabrication
+      des aliments du bétail et des animaux de basse-cour.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2009 (رسم المرور في الطرق السيارة، الكسب)"
+        nature: "ينقل قانون المالية 2009 من سعر 7 في المائة إلى سعر 10 في المائة الرسم المستحق عن المرور في الطرق السيارة التي تستغلها شركات متمتعة بالامتياز في ذلك، ويضيف إلى قائمة سعر 10 في المائة الكسب المستعمل في صنع الأغذية المعدة لتغذية البهائم والدواجن."
+    textes:
+      - titre: "Loi de finances n° 40-08 pour l'année budgétaire 2009 (article 7-I : code général des impôts, art. 99-1° et 2°)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 40.08 للسنة المالية 2009"
+            article: "المادة 7-I (المادة 99)، ص. 1696 (النشرة الفرنسية)"
+        article: "art. 7-I (art. 99), p. 1696"
+        jo: "BO n° 5695 bis du 3 moharrem 1430 (31 décembre 2008), édition en langue française, p. 1696"
+        lecture: "image, p. 8 du PDF (lu le 2026-12-31)"
+        cle: bo-5695bis-2008-fr
+      - titre: "Loi de finances n° 40-08 pour l'année budgétaire 2009 (article 7-I : code général des impôts, art. 99-1° et 2°) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 40.08 للسنة المالية 2009"
+            article: "المادة 7-I (المادة 99)، ص. 4563-4564؛ مطلع المادة 7-I، ص. 4560"
+        article: "art. 7-I (art. 99), p. 4563-4564 ; en-tête de l'art. 7-I, p. 4560"
+        jo: "BO (édition générale, en arabe) n° 5695 bis du 3 moharrem 1430 (31 décembre 2008), p. 4560 et 4563-4564"
+        lecture: "image, p. 9-10 du PDF (lu le 2026-12-31)"
+        cle: bo-5695bis-2008
+
+  - id: lf-2010-listes
+    periode: à compter du 1er janvier 2010 (gaz et huiles de pétrole, banque et crédit)
+    date_effet: "2010-01-01"        # art. 7-I : « A compter du 1er janvier 2010 » (édition arabe, p. 6101, image)
+    portee: ajustement
+    statut: verifie
+    population: vendeurs de gaz et d'huiles de pétrole, établissements de crédit
+    nature: >
+      La loi de finances 2010 fait passer du taux de 7 % à celui de 10 % le gaz de pétrole et autres hydrocarbures
+      gazeux et les huiles de pétrole ou de schistes, brutes ou raffinées. Elle récrit la fin de la liste du taux de
+      10 % : les opérations de banque et de crédit et les commissions de change y sont visées sous réserve de
+      l'exonération de l'article 91-III-2°, et les alinéas propres au crédit foncier, à la construction et à
+      l'hôtellerie, au Crédit agricole du Maroc et au Fonds d'équipement communal n'y figurent plus.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2010 (غاز النفط وزيوت النفط، البنوك والائتمان)"
+        nature: "ينقل قانون المالية 2010 من سعر 7 في المائة إلى سعر 10 في المائة غاز النفط والهيدروكاربورات الغازية الأخرى وزيوت النفط أو الصخور سواء أكانت خاما أم مصفاة. ويعيد كتابة آخر قائمة سعر 10 في المائة: فتذكر فيها عمليات البنوك والائتمان وكذا عمولات الصرف مع مراعاة الإعفاء المنصوص عليه في المادة 91-III-2°، ولم تعد تتضمن البنود الخاصة بالقرض العقاري والقرض الخاص بالبناء والقرض الفندقي، وبالقرض الفلاحي المغربي، وبصندوق تجهيز الجماعات المحلية."
+    textes:
+      - titre: "Loi de finances n° 48-09 pour l'année budgétaire 2010 (article 7-I : code général des impôts, art. 99-1° et 2°)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 48.09 للسنة المالية 2010"
+            article: "المادة 7-I (المادة 99)، ص. 1744 (النشرة الفرنسية)"
+        article: "art. 7-I (art. 99), p. 1744"
+        jo: "BO n° 5800 bis du 14 moharrem 1431 (31 décembre 2009), édition en langue française, p. 1744"
+        lecture: "image, p. 12 du PDF (lu le 2026-12-31) ; la fin de la liste du taux de 10 %, des tourteaux au péage, est énumérée sans points de suite"
+        cle: bo-5800bis-2009
+      - titre: "Loi de finances n° 48-09 pour l'année budgétaire 2010 (article 7-I : code général des impôts, art. 99-1° et 2°) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 48.09 للسنة المالية 2010"
+            article: "المادة 7-I (المادة 99)، ص. 6105؛ مطلع المادة 7-I، ص. 6101"
+        article: "art. 7-I (art. 99), p. 6105 ; en-tête de l'art. 7-I, p. 6101"
+        jo: "BO (édition générale, en arabe) n° 5800 du 14 moharrem 1431 (31 décembre 2009), p. 6101 et 6105"
+        lecture: "image, p. 13 du PDF (lu le 2026-12-31) ; édition arabe au numéro ordinaire 5800"
+        cle: bo-5800-2009-ar
+
+  - id: lf-2013-listes
+    periode: à compter du 1er janvier 2013 (tourteaux)
+    date_effet: "2013-01-01"        # l'art. 9-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date d'application de la loi de finances 2013 (année budgétaire ; BO du 31/12/2012)
+    portee: ajustement
+    statut: verifie
+    population: fabricants et vendeurs d'aliments du bétail
+    nature: >
+      La loi de finances 2013 fait passer les tourteaux du taux de 10 % à celui de 7 % : l'alinéa des aliments du
+      bétail et des animaux de basse-cour, au taux de 7 %, vise désormais aussi les tourteaux servant à leur
+      fabrication, et l'alinéa des tourteaux est abrogé au taux de 10 %.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2013 (الكسب)"
+        nature: "ينقل قانون المالية 2013 الكسب من سعر 10 في المائة إلى سعر 7 في المائة: فأصبح البند الخاص بالأغذية المعدة لتغذية البهائم والدواجن، الخاضع لسعر 7 في المائة، يشمل كذلك الكسب المستعمل في صنعها، ونسخ بند الكسب من قائمة سعر 10 في المائة."
+    textes:
+      - titre: "Loi de finances n° 115-12 pour l'année budgétaire 2013 (article 9-I : code général des impôts, art. 99)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 115.12 للسنة المالية 2013"
+            article: "المادة 9-I (المادة 99)، ص. 3027 (النشرة الفرنسية)"
+        article: "art. 9-I (art. 99), p. 3027"
+        jo: "BO n° 6113 bis du 17 safar 1434 (31 décembre 2012), édition en langue française, p. 3027"
+        lecture: "image, p. 65 du PDF (lu le 2026-12-31)"
+        cle: bo-6113bis-2012
+      - titre: "Loi de finances n° 115-12 pour l'année budgétaire 2013 (article 9-I : code général des impôts, art. 99) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 115.12 للسنة المالية 2013"
+            article: "المادة 9-I (المادة 99)، ص. 6698-6699"
+        article: "art. 9-I (art. 99), p. 6698-6699"
+        jo: "BO (édition générale, en arabe) n° 6113 du 17 safar 1434 (31 décembre 2012), p. 6698-6699"
+        lecture: "image, p. 66-67 du PDF (lu le 2026-12-31)"
+        cle: bo-6113-2012-ar
+
+  - id: lf-2014-listes
+    periode: à compter du 1er janvier 2014 (aliments du bétail, matériels agricoles, bois, graisses, véhicules économiques)
+    date_effet: "2014-01-01"        # l'art. 4-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date d'application de la loi de finances 2014 (année budgétaire ; BO du 31/12/2013)
+    portee: ajustement
+    statut: verifie
+    population: éleveurs, agriculteurs, vendeurs de bois, entreprises de restauration collective
+    nature: >
+      La loi de finances 2014 fait passer les aliments du bétail et des animaux de basse-cour, avec les tourteaux, du
+      taux de 7 % à celui de 10 %. Elle ajoute au taux de 10 % les prestations de restauration fournies directement
+      par l'entreprise à son personnel salarié, une liste de matériels destinés à un usage exclusivement agricole
+      (fraise rotative, moissonneuses-batteuses, pivots mobiles, canons anti-grêle, abreuvoirs automatiques, tarières,
+      polymères de rétention de l'eau, etc.) et les bois en grumes, le liège, le bois de feu et le charbon de bois. Au
+      taux de 14 %, elle abroge les graisses alimentaires, margarines et saindoux, et le véhicule utilitaire léger et
+      le cyclomoteur dits « économiques ».
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2014 (أغذية البهائم، المعدات الفلاحية، الخشب، الشحوم، السيارة النفعية والدراجة الاقتصاديتان)"
+        nature: "ينقل قانون المالية 2014 الأغذية المعدة لتغذية البهائم والدواجن وكذا الكسب المستعمل في صنعها من سعر 7 في المائة إلى سعر 10 في المائة. ويضيف إلى قائمة سعر 10 في المائة خدمات المطعم التي تقدمها المقاولات مباشرة إلى مأجوريها، وقائمة منتجات ومعدات إذا كانت مخصصة لأغراض فلاحية لا غير (المخرطة الرحوية، والحاصدات الدارسات، والأحواض الآلية، والثاقبات، والبوليميرات السائلة وغيرها)، والخشب وفحم الخشب. وينسخ من قائمة سعر 14 في المائة الشحوم الغذائية والمرغرين والشحوم المذوبة، والسيارة النفعية الخفيفة الاقتصادية والدراجة النارية الاقتصادية."
+    textes:
+      - titre: "Loi de finances n° 110-13 pour l'année budgétaire 2014 (article 4-I : code général des impôts, art. 99)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 110.13 للسنة المالية 2014"
+            article: "المادة 4-I (المادة 99)، ص. 2901 (النشرة الفرنسية)"
+        article: "art. 4-I (art. 99), p. 2901"
+        jo: "BO n° 6217 bis du 27 safar 1435 (31 décembre 2013), édition en langue française, p. 2901"
+        lecture: "image, p. 9-10 du PDF (lu le 2026-12-31) ; les deux « (abrogé) » du taux de 14 % identifiés par leur place (graisses alimentaires ; véhicule utilitaire et cyclomoteur économiques)"
+        cle: bo-6217bis-2013
+      - titre: "Loi de finances n° 110-13 pour l'année budgétaire 2014 (article 4-I : code général des impôts, art. 99) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 110.13 للسنة المالية 2014"
+            article: "المادة 4-I (المادة 99)، ص. 8066-8067"
+        article: "art. 4-I (art. 99), p. 8066-8067"
+        jo: "BO (édition générale, en arabe) n° 6217 bis du 27 safar 1435 (31 décembre 2013), p. 8066-8067"
+        lecture: "image, p. 10-11 du PDF (lu le 2026-12-31)"
+        cle: bo-6217bis-2013-ar
+
+  - id: lf-2015-listes
+    periode: à compter du 1er janvier 2015 (objets d'art, chauffe-eau solaires, engins de pêche, péage, thé)
+    date_effet: "2015-01-01"        # art. 6-I : « A compter du 1er janvier 2015 » (édition arabe, p. 8644, image)
+    portee: ajustement
+    statut: verifie
+    population: vendeurs d'œuvres d'art, de chauffe-eau solaires, d'engins de pêche et de thé ; sociétés d'autoroutes
+    nature: >
+      La loi de finances 2015 ajoute au taux de 10 % les opérations de vente et de livraison d'œuvres et d'objets
+      d'art, les chauffe-eau solaires, jusque-là au taux de 14 %, et les engins et filets de pêche destinés aux
+      professionnels de la pêche maritime. Elle n'y laisse que le riz usiné, sans les farines et semoules de riz ni
+      les farines de féculents, et en abroge le péage autoroutier. Au taux de 14 %, elle abroge le thé : n'y restent
+      avec droit à déduction que le beurre, le transport de voyageurs et de marchandises et l'énergie électrique.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2015 (التحف الفنية، المسخنات الشمسية، أدوات الصيد، رسم المرور في الطرق السيارة، الشاي)"
+        nature: "يضيف قانون المالية 2015 إلى قائمة سعر 10 في المائة عمليات بيع وتسليم الأعمال والتحف الفنية، والمسخنات الشمسية التي كانت خاضعة لسعر 14 في المائة، وأدوات وشباك الصيد المعدة لمحترفي الصيد البحري. ولا يبقي فيها إلا الأرز المصنع، دون دقيق الأرز وسميده ودقيق النشويات، وينسخ منها الرسم المستحق عن المرور في الطرق السيارة. وينسخ الشاي من قائمة سعر 14 في المائة، فلا يبقى فيها مع الحق في الخصم إلا الزبدة وعمليات نقل المسافرين والبضائع والطاقة الكهربائية."
+    textes:
+      - titre: "Loi de finances n° 100-14 pour l'année budgétaire 2015 (article 6-I : code général des impôts, art. 99)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 100.14 للسنة المالية 2015"
+            article: "المادة 6-I (المادة 99)، ص. 4864-4865 (النشرة الفرنسية)"
+        article: "art. 6-I (art. 99), p. 4864-4865"
+        jo: "BO n° 6320 bis du 2 rabii I 1436 (25 décembre 2014), édition de traduction officielle, p. 4864-4865"
+        lecture: "image, p. 10-11 du PDF (lu le 2026-12-31)"
+        cle: bo-6320bis-2014
+      - titre: "Loi de finances n° 100-14 pour l'année budgétaire 2015 (article 6-I : code général des impôts, art. 99) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 100.14 للسنة المالية 2015"
+            article: "المادة 6-I (المادة 99)، ص. 8647-8648؛ مطلع المادة 6-I، ص. 8644"
+        article: "art. 6-I (art. 99), p. 8647-8648 ; en-tête de l'art. 6-I, p. 8644"
+        jo: "BO (édition générale, en arabe) n° 6320 du 2 rabii I 1436 (25 décembre 2014), p. 8644 et 8647-8648"
+        lecture: "image, p. 11-12 du PDF (lu le 2026-12-31) ; édition arabe au numéro ordinaire 6320"
+        cle: bo-6320-2014-ar
+
+  - id: lf-2016-listes
+    periode: à compter du 1er janvier 2016 (Mourabaha, Ijara Mountahia Bitamlik, transport ferroviaire)
+    date_effet: "2016-01-01"        # art. 8-I : « A compter du 1er janvier 2016 » (édition arabe, p. 10084, image)
+    portee: ajustement
+    statut: verifie
+    population: établissements de financement participatif, transporteurs ferroviaires
+    nature: >
+      La loi de finances 2016 ajoute au taux de 10 % les opérations de financement réalisées dans le cadre des
+      contrats « Mourabaha » et « Ijara Mountahia Bitamlik », ce dernier pour l'acquisition de l'habitation
+      personnelle par des personnes physiques. Au taux de 14 %, elle exclut le transport ferroviaire des opérations de
+      transport de voyageurs et de marchandises.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2016 (المرابحة، الإجارة المنتهية بالتمليك، النقل السككي)"
+        nature: "يضيف قانون المالية 2016 إلى قائمة سعر 10 في المائة عمليات التمويل المنجزة في إطار عقود «المرابحة» و«إجارة منتهية بالتمليك» بالنسبة لاقتناء السكن الشخصي من طرف أشخاص ذاتيين. ويستثني من عمليات نقل المسافرين والبضائع الخاضعة لسعر 14 في المائة عمليات النقل السككي."
+    textes:
+      - titre: "Loi de finances n° 70-15 pour l'année budgétaire 2016 (article 8-I : code général des impôts, art. 99)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 70.15 للسنة المالية 2016"
+            article: "المادة 8-I (المادة 99)، ص. 4834 (النشرة الفرنسية)"
+        article: "art. 8-I (art. 99), p. 4834"
+        jo: "BO n° 6423 bis du 9 rabii I 1437 (21 décembre 2015), édition de traduction officielle, p. 4834"
+        lecture: "image, p. 10 du PDF (lu le 2026-12-31)"
+        cle: bo-6423bis-2015
+      - titre: "Loi de finances n° 70-15 pour l'année budgétaire 2016 (article 8-I : code général des impôts, art. 99) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 70.15 للسنة المالية 2016"
+            article: "المادة 8-I (المادة 99)، ص. 10089؛ مطلع المادة 8-I، ص. 10084"
+        article: "art. 8-I (art. 99), p. 10089 ; en-tête de l'art. 8-I, p. 10084"
+        jo: "BO (édition générale, en arabe) n° 6423 du 9 rabii I 1437 (21 décembre 2015), p. 10084 et 10089"
+        lecture: "image, p. 11 du PDF (lu le 2026-12-31)"
+        cle: bo-6423-2015-ar
+
+  - id: lf-2017-listes
+    periode: à compter du 12 juin 2017 (hébergement et restauration)
+    date_effet: "2017-06-12"        # l'art. 6-I ne porte pas de date et les « dates d'effet » de la loi ne visent pas l'art. 99 : date du BO, comme pour les autres mesures de cette loi publiée en cours d'année
+    portee: ajustement
+    statut: verifie
+    population: hôtels, restaurants
+    nature: >
+      La loi de finances 2017 réunit, au taux de 10 %, les alinéas de l'hôtellerie et de la restauration (fourniture
+      de logements et ventes à consommer sur place des hôtels à voyageurs, restaurants, restauration collective) sous
+      une formule unique : « les opérations d'hébergement et de restauration ».
+    traductions:
+      ar:
+        periode: "ابتداء من 12 يونيو 2017 (الإيواء والمطعم)"
+        nature: "يجمع قانون المالية 2017، في قائمة سعر 10 في المائة، البنود الخاصة بالفنادق والمطاعم تحت عبارة واحدة: «عمليات الإيواء وخدمات المطعم»."
+    textes:
+      - titre: "Loi de finances n° 73-16 pour l'année budgétaire 2017 (article 6-I : code général des impôts, art. 99-2°)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 73.16 للسنة المالية 2017"
+            article: "المادة 6-I (المادة 99)، ص. 689-690 (النشرة الفرنسية)"
+        article: "art. 6-I (art. 99), p. 689-690"
+        jo: "BO n° 6577 bis du 17 ramadan 1438 (12 juin 2017), édition de traduction officielle, p. 689-690"
+        lecture: "image, p. 17-18 du PDF (lu le 2026-12-31)"
+        cle: bo-6577bis-2017
+      - titre: "Loi de finances n° 73-16 pour l'année budgétaire 2017 (article 6-I : code général des impôts, art. 99-2°) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 73.16 للسنة المالية 2017"
+            article: "المادة 6-I (المادة 99)، ص. 3474"
+        article: "art. 6-I (art. 99), p. 3474"
+        jo: "BO (édition générale, en arabe) n° 6577 du 17 ramadan 1438 (12 juin 2017), p. 3474"
+        lecture: "image, p. 20 du PDF (lu le 2026-12-31)"
+        cle: bo-6577-2017-ar
+
+  - id: lf-2020-listes
+    periode: à compter du 1er janvier 2020 (cafés, billets de spectacles, huile de palme, Salam et Istisna'a, tarières)
+    date_effet: "2020-01-01"        # art. 6-I : « A compter du 1er janvier 2020 » (p. 2403 ; édition arabe, p. 11094, image)
+    portee: ajustement
+    statut: verifie
+    population: exploitants de cafés, musées, cinémas et théâtres, vendeurs d'huile, établissements de financement participatif
+    nature: >
+      La loi de finances 2020 ajoute au taux de 10 % les prestations fournies par les exploitants de cafés, la vente
+      des billets d'entrée aux musées, cinéma et théâtre et les contrats « Salam » et « Istisna'a » à côté de la «
+      Mourabaha ». Elle exclut l'huile de palme des huiles fluides alimentaires et abroge, dans la liste des matériels
+      agricoles, l'alinéa des tarières.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2020 (المقاهي، تذاكر المتاحف والسينما والمسرح، زيت النخيل، السلم والاستصناع، الثاقبات)"
+        nature: "يضيف قانون المالية 2020 إلى قائمة سعر 10 في المائة الخدمات المقدمة من طرف المقاهي، وعمليات بيع تذاكر دخول المتاحف والسينما والمسرح، وعقدي «السلم» و«الاستصناع» إلى جانب «المرابحة». ويستثني زيت النخيل من الزيوت السائلة الغذائية، وينسخ الثاقبات من قائمة المعدات الفلاحية."
+    textes:
+      - titre: "Loi de finances n° 70-19 pour l'année budgétaire 2020 (article 6-I : code général des impôts, art. 99-2°)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 70.19 للسنة المالية 2020"
+            article: "المادة 6-I (المادة 99)، ص. 2409-2410؛ مطلع المادة 6-I، ص. 2403 (النشرة الفرنسية)"
+        article: "art. 6-I (art. 99), p. 2409-2410 ; en-tête de l'art. 6-I, p. 2403"
+        jo: "BO n° 6838 bis du 17 rabii II 1441 (14 décembre 2019), édition de traduction officielle, p. 2403 et 2409-2410"
+        lecture: "image, p. 15-16 du PDF (lu le 2026-12-31) ; l'alinéa abrogé est identifié par sa place, entre les abreuvoirs automatiques et les polymères"
+        cle: bo-6838bis-2019
+      - titre: "Loi de finances n° 70-19 pour l'année budgétaire 2020 (article 6-I : code général des impôts, art. 99-2°) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 70.19 للسنة المالية 2020"
+            article: "المادة 6-I (المادة 99)، ص. 11103؛ مطلع المادة 6-I، ص. 11094"
+        article: "art. 6-I (art. 99), p. 11103 ; en-tête de l'art. 6-I, p. 11094"
+        jo: "BO (édition générale, en arabe) n° 6838 bis du 17 rabii II 1441 (14 décembre 2019), p. 11094 et 11103"
+        lecture: "image, p. 19 du PDF (lu le 2026-12-31)"
+        cle: bo-6838bis-2019-ar
+
+  - id: lf-2021-listes
+    periode: à compter du 1er janvier 2021 (chauffe-eau solaires)
+    date_effet: "2021-01-01"        # art. 6-I : « A compter du 1er janvier 2021 » (p. 2046 ; édition arabe, p. 8370, image)
+    portee: ajustement
+    statut: verifie
+    population: vendeurs de chauffe-eau solaires et de panneaux photovoltaïques
+    nature: >
+      La loi de finances 2021 abroge l'alinéa des chauffe-eau solaires au taux de 10 % ; elle exonère sans droit à
+      déduction les panneaux photovoltaïques et les chauffe-eau solaires (article 91-I-C-7° et 8°).
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2021 (المسخنات الشمسية)"
+        nature: "ينسخ قانون المالية 2021 بند المسخنات الشمسية من قائمة سعر 10 في المائة، ويعفي الألواح الشمسية والمسخنات الشمسية من الضريبة دون الحق في الخصم (المادة 91-I-جيم-7° و8°)."
+    textes:
+      - titre: "Loi de finances n° 65-20 pour l'année budgétaire 2021 (article 6-I : code général des impôts, art. 91-I-C et 99-2°)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 65.20 للسنة المالية 2021"
+            article: "المادة 6-I (المادة 91-I-جيم-7° و8°، المادة 99)، ص. 2049؛ مطلع المادة 6-I، ص. 2046 (النشرة الفرنسية)"
+        article: "art. 6-I (art. 91-I-C-7° et 8°, art. 99), p. 2049 ; en-tête de l'art. 6-I, p. 2046"
+        jo: "BO n° 6944 bis du 3 joumada I 1442 (18 décembre 2020), édition de traduction officielle, p. 2046 et 2049"
+        lecture: "image, p. 25 du PDF (lu le 2026-12-31) ; l'alinéa abrogé est identifié par sa place, entre les pâtes alimentaires et les aliments du bétail"
+        cle: bo-6944bis-2020
+      - titre: "Loi de finances n° 65-20 pour l'année budgétaire 2021 (article 6-I : code général des impôts, art. 99-2°) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 65.20 للسنة المالية 2021"
+            article: "المادة 6-I (المادة 99)، ص. 8375؛ مطلع المادة 6-I، ص. 8370"
+        article: "art. 6-I (art. 99), p. 8375 ; en-tête de l'art. 6-I, p. 8370"
+        jo: "BO (édition générale, en arabe) n° 6944 bis du 3 joumada I 1442 (18 décembre 2020), p. 8370 et 8375"
+        lecture: "image, p. 29 du PDF (lu le 2026-12-31) ; l'article 91-I-C de l'édition arabe n'a pas été relu"
+        cle: bo-6944bis-2020-ar
+
+  - id: lf-2022-listes
+    periode: à compter du 1er janvier 2022 (panneaux photovoltaïques, chauffe-eau solaires)
+    date_effet: "2022-01-01"        # art. 6-I : « A compter du 1er janvier 2022 » (p. 2618 ; édition arabe, p. 10496, image)
+    portee: ajustement
+    statut: verifie
+    population: vendeurs de panneaux photovoltaïques et de chauffe-eau solaires
+    nature: >
+      La loi de finances 2022 place les panneaux photovoltaïques et les chauffe-eau solaires au taux de 10 % avec
+      droit à déduction.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2022 (الألواح الشمسية، السخانات الشمسية)"
+        nature: "يدرج قانون المالية 2022 الألواح الشمسية والسخانات الشمسية في قائمة سعر 10 في المائة مع الحق في الخصم."
+    textes:
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 6-I : code général des impôts, art. 99-2°)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 6-I (المادة 99)، ص. 2619؛ مطلع المادة 6-I، ص. 2618 (النشرة الفرنسية)"
+        article: "art. 6-I (art. 99), p. 2619 ; en-tête de l'art. 6-I, p. 2618"
+        jo: "BO n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), édition de traduction officielle, p. 2618-2619"
+        lecture: "image, p. 15 du PDF (lu le 2026-12-31)"
+        cle: bo-7049bis-2021
+      - titre: "Loi de finances n° 76-21 pour l'année budgétaire 2022 (article 6-I : code général des impôts, art. 99-2°) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 76.21 للسنة المالية 2022"
+            article: "المادة 6-I (المادة 99)، ص. 10498؛ مطلع المادة 6-I، ص. 10496"
+        article: "art. 6-I (art. 99), p. 10498 ; en-tête de l'art. 6-I, p. 10496"
+        jo: "BO (édition générale, en arabe) n° 7049 bis du 15 joumada I 1443 (20 décembre 2021), p. 10496 et 10498"
+        lecture: "image, p. 16 du PDF (lu le 2026-12-31) ; « السخانات الشمسية » (les lois de 2014 et 2015 écrivent « المسخنات الشمسية »)"
+        cle: bo-7049bis-2021-ar
+
+  - id: lf-2023-listes
+    periode: à compter du 1er janvier 2023 (professions libérales de l'article 89-I-12°)
+    date_effet: "2023-01-01"        # art. 6-I : « A compter du 1er janvier 2023 » (p. 2150 ; édition arabe, p. 8215, image)
+    portee: ajustement
+    statut: verifie
+    population: avocats, interprètes, notaires, adouls, huissiers de justice, vétérinaires
+    nature: >
+      La loi de finances 2023 abroge, au taux de 10 %, l'alinéa des opérations effectuées dans le cadre de leur
+      profession par les personnes visées à l'article 89-I-12°-a) et c), c'est-à-dire les avocats, interprètes,
+      notaires, adouls et huissiers de justice et les vétérinaires. Ces opérations relèvent dès lors du taux normal de
+      20 %.
+    traductions:
+      ar:
+        periode: "ابتداء من فاتح يناير 2023 (المهن المشار إليها في المادة 89-I-12°)"
+        nature: "ينسخ قانون المالية 2023 من قائمة سعر 10 في المائة بند العمليات التي ينجزها الأشخاص المشار إليهم في المادة 89-I-12° أ) وج) في نطاق مزاولة مهنتهم. فتخضع هذه العمليات منذئذ للسعر العادي البالغ 20 في المائة."
+    textes:
+      - titre: "Loi de finances n° 50-22 pour l'année budgétaire 2023 (article 6-I : code général des impôts, art. 99-2°)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 50.22 للسنة المالية 2023"
+            article: "المادة 6-I (المادة 99)، ص. 2158؛ مطلع المادة 6-I، ص. 2150 (النشرة الفرنسية)"
+        article: "art. 6-I (art. 99), p. 2158 ; en-tête de l'art. 6-I, p. 2150"
+        jo: "BO n° 7154 bis du 28 joumada I 1444 (23 décembre 2022), édition de traduction officielle, p. 2150 et 2158"
+        lecture: "image, p. 32 du PDF (lu le 2026-12-31) ; l'alinéa abrogé est identifié par sa place, entre les OPCVM et les matériels agricoles ; professions de l'art. 89-I-12°-a) et c) lues dans le code de 2007 (BO 5487 bis, p. 41)"
+        cle: bo-7154bis-2022
+      - titre: "Loi de finances n° 50-22 pour l'année budgétaire 2023 (article 6-I : code général des impôts, art. 99-2°) (texte du BO en arabe)"
+        traductions:
+          ar:
+            titre: "قانون المالية رقم 50.22 للسنة المالية 2023"
+            article: "المادة 6-I (المادة 99)، ص. 8224-8225؛ مطلع المادة 6-I، ص. 8215"
+        article: "art. 6-I (art. 99), p. 8224-8225 ; en-tête de l'art. 6-I, p. 8215"
+        jo: "BO (édition générale, en arabe) n° 7154 bis du 28 joumada I 1444 (23 décembre 2022), p. 8215 et 8224-8225"
+        lecture: "image, p. 36-37 du PDF (lu le 2026-12-31)"
+        cle: bo-7154bis-2022-ar
   - id: lf-2024-deux-taux
     periode: depuis le 1er janvier 2024
     date_effet: "2024-01-01"        # art. 6-I de la loi : « A compter du 1er janvier 2024 » (p. 2928)
