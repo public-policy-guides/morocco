@@ -147,16 +147,20 @@ etapes:
       31-14 fixe la subvention unitaire du gasoil pour 2014 : 2,15 DH le litre à partir du 16 janvier,
       1,70 à partir du 16 avril, 1,25 à partir du 16 juillet, 0,80 à partir du 16 octobre. L'arrêté 98-14
       fixe les prix de vente maxima : supercarburant 1 202,00 DH/hl, gasoil 854,00 DH/hl, fuel-oil n° 2
-      4 944,42 DH/t, à compter du 16 janvier 2014 à zéro heure.
+      4 944,42 DH/t, à compter du 16 janvier 2014 à zéro heure. Les annexes de l'arrêté 3-01-14 donnent la
+      formule : prix de reprise comme en 2015 (annexe 1) ; prix de vente comprenant, outre la taxe intérieure de
+      consommation, la TVA et les frais et marges de distribution, une marge « spéciale » de financement des
+      stocks, une ligne de péréquation et un « compte d'ajustement des prix » (annexe 2), lignes que l'arrêté
+      4554-14 ne reprend plus en 2015.
     traductions:
       ar:
         periode: "من 16 يناير إلى 31 دجنبر 2014"
-        nature: "يحدث القرار رقم 3.01.14 نظاما للمقايسة لأسعار الوقود الممتاز والغازوال والفيول رقم 2 (المادتان 1 و2)، ولا ينص على الدعم الأحادي إلا لفائدة الغازوال، ويحدد بقرار مشترك للوزراء المكلفين بالمالية والطاقة والشؤون العامة على أساس الاعتمادات المفتوحة برسم قانون المالية (المادة 4). وينسخ القرار رقم 3.69.13 (المادة 6)، ويعمل به ابتداء من الساعة الأولى ليوم 16 يناير 2014. ويحدد القرار المشترك رقم 31.14 الدعم الأحادي الموجه لفائدة الغازوال بالنسبة لسنة 2014 في 2,15 درهم للتر ابتداء من 16 يناير، و1,70 ابتداء من 16 أبريل، و1,25 ابتداء من 16 يوليو، و0,80 ابتداء من 16 أكتوبر. ويحدد القرار رقم 98.14 أسعار البيع القصوى: الوقود الممتاز 1202,00 درهما للهكتولتر، والغازوال 854,00 درهما للهكتولتر، والفيول رقم 2 4944,42 درهما للطن، ابتداء من الساعة الأولى من يوم 16 يناير 2014."
+        nature: "يحدث القرار رقم 3.01.14 نظاما للمقايسة لأسعار الوقود الممتاز والغازوال والفيول رقم 2 (المادتان 1 و2)، ولا ينص على الدعم الأحادي إلا لفائدة الغازوال، ويحدد بقرار مشترك للوزراء المكلفين بالمالية والطاقة والشؤون العامة على أساس الاعتمادات المفتوحة برسم قانون المالية (المادة 4). وينسخ القرار رقم 3.69.13 (المادة 6)، ويعمل به ابتداء من الساعة الأولى ليوم 16 يناير 2014. ويحدد القرار المشترك رقم 31.14 الدعم الأحادي الموجه لفائدة الغازوال بالنسبة لسنة 2014 في 2,15 درهم للتر ابتداء من 16 يناير، و1,70 ابتداء من 16 أبريل، و1,25 ابتداء من 16 يوليو، و0,80 ابتداء من 16 أكتوبر. ويحدد القرار رقم 98.14 أسعار البيع القصوى: الوقود الممتاز 1202,00 درهما للهكتولتر، والغازوال 854,00 درهما للهكتولتر، والفيول رقم 2 4944,42 درهما للطن، ابتداء من الساعة الأولى من يوم 16 يناير 2014. وتحدد ملاحق القرار رقم 3.01.14 صيغة الأسعار: سعر الشراء كما في 2015 (الملحق رقم 1)؛ وسعر البيع الذي يتضمن، إلى جانب الرسم الداخلي على الاستهلاك والضريبة على القيمة المضافة ومصاريف وهوامش التوزيع، «الهامش الخاص لتمويل المخزونات» و«المعادلة» و«حساب تقويم الأسعار» (الملحق رقم 2)، وهي سطور لم يعد القرار رقم 4554.14 يتضمنها في 2015."
     textes:
       - titre: "Arrêté du Chef du gouvernement n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides"
         article: "art. 1 à 6"
         jo: "BO n° 6222 du 14 rabii I 1435 (16 janvier 2014), édition de traduction officielle, p. 270"
-        lecture: "image, p. 20 du PDF (lu le 2026-12-31) ; annexes des structures de prix (p. 271-272) non lues"
+        lecture: "image, p. 20 du PDF (lu le 2026-12-31) ; annexes 1 et 2 (structures de prix), p. 271-272, lues sur l'image le 2026-12-31"
         cle: bo-6222-2014
         traductions:
           ar:
@@ -183,7 +187,7 @@ etapes:
       - titre: "Arrêté du Chef du gouvernement n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides (texte du BO en arabe)"
         article: "art. 1 à 6, p. 184-185"
         jo: "BO (édition générale, en arabe) n° 6222 du 14 rabii I 1435 (16 janvier 2014), p. 184-185"
-        lecture: "image, p. 2-3 du PDF (lu le 2026-12-31) ; le fascicule numérisé ne compte que 7 pages (p. 184-189) ; annexes p. 186-187 non transcrites"
+        lecture: "image, p. 2-3 du PDF (lu le 2026-12-31) ; le fascicule numérisé ne compte que 7 pages (p. 184-189) ; annexes 1 et 2, p. 186-187, lues sur l'image le 2026-12-31 (chiffres de l'annexe 1 identiques au français ; « المعادلة » pour la péréquation, « حساب تقويم الأسعار » pour le compte d'ajustement des prix)"
         cle: bo-6222-2014-ar
         traductions:
           ar:
