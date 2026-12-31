@@ -115,7 +115,7 @@ etapes:
       - titre: "Arrêté du Chef du gouvernement n° 3-69-13 du 11 chaoual 1434 (19 août 2013) instituant un système d'indexation partielle des prix de certains combustibles liquides"
         article: "art. 1 à 5"
         jo: "BO n° 6184 du 28 chaoual 1434 (5 septembre 2013), édition de traduction officielle, p. 2293-2294"
-        lecture: "image, p. 15-16 du PDF (lu le 2026-12-31) ; sommaire lu p. 1. Correction de l'incohérence de date relevée précédemment (28 chaoual 1434 = date du BO, 5 septembre 2013 ; l'arrêté est du 11 chaoual 1434, 19 août 2013)"
+        lecture: "image, p. 15-16 du PDF (lu le 2026-12-31) ; sommaire lu p. 1. Correction de l'incohérence de date relevée précédemment (28 chaoual 1434 = date du BO, 5 septembre 2013 ; l'arrêté est du 11 chaoual 1434, 19 août 2013). Art. 3 (p. 2294) : prix révisés « le 16 de chaque mois à zéro heure », soit la leçon de l'édition arabe corrigée par l'erratum du BO ar 6189 ; aucun rectificatif dans l'édition française (recherche plein texte LegiMaroc « 3-69-13 », 31/12/2026 : cinq BO fr, 6184, 6188, 6196, 6206, 6222, sans erratum)"
         cle: bo-6184-2013
         traductions:
           ar:
@@ -281,7 +281,9 @@ etapes:
       (art. 5) et abroge l'arrêté 2380-06. Ces textes ne mentionnent plus de subvention unitaire ; les
       annexes de structure des prix ne sont pas lues. L'arrêté 3086-14 fixe la liste des biens, produits et
       services dont les prix sont réglementés (annexe 1) : notamment la farine nationale de blé tendre, le
-      sucre et les « combustibles liquides et gazeux » ; le butane n'y est pas nommé. Deux lectures de la
+      sucre et les « combustibles liquides et gazeux » ; le butane n'y est pas nommé. L'annexe 2 fixe les
+      biens et services à caractère local : transport urbain des personnes par autobus, transport par taxis
+      de première et deuxième catégorie et transport mixte de personnes. Deux lectures de la
       fin du soutien coexistent : (a) fin de l'indexation avec subvention au 1er janvier 2015 (textes lus) ;
       (b) libéralisation totale des prix des carburants au 1er décembre 2015, énoncée par un rapport du
       ministère des Finances (extrait de recherche, rapport PLF 2017) : cette seconde date n'est pas
@@ -291,7 +293,7 @@ etapes:
     traductions:
       ar:
         periode: "منذ فاتح يناير 2015"
-        nature: "ينسخ القرار رقم 3.471.14 القرار رقم 3.01.14 (المادة 1)، ويعمل به ابتداء من الساعة الأولى من يوم فاتح يناير 2015 (المادة 2). ويحدد القرار رقم 4554.14، بناء على الاتفاقية الموقعة بين الحكومة ومهنيي القطاع النفطي بتاريخ 26 دجنبر 2014، الأسعار القصوى للشراء وأسعار البيع القصوى للعموم في اليوم الأول والسادس عشر من كل شهر (المادتان 1 و2)، ومصاريف وهوامش التوزيع بالجملة وهوامش البيع بالتقسيط (المادة 3)، ويعمل به ابتداء من الساعة الأولى من فاتح يناير 2015 (المادة 5). ولا يذكر هذان النصان أي دعم أحادي، ولم تُقرأ ملاحق بنية الأسعار. ويحدد القرار رقم 3086.14 قائمة السلع والمنتوجات والخدمات المنظمة أسعارها (الملحق 1)، ومنها الدقيق الوطني للقمح الطري والسكر و«المحروقات السائلة والغازية»، ولا يسمى فيها غاز البوتان. أما التحرير الكلي لأسعار المحروقات في فاتح دجنبر 2015، الوارد في تقرير لوزارة الاقتصاد والمالية (مشروع قانون المالية 2017)، فلا يثبته نص مقروء. وبعد ذلك لم يعد الصندوق يدعم إلا غاز البوتان والسكر والدقيق الوطني للقمح الطري (مشروعا قانوني المالية 2026 و2027، مصدر ميزانياتي لا قانوني)."
+        nature: "ينسخ القرار رقم 3.471.14 القرار رقم 3.01.14 (المادة 1)، ويعمل به ابتداء من الساعة الأولى من يوم فاتح يناير 2015 (المادة 2). ويحدد القرار رقم 4554.14، بناء على الاتفاقية الموقعة بين الحكومة ومهنيي القطاع النفطي بتاريخ 26 دجنبر 2014، الأسعار القصوى للشراء وأسعار البيع القصوى للعموم في اليوم الأول والسادس عشر من كل شهر (المادتان 1 و2)، ومصاريف وهوامش التوزيع بالجملة وهوامش البيع بالتقسيط (المادة 3)، ويعمل به ابتداء من الساعة الأولى من فاتح يناير 2015 (المادة 5). ولا يذكر هذان النصان أي دعم أحادي، ولم تُقرأ ملاحق بنية الأسعار. ويحدد القرار رقم 3086.14 قائمة السلع والمنتوجات والخدمات المنظمة أسعارها (الملحق 1)، ومنها الدقيق الوطني للقمح الطري والسكر و«المحروقات السائلة والغازية»، ولا يسمى فيها غاز البوتان. ويحدد الملحق رقم 2 السلع والمنتوجات والخدمات التي تكتسي طابعا محليا: النقل الحضري للأشخاص بواسطة الحافلات، والنقل بواسطة سيارات الأجرة من الصنفين الأول والثاني، والنقل المزدوج للأشخاص. أما التحرير الكلي لأسعار المحروقات في فاتح دجنبر 2015، الوارد في تقرير لوزارة الاقتصاد والمالية (مشروع قانون المالية 2017)، فلا يثبته نص مقروء. وبعد ذلك لم يعد الصندوق يدعم إلا غاز البوتان والسكر والدقيق الوطني للقمح الطري (مشروعا قانوني المالية 2026 و2027، مصدر ميزانياتي لا قانوني)."
     textes:
       - titre: "Arrêté du Chef du gouvernement n° 3-471-14 du 6 rabii I 1436 (29 décembre 2014) abrogeant l'arrêté n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides"
         article: "art. 1 et 2"
@@ -314,7 +316,7 @@ etapes:
       - titre: "Arrêté du ministre délégué auprès du Chef du gouvernement chargé des affaires générales et de la gouvernance n° 3086-14 du 6 rabii I 1436 (29 décembre 2014) fixant la liste des biens, produits et services dont les prix sont réglementés"
         article: "art. 1 et 2, annexes 1 et 2"
         jo: "BO n° 6322 du 1er janvier 2015, édition de traduction officielle, p. 216 (le visa de l'arrêté 4554-14, p. 114, date l'arrêté « du 16 rabii I 1436 (29 décembre 2014) » : la date juste est le 6 rabii I = 29 décembre 2014, comme l'intitulé p. 216)"
-        lecture: "image, p. 216 du PDF (lu le 2026-12-31)"
+        lecture: "image, p. 216 du PDF (lu le 2026-12-31) ; annexe 2 (caractère local) complète sur la page : trois lignes, puis la mention de l'édition arabe"
         cle: bo-6322-2015
         traductions:
           ar:
@@ -341,7 +343,7 @@ etapes:
       - titre: "Arrêté n° 3086-14 du 6 rabii I 1436 (29 décembre 2014) fixant la liste des biens, produits et services dont les prix sont réglementés (texte du BO en arabe)"
         article: "art. 1 et 2, annexes 1 et 2, p. 8789"
         jo: "BO (édition générale, en arabe) n° 6321 bis du 7 rabii I 1436 (30 décembre 2014), p. 8789"
-        lecture: "image, p. 15 du PDF (lu le 2026-12-31) ; annexe 1 : « المحروقات السائلة والغازية », sans mention du butane"
+        lecture: "image, p. 15 du PDF (lu le 2026-12-31) ; annexe 1 : « المحروقات السائلة والغازية », sans mention du butane ; annexe 2 complète sur la page (trois lignes, comme le fr)"
         cle: bo-6321bis-2014-ar
         traductions:
           ar:

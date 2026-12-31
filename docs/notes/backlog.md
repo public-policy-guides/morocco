@@ -47,9 +47,9 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     [x] Compensation (relais 124) : éditions ar des 7 BO lues sur l'image (1483/1941, 3388 bis/1977, 6182/2013 + erratum 6189,
         6222, 6276, 6314, 6321 bis/2014 ; note /tmp/comp-ar/note.md) ; titres ar des 11 textes, 11 entrées « texte du BO en arabe »,
         traductions ar des 6 étapes ; 7 clés au registre ; bo-6280/6314/6322 aux adresses officielles. Constats : 1941 ar = « صندوق تعديل
-        الأسعار » ; BO fr 6314 renvoie à tort au BO ar 6310 ; visa « 28 safar » dans 4554.14 ar. [ ] Restes : vérifier au fr l'erratum
-        du BO ar 6189 (art. 3 de 3-69-13 ; BO fr 2013 sans couche texte, sommaires à lire) ; [x] visa de 4554-14 : le fr (BO 6322
-        p. 114, image) dit « 8 safar 1436 », le « 28 » est propre à l'édition ar ; marges de l'art. 3 identiques ; annexe 2 de 3086-14 (complète ?) ; annexes de prix (3-01-14, 4554-14) ;
+        الأسعار » ; BO fr 6314 renvoie à tort au BO ar 6310 ; visa « 28 safar » dans 4554.14 ar. [x] erratum du BO ar 6189 (relais 127) : le fr
+        (BO 6184 p. 2294, image) dit déjà « le 16 de chaque mois à zéro heure » = ar corrigé ; aucun rectificatif fr (LegiMaroc plein texte) ; [ ] Restes : [x] visa de 4554-14 : le fr (BO 6322
+        p. 114, image) dit « 8 safar 1436 », le « 28 » est propre à l'édition ar ; marges de l'art. 3 identiques ; [x] annexe 2 de 3086-14 complète (relais 127 : BO fr 6322 p. 216 et ar 6321 bis p. 8789, images : autobus urbains, taxis 1re et 2e catégorie, transport mixte ; versée au dispositif fr + ar) ; [ ] annexes de prix (3-01-14, 4554-14) ;
         texte du 1/12/2015 (libéralisation, extrait de rapport seul) ; TODO de compensation/index.qmd à rafraîchir ;
         [x] bo-6280-2014, bo-6314-2014, bo-6322-2015 : adresses officielles (relais 124).
     retraites.yml : 15 étapes (1971-2025) lues sur l'image ; 14 entrées au registre. Niveaux du noyau : 5/5 au niveau 3
@@ -82,7 +82,7 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         I-B autres 214/50 %/500, calendrier I-B 2014 332/40 %/533 et 2015 462/25 %/567) ; LF 2017 (BO fr 6577 bis p. 679 / ar 6577 p. 3463,
         image : I-A 315/25 %/386 au 12/6/2017, date du BO faute de date d'effet ; 2018 388/476 ; 2019 prévu 462/567, remplacé par la ligne
         unique de la LF 2019 à 630) ; LF 2014-2016 et 2018 sans changement de la ligne I (texte OCR) ; [ ] cigarettes avant 2013 (LF 2012
-        et antérieures : OCR des BO fr 2008-2011 incomplet, à reprendre après le lot) ; [x] plancher de recettes (LF 2013 art. 5-III 53,6 %, p. 3022 / ar 6692 ;
+        et antérieures : LF 2010 BO 5800 bis sans OCR ; LF 2011 et LF 2012 absentes du corpus, capture SGG à faire ; à reprendre après le lot) ; [x] plancher de recettes (LF 2013 art. 5-III 53,6 %, p. 3022 / ar 6692 ;
         LF 2019 art. 5-II 58 %, p. 1968 / ar 9617 ; LF 2021 art. 5-II, p. 2045 / ar 8370 ; abrogé LF 2022 art. 5-II, p. 2617 / ar 10496 ; images)
         versé au chapitre fr + ar (relais 126) ; [x] décret 2-96-629
         (relais 123 : BO fr 4400 p. 443 / ar p. 1450 ; gasoil seul 242,2 DH/hl, pas de date d'effet ; versé fr + ar) ; [x] dahir
