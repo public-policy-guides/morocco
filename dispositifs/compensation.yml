@@ -147,16 +147,20 @@ etapes:
       31-14 fixe la subvention unitaire du gasoil pour 2014 : 2,15 DH le litre à partir du 16 janvier,
       1,70 à partir du 16 avril, 1,25 à partir du 16 juillet, 0,80 à partir du 16 octobre. L'arrêté 98-14
       fixe les prix de vente maxima : supercarburant 1 202,00 DH/hl, gasoil 854,00 DH/hl, fuel-oil n° 2
-      4 944,42 DH/t, à compter du 16 janvier 2014 à zéro heure.
+      4 944,42 DH/t, à compter du 16 janvier 2014 à zéro heure. Les annexes de l'arrêté 3-01-14 donnent la
+      formule : prix de reprise comme en 2015 (annexe 1) ; prix de vente comprenant, outre la taxe intérieure de
+      consommation, la TVA et les frais et marges de distribution, une marge « spéciale » de financement des
+      stocks, une ligne de péréquation et un « compte d'ajustement des prix » (annexe 2), lignes que l'arrêté
+      4554-14 ne reprend plus en 2015.
     traductions:
       ar:
         periode: "من 16 يناير إلى 31 دجنبر 2014"
-        nature: "يحدث القرار رقم 3.01.14 نظاما للمقايسة لأسعار الوقود الممتاز والغازوال والفيول رقم 2 (المادتان 1 و2)، ولا ينص على الدعم الأحادي إلا لفائدة الغازوال، ويحدد بقرار مشترك للوزراء المكلفين بالمالية والطاقة والشؤون العامة على أساس الاعتمادات المفتوحة برسم قانون المالية (المادة 4). وينسخ القرار رقم 3.69.13 (المادة 6)، ويعمل به ابتداء من الساعة الأولى ليوم 16 يناير 2014. ويحدد القرار المشترك رقم 31.14 الدعم الأحادي الموجه لفائدة الغازوال بالنسبة لسنة 2014 في 2,15 درهم للتر ابتداء من 16 يناير، و1,70 ابتداء من 16 أبريل، و1,25 ابتداء من 16 يوليو، و0,80 ابتداء من 16 أكتوبر. ويحدد القرار رقم 98.14 أسعار البيع القصوى: الوقود الممتاز 1202,00 درهما للهكتولتر، والغازوال 854,00 درهما للهكتولتر، والفيول رقم 2 4944,42 درهما للطن، ابتداء من الساعة الأولى من يوم 16 يناير 2014."
+        nature: "يحدث القرار رقم 3.01.14 نظاما للمقايسة لأسعار الوقود الممتاز والغازوال والفيول رقم 2 (المادتان 1 و2)، ولا ينص على الدعم الأحادي إلا لفائدة الغازوال، ويحدد بقرار مشترك للوزراء المكلفين بالمالية والطاقة والشؤون العامة على أساس الاعتمادات المفتوحة برسم قانون المالية (المادة 4). وينسخ القرار رقم 3.69.13 (المادة 6)، ويعمل به ابتداء من الساعة الأولى ليوم 16 يناير 2014. ويحدد القرار المشترك رقم 31.14 الدعم الأحادي الموجه لفائدة الغازوال بالنسبة لسنة 2014 في 2,15 درهم للتر ابتداء من 16 يناير، و1,70 ابتداء من 16 أبريل، و1,25 ابتداء من 16 يوليو، و0,80 ابتداء من 16 أكتوبر. ويحدد القرار رقم 98.14 أسعار البيع القصوى: الوقود الممتاز 1202,00 درهما للهكتولتر، والغازوال 854,00 درهما للهكتولتر، والفيول رقم 2 4944,42 درهما للطن، ابتداء من الساعة الأولى من يوم 16 يناير 2014. وتحدد ملاحق القرار رقم 3.01.14 صيغة الأسعار: سعر الشراء كما في 2015 (الملحق رقم 1)؛ وسعر البيع الذي يتضمن، إلى جانب الرسم الداخلي على الاستهلاك والضريبة على القيمة المضافة ومصاريف وهوامش التوزيع، «الهامش الخاص لتمويل المخزونات» و«المعادلة» و«حساب تقويم الأسعار» (الملحق رقم 2)، وهي سطور لم يعد القرار رقم 4554.14 يتضمنها في 2015."
     textes:
       - titre: "Arrêté du Chef du gouvernement n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides"
         article: "art. 1 à 6"
         jo: "BO n° 6222 du 14 rabii I 1435 (16 janvier 2014), édition de traduction officielle, p. 270"
-        lecture: "image, p. 20 du PDF (lu le 2026-12-31) ; annexes des structures de prix (p. 271-272) non lues"
+        lecture: "image, p. 20 du PDF (lu le 2026-12-31) ; annexes 1 et 2 (structures de prix), p. 271-272, lues sur l'image le 2026-12-31"
         cle: bo-6222-2014
         traductions:
           ar:
@@ -183,7 +187,7 @@ etapes:
       - titre: "Arrêté du Chef du gouvernement n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides (texte du BO en arabe)"
         article: "art. 1 à 6, p. 184-185"
         jo: "BO (édition générale, en arabe) n° 6222 du 14 rabii I 1435 (16 janvier 2014), p. 184-185"
-        lecture: "image, p. 2-3 du PDF (lu le 2026-12-31) ; le fascicule numérisé ne compte que 7 pages (p. 184-189) ; annexes p. 186-187 non transcrites"
+        lecture: "image, p. 2-3 du PDF (lu le 2026-12-31) ; le fascicule numérisé ne compte que 7 pages (p. 184-189) ; annexes 1 et 2, p. 186-187, lues sur l'image le 2026-12-31 (chiffres de l'annexe 1 identiques au français ; « المعادلة » pour la péréquation, « حساب تقويم الأسعار » pour le compte d'ajustement des prix)"
         cle: bo-6222-2014-ar
         traductions:
           ar:
@@ -278,8 +282,14 @@ etapes:
       et les professionnels du secteur, fixe les prix de reprise maxima et les prix de vente de base maxima
       des combustibles liquides les 1er et 16 de chaque mois (art. 1 et 2), avec des frais de distribution
       en gros et des marges de détail définis (art. 3) ; il prend effet le 1er janvier 2015 à zéro heure
-      (art. 5) et abroge l'arrêté 2380-06. Ces textes ne mentionnent plus de subvention unitaire ; les
-      annexes de structure des prix ne sont pas lues. L'arrêté 3086-14 fixe la liste des biens, produits et
+      (art. 5) et abroge l'arrêté 2380-06. Ces textes ne mentionnent plus de subvention unitaire. Les quatre
+      annexes de l'arrêté 4554-14 donnent la formule des prix : prix de reprise hors taxes égal à la cotation
+      internationale (moyenne sur la quinzaine), plus le fret, les taxes portuaires, des frais d'approche
+      (1,8 % plus 16,60 DH/t), des taxes parafiscales (0,25 %) et la rémunération du stockage (150 DH/t pour
+      le supercarburant et le gasoil, 110 DH/t pour les fuel-oils) (annexe 1) ; prix de vente formé du prix
+      de reprise, de la taxe intérieure de consommation, de la TVA à 10 %, d'un crédit de droit de 0,41 %,
+      des frais et marges de distribution et d'un coulage de 0,5 % au détail (annexe 2) ; différentiels de
+      transport par préfecture ou province pour les produits blancs et noirs (annexes 3 et 4). L'arrêté 3086-14 fixe la liste des biens, produits et
       services dont les prix sont réglementés (annexe 1) : notamment la farine nationale de blé tendre, le
       sucre et les « combustibles liquides et gazeux » ; le butane n'y est pas nommé. L'annexe 2 fixe les
       biens et services à caractère local : transport urbain des personnes par autobus, transport par taxis
@@ -293,7 +303,7 @@ etapes:
     traductions:
       ar:
         periode: "منذ فاتح يناير 2015"
-        nature: "ينسخ القرار رقم 3.471.14 القرار رقم 3.01.14 (المادة 1)، ويعمل به ابتداء من الساعة الأولى من يوم فاتح يناير 2015 (المادة 2). ويحدد القرار رقم 4554.14، بناء على الاتفاقية الموقعة بين الحكومة ومهنيي القطاع النفطي بتاريخ 26 دجنبر 2014، الأسعار القصوى للشراء وأسعار البيع القصوى للعموم في اليوم الأول والسادس عشر من كل شهر (المادتان 1 و2)، ومصاريف وهوامش التوزيع بالجملة وهوامش البيع بالتقسيط (المادة 3)، ويعمل به ابتداء من الساعة الأولى من فاتح يناير 2015 (المادة 5). ولا يذكر هذان النصان أي دعم أحادي، ولم تُقرأ ملاحق بنية الأسعار. ويحدد القرار رقم 3086.14 قائمة السلع والمنتوجات والخدمات المنظمة أسعارها (الملحق 1)، ومنها الدقيق الوطني للقمح الطري والسكر و«المحروقات السائلة والغازية»، ولا يسمى فيها غاز البوتان. ويحدد الملحق رقم 2 السلع والمنتوجات والخدمات التي تكتسي طابعا محليا: النقل الحضري للأشخاص بواسطة الحافلات، والنقل بواسطة سيارات الأجرة من الصنفين الأول والثاني، والنقل المزدوج للأشخاص. أما التحرير الكلي لأسعار المحروقات في فاتح دجنبر 2015، الوارد في تقرير لوزارة الاقتصاد والمالية (مشروع قانون المالية 2017)، فلا يثبته نص مقروء. وبعد ذلك لم يعد الصندوق يدعم إلا غاز البوتان والسكر والدقيق الوطني للقمح الطري (مشروعا قانوني المالية 2026 و2027، مصدر ميزانياتي لا قانوني)."
+        nature: "ينسخ القرار رقم 3.471.14 القرار رقم 3.01.14 (المادة 1)، ويعمل به ابتداء من الساعة الأولى من يوم فاتح يناير 2015 (المادة 2). ويحدد القرار رقم 4554.14، بناء على الاتفاقية الموقعة بين الحكومة ومهنيي القطاع النفطي بتاريخ 26 دجنبر 2014، الأسعار القصوى للشراء وأسعار البيع القصوى للعموم في اليوم الأول والسادس عشر من كل شهر (المادتان 1 و2)، ومصاريف وهوامش التوزيع بالجملة وهوامش البيع بالتقسيط (المادة 3)، ويعمل به ابتداء من الساعة الأولى من فاتح يناير 2015 (المادة 5). ولا يذكر هذان النصان أي دعم أحادي. وتحدد الملاحق الأربعة للقرار رقم 4554.14 صيغة الأسعار: سعر الشراء دون احتساب الرسوم، وهو أسعار السوق الدولية (المعدل الحسابي خلال خمسة عشر يوما)، يضاف إليها الشحن والرسوم المينائية ومصاريف المقاربة (1,8 % و16,60 درهما للطن) ورسم شبه ضريبي (0,25 %) وأجرة التخزين (150 درهما للطن بالنسبة للوقود الممتاز والغازوال، و110 دراهم للطن بالنسبة للفيول) (الملحق رقم 1)؛ وسعر البيع، المكون من سعر الشراء والرسم الداخلي على الاستهلاك والضريبة على القيمة المضافة بنسبة 10 % والقرض المستحق بنسبة 0,41 % ومصاريف وهوامش التوزيع والسيلان عند الباعة بالتقسيط بنسبة 0,5 % (الملحق رقم 2)؛ وفرق نقل المحروقات السائلة حسب العمالة أو الإقليم بالنسبة «للمنتجات البيضاء» و«المنتجات السوداء» (الملحقان رقم 3 و4). ويحدد القرار رقم 3086.14 قائمة السلع والمنتوجات والخدمات المنظمة أسعارها (الملحق 1)، ومنها الدقيق الوطني للقمح الطري والسكر و«المحروقات السائلة والغازية»، ولا يسمى فيها غاز البوتان. ويحدد الملحق رقم 2 السلع والمنتوجات والخدمات التي تكتسي طابعا محليا: النقل الحضري للأشخاص بواسطة الحافلات، والنقل بواسطة سيارات الأجرة من الصنفين الأول والثاني، والنقل المزدوج للأشخاص. أما التحرير الكلي لأسعار المحروقات في فاتح دجنبر 2015، الوارد في تقرير لوزارة الاقتصاد والمالية (مشروع قانون المالية 2017)، فلا يثبته نص مقروء. وبعد ذلك لم يعد الصندوق يدعم إلا غاز البوتان والسكر والدقيق الوطني للقمح الطري (مشروعا قانوني المالية 2026 و2027، مصدر ميزانياتي لا قانوني)."
     textes:
       - titre: "Arrêté du Chef du gouvernement n° 3-471-14 du 6 rabii I 1436 (29 décembre 2014) abrogeant l'arrêté n° 3-01-14 du 13 rabii I 1435 (15 janvier 2014) instituant un système d'indexation des prix de certains combustibles liquides"
         article: "art. 1 et 2"
@@ -307,7 +317,7 @@ etapes:
       - titre: "Arrêté du ministre délégué auprès du Chef du gouvernement chargé des affaires générales et de la gouvernance n° 4554-14 du 6 rabii I 1436 (29 décembre 2014) relatif à la fixation des prix de reprise en raffinerie et de vente des combustibles liquides"
         article: "art. 1 à 5"
         jo: "BO n° 6322 du 1er janvier 2015, édition de traduction officielle, p. 114"
-        lecture: "image, p. 114 du PDF (lu le 2026-12-31) ; annexes (p. 115 et suivantes) non lues"
+        lecture: "image, p. 114 du PDF (lu le 2026-12-31) ; annexes 1 et 2, p. 115-116, lues sur l'image le 2026-12-31 ; annexes 3 et 4 (différentiels de transport), p. 117-118, repérées ; annexe 2 : « Crédit de droit (0.41% de 1.2) »"
         cle: bo-6322-2015
         traductions:
           ar:
@@ -334,7 +344,7 @@ etapes:
       - titre: "Arrêté n° 4554-14 du 6 rabii I 1436 (29 décembre 2014) relatif à la fixation des prix des combustibles liquides (texte du BO en arabe)"
         article: "art. 1 à 5, p. 8778"
         jo: "BO (édition générale, en arabe) n° 6321 bis du 7 rabii I 1436 (30 décembre 2014), p. 8778"
-        lecture: "image, p. 4 du PDF (lu le 2026-12-31) ; le titre arabe ne parle que des prix de vente (« بتحديد أسعار بيع المحروقات السائلة ») ; le visa date le décret 2.14.652 du « 28 » safar 1436 au lieu du 8 ; marges de l'art. 3 : 37,60 et 28,40 DH/hl (gros), 31,60 et 26,40 DH/hl (détail), 90,00 DH/t (fuel-oils) ; annexes (p. 8779-8788) non lues"
+        lecture: "image, p. 4 du PDF (lu le 2026-12-31) ; le titre arabe ne parle que des prix de vente (« بتحديد أسعار بيع المحروقات السائلة ») ; le visa date le décret 2.14.652 du « 28 » safar 1436 au lieu du 8 ; marges de l'art. 3 : 37,60 et 28,40 DH/hl (gros), 31,60 et 26,40 DH/hl (détail), 90,00 DH/t (fuel-oils) ; annexes 1 et 2, p. 8779-8780, lues sur l'image le 2026-12-31 (« القرض المستحق (0.41 % من 2+3) » là où le français dit « de 1.2 ») ; annexes 3 et 4 (فرق نقل المحروقات السائلة، المنتجات البيضاء والسوداء), p. 8781-8782"
         cle: bo-6321bis-2014-ar
         traductions:
           ar:
