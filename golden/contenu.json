@@ -183,18 +183,17 @@
    ]
   },
   "ar/contribute.html": {
-   "empreinte": "8f874e7e1662afada3b1902976d109a9b178c251",
+   "empreinte": "05eef588f6155929786996dee1f48d078c7d6c49",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "c27bc0f93dfb88a57ebec3b36283f7e0ac5b2889",
+   "empreinte_titres": "d099eb8cb36903604034ea0a9735b890a66421bc",
    "figures": 0,
-   "mots_prose": 178,
+   "mots_prose": 156,
    "n_cellules": 0,
    "titres": [
     "المساهمة",
     "كيفية المساهمة",
     "النصوص المطلوبة",
-    "المقاصة ودعم المواد الأساسية",
-    "اشتراكات النظام العام للصندوق الوطني للضمان الاجتماعي (باستثناء التأمين الإجباري الأساسي عن المرض)"
+    "المقاصة ودعم المواد الأساسية"
    ]
   },
   "ar/cotisations_sociales/_glossaire.html": {
@@ -758,18 +757,17 @@
    ]
   },
   "fr/contribute.html": {
-   "empreinte": "15aee999831cccea599e071aa82059456398a8ae",
+   "empreinte": "a98ad1ba21682cb687229c9da6c795cebd8b3f12",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "d0b1ba2534a04845d3e7dc7e08dea34d0051dc5f",
+   "empreinte_titres": "bcf2c6239a233424cacb6d3f96810922cb821887",
    "figures": 0,
-   "mots_prose": 422,
+   "mots_prose": 325,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
     "Comment contribuer",
     "Les textes recherchés",
-    "Caisse de compensation, subventions des produits de base",
-    "Cotisations du régime général de la CNSS (hors AMO)"
+    "Caisse de compensation, subventions des produits de base"
    ]
   },
   "fr/cotisations_sociales/_glossaire.html": {
