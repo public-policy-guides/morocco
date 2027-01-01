@@ -105,13 +105,18 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         versé au chapitre fr + ar (relais 126) ; [x] décret 2-96-629
         (relais 123 : BO fr 4400 p. 443 / ar p. 1450 ; gasoil seul 242,2 DH/hl, pas de date d'effet ; versé fr + ar) ; [x] dahir
         1-77-340 d'origine (BO 3389 bis fr p. 1229 / ar p. 2986 : gasoil 16,40, supercarburant 47,00 DH/hl ; le « une seule
-        modification » du Conseil ne tient pas, dit au chapitre) ; [ ] textes intermédiaires 1977-1996 (16,40 → 222,2 ; 47,00 →
-        376,4) — relais 133 (juriste, note ~/rendus-brouillons/tic7796/note.md, À VÉRIFIER SUR L'IMAGE avant versement) : arrêté 268-91
-        (BO fr 4086 p. 94, effet 26/2/1991 : gasoil 64,05, super 130,38, ordinaire 126,70) ; LF 1995 art. 10-II (BO 4287 bis p. 698, 1/1/1995 :
-        refonte du tableau C, gasoil 222,20, super 376,40, ordinaire 357,20 → le 376,4 vient de la LF 1995, pas de 2-96-629) ; écartés (pas de
-        carburants) : LF 1978 art. 10, arrêtés 1269-78, 777-79, 1019-80, 1214/1215/1216-81, 1014-90, 42-89, 520-89, 1263/1264-92, 827-93,
-        décret 2-95-140 ; BO 3551 « 176,40/143,64 » = prix de reprise. Trous : 1977 → 2/1991 ; LF 1992-1994 (BO 4131, 4183 bis, 4243 bis) et
-        LF 1996 (4339 bis, 4391 bis) non lues ; pistes BO 3566 p. 45, 3973 p. 48, 3577 ; éditions ar non lues ; divergence fr 3,65 / ar 3,55 (huiles brutes « autres ») ; date d'effet du CGI 2007 (dispositions transitoires) ; chapitre :
+        modification » du Conseil ne tient pas, dit au chapitre) ; [x] 1991 et 1995 VERSÉS (PR #312, relais 134, images) : arrêté 268-91 (BO fr 4086 p. 93-94, effet 26/2/1991 : gasoil 64,05, super 130,38,
+        autres 126,70 ; BO ar 4086 p. 269 : arrêté SANS tableau, renvoi à l'édition de traduction officielle) ; LF 1995 art. 10-II (BO fr 4287 bis
+        p. 697-698 / ar p. 2259 : 222,20 / 376,40 / 357,20 au 1/1/1995) ; le 376,4 vient de la LF 1995. Continuité 1991-1996 établie par les
+        articles d'homologation des LF (OCR, ~/rendus-brouillons/tic7796/ocr-lf) : LF 1992 (BO 4131 art. 2-II : 268-91 seul), LF 1993 (4183 bis : 1263/1264-92, A et F),
+        LF 1994 (4243 bis : 827-93, huiles brutes), LF 1996 transitoire (4339 bis : 2-95-140, A et F) ; LF 1996-97 (4391 bis p. 341-342, image) :
+        tableau C au 1/7/1996, gasoil et essences laissés « … » (inchangés), fuel oils 105,38/38,67/84,03, charbons 17,94 ; gaz « autres » 402 au
+        1/7/1997. LF 1991 (4079) n'homologue que 1014-90 (huiles brutes) ; LF 1988 (3923 p. 4, image) : tableau C, huiles brutes 75,00 seules ;
+        LF 1980 (3504 bis) : 1269-78, 777-79 ; LF 1982 (3609 bis) : 1019-80, 933-81, 1214/1215/1216-81. Pistes BO 3566 et 3973 : FAUSSES (rapports
+        BAM). [ ] Reste 1977 → 1989 (gasoil 16,40 → 64,05 ; super 47,00 → 130,38) : pas dans les 8 premières pages des LF 1979-1991 (OCR) ni
+        dans les arrêtés TIC titrés (LegiMaroc) ; chercher plus loin dans les LF 1983-1987 (3661 bis, 3715, 3730 bis, 3766, 3818, 3870 bis) et
+        LF 1989-1990 (3975, 4027, 4053) ; recettes « taxe sur les produits pétroliers » 569 MDH (LF 1981) → 2 460 MDH (LF 1991). Faible enjeu.
+        Autres restes : éditions ar de 1977 ; divergence fr 3,65 / ar 3,55 (huiles brutes « autres ») ; date d'effet du CGI 2007 (dispositions transitoires) ; chapitre :
         [x] LF 2026 art. 5 à la p. 3830 seule (corrigé, relais 124) ; LF 2027 carburéacteur/propane/butane non dits au BO ar.
     [ ] Source_checks : SSA SSPTW (403 / Wayback 429) non capturé ; un relecteur par chapitre reste à trouver (relations).
     [ ] Reports MOD-19 (réseau) : rapport Tayssir historique ; AF CNSS versées 2014 ; RAMED 2014 (CST PLF 2016, Wayback 429) ;

@@ -11,7 +11,7 @@ chapters:
         issuer: Direction générale des impôts
         copy: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/dgi-cgi-2026-fr.pdf
         sha256: 28f85c69b2601f98c968895bc904c0978af39a946e60699311040823a3b03022
-        date: 2026-12-31
+        date: 2027-01-01  # recontrôlé (chapitre modifié, PR #312)
         anchor: sec-fiscalite-ir-bareme
       - id: tva-taux-2026
         claim: "TVA : 20 % et 10 % (art. 99)"
@@ -20,7 +20,7 @@ chapters:
         issuer: Direction générale des impôts
         copy: ${POLICY_GUIDES_SOURCES}/morocco/corpus/national-sources/dgi-cgi-2026-fr.pdf
         sha256: 28f85c69b2601f98c968895bc904c0978af39a946e60699311040823a3b03022
-        date: 2026-12-31
+        date: 2027-01-01  # recontrôlé (chapitre modifié, PR #312)
         anchor: sec-fiscalite-2026
   cotisations_sociales/index.qmd:
     source_checks:
