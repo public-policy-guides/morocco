@@ -619,3 +619,10 @@ Forgé (à relire) : « نشرة الترجمة الرسمية بالفرنسي�
 
 Lu sur l'image (BO ar 6944 bis p. 8374) : « الألواح الشمسية (Panneaux photovoltaïques) » et « السخانات الشمسية » (et non « المسخنات », forme des lois de
 2014-2015 reprise pour l'alinéa abrogé du taux de 10 %). Nature ar de lf-2021-listes et puce 2021 du § sec-fiscalite-tva-taux alignées. Forgé : « يخرج بند … ».
+
+## TIC carburants 1991 et 1995 (2027-01-01, relais 134)
+
+Lu sur l'image : BO ar 4086 p. 269 (arrêté 268.91, titre « بتغيير مبالغ الرسوم الداخلية على الاستهلاك المفروضة على بعض المنتجات البترولية وعلى بعض
+المواد الهيدروكربونية الأخرى » ; l'arrêté vise « الجدول (ج) » ; tableau non publié en arabe, note (1) de renvoi à l'édition de traduction officielle) ;
+BO ar 4287 bis p. 2259 (LF 1995, art. 10-II : « وقود ممتاز ولو بغير رصاص », « غيره », « غزوال »). Forgé : « الأنواع الأخرى من البنزين » (1991, faute de
+tableau arabe) ; « نصان وسيطان ».
