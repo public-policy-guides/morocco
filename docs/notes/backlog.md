@@ -27,6 +27,8 @@ main tree des sources, `git fetch && git reset --mixed origin/main` (ne touche p
     boucle ») : lot 1 ARRÊTÉ à 367/500 OK, 0 erreur (lot.sh tué avant l'indexation ; log copié dans
     ~/rendus-brouillons/ocr-maroc/lot1-copie.log). À la levée de la pause : relancer lot.sh (les ocr/*.txt écrits sont
     sautés ; vérifier que le dernier PDF en cours, bo_5522_fr suivant, n'a pas laissé de .txt partiel), puis l'indexation.
+    (relais 133, 1/01 8 h 57) Pause levée : aucun .txt partiel ; lot 1 relancé pour les 133 restants (7 888 p.) :
+    `ppg-long --memory-max 2G --wait 30 -- ~/rendus-brouillons/ocr-maroc/lot.sh 133`, log ~/rendus-brouillons/ocr-maroc/lot1-suite.log.
     Décision roadmap 30/12 (a) : l'OCR de fond ne compte pas comme « le » calcul lourd ; les rendus du guide passent à côté
     sous ppg-long (--wait si refus ou swap > 85 %) ; pas de --jobs 2 avant le chiffre du lot 1 ; BO > 400 p. plus tard.
 DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : paliers de fusion openfisca/openfisca-morocco.
@@ -143,7 +145,11 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     post-mix ; LF 2025 ar clé bo-7362-2024-ar), #263 (dépenses fiscales 2011-2015, rapports PLF 2015/2016) ; sources-morocco #11, #12.
     Relations 30/12 19 h 30 : runners de l'org openfisca bloqués (pas l'hébergeur) ; ne rien relancer.
     Puis #265 (CGI 2009, 2013, 2020 consultés pour le tableau IS ; sources-morocco #13). Wayback : id_ et « available » rouverts, CDX 429.
-[ ] (relais 115) PR #252 (BROUILLON) : chemins OUT-03 appliqués au guide (dispositifs, tables, instantané, arbre, cliquet ; tableaux identiques).
+[x] (relais 133, 1/01) #252 FUSIONNÉE (MOD-09) : openfisca-morocco 0.28.0 publiée (= main d1fda08) ; version_minimale 0.28.0 ; ppg-agreement
+    avant = après (valeur 36/59, date 38/47, texte 33/33) ; ceq-maroc#24 fusionnée (renommage seul, valeurs 2014 identiques, 48 tests).
+    [x] parameters.ma.tax-benefit.org en 0.28.0 depuis le 1/01 ~9 h 25 (deploy#192, label_ar retirés à la construction, MR !7 en attente) :
+    21 chemins × fr/ar → 200 (contrôlé 1/01). core#508 : #308 fusionnée (ppg-core 70c61aa, fetch-depth: 0 ; golden sans « modifié depuis »).
+    (historique) PR #252 (BROUILLON) : chemins OUT-03 appliqués au guide (dispositifs, tables, instantané, arbre, cliquet ; tableaux identiques).
     NE PAS fusionner avant que parameters.ma.tax-benefit.org serve les nouveaux chemins (404 le 30/12) : l'explorateur suit la version
     publiée ; OUT-03 est sur main (d1fda08) mais la version reste 0.27.0 ; les publications sont faites par le mainteneur. D'ici là, le job
     programmé `ppg-tables --check` (modèle @main) peut signaler une dérive : attendue, c'est #252.
