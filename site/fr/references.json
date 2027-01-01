@@ -8637,6 +8637,64 @@
     "title-short": "قانون المالية لسنة 1995 (BO 4287 مكرر)"
   },
   {
+    "id": "bo-3975-1989",
+    "type": "legislation",
+    "title": "Dahir n° 1-88-289 du 18 joumada I 1409 (28 décembre 1988) portant promulgation de la loi de finances pour l'année 1989 n° 21-88",
+    "container-title": "Bulletin officiel (édition de traduction officielle)",
+    "number": "3975",
+    "URL": "https://www.sgg.gov.ma/BO/bo_fr/1989/bo_3975_fr.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          1989,
+          1,
+          4
+        ]
+      ]
+    },
+    "page": "17",
+    "note": "BO n° 3975 du 25 joumada I 1409 (4 janvier 1989), loi de finances 21-88, titre II, art. 43 (« Création d'un compte d'affectation spéciale intitulé : « Fonds spécial pour l'entretien routier » »), p. 17 : I, compte créé à compter du 1er janvier 1989, ordonnateur le ministre chargé des travaux publics ; II, au crédit : taxe à l'essieu (art. 21), taxe additionnelle d'immatriculation (art. 22), amendes, et « le produit d'un prélèvement [...] sur les quotités de taxes intérieures de consommation applicables à certains produits prévues par l'article 9 (tableau C) du dahir portant loi n° 1-77-340 » : 18 DH/hl supercarburants, 18 DH/hl essences ordinaires, 10 DH/hl gasoil. PDF image, lu sur l'image le 2027-01-01.",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "title-short": "LF 1989 (BO 3975)"
+  },
+  {
+    "id": "bo-3974-1988-ar",
+    "type": "legislation",
+    "title": "ظهير شريف رقم 1.88.289 صادر في 18 من جمادى الأولى 1409 (28 ديسمبر 1988) بتنفيذ قانون المالية لسنة 1989 رقم 21.88",
+    "container-title": "الجريدة الرسمية (Bulletin officiel, édition arabe)",
+    "number": "3974",
+    "URL": "https://www.sgg.gov.ma/BO/bo_ar/1988/BO_3974_ar.PDF",
+    "issued": {
+      "date-parts": [
+        [
+          1988,
+          12,
+          28
+        ]
+      ]
+    },
+    "page": "1267-1268",
+    "note": "BO ar n° 3974 du 18 joumada I 1409 (28 décembre 1988), loi de finances 21.88, art. 43, p. 1267 (PDF p. 17 : « إحداث حساب مرصود لأمور خصوصية يسمى « الصندوق الخاص بتعهد الطرق » », ابتداء من فاتح يناير 1989) et p. 1268 (PDF p. 18 : II, « حصيلة الاقتطاع المحدد بعده من الرسوم الداخلية على الاستهلاك المفروضة على بعض المنتجات بموجب الفصل 9 (الجدول ت) » : 18 درهما عن الهكتولتر من البنزين الممتاز ؛ 18 درهما عن الهكتولتر من البنزين العادي ؛ 10 دراهم عن الهكتولتر من الغازوال). Chiffres identiques à l'édition fr. PDF image, lu sur l'image le 2027-01-01.",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "title-short": "قانون المالية لسنة 1989 (BO 3974)"
+  },
+  {
     "id": "bo-3389bis-1977-tic",
     "type": "legislation",
     "title": "Dahir portant loi n° 1-77-340 du 25 chaoual 1397 (9 octobre 1977) déterminant les quotités applicables aux marchandises, ouvrages et spectacles soumis à taxes intérieures de consommation ainsi que les dispositions spécifiques à ces marchandises, ouvrages et spectacles",

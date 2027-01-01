@@ -116,8 +116,9 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         BAM). [ ] Reste 1977 → 1989 (gasoil 16,40 → 64,05 ; super 47,00 → 130,38) : ni dans les LF 1979-1991 lues EN ENTIER par OCR
         (3452 bis, 3478 bis, 3504 bis, 3557, 3609 bis, 3661 bis, 3691 bis, 3715, 3730 bis, 3766, 3818, 3870 bis, 3923, 3975, 4027, 4053, 4079 ;
         relais 134) ni dans les arrêtés TIC titrés (LegiMaroc) → autre véhicule (décret-loi, LF rectificatives 1980-1984 : 3512 bis, 3523 bis,
-        3646 bis, 3664/3678/3680/3702 bis, 3746/3752 bis, non lues). Trouvaille : LF 1989 art. 43 (BO 3975, PDF p. 17, OCR, à lire sur l'image) :
-        Fonds spécial pour l'entretien routier, prélèvement sur les quotités du tableau C (18 DH/hl supercarburant et ordinaire, 10 DH/hl gasoil) ; recettes « taxe sur les produits pétroliers » 569 MDH (LF 1981) → 2 460 MDH (LF 1991). Faible enjeu.
+        3646 bis, 3664/3678/3680/3702 bis, 3746/3752 bis, non lues). [x] LF 1989 art. 43 lu sur l'image et versé fr + ar (relais 135) :
+        Fonds spécial pour l'entretien routier au 1/1/1989, prélèvement sur les quotités du tableau C (18 DH/hl supercarburant et ordinaire, 10 DH/hl gasoil) ;
+        BO fr 3975 p. 17 / ar 3974 p. 1267-1268 (« الصندوق الخاص بتعهد الطرق ») ; clés bo-3975-1989, bo-3974-1988-ar. [ ] Facultatif : recettes « taxe sur les produits pétroliers » 569 MDH (LF 1981) → 2 460 MDH (LF 1991) ; sort ultérieur du prélèvement. Faible enjeu.
         Autres restes : éditions ar de 1977 ; divergence fr 3,65 / ar 3,55 (huiles brutes « autres ») ; date d'effet du CGI 2007 (dispositions transitoires) ; chapitre :
         [x] LF 2026 art. 5 à la p. 3830 seule (corrigé, relais 124) ; LF 2027 carburéacteur/propane/butane non dits au BO ar.
     [ ] Source_checks : SSA SSPTW (403 / Wayback 429) non capturé ; un relecteur par chapitre reste à trouver (relations).
