@@ -278,21 +278,21 @@ etapes:
 
 parametres:
   - id: af-enfants-1-3
-    chemin: prestations_sociales.allocations_familiales.cnss.montant_enfants_1_a_3
+    chemin: prestations.contributives.allocations_familiales.cnss.montant_enfants_1_a_3
     libelle: Allocation mensuelle par enfant, trois premiers enfants
     unite: DH par mois
     valeurs:
       "2008-07-01": 200
       "2019-07-01": 300
   - id: af-enfants-suivants
-    chemin: prestations_sociales.allocations_familiales.cnss.montant_enfants_4_a_6
+    chemin: prestations.contributives.allocations_familiales.cnss.montant_enfants_4_a_6
     libelle: Allocation mensuelle par enfant, enfants suivants
     unite: DH par mois
     valeurs:
       "2008-07-01": 36
       "2023-01-01": 100
   - id: seuil-salaire
-    chemin: prestations_sociales.allocations_familiales.cnss.part_smig_minimale
+    chemin: prestations.contributives.allocations_familiales.cnss.part_smig_minimale
     libelle: Salaire minimal ouvrant droit, en part du salaire minimum légal
     unite: "%"
     valeurs:

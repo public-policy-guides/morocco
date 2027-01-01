@@ -453,7 +453,7 @@ parametres:
     valeurs:
       "2005-08-18": 0.05
   - id: taux-independants
-    chemin: prestations_sociales.cotisations.independants.amo.taux_forfaitaire
+    chemin: prelevements_sociaux.cotisations_sociales.independants.amo.taux_forfaitaire
     libelle: Cotisation AMO des travailleurs non salariés
     unite: "%"
     champ: revenu forfaitaire de la catégorie

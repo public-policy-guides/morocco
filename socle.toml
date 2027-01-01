@@ -42,7 +42,7 @@ manifestes = ["structure-ar.yml", "structure-fr.yml"]   # assembly order (comman
 systeme = "openfisca_morocco:CountryTaxBenefitSystem"
 distribution = "openfisca-morocco"
 depot = "../../openfisca-morocco"
-version_minimale = [0, 23, 0]   # références datées (PR #171) ; AF depuis le 1/7/2008 (PR #167)
+version_minimale = [0, 28, 0]   # chemins de paramètres OUT-03 (0.28.0, PyPI 1/01/2027)
 explorateur = "https://parameters.ma.tax-benefit.org{prefixe_langue}/parameters/{chemin}/table/"
 prefixes_langue = { ar = "/ar" }
 # Modèle publié pour le job programmé (`ppg-tables --check`) : PyPI s'arrête à 0.18.19, on suit main.
