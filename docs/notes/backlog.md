@@ -147,8 +147,8 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
     Puis #265 (CGI 2009, 2013, 2020 consultés pour le tableau IS ; sources-morocco #13). Wayback : id_ et « available » rouverts, CDX 429.
 [x] (relais 133, 1/01) #252 FUSIONNÉE (MOD-09) : openfisca-morocco 0.28.0 publiée (= main d1fda08) ; version_minimale 0.28.0 ; ppg-agreement
     avant = après (valeur 36/59, date 38/47, texte 33/33) ; ceq-maroc#24 fusionnée (renommage seul, valeurs 2014 identiques, 48 tests).
-    [ ] parameters.ma.tax-benefit.org servait encore 0.27.0 le 1/01 9 h (nouveaux chemins en 404) : liens de l'explorateur à recontrôler
-    après son redéploiement (signalé à roadmap). core#508 : #308 fusionnée (ppg-core 70c61aa, fetch-depth: 0 ; golden sans « modifié depuis »).
+    [x] parameters.ma.tax-benefit.org en 0.28.0 depuis le 1/01 ~9 h 25 (deploy#192, label_ar retirés à la construction, MR !7 en attente) :
+    21 chemins × fr/ar → 200 (contrôlé 1/01). core#508 : #308 fusionnée (ppg-core 70c61aa, fetch-depth: 0 ; golden sans « modifié depuis »).
     (historique) PR #252 (BROUILLON) : chemins OUT-03 appliqués au guide (dispositifs, tables, instantané, arbre, cliquet ; tableaux identiques).
     NE PAS fusionner avant que parameters.ma.tax-benefit.org serve les nouveaux chemins (404 le 30/12) : l'explorateur suit la version
     publiée ; OUT-03 est sur main (d1fda08) mais la version reste 0.27.0 ; les publications sont faites par le mainteneur. D'ici là, le job
