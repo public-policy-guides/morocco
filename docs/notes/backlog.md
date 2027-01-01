@@ -106,7 +106,12 @@ DÉCISION (roadmap 30/12 17 h 20, mainteneur d'accord ; remplace Q357 b) : palie
         (relais 123 : BO fr 4400 p. 443 / ar p. 1450 ; gasoil seul 242,2 DH/hl, pas de date d'effet ; versé fr + ar) ; [x] dahir
         1-77-340 d'origine (BO 3389 bis fr p. 1229 / ar p. 2986 : gasoil 16,40, supercarburant 47,00 DH/hl ; le « une seule
         modification » du Conseil ne tient pas, dit au chapitre) ; [ ] textes intermédiaires 1977-1996 (16,40 → 222,2 ; 47,00 →
-        376,4) : LF et décrets à repérer (sommaires OCR après le lot) ; divergence fr 3,65 / ar 3,55 (huiles brutes « autres ») ; date d'effet du CGI 2007 (dispositions transitoires) ; chapitre :
+        376,4) — relais 133 (juriste, note ~/rendus-brouillons/tic7796/note.md, À VÉRIFIER SUR L'IMAGE avant versement) : arrêté 268-91
+        (BO fr 4086 p. 94, effet 26/2/1991 : gasoil 64,05, super 130,38, ordinaire 126,70) ; LF 1995 art. 10-II (BO 4287 bis p. 698, 1/1/1995 :
+        refonte du tableau C, gasoil 222,20, super 376,40, ordinaire 357,20 → le 376,4 vient de la LF 1995, pas de 2-96-629) ; écartés (pas de
+        carburants) : LF 1978 art. 10, arrêtés 1269-78, 777-79, 1019-80, 1214/1215/1216-81, 1014-90, 42-89, 520-89, 1263/1264-92, 827-93,
+        décret 2-95-140 ; BO 3551 « 176,40/143,64 » = prix de reprise. Trous : 1977 → 2/1991 ; LF 1992-1994 (BO 4131, 4183 bis, 4243 bis) et
+        LF 1996 (4339 bis, 4391 bis) non lues ; pistes BO 3566 p. 45, 3973 p. 48, 3577 ; éditions ar non lues ; divergence fr 3,65 / ar 3,55 (huiles brutes « autres ») ; date d'effet du CGI 2007 (dispositions transitoires) ; chapitre :
         [x] LF 2026 art. 5 à la p. 3830 seule (corrigé, relais 124) ; LF 2027 carburéacteur/propane/butane non dits au BO ar.
     [ ] Source_checks : SSA SSPTW (403 / Wayback 429) non capturé ; un relecteur par chapitre reste à trouver (relations).
     [ ] Reports MOD-19 (réseau) : rapport Tayssir historique ; AF CNSS versées 2014 ; RAMED 2014 (CST PLF 2016, Wayback 429) ;
