@@ -626,3 +626,8 @@ Lu sur l'image : BO ar 4086 p. 269 (arrêté 268.91, titre « بتغيير مب�
 المواد الهيدروكربونية الأخرى » ; l'arrêté vise « الجدول (ج) » ; tableau non publié en arabe, note (1) de renvoi à l'édition de traduction officielle) ;
 BO ar 4287 bis p. 2259 (LF 1995, art. 10-II : « وقود ممتاز ولو بغير رصاص », « غيره », « غزوال »). Forgé : « الأنواع الأخرى من البنزين » (1991, faute de
 tableau arabe) ; « نصان وسيطان ».
+
+## Fonds spécial pour l'entretien routier (2027-01-01, relais 135)
+
+Lu sur l'image : BO ar 3974 p. 1267-1268 (LF 1989, art. 43 : « حساب مرصود لأمور خصوصية يسمى « الصندوق الخاص بتعهد الطرق » », « البنزين الممتاز »,
+« البنزين العادي », « الغازوال »). Forgé : « غير أنه رصد تخصيصًا لجزء منها ».
