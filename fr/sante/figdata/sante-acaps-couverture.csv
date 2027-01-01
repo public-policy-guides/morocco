@@ -1,0 +1,11 @@
+# Figure-data — généré le 2026-12-14
+# séries : ma.acaps_amo_effectifs
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Taux de couverture de la population par l'AMO de base (%)
+Régime,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023
+AMO-CNOPS,8.9,9.1,9.0,8.9,8.9,8.9,9.0,9.4,9.2,9.5,9.68,10.1
+AMO-CNSS,10.8,13.7,14.5,15.2,16.1,17.1,18.1,19.2,20.2,21.7,22.44,25.27
+AMO-TNS,,,,,,,,,,,,8.9
+Ensemble,19.7,22.8,23.5,24.2,25.0,26.0,27.1,28.7,29.4,31.2,32.11,44.28

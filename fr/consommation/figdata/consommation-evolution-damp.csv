@@ -1,0 +1,22 @@
+# Figure-data — généré le 2026-12-14
+# séries : ma.hcp_ennvm_evolution
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Dépense annuelle moyenne par personne par groupe de dépense et milieu, 2014 et 2022 (dirhams courants)
+Groupe de dépense,Urbain 2014,Urbain 2022,Rural 2014,Rural 2022,National 2014,National 2022
+Alimentation,6504,8752,4929,6327,5874,7887
+Habillement,635,683,330,401,513,582
+Habitation et énergie,4725,6709,2061,2626,3659,5252
+Équipements ménagers,597,565,364,306,504,473
+Hygiène et soins médicaux,1788,2486,782,1232,1386,2038
+— Hygiène,563,1012,208,459,421,814
+— Soins médicaux,1225,1474,575,773,965,1224
+"Enseignement, culture et loisirs",1290,1036,291,226,890,747
+— Enseignement,867,884,176,195,590,638
+— Loisirs et culture,423,152,115,31,300,109
+Transport et communication,1920,2165,829,968,1483,1738
+— Transport,1439,1479,673,689,1133,1197
+— Communication,481,686,156,279,351,541
+Autres biens et services,2054,2504,838,925,1567,1941
+Total,19513,24898,10425,13010,15876,20658

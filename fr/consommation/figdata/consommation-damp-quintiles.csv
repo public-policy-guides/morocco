@@ -1,0 +1,22 @@
+# Figure-data — généré le 2026-12-14
+# séries : ma.hcp_ennvm_structure
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Dépense annuelle moyenne par personne par groupe de dépense et quintile, 2022 (dirhams courants)
+Groupe de dépense,C1,C2,C3,C4,C5,Total
+1-Aliments et boissons non alcoolisées,3195,4625,5858,7590,13249,6904
+"2-Boissons alcoolisées, tabac et stupéfiants",115,235,293,376,576,319
+3-Habillement et chaussures,202,325,432,606,1391,591
+"4-Logement, eau, électricité, gaz et combustibles",1856,2858,3956,5474,12116,5252
+5-Ameublement et équipement ménager,148,236,332,490,1777,597
+6-Santé,254,498,755,1312,3021,1168
+7-Transport,213,407,611,1043,4431,1341
+8-Information et communication,166,277,407,622,1487,592
+"9-Loisirs, sport et culture",80,95,119,145,344,157
+10-Enseignement,60,106,218,377,1494,451
+11-Services de restauration et d'hébergement,205,376,569,935,2824,982
+12-Assurances et services financiers,78,199,385,775,2523,792
+"13-Soins personnels, protection sociale, divers",307,485,645,926,1987,870
+"14-Paiements fiscaux, transferts, remboursements de prêts",62,127,214,400,2414,643
+Dépense annuelle par personne,6943,10848,14793,21072,49634,20658

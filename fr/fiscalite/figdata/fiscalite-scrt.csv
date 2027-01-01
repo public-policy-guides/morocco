@@ -1,0 +1,18 @@
+# Figure-data — généré le 2026-12-12
+# séries : ma.mef_scrt_recettes_nettes
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Recettes fiscales nettes de l'État, réalisations de décembre (millions de dirhams)
+Impôt,2020,2021,2022,2023,2024
+Recettes fiscales,198793,214565,249382,262566,300147
+Impôts directs,92651,90790,111656,116504,135074
+  dont impôt sur les sociétés,48778,44592,60830,61952,70339
+  dont impôt sur le revenu,40165,44430,47970,50656,60144
+Impôts indirects,83404,96061,105813,109637,125746
+  Taxe sur la valeur ajoutée,56014,65101,74208,76857,89287
+    à l'intérieur,21696,22352,19458,23785,29877
+    à l'importation,34318,42749,54750,53072,59410
+  Taxe intérieure de consommation,27390,30960,31605,32780,36459
+Droits de douane,9488,11885,13895,16436,17814
+Enregistrement et timbre,13250,15829,18018,19989,21513

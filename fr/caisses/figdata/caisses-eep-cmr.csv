@@ -1,0 +1,10 @@
+# Figure-data — généré le 2026-12-13
+# séries : ma.eep_cmr_cotisations, ma.eep_cmr_prestations, ma.eep_cmr_solde
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Caisse marocaine des retraites, pensions civiles et militaires : cotisations, prestations et solde technique (millions de dirhams)
+CMR,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024
+Cotisations et contributions,23243,23839,26113,27854,31852,35179,36517,41266,40285,43951
+Pensions et prestations,26905,30036,33558,36114,39540,43881,45331,47648,50157,53081
+Solde technique,-3660,-6200,-7445,-8260,-7688,-8703,-8815,-6381,-9871,-9130
